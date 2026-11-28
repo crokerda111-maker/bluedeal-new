@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogHash": "325112be3dd9f1d57762e96c546c76924e3b375bea5688935962c9f21baf9978",
-  "entries": 845,
+  "catalogHash": "87456d1993c64a291709ed3d9bb548935f3c145083464bf6a43d2a7e602a1512",
+  "entries": 846,
   "products": [
     {
       "id": "reviewed-mixed-bundle-etland-s6295842",
@@ -57767,6 +57767,130 @@
         }
       ],
       "referenceCode": "BD-6288C34B76"
+    },
+    {
+      "id": "reviewed-fullpc-gmarket-3450089354",
+      "name": "포유컴 5859 · 7500F · RTX 5060 · 16GB · 512GB 완본체",
+      "category": "fullpc",
+      "subtype": "assembled-pc",
+      "brand": "포유컴퓨터",
+      "kind": "retailer-reviewed-model",
+      "features": [
+        "Ryzen 5 7500F · RTX 5060 8GB",
+        "DDR5 16GB · NVMe SSD 512GB",
+        "Windows 미포함"
+      ],
+      "specifications": [
+        {
+          "label": "판매처 부품표 · 프로세서",
+          "value": "AMD Ryzen 5 7500F"
+        },
+        {
+          "label": "판매처 부품표 · 그래픽카드",
+          "value": "MSI GeForce RTX 5060 8G VENTUS 2X OC V1"
+        },
+        {
+          "label": "판매처 부품표 · 메인보드",
+          "value": "MSI PRO A620AM-B EVO"
+        },
+        {
+          "label": "판매처 부품표 · 메모리",
+          "value": "지티엠코리아 DDR5-4800 16GB"
+        },
+        {
+          "label": "판매처 부품표 · SSD",
+          "value": "제이지이노베이션 JG WK M.2 NVMe 512GB"
+        },
+        {
+          "label": "판매처 부품표 · 파워",
+          "value": "잘만 DecaMax 600W 80PLUS Standard"
+        },
+        {
+          "label": "판매처 부품표 · 쿨러",
+          "value": "써멀테이크 UX400"
+        },
+        {
+          "label": "판매처 부품표 · 케이스",
+          "value": "몬스타 가츠 X220M"
+        },
+        {
+          "label": "판매처 부품표 · 운영체제",
+          "value": "FreeDOS · Windows 미포함"
+        }
+      ],
+      "description": "라이젠 5 7500F에 RTX 5060 8GB를 조합한 포유컴 기본형입니다. SSD는 512GB이고 보드의 NVMe M.2 슬롯은 1개라, 여러 게임을 설치한다면 주문할 때 저장 용량을 함께 살펴보세요.",
+      "notes": [
+        "G마켓과 11번가가 같은 5859 기본 부품표를 사용합니다. 판매처별 결제 할인과 추가 배송비는 다릅니다.",
+        "메모리는 총 16GB입니다. 증설 계획이 있다면 메모리가 몇 장 장착되는지 먼저 확인하세요. 메인보드의 NVMe M.2 슬롯은 1개여서 두 번째 NVMe SSD를 그대로 꽂을 수 없습니다.",
+        "Windows는 포함되지 않습니다. 주문 전에 무상 A/S 기간과 출장 처리 범위를 확인하세요."
+      ],
+      "lifecycle": "unknown",
+      "domesticState": "listing-observed",
+      "manufacturerPartNumber": "5859",
+      "sources": [
+        {
+          "label": "G마켓 기본 옵션·가격·배송",
+          "url": "https://item.gmarket.co.kr/Item?goodsCode=3450089354",
+          "observedAt": "2026-11-28T22:24:00.000Z",
+          "kind": "retailer-listing"
+        },
+        {
+          "label": "11번가 기본 옵션·가격·배송",
+          "url": "https://www.11st.co.kr/products/6763230378",
+          "observedAt": "2026-11-28T22:24:00.000Z",
+          "kind": "retailer-listing"
+        },
+        {
+          "label": "포유컴 5859 기본 부품표",
+          "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/5859.jpg",
+          "observedAt": "2026-11-28T22:24:00.000Z",
+          "kind": "retailer-component-table"
+        },
+        {
+          "label": "AMD Ryzen 5 7500F 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500F.html",
+          "observedAt": "2026-11-28T22:24:00.000Z",
+          "kind": "manufacturer-specifications"
+        },
+        {
+          "label": "MSI RTX 5060 VENTUS 2X OC V1 사양",
+          "url": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-OC-V1/Specification",
+          "observedAt": "2026-11-28T22:24:00.000Z",
+          "kind": "manufacturer-specifications"
+        },
+        {
+          "label": "MSI PRO A620AM-B EVO 사양",
+          "url": "https://us.msi.com/Motherboard/PRO-A620AM-B-EVO/Specification",
+          "observedAt": "2026-11-28T22:24:00.000Z",
+          "kind": "manufacturer-specifications"
+        },
+        {
+          "label": "써멀테이크 UX400 사양",
+          "url": "https://thermaltake.com/products/ux400-cpu-cooler",
+          "observedAt": "2026-11-28T22:24:00.000Z",
+          "kind": "manufacturer-specifications"
+        }
+      ],
+      "listObservedAt": null,
+      "strengths": [],
+      "issues": [],
+      "reviewSummary": null,
+      "reviewSources": [],
+      "listings": [
+        {
+          "id": "reviewed-fullpc-gmarket-3450089354-offer",
+          "merchant": "G마켓",
+          "seller": "포유컴퓨터1등",
+          "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-3450089354-offer"
+        },
+        {
+          "id": "reviewed-fullpc-11st-6763230378-offer",
+          "merchant": "11번가",
+          "seller": "포유컴퓨터",
+          "pricePage": "/prices/fullpc#reviewed-fullpc-11st-6763230378-offer"
+        }
+      ],
+      "referenceCode": "BD-161FC999F1"
     },
     {
       "id": "reviewed-fullpc-11st-6748498698",

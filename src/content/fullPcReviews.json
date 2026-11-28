@@ -2555,5 +2555,83 @@
       "source": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg"
     },
     "priceOption": "CY75F5616G1T_261126 · KLEVV DDR5-5600 CL46 16GB · HIKSEMI FUTURE Lite 1TB · Windows 미포함"
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-3450089354",
+    "condition": "포유컴 5859 · G마켓·11번가 공통 기본 구성",
+    "checkedOn": "2026-11-29",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodsCode=3450089354",
+    "partsUrl": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/5859.jpg",
+    "gpuSource": "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-OC-V1/Specification",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500F",
+      "gpu": "MSI GeForce RTX 5060 8G VENTUS 2X OC V1",
+      "board": "MSI PRO A620AM-B EVO",
+      "ram": "지티엠코리아 DDR5-4800 16GB",
+      "storage": "제이지이노베이션 JG WK M.2 NVMe 512GB",
+      "psu": "잘만 DecaMax 600W 80PLUS Standard",
+      "cooler": "써멀테이크 UX400",
+      "case": "몬스타 가츠 X220M"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          false,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 2개 · NVMe M.2 1개 · 2.5GbE 유선랜",
+        "url": "https://us.msi.com/Motherboard/PRO-A620AM-B-EVO/Specification"
+      },
+      "ram": {
+        "results": [
+          false,
+          null,
+          false
+        ],
+        "fact": "총 16GB · DDR5-4800",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/5859.jpg"
+      },
+      "storage": {
+        "results": [
+          false,
+          null
+        ],
+        "fact": "JG WK M.2 NVMe 512GB",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/5859.jpg"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          false
+        ],
+        "fact": "정격 600W · 80 PLUS Standard 표기. MSI가 명시한 이 그래픽카드 권장 출력은 550W입니다.",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/5859.jpg"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "AM5 지원 · 싱글타워 · 120mm 팬 1개",
+        "url": "https://thermaltake.com/products/ux400-cpu-cooler"
+      },
+      "case": {
+        "results": [
+          null,
+          null
+        ],
+        "fact": "몬스타 가츠 X220M · 판매처 표기 210 × 335 × 390mm",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/5859.jpg"
+      }
+    },
+    "notes": [
+      "G마켓과 11번가가 같은 5859 기본 부품표를 사용합니다. 판매처별 결제 할인과 추가 배송비는 다릅니다.",
+      "메모리는 총 16GB입니다. 증설 계획이 있다면 메모리가 몇 장 장착되는지 먼저 확인하세요. 메인보드의 NVMe M.2 슬롯은 1개여서 두 번째 NVMe SSD를 그대로 꽂을 수 없습니다.",
+      "Windows는 포함되지 않습니다. 주문 전에 무상 A/S 기간과 출장 처리 범위를 확인하세요."
+    ],
+    "comparisonStatus": "같은 부품의 당일 배송 포함 단품가와 판매처 무상 A/S 조건 확인이 필요합니다.",
+    "priceOption": "5859 · DDR5-4800 16GB · JG WK NVMe 512GB · Windows 미포함"
   }
 ]
