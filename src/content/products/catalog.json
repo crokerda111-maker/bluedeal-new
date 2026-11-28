@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogHash": "99098e9f5045fb4383c2ec0a1ad3385ece63ca620d44cf21fcf3eb0576115acc",
-  "entries": 844,
+  "catalogHash": "325112be3dd9f1d57762e96c546c76924e3b375bea5688935962c9f21baf9978",
+  "entries": 845,
   "products": [
     {
       "id": "reviewed-mixed-bundle-etland-s6295842",
@@ -56359,6 +56359,109 @@
       "referenceCode": "BD-BDB1A74129"
     },
     {
+      "id": "reviewed-fullpc-gmarket-4864804103",
+      "name": "씨넥스 CY75F5616G1T_261126 · 7500F · RTX 5060 · 16GB · 1TB 완본체",
+      "category": "fullpc",
+      "subtype": "assembled-pc",
+      "brand": "씨넥스",
+      "kind": "retailer-reviewed-model",
+      "features": [
+        "Ryzen 5 7500F · RTX 5060 8GB",
+        "DDR5 16GB · PCIe 4.0 NVMe 1TB",
+        "Windows 미포함"
+      ],
+      "specifications": [
+        {
+          "label": "판매처 부품표 · 프로세서",
+          "value": "AMD Ryzen 5 7500F"
+        },
+        {
+          "label": "판매처 부품표 · 그래픽[VGA]",
+          "value": "MANLI GeForce RTX 5060 Nebula D7 8GB"
+        },
+        {
+          "label": "판매처 부품표 · 메인보드",
+          "value": "ASRock B650M PG Lightning"
+        },
+        {
+          "label": "판매처 부품표 · 메모리[RAM]",
+          "value": "ESSENCORE KLEVV DDR5-5600 CL46 16GB"
+        },
+        {
+          "label": "판매처 부품표 · SSD",
+          "value": "HIKSEMI FUTURE Lite M.2 NVMe 1TB"
+        },
+        {
+          "label": "판매처 부품표 · 파워",
+          "value": "오쓰 × 쿨러마스터 BRONZE 650 ATX 3.1 블랙 벌크"
+        },
+        {
+          "label": "판매처 부품표 · 쿨러",
+          "value": "오쓰 CV-420 블랙"
+        },
+        {
+          "label": "판매처 부품표 · 케이스",
+          "value": "오쓰 CV-4기통 140 RGB 블랙"
+        },
+        {
+          "label": "판매처 부품표 · 운영체제",
+          "value": "Windows 미포함"
+        },
+        {
+          "label": "판매처 부품표 · 조립비+AS",
+          "value": "하드웨어 이상 기준 1년 무상·2년 유상, 부품 제조사 보증 범위 적용"
+        }
+      ],
+      "description": "라이젠 5 7500F와 RTX 5060 8GB를 조합한 씨넥스 게이밍 완본체입니다. 전면 140mm 팬 3개와 후면 140mm 팬 1개가 기본 구성입니다.",
+      "notes": [
+        "판매처 사양표는 DDR5 16GB 총용량을 표시합니다. 증설할 예정이라면 출고되는 램 모듈 수와 부품 교체 여부를 주문 전에 확인하세요.",
+        "Windows 라이선스와 설치 비용이 필요하면 본체 가격에 더해 비교하세요."
+      ],
+      "lifecycle": "unknown",
+      "domesticState": "listing-observed",
+      "manufacturerPartNumber": "CY75F5616G1T_261126",
+      "sources": [
+        {
+          "label": "G마켓 판매 옵션·가격·배송",
+          "url": "https://item.gmarket.co.kr/Item?goodsCode=4864804103",
+          "observedAt": "2026-11-28T18:24:26.252Z",
+          "kind": "retailer-listing"
+        },
+        {
+          "label": "씨넥스 기본 부품 사양표",
+          "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg",
+          "observedAt": "2026-11-28T18:24:26.252Z",
+          "kind": "retailer-component-table"
+        },
+        {
+          "label": "ASRock B650M PG Lightning 사양",
+          "url": "https://pg.asrock.com/MB/AMD/B650M%20PG%20Lightning/index.asp",
+          "observedAt": "2026-11-28T18:24:26.252Z",
+          "kind": "manufacturer-specifications"
+        },
+        {
+          "label": "HIKSEMI FUTURE Lite 1TB 사양",
+          "url": "https://www.hiksemitech.com/kr/hiksemi/all-products/solid-state-drive/consumer-ssd/hs-ssd-future-lite.html",
+          "observedAt": "2026-11-28T18:24:26.252Z",
+          "kind": "manufacturer-specifications"
+        }
+      ],
+      "listObservedAt": null,
+      "strengths": [],
+      "issues": [],
+      "reviewSummary": null,
+      "reviewSources": [],
+      "listings": [
+        {
+          "id": "reviewed-fullpc-gmarket-4864804103-offer",
+          "merchant": "G마켓",
+          "seller": "씨넥스피씨",
+          "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4864804103-offer"
+        }
+      ],
+      "referenceCode": "BD-8F6862A1C8"
+    },
+    {
       "id": "reviewed-fullpc-11st-8221785744",
       "name": "씨넥스PC 라이젠 7500X3D RTX5060Ti 32G 1TB 게이밍 완본체 CY75X3D56Ti32G1T_261021",
       "category": "fullpc",
@@ -57549,7 +57652,7 @@
         {
           "label": "11번가 · 퍼플랩 기본 구성 주문 화면",
           "url": "https://www.11st.co.kr/products/8097951804",
-          "observedAt": "2026-11-28T00:55:07.090Z",
+          "observedAt": "2026-11-28T18:24:26.252Z",
           "kind": "retailer-listing"
         },
         {
