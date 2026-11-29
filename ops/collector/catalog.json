@@ -2160,6 +2160,18 @@
       "category": "gpu",
       "seller": "SCM스토어",
       "sourceUrl": "https://www.11st.co.kr/products/9582251057"
+    },
+    {
+      "id": "reviewed-fullpc-gmarket-4388195874-offer",
+      "category": "fullpc",
+      "seller": "넥스피씨",
+      "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=4388195874"
+    },
+    {
+      "id": "reviewed-fullpc-11st-9000304399-offer",
+      "category": "fullpc",
+      "seller": "넥스피씨",
+      "sourceUrl": "https://www.11st.co.kr/products/9000304399"
     }
   ]
 }

@@ -2633,5 +2633,172 @@
     ],
     "comparisonStatus": "같은 부품의 당일 배송 포함 단품가와 판매처 무상 A/S 조건 확인이 필요합니다.",
     "priceOption": "5859 · DDR5-4800 16GB · JG WK NVMe 512GB · Windows 미포함"
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-4388195874",
+    "condition": "넥스피씨 G405 · G마켓 기본 구성",
+    "checkedOn": "2026-11-29",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodsCode=4388195874",
+    "partsUrl": "https://gi.esmplus.com/sang33271/spec/g4/spec_g405.jpg",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9700X",
+      "gpu": "GeForce RTX 5070 Ti 16GB",
+      "board": "ASRock B650M PG Lightning",
+      "ram": "DDR5 16GB",
+      "storage": "M.2 NVMe SSD 1TB",
+      "psu": "Segotep GM850W 80PLUS Gold 풀모듈러 ATX 3.1",
+      "cooler": "Thermalright Peerless Assassin 120 SE",
+      "case": "DAVEN APEX MESH 강화유리 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "DDR5 4슬롯 · NVMe M.2 3개 · 2.5GbE · 6+2+1 페이즈 전원부",
+        "url": "https://pg.asrock.com/MB/AMD/B650M%20PG%20Lightning/index.asp"
+      },
+      "ram": {
+        "results": [
+          false,
+          null,
+          null
+        ],
+        "fact": "DDR5 16GB",
+        "url": "https://gi.esmplus.com/sang33271/spec/g4/spec_g405.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "M.2 NVMe SSD 1TB",
+        "url": "https://gi.esmplus.com/sang33271/spec/g4/spec_g405.jpg"
+      },
+      "psu": {
+        "results": [
+          null,
+          true,
+          true
+        ],
+        "fact": "Segotep GM850W 80PLUS Gold 풀모듈러 ATX 3.1",
+        "url": "https://gi.esmplus.com/sang33271/spec/g4/spec_g405.jpg"
+      },
+      "cooler": {
+        "results": [
+          null,
+          true
+        ],
+        "fact": "Thermalright Peerless Assassin 120 SE",
+        "url": "https://gi.esmplus.com/sang33271/spec/g4/spec_g405.jpg"
+      },
+      "case": {
+        "results": [
+          null,
+          true
+        ],
+        "fact": "DAVEN APEX MESH 강화유리 블랙",
+        "url": "https://gi.esmplus.com/sang33271/spec/g4/spec_g405.jpg"
+      }
+    },
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "판매처 상세 사양표 기준 하드웨어 1년 무상보증",
+      "source": "https://gi.esmplus.com/sang33271/spec/g4/spec_g405.jpg"
+    },
+    "notes": [
+      "메인보드는 ASRock B650M PG Lightning입니다. Ryzen 9000 조합은 최신 BIOS와 제조사 공지를 확인하고 구매 추천을 보류합니다.",
+      "판매처는 부품 수급에 따라 동급 제품으로 바뀔 수 있다고 안내합니다. 그래픽카드 제조사·모델과 SSD 세부 모델, 램 장수는 출고 전에 확인하세요.",
+      "Windows 미포함이며 판매처 상세 사양표에 하드웨어 1년 무상보증이 표시됩니다."
+    ],
+    "comparisonStatus": "그래픽카드 세부 모델·SSD와 당일 동일 부품 개별 구매가를 확인한 뒤 절약률을 계산합니다.",
+    "priceOption": "G405 · DAVEN APEX MESH 강화유리 블랙 · DDR5 16GB · M.2 NVMe SSD 1TB · Windows 미포함"
+  },
+  {
+    "productId": "reviewed-fullpc-11st-9000304399",
+    "condition": "넥스피씨 E352 · 11번가 기본 구성",
+    "checkedOn": "2026-11-29",
+    "sellerUrl": "https://www.11st.co.kr/products/9000304399",
+    "partsUrl": "https://gi.esmplus.com/sang33271/spec/e3_2026/spec_e352.jpg",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9700X",
+      "gpu": "GeForce RTX 5070 Ti 16GB",
+      "board": "GIGABYTE B850M AORUS ELITE WIFI6E ICE",
+      "ram": "DDR5-5600 16GB × 1",
+      "storage": "M.2 NVMe SSD 2TB",
+      "psu": "마이크로닉스 Classic II 850W 80PLUS Gold 풀모듈러 ATX 3.1",
+      "cooler": "1stPlayer TS4 360 ARGB 화이트",
+      "case": "ABKO U30P 마린+ 디스플레이 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 4슬롯 · NVMe M.2 2개 · 2.5GbE",
+        "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp"
+      },
+      "ram": {
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "fact": "DDR5-5600 16GB × 1",
+        "url": "https://www.11st.co.kr/products/9000304399"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "M.2 NVMe SSD 2TB",
+        "url": "https://gi.esmplus.com/sang33271/spec/e3_2026/spec_e352.jpg"
+      },
+      "psu": {
+        "results": [
+          null,
+          true,
+          true
+        ],
+        "fact": "마이크로닉스 Classic II 850W 80PLUS Gold 풀모듈러 ATX 3.1",
+        "url": "https://www.11st.co.kr/products/9000304399"
+      },
+      "cooler": {
+        "results": [
+          null,
+          true
+        ],
+        "fact": "1stPlayer TS4 360 ARGB 화이트",
+        "url": "https://gi.esmplus.com/sang33271/spec/e3_2026/spec_e352.jpg"
+      },
+      "case": {
+        "results": [
+          null,
+          null
+        ],
+        "fact": "ABKO U30P 마린+ 디스플레이 블랙",
+        "url": "https://gi.esmplus.com/sang33271/spec/e3_2026/spec_e352.jpg"
+      }
+    },
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "판매처 상세 사양표 기준 하드웨어 1년 무상보증",
+      "source": "https://gi.esmplus.com/sang33271/spec/e3_2026/spec_e352.jpg"
+    },
+    "notes": [
+      "16GB DDR5-5600 모듈 1개가 상품정보고시에 명시돼 있습니다. 메모리 증설을 계획한다면 같은 규격과 듀얼채널 장착 위치를 확인하세요.",
+      "판매처는 부품 수급에 따라 동급 제품으로 바뀔 수 있다고 안내합니다. 그래픽카드 제조사·모델과 SSD 세부 모델을 출고 전에 확인하세요.",
+      "Windows 미포함이며 판매처 상세 사양표에 하드웨어 1년 무상보증이 표시됩니다."
+    ],
+    "comparisonStatus": "그래픽카드 세부 모델·SSD와 당일 동일 부품 개별 구매가를 확인한 뒤 절약률을 계산합니다.",
+    "priceOption": "E352 · ABKO U30P 마린+ 디스플레이 블랙 · DDR5-5600 16GB × 1 · M.2 NVMe SSD 2TB · Windows 미포함",
+    "quantities": {
+      "ram": 1
+    }
   }
 ]

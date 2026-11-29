@@ -187,5 +187,19 @@
     "source": "https://item.gmarket.co.kr/Item?goodsCode=3450089354",
     "sourceLabel": "G마켓",
     "imageSource": "https://gdimg.gmarket.co.kr/3450089354/still/600"
+  },
+  "reviewed-fullpc-gmarket-4388195874": {
+    "src": "https://gdimg.gmarket.co.kr/4388195874/still/600",
+    "alt": "넥스피씨 G405 G마켓 대표 사진",
+    "source": "https://item.gmarket.co.kr/Item?goodsCode=4388195874",
+    "sourceLabel": "G마켓",
+    "imageSource": "https://gdimg.gmarket.co.kr/4388195874/still/600"
+  },
+  "reviewed-fullpc-11st-9000304399": {
+    "src": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9000304399/B.webp?211676774",
+    "alt": "넥스피씨 E352 11번가 대표 사진",
+    "source": "https://www.11st.co.kr/products/9000304399",
+    "sourceLabel": "11번가",
+    "imageSource": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9000304399/B.webp?211676774"
   }
 }

@@ -4852,5 +4852,197 @@
         "pricePage": "/prices/fullpc#reviewed-fullpc-11st-6763230378-offer"
       }
     ]
+  },
+  {
+    "id": "reviewed-fullpc-gmarket-4388195874",
+    "name": "넥스피씨 G405 · 9700X · RTX 5070 Ti · 16GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "넥스피씨",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 7 9700X · RTX 5070 Ti 16GB",
+      "DDR5 16GB · M.2 NVMe SSD 1TB",
+      "Windows 미포함"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · 프로세서",
+        "value": "AMD Ryzen 7 9700X"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GeForce RTX 5070 Ti 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "ASRock B650M PG Lightning"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "DDR5 16GB"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "M.2 NVMe SSD 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "Segotep GM850W 80PLUS Gold 풀모듈러 ATX 3.1"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "Thermalright Peerless Assassin 120 SE"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "DAVEN APEX MESH 강화유리 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미포함"
+      }
+    ],
+    "description": "라이젠 7 9700X와 RTX 5070 Ti 16GB를 조합한 넥스피씨 완본체입니다. APEX 블랙 케이스 선택 기준으로 1TB NVMe와 공랭 쿨러가 들어갑니다.",
+    "notes": [
+      "메인보드는 ASRock B650M PG Lightning입니다. Ryzen 9000 조합은 최신 BIOS와 제조사 공지를 확인하고 구매 추천을 보류합니다.",
+      "판매처는 부품 수급에 따라 동급 제품으로 바뀔 수 있다고 안내합니다. 그래픽카드 제조사·모델과 SSD 세부 모델, 램 장수는 출고 전에 확인하세요.",
+      "Windows 미포함이며 판매처 상세 사양표에 하드웨어 1년 무상보증이 표시됩니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "G405",
+    "sources": [
+      {
+        "label": "G마켓 기본 옵션·가격·배송",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=4388195874",
+        "observedAt": "2026-11-29T06:26:00.000Z",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "넥스피씨 G405 상세 부품표",
+        "url": "https://gi.esmplus.com/sang33271/spec/g4/spec_g405.jpg",
+        "observedAt": "2026-11-29T06:26:00.000Z",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "AMD Ryzen 7 9700X 사양",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+        "observedAt": "2026-11-29T06:26:00.000Z",
+        "kind": "manufacturer-specifications"
+      }
+    ],
+    "listObservedAt": null,
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-4388195874-offer",
+        "merchant": "G마켓",
+        "seller": "넥스피씨",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4388195874-offer"
+      }
+    ]
+  },
+  {
+    "id": "reviewed-fullpc-11st-9000304399",
+    "name": "넥스피씨 E352 · 9700X · RTX 5070 Ti · 16GB · 2TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "넥스피씨",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 7 9700X · RTX 5070 Ti 16GB",
+      "DDR5-5600 16GB × 1 · M.2 NVMe SSD 2TB",
+      "Windows 미포함"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · 프로세서",
+        "value": "AMD Ryzen 7 9700X"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GeForce RTX 5070 Ti 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "GIGABYTE B850M AORUS ELITE WIFI6E ICE"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "DDR5-5600 16GB × 1"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "M.2 NVMe SSD 2TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "마이크로닉스 Classic II 850W 80PLUS Gold 풀모듈러 ATX 3.1"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "1stPlayer TS4 360 ARGB 화이트"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "ABKO U30P 마린+ 디스플레이 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미포함"
+      }
+    ],
+    "description": "라이젠 7 9700X와 RTX 5070 Ti 16GB 조합에 Wi-Fi 6E 보드, 2TB NVMe, 360mm 수랭 쿨러를 쓰는 넥스피씨 완본체입니다. 기본 메모리는 16GB 한 장입니다.",
+    "notes": [
+      "16GB DDR5-5600 모듈 1개가 상품정보고시에 명시돼 있습니다. 메모리 증설을 계획한다면 같은 규격과 듀얼채널 장착 위치를 확인하세요.",
+      "판매처는 부품 수급에 따라 동급 제품으로 바뀔 수 있다고 안내합니다. 그래픽카드 제조사·모델과 SSD 세부 모델을 출고 전에 확인하세요.",
+      "Windows 미포함이며 판매처 상세 사양표에 하드웨어 1년 무상보증이 표시됩니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "E352",
+    "sources": [
+      {
+        "label": "11번가 기본 옵션·가격·배송",
+        "url": "https://www.11st.co.kr/products/9000304399",
+        "observedAt": "2026-11-29T06:26:00.000Z",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "넥스피씨 E352 상세 부품표",
+        "url": "https://gi.esmplus.com/sang33271/spec/e3_2026/spec_e352.jpg",
+        "observedAt": "2026-11-29T06:26:00.000Z",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "AMD Ryzen 7 9700X 사양",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html",
+        "observedAt": "2026-11-29T06:26:00.000Z",
+        "kind": "manufacturer-specifications"
+      },
+      {
+        "label": "GIGABYTE 메인보드 사양",
+        "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp",
+        "observedAt": "2026-11-29T06:26:00.000Z",
+        "kind": "manufacturer-specifications"
+      }
+    ],
+    "listObservedAt": null,
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-9000304399-offer",
+        "merchant": "11번가",
+        "seller": "넥스피씨",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-9000304399-offer"
+      }
+    ]
   }
 ]
