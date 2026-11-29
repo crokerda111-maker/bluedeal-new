@@ -6,12 +6,14 @@ import { priceBenefits, type PriceBenefitFields } from "./priceBenefits";
 export type PartOffer = {
   model: string;
   quantity: number;
-  price: number;
+  price: number | null;
   shipping: number | null;
   checkedAt: string;
   availabilityCheckedAt: string;
   availability: PriceItem["availability"];
   benefits?: PriceBenefitFields;
+  // For orders checked at this exact quantity, these amounts cover all units before shipping.
+  orderBenefits?: PriceBenefitFields;
   source: string;
   goCode?: string;
 };
@@ -25,10 +27,10 @@ function compareObservation(a: PartOffer, b: PartOffer) {
 function deliveredPartQuote(offer: PartOffer, quantity: number, now: number) {
   const { price, shipping, availability, checkedAt, availabilityCheckedAt } = offer;
   if (availability !== "in-stock" || offer.quantity !== quantity || !isPcToday(checkedAt, now) ||
-      !isPcToday(availabilityCheckedAt, now) || !Number.isSafeInteger(price) || price <= 0 ||
+      !isPcToday(availabilityCheckedAt, now) || price === null || !Number.isSafeInteger(price) || price <= 0 ||
       shipping === null || !Number.isSafeInteger(shipping) || shipping < 0) return [];
   const total = price * quantity + shipping;
-  return Number.isSafeInteger(total) ? [{ ...offer, shipping, total }] : [];
+  return Number.isSafeInteger(total) ? [{ ...offer, price, shipping, total }] : [];
 }
 
 export function chooseDailyPartQuote(offers: readonly PartOffer[], quantity: number, now: number) {
@@ -44,15 +46,23 @@ export function chooseDailyPartQuote(offers: readonly PartOffer[], quantity: num
     .sort((a, b) => a.total - b.total || Date.parse(b.checkedAt) - Date.parse(a.checkedAt));
   const base = liveQuotes[0];
   if (!base) return undefined;
-  // Catalog promotions are observed at quantity one. A per-order coupon may not apply to multiple units.
-  const promotions = quantity === 1 ? liveQuotes.flatMap(offer =>
-    priceBenefits(offer.benefits ?? {}, now).filter(benefit =>
-      benefit.state === "observed" && Number.isSafeInteger(benefit.amount) && benefit.amount > 0 && benefit.amount < offer.price
+  // Unit quotes cannot be applied to an order of two or more without verifying the order conditions.
+  const promotions = liveQuotes.flatMap(offer =>
+    priceBenefits(offer.orderBenefits ?? (quantity === 1 ? offer.benefits : undefined) ?? {}, now).filter(benefit =>
+      benefit.state === "observed" && Number.isSafeInteger(benefit.amount) && benefit.amount > 0 &&
+      benefit.amount < offer.total - offer.shipping
     ).map(benefit => ({ ...benefit, total: benefit.amount + offer.shipping, source: offer.source, goCode: offer.goCode }))
-  ) : [];
+  );
   const discounts = (["instant", "coupon", "card"] as const).flatMap(kind => {
     const lowest = promotions.filter(benefit => benefit.kind === kind).sort((a, b) => a.total - b.total)[0];
     return lowest && lowest.total < base.total ? [lowest] : [];
   });
   return { ...base, discounts };
+}
+
+/** Show one observed discount at a time when cross-order limits are unknown. */
+export function bestSinglePartDiscount(parts: readonly Pick<NonNullable<ReturnType<typeof chooseDailyPartQuote>>, "model" | "total" | "discounts">[]) {
+  return parts.flatMap(part => part.discounts.map(discount => ({
+    ...discount, model: part.model, saved: part.total - discount.total,
+  }))).filter(discount => discount.saved > 0).sort((a, b) => b.saved - a.saved)[0];
 }

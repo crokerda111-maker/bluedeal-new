@@ -22,7 +22,7 @@ const integratedOfficeChecks: Record<RatedSlot, readonly string[]> = {
 
 type ComponentCheck = { results: (boolean | null)[]; fact: string; url: string };
 type CostEvidence = { price: number; shipping: number; checkedAt: string; source: string };
-type SeparatePart = CostEvidence & { model: string; quantity: number; benefits?: PriceBenefitFields };
+type SeparatePart = CostEvidence & { model: string; quantity: number; benefits?: PriceBenefitFields; orderBenefits?: PriceBenefitFields };
 type SeparateAssembly = CostEvidence & { os: string; warranty: string };
 
 export type FullPcReview = {

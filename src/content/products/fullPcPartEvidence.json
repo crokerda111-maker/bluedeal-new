@@ -3054,6 +3054,1168 @@
         ]
       },
       "attention": "512GB NVMe라 용량이 큰 게임을 여러 개 설치하면 공간이 빨리 찰 수 있습니다. 판매처에서 출고품의 낸드·DRAM과 보증을 받아 확인하세요."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "[SanDisk] Optimus GX Pro 850X M.2 NVMe 2280 [1TB] PC"
+      ],
+      "facts": {
+        "낸드 유형": [
+          "TLC",
+          "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/sandisk-optimus-gx-pro/data-sheet-optimus-gx-pro-850x-internal-ssd.pdf"
+        ],
+        "DRAM": [
+          "전용 DRAM 탑재",
+          "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/sandisk-optimus-gx-pro/data-sheet-optimus-gx-pro-850x-internal-ssd.pdf"
+        ],
+        "순차 읽기·쓰기": [
+          "PCIe 4.0 · 1TB 최대 7,300/6,300MB/s",
+          "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/sandisk-optimus-gx-pro/data-sheet-optimus-gx-pro-850x-internal-ssd.pdf"
+        ],
+        "내구성·보증": [
+          "1TB 600TBW · 제조사 5년 제한 보증",
+          "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/sandisk-optimus-gx-pro/data-sheet-optimus-gx-pro-850x-internal-ssd.pdf"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/sandisk-optimus-gx-pro/data-sheet-optimus-gx-pro-850x-internal-ssd.pdf"
+        ],
+        "1": [
+          true,
+          "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/sandisk-optimus-gx-pro/data-sheet-optimus-gx-pro-850x-internal-ssd.pdf"
+        ],
+        "2": [
+          true,
+          "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/sandisk-optimus-gx-pro/data-sheet-optimus-gx-pro-850x-internal-ssd.pdf"
+        ],
+        "3": [
+          true,
+          "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/sandisk-optimus-gx-pro/data-sheet-optimus-gx-pro-850x-internal-ssd.pdf"
+        ],
+        "4": [
+          true,
+          "https://documents.sandisk.com/content/dam/asset-library/en_us/assets/public/sandisk/product/internal-drives/sandisk-optimus-gx-pro/data-sheet-optimus-gx-pro-850x-internal-ssd.pdf"
+        ]
+      },
+      "attention": "TLC와 전용 DRAM을 갖췄습니다. PCIe 4.0 슬롯에서 제 속도를 낼 수 있습니다."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "[Western Digital] BLACK SN8100 M.2 NVMe 2280 [1TB] PC"
+      ],
+      "facts": {
+        "낸드 유형": [
+          "TLC",
+          "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn8100-ssd"
+        ],
+        "순차 읽기·쓰기": [
+          "PCIe 5.0 · 1TB 최대 14,900/11,000MB/s",
+          "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn8100-ssd"
+        ],
+        "내구성·보증": [
+          "1TB 600TBW · 제조사 5년 제한 보증",
+          "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn8100-ssd"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn8100-ssd"
+        ],
+        "1": [
+          true,
+          "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn8100-ssd"
+        ],
+        "3": [
+          true,
+          "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn8100-ssd"
+        ],
+        "4": [
+          true,
+          "https://www.sandisk.com/products/ssd/internal-ssd/wd-black-sn8100-ssd"
+        ]
+      },
+      "attention": "TLC SSD입니다. 최대 속도를 쓰려면 PCIe 5.0 x4 슬롯과 적절한 냉각이 필요합니다."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "[키오시아] EXCERIA PLUS G3 M.2 NVMe 2280 [1TB] PC"
+      ],
+      "facts": {
+        "낸드 유형": [
+          "TLC",
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-plus-g3-nvme-ssd.html"
+        ],
+        "순차 읽기·쓰기": [
+          "PCIe 4.0 · 1TB 최대 5,000/3,900MB/s",
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-plus-g3-nvme-ssd.html"
+        ],
+        "내구성·보증": [
+          "1TB 600TBW · 제조사 5년 제한 보증",
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-plus-g3-nvme-ssd.html"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-plus-g3-nvme-ssd.html"
+        ],
+        "1": [
+          true,
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-plus-g3-nvme-ssd.html"
+        ],
+        "3": [
+          true,
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-plus-g3-nvme-ssd.html"
+        ],
+        "4": [
+          true,
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-plus-g3-nvme-ssd.html"
+        ]
+      },
+      "attention": "TLC 1TB에 600TBW로, 게임 설치와 일반 작업을 함께 할 때 무난한 구성입니다."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "[키오시아] EXCERIA BASIC M.2 NVMe 2280 [1TB] PC"
+      ],
+      "facts": {
+        "낸드 유형": [
+          "QLC",
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-basic.html"
+        ],
+        "순차 읽기·쓰기": [
+          "PCIe 4.0 · 1TB 최대 7,200/6,600MB/s",
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-basic.html"
+        ],
+        "내구성·보증": [
+          "1TB 300TBW · 제조사 5년 제한 보증",
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-basic.html"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-basic.html"
+        ],
+        "1": [
+          false,
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-basic.html"
+        ],
+        "3": [
+          true,
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-basic.html"
+        ],
+        "4": [
+          false,
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-basic.html"
+        ]
+      },
+      "attention": "QLC로, 설치·읽기 위주의 용도에 어울립니다. 대용량 파일을 자주 쓰면 같은 용량의 TLC 모델과 내구성을 비교하세요."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "[ADATA] LEGEND 860 M.2 NVMe 2280 파인인포 [500GB] 방열판 PC"
+      ],
+      "facts": {
+        "DRAM": [
+          "HMB 지원",
+          "https://us-shop.adata.com/products/legend-860-pcie-gen4-x4-m-2-2280-solid-state-drive"
+        ],
+        "순차 읽기·쓰기": [
+          "PCIe 4.0 · 500GB 최대 5,000/3,000MB/s",
+          "https://webapi3.adata.com/storage/downloadfile/datasheet_legend_860_pcie_gen4_x4_m2_2280_ssd_20250630.pdf"
+        ],
+        "내구성·보증": [
+          "500GB 160TBW · 제조사 5년 제한 보증",
+          "https://webapi3.adata.com/storage/downloadfile/datasheet_legend_860_pcie_gen4_x4_m2_2280_ssd_20250630.pdf"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://webapi3.adata.com/storage/downloadfile/datasheet_legend_860_pcie_gen4_x4_m2_2280_ssd_20250630.pdf"
+        ],
+        "3": [
+          true,
+          "https://webapi3.adata.com/storage/downloadfile/datasheet_legend_860_pcie_gen4_x4_m2_2280_ssd_20250630.pdf"
+        ],
+        "4": [
+          false,
+          "https://webapi3.adata.com/storage/downloadfile/datasheet_legend_860_pcie_gen4_x4_m2_2280_ssd_20250630.pdf"
+        ]
+      },
+      "attention": "500GB는 대형 게임 여러 개나 작업 파일을 함께 보관하면 공간이 빠듯할 수 있습니다."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "[ADATA] LEGEND 710 M.2 NVMe 2280 파인인포 [512GB] 방열판 PC"
+      ],
+      "facts": {
+        "DRAM": [
+          "HMB 지원",
+          "https://www.adata.com/storage/downloadfile/datasheet_legend_710_pcie_gen3_x4_m2_2280_ssd_20230215.pdf"
+        ],
+        "순차 읽기·쓰기": [
+          "PCIe 3.0 · 512GB 최대 2,400/1,600MB/s",
+          "https://www.adata.com/storage/downloadfile/datasheet_legend_710_pcie_gen3_x4_m2_2280_ssd_20230215.pdf"
+        ],
+        "내구성·보증": [
+          "512GB 130TBW · 제조사 3년 제한 보증",
+          "https://www.adata.com/storage/downloadfile/datasheet_legend_710_pcie_gen3_x4_m2_2280_ssd_20230215.pdf"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://www.adata.com/storage/downloadfile/datasheet_legend_710_pcie_gen3_x4_m2_2280_ssd_20230215.pdf"
+        ],
+        "3": [
+          false,
+          "https://www.adata.com/storage/downloadfile/datasheet_legend_710_pcie_gen3_x4_m2_2280_ssd_20230215.pdf"
+        ],
+        "4": [
+          false,
+          "https://www.adata.com/storage/downloadfile/datasheet_legend_710_pcie_gen3_x4_m2_2280_ssd_20230215.pdf"
+        ]
+      },
+      "attention": "512GB PCIe 3.0 SSD입니다. 대형 게임을 여럿 설치하거나 큰 작업 파일을 자주 옮기면 용량과 속도가 아쉬울 수 있습니다."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "TAMMUZ M830 PRO M.2 NVMe 1TB"
+      ],
+      "facts": {},
+      "verified": {
+        "0": [
+          true,
+          "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-A97T-C1T_L_2611251625.jpg"
+        ]
+      },
+      "attention": "판매처 기본 구성은 NVMe 1TB입니다. 대용량 쓰기 작업이 중요하면 낸드와 보증이 명시된 SSD 옵션을 비교하세요."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "마이크로닉스 WIZMAX 850W 80PLUS Gold ATX 3.1"
+      ],
+      "facts": {
+        "캐패시터": [
+          "제조사 공식 안내 기준 대만산 캐패시터",
+          "https://brand.danawa.com/brand.php?id=micronics&listSeq=11846544&menu_seq=51778&method=boardView"
+        ],
+        "소음": [
+          "120mm HDB 팬과 전원 종료 후 애프터쿨링",
+          "https://brand.danawa.com/brand.php?id=micronics&listSeq=11846544&menu_seq=51778&method=boardView"
+        ],
+        "보증·이슈": [
+          "단품 무상 7년 안내. 완본체 무상 A/S는 판매처 조건 적용.",
+          "https://brand.danawa.com/brand.php?id=micronics&listSeq=11846544&menu_seq=51778&method=boardView"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://brand.danawa.com/brand.php?id=micronics&listSeq=11846544&menu_seq=51778&method=boardView"
+        ],
+        "2": [
+          true,
+          "https://brand.danawa.com/brand.php?id=micronics&listSeq=11846544&menu_seq=51778&method=boardView"
+        ]
+      },
+      "attention": "ATX 3.1과 12V-2x6을 지원합니다. 제조사가 단품 무상 보증 7년을 안내합니다."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "마이크로닉스 Classic II 850W 80PLUS Gold 풀모듈러 ATX 3.1",
+        "[마이크로닉스] Classic II 80PLUS GOLD 풀모듈러 ATX3.1 (PCIE5.1) [850W] [블랙] 230V EU"
+      ],
+      "facts": {
+        "모듈러": [
+          "풀모듈러 · 850W · ATX 3.1 · 80 PLUS Gold",
+          "https://www.11st.co.kr/products/7104265352"
+        ],
+        "캐패시터": [
+          "일본산 105°C 400V 560µF 주 캐패시터가 공개된 테스트 제품에 사용됐습니다.",
+          "https://dpg.danawa.com/news/view?boardSeq=62&listSeq=5625890"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://www.11st.co.kr/products/7104265352"
+        ],
+        "2": [
+          true,
+          "https://www.11st.co.kr/products/7104265352"
+        ],
+        "3": [
+          true,
+          "https://www.11st.co.kr/products/7104265352"
+        ]
+      },
+      "attention": "풀모듈러라 필요한 케이블만 연결할 수 있습니다. 파워를 교체할 때는 새 파워에 들어 있는 케이블을 사용하세요."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "Segotep GM850W 80PLUS Gold 풀모듈러 ATX 3.1"
+      ],
+      "facts": {
+        "모듈러": [
+          "블랙 ATX 3.1 모델 · 850W 풀모듈러 · 12V-2x6",
+          "https://quasarzone.com/bbs/qn_partner/views/2122387"
+        ],
+        "보증·이슈": [
+          "국내 공식 수입사 단품 무상 10년 안내. 판매처 완본체 보증은 별도.",
+          "https://quasarzone.com/bbs/qn_partner/views/2122387"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://quasarzone.com/bbs/qn_partner/views/2122387"
+        ],
+        "2": [
+          true,
+          "https://quasarzone.com/bbs/qn_partner/views/2122387"
+        ],
+        "3": [
+          true,
+          "https://quasarzone.com/bbs/qn_partner/views/2122387"
+        ]
+      },
+      "attention": "850W 풀모듈러이며 저부하 팬리스 모드를 지원합니다. 같은 GM850W 이름의 ATX 3.0 제품도 있어 규격을 확인하세요."
+    },
+    {
+      "slot": "case",
+      "names": [
+        "ZALMAN i8 백사십 터보"
+      ],
+      "facts": {
+        "흡기·팬": [
+          "전면 메시 · 140mm 팬 4개, 전면 3개와 후면 1개",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1297160"
+        ],
+        "장착 한도": [
+          "그래픽카드 410mm, CPU 공랭 쿨러 180mm까지",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1297160"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1297160"
+        ],
+        "1": [
+          true,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1297160"
+        ],
+        "2": [
+          true,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1297160"
+        ],
+        "3": [
+          true,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1297160"
+        ]
+      },
+      "attention": "전면 메시와 140mm 팬 4개가 기본입니다. 큰 그래픽카드도 최대 410mm까지 지원합니다."
+    },
+    {
+      "slot": "case",
+      "names": [
+        "DAVEN APEX MESH 강화유리 블랙"
+      ],
+      "facts": {
+        "흡기·팬": [
+          "전면 메시 · 140mm 기본 팬 4개, 전면 그릴 분리 가능",
+          "https://daven.co.kr/board/notice/110"
+        ],
+        "장착 한도": [
+          "185mm 공랭 쿨러 지원",
+          "https://daven.co.kr/board/notice/110"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://daven.co.kr/board/notice/110"
+        ],
+        "1": [
+          true,
+          "https://daven.co.kr/board/notice/110"
+        ],
+        "3": [
+          true,
+          "https://daven.co.kr/board/notice/110"
+        ]
+      },
+      "attention": "앞쪽 그릴을 분리해 청소할 수 있고 140mm 팬 4개가 기본입니다."
+    },
+    {
+      "slot": "case",
+      "names": [
+        "몬스타 가츠 X220M (블랙)"
+      ],
+      "facts": {
+        "흡기·팬": [
+          "상단 120mm 2개와 후면 120mm 1개",
+          "https://www.monstargear.co.kr/2120/?idx=1068"
+        ],
+        "장착 한도": [
+          "M-ATX·M-ITX · 그래픽카드 최대 320mm · 공랭 160mm · 240mm 수랭 호환",
+          "https://www.monstargear.co.kr/2120/?idx=1068"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.monstargear.co.kr/2120/?idx=1068"
+        ],
+        "2": [
+          false,
+          "https://www.monstargear.co.kr/2120/?idx=1068"
+        ],
+        "3": [
+          false,
+          "https://www.monstargear.co.kr/2120/?idx=1068"
+        ]
+      },
+      "attention": "작은 M-ATX 케이스입니다. 긴 그래픽카드나 높이 160mm를 넘는 타워 쿨러로 바꿀 때 주의하세요."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "[MSI] MAG B650M 박격포 WIFI (AMD B650/M-ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "DDR5 4슬롯, 2.5GbE, PCIe 4.0 M.2 두 개. Ryzen 8500·8300은 두 번째 M.2 사용 불가.",
+          "https://in.msi.com/Motherboard/MAG-B650M-MORTAR-WIFI/Specification"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://in.msi.com/Motherboard/MAG-B650M-MORTAR-WIFI/Specification"
+        ],
+        "1": [
+          false,
+          "https://in.msi.com/Motherboard/MAG-B650M-MORTAR-WIFI/Specification"
+        ],
+        "2": [
+          true,
+          "https://in.msi.com/Motherboard/MAG-B650M-MORTAR-WIFI/Specification"
+        ]
+      },
+      "attention": "M.2 두 개와 유선 2.5GbE를 갖췄습니다. Ryzen 8500·8300 조합은 SSD 슬롯 하나만 사용할 수 있습니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "[MSI] MAG X870E 토마호크 맥스 WIFI (AMD X870E/ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "DDR5 4슬롯과 M.2 4개, 5GbE. M2_2 장착 시 후면 40Gbps USB-C와 대역폭을 공유합니다. BIOS에서 M2_2를 x4로 고정하면 해당 USB-C 포트가 꺼집니다.",
+          "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        ],
+        "1": [
+          true,
+          "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        ],
+        "2": [
+          true,
+          "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        ],
+        "3": [
+          true,
+          "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        ]
+      },
+      "attention": "SSD와 40Gbps USB-C를 함께 쓸 경우 M2_2 대역폭 공유를 확인하세요."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "Apacer DDR5-5600 CL46 32GB (16GB × 2)"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "서린 기본 구성 안내 16GB 모듈 두 개, DDR5-5600 CL46",
+          "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0043_261120_components_m.jpg"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0043_261120_components_m.jpg"
+        ],
+        "1": [
+          true,
+          "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0043_261120_components_m.jpg"
+        ],
+        "2": [
+          false,
+          "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0043_261120_components_m.jpg"
+        ]
+      },
+      "attention": "16GB 두 장이라 32GB를 두 채널로 사용할 수 있습니다. 메모리에 민감한 게임에서는 DDR5-6000 저지연 구성과 차이가 날 수 있습니다."
+    },
+    {
+      "slot": "cpu",
+      "names": [
+        "[INTEL] 코어 i5-14400 (랩터레이크 리프레시/2.5GHz/20MB) [정품벌크/쿨러미포함]"
+      ],
+      "facts": {
+        "코어·캐시": [
+          "6 P코어 + 4 E코어, 16스레드, 20MB 캐시",
+          "https://www.intel.co.kr/content/www/kr/ko/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/specifications.html"
+        ],
+        "이슈·구매 확인": [
+          "DDR4-3200 또는 DDR5-4800을 보드에 따라 사용합니다. 이 판매 옵션은 쿨러 미포함입니다.",
+          "https://www.intel.co.kr/content/www/kr/ko/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/specifications.html"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.intel.co.kr/content/www/kr/ko/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/specifications.html"
+        ],
+        "1": [
+          false,
+          "https://www.intel.co.kr/content/www/kr/ko/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/specifications.html"
+        ],
+        "3": [
+          true,
+          "https://www.intel.co.kr/content/www/kr/ko/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/specifications.html"
+        ]
+      },
+      "attention": "UHD 730으로 화면을 출력할 수 있습니다. 이 벌크 구성은 쿨러 구입과 판매처 보증을 함께 확인하세요."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "Intel UHD Graphics 730 (Core i5-14400 내장)"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "i5-14400 내장 그래픽 · 24 실행 유닛 · 시스템 메모리 공유",
+          "https://www.intel.co.kr/content/www/kr/ko/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/specifications.html"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.intel.co.kr/content/www/kr/ko/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/specifications.html"
+        ],
+        "1": [
+          false,
+          "https://www.intel.co.kr/content/www/kr/ko/products/sku/236788/intel-core-i5-processor-14400-20m-cache-up-to-4-70-ghz/specifications.html"
+        ]
+      },
+      "attention": "문서 작업과 화면 출력에 쓸 수 있습니다. 최신 3D 게임은 외장 그래픽카드가 있는 구성과 비교하세요."
+    },
+    {
+      "slot": "cpu",
+      "names": [
+        "[INTEL] 인텔 코어 Ultra 5 프로세서 225F (애로우 레이크/3.3GHz/22MB) [정품벌크/쿨러미포함]"
+      ],
+      "facts": {
+        "코어·캐시": [
+          "6 P코어 + 4 E코어, 10스레드, 22MB 캐시",
+          "https://cdrdv2-public.intel.com/839617/core-ultra-desktop-processors-series-2-product-brief.pdf"
+        ],
+        "이슈·구매 확인": [
+          "LGA1851, DDR5 플랫폼. F 모델이므로 외장 그래픽카드가 있어야 영상이 출력됩니다.",
+          "https://cdrdv2-public.intel.com/839617/core-ultra-desktop-processors-series-2-product-brief.pdf"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://cdrdv2-public.intel.com/839617/core-ultra-desktop-processors-series-2-product-brief.pdf"
+        ],
+        "1": [
+          false,
+          "https://cdrdv2-public.intel.com/839617/core-ultra-desktop-processors-series-2-product-brief.pdf"
+        ],
+        "3": [
+          false,
+          "https://cdrdv2-public.intel.com/839617/core-ultra-desktop-processors-series-2-product-brief.pdf"
+        ]
+      },
+      "attention": "6 P코어로 게임을 구동할 수 있습니다. 게임에 CPU 렌더링이나 인코딩이 겹치면 8 P코어 구성보다 여유가 적습니다."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "[LIAN-LI] HydroShift II OLED Curved 360TL [CPU쿨러] [블랙]"
+      ],
+      "facts": {
+        "방열·팬": [
+          "360mm 수랭, 400 × 122 × 24mm 라디에이터, TL 팬 3개, 6.67인치 곡면 OLED",
+          "https://lian-li.com/product/hs2-oled-curved/"
+        ],
+        "장착·간섭": [
+          "AM4·AM5·LGA1700·1851. 펌프 하우징 높이 108mm와 라디에이터 실측 길이를 케이스와 대조하세요.",
+          "https://lian-li.com/product/hs2-oled-curved/"
+        ],
+        "보증·이슈": [
+          "제조사 수랭부 6년, OLED·팬 각 3년.",
+          "https://lian-li.com/product/hs2-oled-curved/"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://lian-li.com/product/hs2-oled-curved/"
+        ],
+        "2": [
+          true,
+          "https://lian-li.com/product/hs2-oled-curved/"
+        ]
+      },
+      "attention": "수랭부는 보증 6년, OLED와 팬은 3년입니다. 360mm 장착 표기가 있어도 라디에이터 길이 400mm를 확인하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "[쿨러마스터] MASTERLIQUID 360 ATMOS II LCD [CPU쿨러] [블랙]",
+        "[쿨러마스터] MASTERLIQUID 360 ATMOS II LCD [CPU쿨러] [화이트]"
+      ],
+      "facts": {
+        "방열·팬": [
+          "360mm 수랭 · 394 × 119.2 × 27mm 라디에이터 · SickleFlow Edge ARGB 팬",
+          "https://www.coolermaster.com/en-global/products/masterliquid-atmos-ii-lcd.html"
+        ],
+        "보증·이슈": [
+          "제조사 제품 페이지 기준 보증 6년.",
+          "https://www.coolermaster.com/en-global/products/masterliquid-atmos-ii-lcd.html"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://www.coolermaster.com/en-global/products/masterliquid-atmos-ii-lcd.html"
+        ],
+        "2": [
+          true,
+          "https://www.coolermaster.com/en-global/products/masterliquid-atmos-ii-lcd.html"
+        ]
+      },
+      "attention": "360mm 라디에이터와 LCD를 갖췄습니다. 상단 장착 시 팬 두께를 더해 램·메인보드와의 간격을 확인하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "[INTEL] 인텔 Laminar RM1 [CPU쿨러]"
+      ],
+      "facts": {
+        "방열·팬": [
+          "높이 최대 47mm의 인텔 기본형 공랭 · 인텔 측정 29dBA(65W, 흡기 40°C, 2,400RPM)",
+          "https://www.intel.com/content/www/us/en/support/articles/000089190/processors/intel-core-processors.html"
+        ],
+        "장착·간섭": [
+          "LGA1700 푸시핀 방식. i5-14400 박스 제품에 포함되는 모델.",
+          "https://www.intel.com/content/www/us/en/support/articles/000089190/processors/intel-core-processors.html"
+        ]
+      },
+      "verified": {
+        "1": [
+          false,
+          "https://www.intel.com/content/www/us/en/support/articles/000089190/processors/intel-core-processors.html"
+        ]
+      },
+      "attention": "높이가 낮아 작은 케이스에 유리합니다. CPU에 장시간 높은 전력이 걸리는 작업은 별도 타워 쿨러와 온도·소음을 비교하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "[DEEPCOOL] LE360 V2 ARGB [CPU쿨러] [블랙]"
+      ],
+      "facts": {
+        "방열·팬": [
+          "360mm 수랭, 402 × 120 × 27mm 라디에이터, 120mm ARGB 팬 3개",
+          "https://www.deepcool.com/products/Cooling/cpuliquidcoolers/LE360-V2-Liquid-CPU-Cooler-1851-1700-AM5/2025/20138.shtml"
+        ],
+        "장착·간섭": [
+          "AM4·AM5·LGA1700·1851 등 지원. 라디에이터와 기본 팬을 합한 공칭 두께는 52mm.",
+          "https://www.deepcool.com/products/Cooling/cpuliquidcoolers/LE360-V2-Liquid-CPU-Cooler-1851-1700-AM5/2025/20138.shtml"
+        ],
+        "보증·이슈": [
+          "DeepCool LE 시리즈 공식 보증 3년.",
+          "https://www.deepcool.com/support/Base/"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://www.deepcool.com/products/Cooling/cpuliquidcoolers/LE360-V2-Liquid-CPU-Cooler-1851-1700-AM5/2025/20138.shtml"
+        ],
+        "2": [
+          true,
+          "https://www.deepcool.com/support/Base/"
+        ]
+      },
+      "attention": "360mm 수랭으로, 케이스가 라디에이터 길이 402mm와 팬 포함 두께 52mm를 수용하는지 보세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "[Thermalright] Peerless Assassin 120 SE 서린 [CPU쿨러] [블랙]"
+      ],
+      "facts": {
+        "방열·팬": [
+          "듀얼 타워, 6mm 히트파이프 6개, 120mm 팬 2개",
+          "https://www.thermalright.com/product/peerless-assassin-120-se/"
+        ],
+        "장착·간섭": [
+          "방열판 높이 155mm. 높은 메모리 방열판 때문에 앞 팬을 올리면 필요한 케이스 여유가 커집니다.",
+          "https://www.thermalright.com/product/peerless-assassin-120-se/"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://www.thermalright.com/product/peerless-assassin-120-se/"
+        ]
+      },
+      "attention": "155mm 듀얼 타워입니다. 램이 높아 앞 팬을 올려 달 경우 케이스 간섭을 확인하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "[DEEPCOOL] AK620 DIGITAL SE [CPU쿨러] [블랙]"
+      ],
+      "facts": {
+        "방열·팬": [
+          "듀얼 타워 공랭, 전면과 중앙 팬 장착 구조",
+          "https://www.deepcool.com/download/pdf/AK620_DIGITAL_SE_Series.pdf"
+        ],
+        "장착·간섭": [
+          "전면 팬 아래 여유와 디지털 표시부 연결용 메인보드 헤더를 확인하세요.",
+          "https://www.deepcool.com/download/pdf/AK620_DIGITAL_SE_Series.pdf"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://www.deepcool.com/download/pdf/AK620_DIGITAL_SE_Series.pdf"
+        ]
+      },
+      "attention": "두 팬을 쓰는 듀얼 타워입니다. 메모리 방열판이 높으면 앞 팬과 간격을 확인하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "[DEEPCOOL] AG620 G2 [CPU쿨러] [블랙]"
+      ],
+      "facts": {
+        "방열·팬": [
+          "듀얼 타워 공랭 및 팬 2개 장착 구조",
+          "https://www.deepcool.com/download/pdf/AG620_G2_Series.pdf"
+        ],
+        "장착·간섭": [
+          "공식 장착 설명서에서 플랫폼별 브래킷과 메모리 옆 팬 위치를 확인할 수 있습니다.",
+          "https://www.deepcool.com/download/pdf/AG620_G2_Series.pdf"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://www.deepcool.com/download/pdf/AG620_G2_Series.pdf"
+        ]
+      },
+      "attention": "듀얼 타워 공랭입니다. 케이스 폭과 램 높이를 맞추면 높은 부하에 대비할 수 있습니다."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "[PCCOOLER] CPS RT400 [CPU쿨러/벌크] [블랙]"
+      ],
+      "facts": {
+        "방열·팬": [
+          "싱글 타워 공랭 · 히트파이프 4개",
+          "https://cpspccooler.com/product/rt400/"
+        ],
+        "보증·이슈": [
+          "벌크 옵션의 보증은 완본체 판매처가 안내한 조건을 확인하세요.",
+          "https://cpspccooler.com/product/rt400/"
+        ]
+      },
+      "verified": {
+        "1": [
+          false,
+          "https://cpspccooler.com/product/rt400/"
+        ]
+      },
+      "attention": "싱글 타워 공랭입니다. 장시간 렌더링에서는 보급형 구성의 팬 소음과 CPU 온도를 함께 살피세요."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "[MSI] PRO H610M-E DDR4 (인텔H610/M-ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "DDR4 두 슬롯, PCIe 3.0 M.2 한 개, 1GbE 구성입니다. 14세대 CPU는 MSI 호환 목록과 BIOS 버전을 확인하세요.",
+          "https://in.msi.com/Motherboard/PRO-H610M-E-DDR4/Specification"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://in.msi.com/Motherboard/PRO-H610M-E-DDR4/Specification"
+        ],
+        "1": [
+          false,
+          "https://in.msi.com/Motherboard/PRO-H610M-E-DDR4/Specification"
+        ],
+        "2": [
+          false,
+          "https://in.msi.com/Motherboard/PRO-H610M-E-DDR4/Specification"
+        ],
+        "3": [
+          false,
+          "https://in.msi.com/Motherboard/PRO-H610M-E-DDR4/Specification"
+        ]
+      },
+      "attention": "DDR4 두 슬롯, PCIe 3.0 M.2 한 개, 1GbE 구성입니다. 14세대 CPU는 MSI 호환 목록과 BIOS 버전을 확인하세요."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "[MSI] PRO H810M-B (인텔H810/M-ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "Core Ultra 200S용 DDR5 보드입니다. 램 두 슬롯과 PCIe 4.0 M.2 한 개만 있어 추가 SSD에는 SATA나 확장카드가 필요합니다.",
+          "https://www.msi.com/Motherboard/PRO-H810M-B/Specification"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://www.msi.com/Motherboard/PRO-H810M-B/Specification"
+        ],
+        "1": [
+          false,
+          "https://www.msi.com/Motherboard/PRO-H810M-B/Specification"
+        ],
+        "2": [
+          true,
+          "https://www.msi.com/Motherboard/PRO-H810M-B/Specification"
+        ],
+        "3": [
+          false,
+          "https://www.msi.com/Motherboard/PRO-H810M-B/Specification"
+        ]
+      },
+      "attention": "Core Ultra 200S용 DDR5 보드입니다. 램 두 슬롯과 PCIe 4.0 M.2 한 개만 있어 추가 SSD에는 SATA나 확장카드가 필요합니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "[MSI] B850M 게이밍 플러스 WIFI6E (AMD B850/M-ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "유선 2.5GbE와 Wi-Fi 6E, M.2 두 개를 지원합니다. Ryzen 7000·9000에서 첫 M.2는 PCIe 5.0이지만 그래픽 슬롯은 PCIe 4.0 x16입니다.",
+          "https://www.msi.com/Motherboard/B850M-GAMING-PLUS-WIFI6E/Specification"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.msi.com/Motherboard/B850M-GAMING-PLUS-WIFI6E/Specification"
+        ],
+        "1": [
+          false,
+          "https://www.msi.com/Motherboard/B850M-GAMING-PLUS-WIFI6E/Specification"
+        ],
+        "2": [
+          true,
+          "https://www.msi.com/Motherboard/B850M-GAMING-PLUS-WIFI6E/Specification"
+        ]
+      },
+      "attention": "유선 2.5GbE와 Wi-Fi 6E, M.2 두 개를 지원합니다. Ryzen 7000·9000에서 첫 M.2는 PCIe 5.0이지만 그래픽 슬롯은 PCIe 4.0 x16입니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "[ASUS] PRIME B860M-A-CSM 코잇 (인텔B860/M-ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "DDR5 네 슬롯, 2.5GbE, CPU 직결 Gen5 및 칩셋 Gen4 M.2 각 한 개입니다. NVMe SSD 세 개 이상 쓸 때는 확장 구성이 필요합니다.",
+          "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-a-csm/techspec/"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-a-csm/techspec/"
+        ],
+        "1": [
+          false,
+          "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-a-csm/techspec/"
+        ],
+        "2": [
+          true,
+          "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-a-csm/techspec/"
+        ],
+        "3": [
+          true,
+          "https://www.asus.com/motherboards-components/motherboards/csm/prime-b860m-a-csm/techspec/"
+        ]
+      },
+      "attention": "DDR5 네 슬롯, 2.5GbE, CPU 직결 Gen5 및 칩셋 Gen4 M.2 각 한 개입니다. NVMe SSD 세 개 이상 쓸 때는 확장 구성이 필요합니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "[MSI] MAG B860M 박격포 WIFI (인텔B860/M-ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "DDR5 네 슬롯, M.2 세 개, 유선 5GbE 및 후면 Thunderbolt 4를 지원합니다. M.2_1은 CPU 직결 PCIe 5.0입니다.",
+          "https://www.msi.com/Motherboard/MAG-B860M-MORTAR-WIFI/Specification"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.msi.com/Motherboard/MAG-B860M-MORTAR-WIFI/Specification"
+        ],
+        "1": [
+          true,
+          "https://www.msi.com/Motherboard/MAG-B860M-MORTAR-WIFI/Specification"
+        ],
+        "2": [
+          true,
+          "https://www.msi.com/Motherboard/MAG-B860M-MORTAR-WIFI/Specification"
+        ],
+        "3": [
+          true,
+          "https://www.msi.com/Motherboard/MAG-B860M-MORTAR-WIFI/Specification"
+        ]
+      },
+      "attention": "DDR5 네 슬롯, M.2 세 개, 유선 5GbE 및 후면 Thunderbolt 4를 지원합니다. M.2_1은 CPU 직결 PCIe 5.0입니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "[MSI] MAG B860 토마호크 WIFI (인텔B860/ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "Core Ultra 200S용 DDR5 네 슬롯과 M.2 세 개, 유선 5GbE 및 후면 Thunderbolt 4를 지원합니다.",
+          "https://storage-asset.msi.com/datasheet/mb/kr/MAG-B860-TOMAHAWK-WIFI.pdf"
+        ],
+        "전원부": [
+          "12+1+1+1 구성, 60A SPS 표기",
+          "https://www.msi.com/Motherboard/MAG-B860-TOMAHAWK-WIFI"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://storage-asset.msi.com/datasheet/mb/kr/MAG-B860-TOMAHAWK-WIFI.pdf"
+        ],
+        "1": [
+          true,
+          "https://storage-asset.msi.com/datasheet/mb/kr/MAG-B860-TOMAHAWK-WIFI.pdf"
+        ],
+        "2": [
+          true,
+          "https://storage-asset.msi.com/datasheet/mb/kr/MAG-B860-TOMAHAWK-WIFI.pdf"
+        ]
+      },
+      "attention": "Core Ultra 200S용 DDR5 네 슬롯과 M.2 세 개, 유선 5GbE 및 후면 Thunderbolt 4를 지원합니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "[MSI] MAG B850M 박격포 맥스 WIFI7 (AMD B850/M-ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "DDR5 네 슬롯, M.2 네 개, 유선 5GbE입니다. CPU 직결 M.2 세대와 대역폭은 Ryzen 제품군과 보드 리비전을 확인하세요.",
+          "https://in.msi.com/Motherboard/MAG-B850M-MORTAR-MAX-WIFI/Specification"
+        ],
+        "전원부": [
+          "MSI Rev 1 표기 기준 14+2+1, Vcore 80A SPS",
+          "https://www.msi.com/Motherboard/MAG-B850M-MORTAR-MAX-WIFI"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://in.msi.com/Motherboard/MAG-B850M-MORTAR-MAX-WIFI/Specification"
+        ],
+        "1": [
+          true,
+          "https://in.msi.com/Motherboard/MAG-B850M-MORTAR-MAX-WIFI/Specification"
+        ],
+        "2": [
+          true,
+          "https://in.msi.com/Motherboard/MAG-B850M-MORTAR-MAX-WIFI/Specification"
+        ]
+      },
+      "attention": "DDR5 네 슬롯, M.2 네 개, 유선 5GbE입니다. CPU 직결 M.2 세대와 대역폭은 Ryzen 제품군과 보드 리비전을 확인하세요."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "[G.SKILL] DDR5 PC5-48000 CL36 AEGIS 5 [16GB] (6000) ▶ PC용◀ 1개"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "16GB 한 장 · XMP/EXPO 적용 시 최대 DDR5-6000 CL36. 해당 속도는 CPU·보드 QVL과 BIOS 조건에 따라 달라집니다.",
+          "https://www.gskill.com/specification/165/440/1729563348/F5-6000J3636F16GX1-IS-Specification"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://www.gskill.com/specification/165/440/1729563348/F5-6000J3636F16GX1-IS-Specification"
+        ],
+        "1": [
+          false,
+          "https://www.gskill.com/specification/165/440/1729563348/F5-6000J3636F16GX1-IS-Specification"
+        ],
+        "2": [
+          true,
+          "https://www.gskill.com/specification/165/440/1729563348/F5-6000J3636F16GX1-IS-Specification"
+        ]
+      },
+      "attention": "16GB 한 장 구성입니다. 게임에 방송이나 편집을 병행하면 용량 부족이 생길 수 있습니다."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "지티엠코리아 DDR5-4800 32GB (16GB × 2)"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "DDR5-4800 데스크톱용 PC5-38400",
+          "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F637663729"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/9521.jpg"
+        ],
+        "1": [
+          true,
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/9521.jpg"
+        ],
+        "2": [
+          false,
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/9521.jpg"
+        ]
+      },
+      "attention": "16GB 두 장입니다. 멀티태스킹에 쓸 32GB는 확보하지만 메모리에 민감한 게임은 DDR5-6000 구성과 비교하세요."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "지티엠코리아 DDR5-4800 16GB"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "DDR5-4800 데스크톱용 PC5-38400",
+          "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F637663729"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/5859.jpg"
+        ],
+        "2": [
+          false,
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/5859.jpg"
+        ]
+      },
+      "attention": "기본 총량은 16GB입니다. 게임과 방송·편집을 함께 켤 때는 32GB 옵션도 비교하세요."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "PATRIOT DDR5-6000 CL30 32GB (16GB × 2, EVO)"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "16GB 두 장, 판매처 표기 DDR5-6000 CL30 EVO. 공식 유통 16GB EVO 모듈의 프로필은 1.35V XMP 3.0/EXPO.",
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/6746.jpg"
+        ],
+        "이슈·구매 확인": [
+          "국내 판매처는 동일 명칭 블랙 16GB 단품에서 Intel Core Ultra 200S(Arrow Lake) 호환을 제한한다고 안내합니다.",
+          "https://www.guidecom.co.kr/shop/detail.html?gid=375562"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/6746.jpg"
+        ],
+        "1": [
+          true,
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/6746.jpg"
+        ],
+        "2": [
+          true,
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/6746.jpg"
+        ]
+      },
+      "attention": "32GB 두 장 구성으로, DDR5-6000은 메모리 프로필을 적용한 속도입니다. Core Ultra 200S용 보드로 옮길 계획이면 국내 유통사가 안내한 호환 제한을 확인하세요."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "옵티머스 DDR5-5600 32GB (16GB × 2)"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "아싸컴 기본 구성 표기 DDR5-5600 16GB 두 장",
+          "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-A97T-C1T_L_2611251625.jpg"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-A97T-C1T_L_2611251625.jpg"
+        ],
+        "1": [
+          true,
+          "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-A97T-C1T_L_2611251625.jpg"
+        ],
+        "2": [
+          false,
+          "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-A97T-C1T_L_2611251625.jpg"
+        ]
+      },
+      "attention": "기본 32GB를 두 장으로 구성합니다. 오버클럭을 계획하면 수령 모듈의 라벨과 보드 QVL을 대조하세요."
     }
   ]
 }

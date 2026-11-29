@@ -4,7 +4,7 @@ import marketplaceNotes from "../content/products/pcMarketplaceNotes.json";
 import { normalizeOutboundUrl } from "./affiliate";
 import { CATALOG_PRODUCTS, getCatalogProduct } from "./catalogData";
 import { isPcToday, kstDay } from "./dailyPc";
-import { dailyPartsBasket } from "./dailyPartsBasket";
+import { dailyPartsBasket, purchaseComparisonStillAvailable } from "./dailyPartsBasket";
 import { separatePcTotal, type FullPcReview } from "./fullPcReview";
 import { FULL_PC_TIERS, fullPcComparisonKey, fullPcGpuChip, fullPcPricePoints, fullPcTier } from "./fullPcTiers";
 import { type PriceItem } from "./mockPrices";
@@ -75,12 +75,7 @@ function selectMarketplaceFullPcs(items: readonly PriceItem[], now: number) {
     const { offer, merchant } = entry;
     const total = deliveredTotal(offer);
     const hold = comparisonHold(review, offer, total, now);
-    const separateTotal = hold === null ? separatePcTotal(review, now) : null;
-    const savings = separateTotal && total !== null
-      ? { amount: separateTotal - total, percent: (separateTotal - total) / separateTotal * 100 }
-      : null;
-
-    return [{ product, offer, merchant, hold, savings }];
+    return [{ product, offer, merchant, hold }];
   });
 }
 
@@ -143,7 +138,6 @@ export function buildFullPcBoard(items: readonly PriceItem[], now: number) {
         : !verifiedOffer ? "검토한 옵션과 연결된 판매가 확인 필요"
         : verifiedOffer.hold ?? (comparison ? null : "CPU·GPU·VRAM·운영체제 확인 필요")
     );
-    const savings = verifiedOffer?.savings ?? undefined;
     const total = deliveredTotal(offer);
     const basket = review && verifiedOffer && offer && !unavailable && !review.configurationConflict &&
       offer.condition !== "refurbished" && review.checkedOn === kstDay(now) &&
@@ -153,6 +147,10 @@ export function buildFullPcBoard(items: readonly PriceItem[], now: number) {
       ? dailyPartsBasket(review, now) : null;
     const priceComparison = basket?.total != null && total !== null
       ? { points: Math.min(40, fullPcPricePoints(total, basket.total)), basket: { ...basket, total: basket.total } } : undefined;
+    const separateTotal = verifiedOffer?.hold === null && review && purchaseComparisonStillAvailable(review, now)
+      ? separatePcTotal(review, now) : null;
+    const savings = separateTotal && total !== null
+      ? { amount: separateTotal - total, percent: (separateTotal - total) / separateTotal * 100 } : undefined;
     const recommendation = !boardPurchaseHold && comparison && quality?.score != null && savings && savings.amount > 0 ? savings : undefined;
     return { product, review, offer, cpu, gpu, tier, quality, priceBasket: basket ?? undefined, priceComparison,
       total, checkedToday: !!offer?.checkedAt && isPcToday(offer.checkedAt, now),

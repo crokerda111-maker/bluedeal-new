@@ -1,0 +1,109 @@
+[
+  {
+    "slot": "case",
+    "model": "ZALMAN i8 백사십 터보",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "availability": "out-of-stock",
+    "seller": "JH비젼",
+    "source": "https://www.11st.co.kr/products/8847932872",
+    "checkedAt": "2026-11-29T23:47:00+09:00",
+    "availabilityCheckedAt": "2026-11-29T23:47:00+09:00"
+  },
+  {
+    "slot": "case",
+    "model": "ZALMAN i8 백사십 터보",
+    "quantity": 1,
+    "price": 62220,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "seller": "공식판매점o",
+    "source": "https://item.gmarket.co.kr/Item?goodsCode=4866842674",
+    "orderBenefits": {
+      "instantPrice": 56620,
+      "instantNote": "G마켓 추가할인 5,600원이 기본 수량 1의 총 상품금액에 반영됩니다. 7만원 이상 결제 카드 혜택은 이 상품 1개에 적용가가 확인되지 않았습니다."
+    },
+    "checkedAt": "2026-11-29T23:50:00+09:00",
+    "availabilityCheckedAt": "2026-11-29T23:50:00+09:00"
+  },
+  {
+    "slot": "case",
+    "model": "ZALMAN i8 백사십 터보",
+    "quantity": 1,
+    "price": 63050,
+    "shipping": 3000,
+    "availability": "in-stock",
+    "seller": "빌트웍스",
+    "source": "https://www.11st.co.kr/products/8843376743",
+    "orderBenefits": {
+      "couponPrice": 59700,
+      "couponNote": "수량 1 기준 11번가 주문 영역에서 3,350원 자동 적용 표시. 다른 혜택은 결제 화면에서 확인하세요."
+    },
+    "checkedAt": "2026-11-29T23:50:00+09:00",
+    "availabilityCheckedAt": "2026-11-29T23:50:00+09:00"
+  },
+  {
+    "slot": "psu",
+    "model": "마이크로닉스 WIZMAX 850W 80PLUS Gold ATX 3.1",
+    "quantity": 1,
+    "price": 114900,
+    "shipping": 3000,
+    "availability": "in-stock",
+    "seller": "micronics",
+    "source": "https://item.gmarket.co.kr/Item?goodsCode=4795960946",
+    "checkedAt": "2026-11-29T23:50:00+09:00",
+    "availabilityCheckedAt": "2026-11-29T23:50:00+09:00"
+  },
+  {
+    "slot": "psu",
+    "model": "마이크로닉스 Classic II 850W 80PLUS Gold 풀모듈러 ATX 3.1",
+    "quantity": 1,
+    "price": 156840,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "source": "https://www.11st.co.kr/products/7104265352",
+    "orderBenefits": {
+      "couponPrice": 149000,
+      "couponNote": "수량 1 기준 11번가 주문 영역에서 7,840원 자동 적용 표시. 배송비는 수량에 따라 달라집니다."
+    },
+    "checkedAt": "2026-11-29T23:50:00+09:00",
+    "availabilityCheckedAt": "2026-11-29T23:50:00+09:00"
+  },
+  {
+    "slot": "ram",
+    "model": "Apacer DDR5-5600 CL46 32GB (16GB × 2)",
+    "quantity": 2,
+    "price": 360000,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "seller": "샵다나와",
+    "source": "https://www.11st.co.kr/products/8946779229",
+    "checkedAt": "2026-11-29T23:47:00+09:00",
+    "availabilityCheckedAt": "2026-11-29T23:47:00+09:00"
+  },
+  {
+    "slot": "ram",
+    "model": "지티엠코리아 DDR5-4800 32GB (16GB × 2)",
+    "quantity": 2,
+    "price": 329000,
+    "shipping": 0,
+    "seller": "지티엠코리아",
+    "source": "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F637663729",
+    "availability": "in-stock",
+    "checkedAt": "2026-11-29T23:59:00+09:00",
+    "availabilityCheckedAt": "2026-11-29T23:59:00+09:00"
+  },
+  {
+    "slot": "case",
+    "model": "몬스타 가츠 X220M (블랙)",
+    "quantity": 1,
+    "price": 38670,
+    "shipping": 2500,
+    "seller": "JOYZEN",
+    "source": "https://item.gmarket.co.kr/Item?goodsCode=4377964550",
+    "availability": "in-stock",
+    "checkedAt": "2026-11-29T23:47:00+09:00",
+    "availabilityCheckedAt": "2026-11-29T23:47:00+09:00"
+  }
+]

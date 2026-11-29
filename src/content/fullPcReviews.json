@@ -2255,7 +2255,7 @@
       "cooler": "3RSYS Socoool RC1400 Quiet 쌍철봉",
       "board": "ASRock B850M-X R2.0",
       "ram": "지티엠코리아 DDR5-4800 32GB (16GB × 2)",
-      "case": "ZALMAN i8 빅사이즈 터보 블랙"
+      "case": "ZALMAN i8 백사십 터보"
     },
     "quantities": {
       "ram": 2
@@ -2309,7 +2309,7 @@
           null,
           null
         ],
-        "fact": "ZALMAN i8 빅사이즈 터보 블랙",
+        "fact": "ZALMAN i8 백사십 터보",
         "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/9521.jpg"
       }
     },
@@ -2588,7 +2588,7 @@
       "storage": "제이지이노베이션 JG WK M.2 NVMe 512GB",
       "psu": "잘만 DecaMax 600W 80PLUS Standard",
       "cooler": "써멀테이크 UX400",
-      "case": "몬스타 가츠 X220M"
+      "case": "몬스타 가츠 X220M (블랙)"
     },
     "tested": {
       "board": {

@@ -1,4 +1,6 @@
 import reviews from "../content/fullPcReviews.json";
+import verifiedOffers from "../content/products/fullPcPartOffers.json";
+import { normalizeOutboundUrl } from "./affiliate";
 import { CATALOG_PRODUCTS } from "./catalogData";
 import { PC_PARTS, type PcSlot } from "./dailyPc";
 import { chooseDailyPartQuote, type PartOffer } from "./dailyPartQuote";
@@ -20,6 +22,10 @@ function addOffer(slot: PcSlot, offer: PartOffer) {
   const group = offersByModel.get(key);
   if (group) group.push(offer);
   else offersByModel.set(key, [offer]);
+}
+
+for (const { slot, ...offer } of verifiedOffers as (PartOffer & { slot: PcSlot })[]) {
+  if (Object.hasOwn(PC_PARTS, slot)) addOffer(slot as PcSlot, offer);
 }
 
 for (const slot of slots) {
@@ -53,12 +59,24 @@ export function dailyPartsBasket(review: FullPcReview, now: number) {
   const missing: PcSlot[] = [];
   for (const slot of slots) {
     const model = review.parts[slot];
-    const quantity = review.quantities?.[slot] ?? 1;
+    const quantity = review.quantities?.[slot] ?? (slot === "ram" ? undefined : 1);
     const offers = offersByModel.get(`${slot}:${modelKey(model)}`) ?? [];
-    const best = chooseDailyPartQuote(offers, quantity, now);
+    const best = quantity === undefined ? undefined : chooseDailyPartQuote(offers, quantity, now);
     if (best) parts.push({ ...best, slot });
     else missing.push(slot);
   }
   const total = parts.reduce((sum, part) => sum + part.total, 0);
   return { parts, missing, total: !missing.length && Number.isSafeInteger(total) ? total : null };
+}
+
+export function purchaseComparisonStillAvailable(review: FullPcReview, now: number) {
+  const parts = review.costComparison?.parts;
+  return !!parts && slots.every(slot => {
+    const recorded = parts[slot];
+    if (!recorded || (slot === "ram" && review.quantities?.ram === undefined)) return false;
+    const source = normalizeOutboundUrl(recorded.source);
+    const observations = offersByModel.get(`${slot}:${modelKey(recorded.model)}`) ?? [];
+    const current = chooseDailyPartQuote(observations.filter(offer => normalizeOutboundUrl(offer.source) === source), recorded.quantity, now);
+    return current?.price === recorded.price && current.shipping === recorded.shipping;
+  });
 }

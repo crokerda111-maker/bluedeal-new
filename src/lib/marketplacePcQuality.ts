@@ -137,7 +137,7 @@ export function assessMarketplaceFullPc(review: FullPcReview) {
     const profile = evidence.get(slot)?.get(review.parts[slot]);
     const labels = (review.integratedOffice && officeChecks[slot]) || marketplacePartChecks[slot];
     const criteria = labels.map((label, index) => {
-      const verified = profile?.verified?.[index];
+      const verified = label === marketplacePartChecks[slot][index] ? profile?.verified?.[index] : undefined;
       const partEvidence = verified ? { met: verified[0], source: verified[1] } : previouslyVerified(review, slot, index);
       return { label, met: partEvidence?.met ?? null, source: partEvidence?.source, tradeoff: partTradeoffs[slot][index] };
     });
