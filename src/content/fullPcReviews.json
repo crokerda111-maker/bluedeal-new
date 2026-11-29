@@ -3088,9 +3088,9 @@
   },
   {
     "productId": "reviewed-fullpc-gmarket-4529465563",
-    "condition": "서린컴퓨터 SRC0010_261120 · G마켓 블랙 기본 구성",
+    "condition": "서린컴퓨터 SRC0010_261120 · 11번가 블랙 기본 구성",
     "checkedOn": "2026-11-30",
-    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4529465563",
+    "sellerUrl": "https://www.11st.co.kr/products/8675734498",
     "partsUrl": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg",
     "gpuSource": "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail",
     "parts": {
@@ -3167,5 +3167,90 @@
     "comparisonStatus": "이 구성의 개별 구매 비용 비교에는 당일 같은 부품의 배송 포함 가격과 동등한 조립·보증 견적이 필요합니다.",
     "verdict": "7800X3D와 16GB 그래픽카드, RAM 두 장이 기본입니다. B650M K 확장성, AI818 출고 품번, Bronze 파워를 비교하고 Windows 비용도 예산에 더하세요.",
     "priceOption": "SRC0010_261120 블랙 · RTX 5060 Ti 16GB · DDR5 32GB (16GB × 2) · NVMe 1TB · Windows 미포함"
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-4577329514",
+    "checkedOn": "2026-11-30",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4577329514",
+    "partsUrl": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N56TE-C1T_11171040.jpg",
+    "gpuSource": "https://www.colorfulgroup.com/id/home/product?id=4e9bd9f5-9265-43ec-ade2-e5d34c1286dc&mid=102",
+    "condition": "아싸컴 EV_A78D-N56TE-C1T · 블랙 기본 구성",
+    "parts": {
+      "cpu": "AMD Ryzen 7 7800X3D (국내 정품 표기)",
+      "gpu": "COLORFUL iGame GeForce RTX 5060 Ti ULTRA DUO OC D7 16GB",
+      "board": "GIGABYTE B650M K",
+      "ram": "CORSAIR VENGEANCE DDR5-5600 CL40 32GB (16GB × 2)",
+      "storage": "Kingston NV3 PCIe 4.0 NVMe 1TB",
+      "psu": "NZXT C650 Gold",
+      "cooler": "ZALMAN CNPS12X BP 힐제로 ARGB (블랙)",
+      "case": "ZALMAN N6 BLACK"
+    },
+    "quantities": {
+      "ram": 2
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          null
+        ],
+        "fact": "판매처 표기는 DDR5 슬롯 4개와 M.2 SSD 슬롯 2개입니다. 리비전별 BIOS와 연결 구성을 확인하세요.",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N56TE-C1T_11171040.jpg"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "16GB 두 개, DDR5-5600 CL40. 램 키트 품번과 IC는 출고 라벨로 확인하세요.",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N56TE-C1T_11171040.jpg"
+      },
+      "storage": {
+        "results": [
+          true
+        ],
+        "fact": "NV3 1TB PCIe 4.0 NVMe. 1TB 표기는 읽기 최대 6,000MB/s, 320TBW입니다.",
+        "url": "https://www.kingston.com/datasheets/SNV3S_us.pdf"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          true
+        ],
+        "fact": "기본 NZXT C650 Gold 정격 650W. NVIDIA의 RTX 5060 Ti 시스템 권장 600W 이상입니다.",
+        "url": "https://cdn-g.nzxt.com/dl/1699945597-power_c-series-gold-digital-manual-en_pdf_2311.pdf"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5용 153mm 듀얼 타워, 120mm 팬 두 개. 높은 RAM 방열판의 간섭은 따로 확인하세요.",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1809"
+      },
+      "case": {
+        "results": [
+          true
+        ],
+        "fact": "전면 120mm 3개·상단 120mm 2개·후면 140mm 1개 기본. GPU 최대 325mm, CPU 쿨러 최대 175mm.",
+        "url": "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736"
+      }
+    },
+    "notes": [
+      "Windows는 기본 구성에 포함되지 않습니다. 판매자 무상 A/S 1년과 조립비 4만원이 포함된 구성입니다.",
+      "Kingston NV3 1TB는 제조사가 3D NAND로만 표기합니다. 대용량 쓰기가 많다면 TLC·QLC 출고 유형을 확인하거나 낸드가 고정된 SSD를 비교하세요.",
+      "NZXT C650 Gold의 정격 650W는 RTX 5060 Ti의 NVIDIA 권장 600W를 넘습니다. 판매처 부품표에 파워의 세부 품번이 없어 모듈러 케이블·캐패시터·소음은 출고판을 대조하세요."
+    ],
+    "comparisonStatus": "같은 부품·옵션의 당일 배송 포함 합계와 동일 보증 기준 조립비가 확인되면 완본체 절약률을 계산합니다.",
+    "verdict": "게임에 필요한 16GB VRAM과 32GB 듀얼채널 메모리, 듀얼 타워 공랭을 갖췄습니다. M.2 확장 자리는 두 곳이고 NV3는 320TBW여서 대용량 쓰기 용도라면 SSD 교체 비용을 함께 보세요.",
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "판매자 1년 무상 A/S",
+      "source": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N56TE-C1T_11171040.jpg"
+    },
+    "priceOption": "EV_A78D-N56TE-C1T 블랙 · RAM·보드·파워 기본 · 수량 1 · Windows 미포함"
   }
 ]

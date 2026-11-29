@@ -4460,6 +4460,91 @@
           "https://brand.danawa.com/brand.php?id=newzen&menu_seq=51485&page=174"
         ]
       }
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "COLORFUL iGame GeForce RTX 5060 Ti ULTRA DUO OC D7 16GB"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "RTX 5060 Ti 16GB GDDR7. 고해상도 텍스처에서 8GB 모델보다 메모리 여유가 있습니다.",
+          "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/"
+        ],
+        "제조사 라인업": [
+          "COLORFUL iGame Ultra DUO OC 듀얼팬 모델입니다. 같은 GPU 안에서 크기와 팬 구성을 고려해 중급으로 평가했습니다.",
+          "https://www.colorfulgroup.com/id/home/product?id=4e9bd9f5-9265-43ec-ade2-e5d34c1286dc&mid=102"
+        ],
+        "냉각·전원": [
+          "NVIDIA 기준 RTX 5060 Ti 그래픽 소비전력 180W, 시스템 권장 파워 600W입니다.",
+          "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N56TE-C1T_11171040.jpg"
+        ],
+        "1": [
+          true,
+          "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/"
+        ]
+      },
+      "gpuCardGrade": "중급"
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "NZXT C650 Gold"
+      ],
+      "facts": {
+        "모듈러": [
+          "2022 C650 Gold의 케이블 규격은 PA-6G1BB 계열에서 확인할 수 있습니다. 판매처에 적힌 파워의 라벨과 맞춰 보세요.",
+          "https://support.nzxt.com/hc/en-us/articles/23511925676059-NZXT-PSU-Cable-Compatibility"
+        ],
+        "보증·이슈": [
+          "NZXT C650 제품에는 세대별로 호환 케이블이 달라집니다. 모듈러 케이블을 교체할 때는 출고 모델의 라벨을 먼저 대조하세요.",
+          "https://support.nzxt.com/hc/en-us/articles/23511925676059-NZXT-PSU-Cable-Compatibility"
+        ]
+      },
+      "verified": {
+        "2": [
+          true,
+          "https://cdn-g.nzxt.com/dl/1699945597-power_c-series-gold-digital-manual-en_pdf_2311.pdf"
+        ]
+      },
+      "attention": "출고 C650 세대의 라벨을 확인하면 케이블 호환과 단품 보증을 정확히 판단할 수 있습니다."
+    },
+    {
+      "slot": "case",
+      "names": [
+        "ZALMAN N6 BLACK"
+      ],
+      "facts": {
+        "흡기·팬": [
+          "기본 팬 6개입니다. 전면 120mm 3개, 상단 120mm 2개, 후면 140mm 1개를 제공합니다.",
+          "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736"
+        ],
+        "장착 한도": [
+          "그래픽카드 최대 325mm, CPU 쿨러 높이 175mm, 파워 길이 최대 150mm입니다.",
+          "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736"
+        ],
+        "2": [
+          false,
+          "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736"
+        ],
+        "3": [
+          true,
+          "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736"
+        ]
+      },
+      "attention": "그래픽카드를 교체할 때 길이 325mm, 파워는 길이 150mm 한도를 확인하세요."
     }
   ]
 }

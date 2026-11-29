@@ -2418,7 +2418,7 @@
         "value": "Free DOS (Windows 미포함)"
       }
     ],
-    "description": "서린컴퓨터 G마켓 판매번호에 공개된 부품 8종을 확인했습니다. RTX 5060 Ti 16GB와 32GB 메모리 조합이며, SSD 출고 품번 및 추가 보증 범위를 비교하세요.",
+    "description": "서린컴퓨터 기본 부품표에서 8종을 확인했습니다. RTX 5060 Ti 16GB와 DDR5 16GB 두 장 구성입니다. 판매처별 가격과 재고, SSD 출고 품번, 추가 보증 범위를 비교하세요.",
     "notes": [
       "Windows 라이선스가 포함되지 않습니다. 판매처는 부품 수급에 따라 구성 변경이 필요하면 구매자에게 확인한다고 안내합니다.",
       "기본 파워의 정격 650W는 Leadtek의 최소 600W보다 높습니다. 출고 그래픽카드의 전원 커넥터와 연결 상태를 주문 전 확인하세요.",
@@ -2429,9 +2429,15 @@
     "manufacturerPartNumber": "SRC0010_261120",
     "sources": [
       {
-        "label": "G마켓 기본 구성과 판매 조건",
+        "label": "11번가 기본 구성과 판매 조건",
+        "url": "https://www.11st.co.kr/products/8675734498",
+        "observedAt": "2026-11-30T07:16:00+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "G마켓 기존 판매 기록 · 현재 품절",
         "url": "https://item.gmarket.co.kr/Item?goodscode=4529465563",
-        "observedAt": "2026-11-30T03:16:00+09:00",
+        "observedAt": "2026-11-30T07:14:00+09:00",
         "kind": "retailer-listing"
       },
       {
@@ -2507,6 +2513,12 @@
     "reviewSummary": null,
     "reviewSources": [],
     "listings": [
+      {
+        "id": "reviewed-fullpc-11st-8675734498-offer",
+        "merchant": "11번가",
+        "seller": "서린컴퓨터",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8675734498-offer"
+      },
       {
         "id": "reviewed-fullpc-gmarket-4529465563-offer",
         "merchant": "G마켓",
@@ -5143,6 +5155,158 @@
         "merchant": "11번가",
         "seller": "넥스피씨",
         "pricePage": "/prices/fullpc#reviewed-fullpc-11st-9000304399-offer"
+      }
+    ]
+  },
+  {
+    "id": "reviewed-fullpc-gmarket-4577329514",
+    "name": "아싸컴 EV_A78D-N56TE-C1T · 7800X3D · RTX 5060 Ti 16GB · 32GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "아싸컴",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "7800X3D · RTX 5060 Ti 16GB",
+      "DDR5 16GB 두 장 · NVMe 1TB",
+      "650W Gold · 듀얼 타워 공랭"
+    ],
+    "specifications": [
+      {
+        "label": "CPU",
+        "value": "AMD Ryzen 7 7800X3D (국내 정품 표기)"
+      },
+      {
+        "label": "그래픽카드",
+        "value": "COLORFUL iGame GeForce RTX 5060 Ti ULTRA DUO OC D7 16GB"
+      },
+      {
+        "label": "메인보드",
+        "value": "GIGABYTE B650M K"
+      },
+      {
+        "label": "메모리",
+        "value": "CORSAIR VENGEANCE DDR5-5600 CL40 32GB (16GB × 2)"
+      },
+      {
+        "label": "SSD",
+        "value": "Kingston NV3 PCIe 4.0 NVMe 1TB"
+      },
+      {
+        "label": "파워",
+        "value": "NZXT C650 Gold"
+      },
+      {
+        "label": "쿨러",
+        "value": "ZALMAN CNPS12X BP 힐제로 ARGB (블랙)"
+      },
+      {
+        "label": "케이스",
+        "value": "ZALMAN N6 BLACK"
+      },
+      {
+        "label": "운영체제",
+        "value": "Free DOS (Windows 미포함)"
+      }
+    ],
+    "description": "7800X3D와 16GB 그래픽카드에 16GB 램 두 장을 조합했습니다. 기본 보드는 M.2 두 자리, 기본 SSD는 NV3 1TB입니다. 장시간 쓰기 작업이 많으면 SSD 옵션을 먼저 비교하세요.",
+    "notes": [
+      "Windows는 기본 구성에 포함되지 않습니다. 판매자 무상 A/S 1년과 조립비 4만원이 포함된 구성입니다.",
+      "Kingston NV3 1TB는 제조사가 3D NAND로만 표기합니다. 대용량 쓰기가 많다면 TLC·QLC 출고 유형을 확인하거나 낸드가 고정된 SSD를 비교하세요.",
+      "NZXT C650 Gold의 정격 650W는 RTX 5060 Ti의 NVIDIA 권장 600W를 넘습니다. 판매처 부품표에 파워의 세부 품번이 없어 모듈러 케이블·캐패시터·소음은 출고판을 대조하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "EV_A78D-N56TE-C1T",
+    "listObservedAt": null,
+    "sources": [
+      {
+        "label": "G마켓 기본 선택·재고·배송·할인",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4577329514",
+        "observedAt": "2026-11-30T07:21:00+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "아싸컴 기본 구성 8종 및 무상 A/S",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N56TE-C1T_11171040.jpg",
+        "observedAt": "2026-11-30T07:21:00+09:00",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "COLORFUL ULTRA DUO OC 16GB 공식 자료",
+        "url": "https://www.colorfulgroup.com/id/home/product?id=4e9bd9f5-9265-43ec-ade2-e5d34c1286dc&mid=102",
+        "observedAt": "2026-11-30T07:21:00+09:00",
+        "kind": "manufacturer-support"
+      },
+      {
+        "label": "Kingston NV3 1TB 공식 사양",
+        "url": "https://www.kingston.com/datasheets/SNV3S_us.pdf",
+        "observedAt": "2026-11-30T07:21:00+09:00",
+        "kind": "manufacturer-support"
+      },
+      {
+        "label": "NZXT C650 세대와 케이블 호환",
+        "url": "https://support.nzxt.com/hc/en-us/articles/23511925676059-NZXT-PSU-Cable-Compatibility",
+        "observedAt": "2026-11-30T07:21:00+09:00",
+        "kind": "manufacturer-support"
+      },
+      {
+        "label": "잘만 N6 BLACK 공식 사양",
+        "url": "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736",
+        "observedAt": "2026-11-30T07:21:00+09:00",
+        "kind": "manufacturer-support"
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "strengths": [
+      {
+        "title": "32GB 램 두 장과 듀얼 타워 공랭",
+        "detail": "DDR5-5600 CL40 16GB 두 장과 잘만 CNPS12X BP가 기본입니다. RAM을 더 얹거나 교체할 경우 방열판 간섭을 확인하세요.",
+        "conditions": "판매처 기본 구성",
+        "sources": [
+          {
+            "label": "아싸컴 기본 구성 8종 및 무상 A/S",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N56TE-C1T_11171040.jpg",
+            "observedAt": "2026-11-30T07:21:00+09:00",
+            "kind": "retailer-component-table"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "SSD 낸드와 파워 출고 품번",
+        "summary": "같은 NV3 1TB에서 낸드가 달라질 수 있습니다. C650 Gold 파워 세부 품번은 판매처가 표시하지 않습니다.",
+        "conditions": "판매처 기본 모델명 기준",
+        "action": "장시간 쓰기나 파워 소음이 중요하면 출고 SSD의 낸드와 파워 품번을 구매 전에 확인하세요.",
+        "sources": [
+          {
+            "label": "아싸컴 기본 구성 8종 및 무상 A/S",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N56TE-C1T_11171040.jpg",
+            "observedAt": "2026-11-30T07:21:00+09:00",
+            "kind": "retailer-component-table"
+          },
+          {
+            "label": "Kingston NV3 1TB 공식 사양",
+            "url": "https://www.kingston.com/datasheets/SNV3S_us.pdf",
+            "observedAt": "2026-11-30T07:21:00+09:00",
+            "kind": "manufacturer-support"
+          },
+          {
+            "label": "NZXT C650 세대와 케이블 호환",
+            "url": "https://support.nzxt.com/hc/en-us/articles/23511925676059-NZXT-PSU-Cable-Compatibility",
+            "observedAt": "2026-11-30T07:21:00+09:00",
+            "kind": "manufacturer-support"
+          }
+        ]
+      }
+    ],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-4577329514-offer",
+        "merchant": "G마켓",
+        "seller": "전체판매1위_아싸컴",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4577329514-offer"
       }
     ]
   }
