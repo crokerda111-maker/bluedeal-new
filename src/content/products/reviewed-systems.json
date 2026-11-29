@@ -2370,49 +2370,150 @@
   },
   {
     "id": "reviewed-fullpc-gmarket-4529465563",
-    "name": "서린컴퓨터 7800X3D_RTX 5060 Ti 16GB_RAM 32GB_블랙 조립PC",
+    "name": "서린컴퓨터 SRC0010_261120 · 7800X3D · RTX 5060 Ti 16GB · 32GB · 1TB 완본체",
     "category": "fullpc",
     "subtype": "assembled-pc",
     "brand": "서린컴퓨터",
     "kind": "retailer-reviewed-model",
     "features": [
-      "완본체 판매 구성",
-      "전체 부품 모델·개별 구매가 추가 확인"
+      "7800X3D · RTX 5060 Ti 16GB",
+      "DDR5 16GB 두 장 · 1TB NVMe",
+      "듀얼 타워 공랭 · LANCOOL 207"
     ],
     "specifications": [
       {
-        "label": "판매 제목 기준 구성",
-        "value": "서린컴퓨터 7800X3D_RTX 5060 Ti 16GB_RAM 32GB_블랙 조립PC"
+        "label": "CPU",
+        "value": "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)"
       },
       {
-        "label": "정확한 전체 부품 목록(BOM)",
-        "value": "추가 확인 필요"
+        "label": "그래픽카드",
+        "value": "Leadtek WinFast RTX 5060 Ti HURRICANE D7 16GB"
+      },
+      {
+        "label": "메인보드",
+        "value": "GIGABYTE B650M K"
+      },
+      {
+        "label": "메모리",
+        "value": "GeIL PRISTINE V DDR5-5200 CL42 32GB (16GB × 2)"
+      },
+      {
+        "label": "SSD",
+        "value": "AGI AI818 M.2 NVMe 1TB 서린"
+      },
+      {
+        "label": "파워",
+        "value": "NEWZEN SKULL 650EM 80PLUS Bronze ATX 3.1 블랙"
+      },
+      {
+        "label": "쿨러",
+        "value": "Thermalright Peerless Assassin 120 SE ARGB 서린"
+      },
+      {
+        "label": "케이스",
+        "value": "LIAN LI LANCOOL 207 블랙"
+      },
+      {
+        "label": "운영체제",
+        "value": "Free DOS (Windows 미포함)"
       }
     ],
-    "description": "실제 판매 페이지에서 현재 PC 판매 제목과 안내 상태를 확인했습니다. 기본 구성의 수량1 금액·배송 안내가 확인된 상품만 가격표에 연결하며 전체 부품 등급·조립 대비 이득률은 추가 검증이 필요합니다.",
+    "description": "서린컴퓨터 G마켓 판매번호에 공개된 부품 8종을 확인했습니다. RTX 5060 Ti 16GB와 32GB 메모리 조합이며, SSD 출고 품번 및 추가 보증 범위를 비교하세요.",
     "notes": [
-      "판매 제목과 판매번호 기준 구성입니다. 정확한 CPU·GPU 품번·메모리 모듈 수·메인보드·SSD·파워·쿨러·케이스·OS 라이선스·국내 보증을 모두 대조한 것은 아닙니다. 과거 글의 모델·용량·색상·행사 가격을 현재 조건으로 승계하지 않습니다.",
-      "전체 부품 목록과 같은 조건의 개별 구매가가 확인되지 않아 부품 등급·조립 대비 절약률·성능·품질 점수를 산정하지 않았습니다.",
-      "판매 화면 SOLD OUT. 표시된 카드·배송 안내는 현재 구매 가능 근거가 아니며 전체BOM·정확한 부품 품번·보증 추가 확인. 과거9800X3D·5080·RAM64GB와현재7800X3D·5060Ti16GB·RAM32GB 표기가달라승계하지않습니다.",
-      "확인한 판매처에서 품절을 안내합니다. 현재 구매가를 등록하지 않았으며 모델 전체의 단종을 뜻하지 않습니다."
+      "Windows 라이선스가 포함되지 않습니다. 판매처는 부품 수급에 따라 구성 변경이 필요하면 구매자에게 확인한다고 안내합니다.",
+      "기본 파워의 정격 650W는 Leadtek의 최소 600W보다 높습니다. 출고 그래픽카드의 전원 커넥터와 연결 상태를 주문 전 확인하세요.",
+      "AGI AI818은 HMB를 지원합니다. AGI는 같은 1TB에 복수 품번을 안내하므로 출고 품번을 확인해야 TLC·QLC와 해당 모델의 속도를 확정할 수 있습니다."
     ],
     "lifecycle": "unknown",
     "domesticState": "listing-observed",
-    "manufacturerPartNumber": null,
+    "manufacturerPartNumber": "SRC0010_261120",
     "sources": [
       {
-        "label": "실제 완본체 판매 제목·기본 구성·상태 확인",
+        "label": "G마켓 기본 구성과 판매 조건",
         "url": "https://item.gmarket.co.kr/Item?goodscode=4529465563",
-        "observedAt": "2026-11-21T09:01:52.458Z",
-        "kind": "retailer-availability"
+        "observedAt": "2026-11-30T03:16:00+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "서린컴퓨터 기본 부품표",
+        "url": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg",
+        "observedAt": "2026-11-30T03:16:00+09:00",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "Leadtek 그래픽카드 공식 사양",
+        "url": "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail",
+        "observedAt": "2026-11-30T03:16:00+09:00",
+        "kind": "manufacturer-support"
+      },
+      {
+        "label": "AGI AI818 용량별 사양표",
+        "url": "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf",
+        "observedAt": "2026-11-30T03:16:00+09:00",
+        "kind": "manufacturer-support"
       }
     ],
     "listObservedAt": null,
-    "strengths": [],
-    "issues": [],
+    "strengths": [
+      {
+        "title": "16GB VRAM과 메모리 16GB 두 장",
+        "detail": "8GB 그래픽카드 옵션과 구분되는 Leadtek 16GB 모델입니다. RAM은 DDR5-5200 CL42 두 장이 기본입니다.",
+        "conditions": "판매처 기본 사양표",
+        "sources": [
+          {
+            "label": "서린컴퓨터 기본 부품표",
+            "url": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg",
+            "observedAt": "2026-11-30T03:16:00+09:00",
+            "kind": "retailer-component-table"
+          }
+        ]
+      },
+      {
+        "title": "듀얼 타워 공랭과 메시 케이스",
+        "detail": "Thermalright Peerless Assassin 120 SE ARGB와 LANCOOL 207 블랙 구성입니다.",
+        "conditions": "판매처 기본 사양표",
+        "sources": [
+          {
+            "label": "서린컴퓨터 기본 부품표",
+            "url": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg",
+            "observedAt": "2026-11-30T03:16:00+09:00",
+            "kind": "retailer-component-table"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "SSD 출고 품번과 낸드 유형",
+        "summary": "AGI AI818 1TB는 공식 자료에 복수 품번이 있습니다. HMB를 지원하며 제품명만으로 낸드 유형을 확정하기 어렵습니다.",
+        "conditions": "판매처 사양표는 AI818 1TB만 표시",
+        "action": "큰 파일을 반복해서 쓰는 용도라면 SSD 출고 품번과 낸드 유형을 확인하세요.",
+        "sources": [
+          {
+            "label": "서린컴퓨터 기본 부품표",
+            "url": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg",
+            "observedAt": "2026-11-30T03:16:00+09:00",
+            "kind": "retailer-component-table"
+          },
+          {
+            "label": "AGI AI818 용량별 사양표",
+            "url": "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf",
+            "observedAt": "2026-11-30T03:16:00+09:00",
+            "kind": "manufacturer-support"
+          }
+        ]
+      }
+    ],
     "reviewSummary": null,
     "reviewSources": [],
-    "listings": []
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-4529465563-offer",
+        "merchant": "G마켓",
+        "seller": "서린컴퓨터",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4529465563-offer"
+      }
+    ]
   },
   {
     "id": "reviewed-fullpc-gmarket-4577261087",

@@ -3085,5 +3085,87 @@
     "configurationConflict": "사양표의 보드는 ASUS TUF B850M-PLUS II지만 같은 판매 페이지의 상세 이미지에는 TUF B650EM-E WIFI가 나옵니다. GPU 제조사와 SSD 품번도 출고 전 확인해야 합니다.",
     "verdict": "CPU·GPU 성능급과 32GB 용량은 갖췄습니다. 메인보드 두 표기가 엇갈리고 SSD와 그래픽카드 세부 모델이 공개되지 않아 출고 부품을 확인한 뒤 가격을 비교하세요.",
     "priceOption": "파이온PC AXIS DX98D-NX57TN · SSD·Windows 추가 없는 기본 구성 · AMD Ryzen 7 9800X3D · GeForce RTX 5070 Ti OC 16GB (제조사 미표기) · ASUS TUF Gaming B850M-PLUS II (사양표 표기) · LEXAR DDR5-5600 32GB (16GB × 2) · LEXAR PCIe 4.0 NVMe 1TB (품번 미표기) · MSI MAG A850GN 850W Gold ATX 3.1 · 3RSYS Socoool RC1400N Quiet 쌍철봉 블랙 · 잘만 N30 백사십 PLUS 블랙"
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-4529465563",
+    "condition": "서린컴퓨터 SRC0010_261120 · G마켓 블랙 기본 구성",
+    "checkedOn": "2026-11-30",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4529465563",
+    "partsUrl": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg",
+    "gpuSource": "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail",
+    "parts": {
+      "cpu": "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)",
+      "gpu": "Leadtek WinFast RTX 5060 Ti HURRICANE D7 16GB",
+      "board": "GIGABYTE B650M K",
+      "ram": "GeIL PRISTINE V DDR5-5200 CL42 32GB (16GB × 2)",
+      "storage": "AGI AI818 M.2 NVMe 1TB 서린",
+      "psu": "NEWZEN SKULL 650EM 80PLUS Bronze ATX 3.1 블랙",
+      "cooler": "Thermalright Peerless Assassin 120 SE ARGB 서린",
+      "case": "LIAN LI LANCOOL 207 블랙"
+    },
+    "quantities": {
+      "ram": 2
+    },
+    "tested": {
+      "board": {
+        "results": [
+          null,
+          null,
+          null
+        ],
+        "fact": "B650M K · 실제 출고 리비전에 따라 확장 슬롯 구성이 달라질 수 있습니다.",
+        "url": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "DDR5-5200 CL42 16GB 두 장. 대용량 작업을 병행할 때 16GB 구성보다 여유가 있습니다.",
+        "url": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AGI AI818 1TB · PCIe 4.0 NVMe · HMB 지원",
+        "url": "https://agi-gear.com/product/ai818-m-2-pcie-gen4-ssd/"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "650W Bronze ATX 3.1. 카드 제조사 최소 600W보다 정격이 50W 높습니다.",
+        "url": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5용 듀얼 타워 공랭. RAM 방열판 높이가 달라지면 전면 팬과 간섭을 확인하세요.",
+        "url": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "LANCOOL 207 블랙. 전면 메시와 기본 팬 4개 구성.",
+        "url": "https://lian-li.com/product/lancool-207/"
+      }
+    },
+    "notes": [
+      "Windows 라이선스가 포함되지 않습니다. 판매처는 부품 수급에 따라 구성 변경이 필요하면 구매자에게 확인한다고 안내합니다.",
+      "기본 파워의 정격 650W는 Leadtek의 최소 600W보다 높습니다. 출고 그래픽카드의 전원 커넥터와 연결 상태를 주문 전 확인하세요.",
+      "AGI AI818은 HMB를 지원합니다. AGI는 같은 1TB에 복수 품번을 안내하므로 출고 품번을 확인해야 TLC·QLC와 해당 모델의 속도를 확정할 수 있습니다."
+    ],
+    "comparisonStatus": "이 구성의 개별 구매 비용 비교에는 당일 같은 부품의 배송 포함 가격과 동등한 조립·보증 견적이 필요합니다.",
+    "verdict": "7800X3D와 16GB 그래픽카드, RAM 두 장이 기본입니다. B650M K 확장성, AI818 출고 품번, Bronze 파워를 비교하고 Windows 비용도 예산에 더하세요.",
+    "priceOption": "SRC0010_261120 블랙 · RTX 5060 Ti 16GB · DDR5 32GB (16GB × 2) · NVMe 1TB · Windows 미포함"
   }
 ]

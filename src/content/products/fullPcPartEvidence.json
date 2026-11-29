@@ -4362,6 +4362,104 @@
         ]
       },
       "attention": "기본 32GB를 두 장으로 구성합니다. 오버클럭을 계획하면 수령 모듈의 라벨과 보드 QVL을 대조하세요."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "Leadtek WinFast RTX 5060 Ti HURRICANE D7 16GB"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "RTX 5060 Ti 16GB. QHD에서 그래픽 옵션이나 텍스처에 따라 8GB 모델보다 VRAM 여유가 있습니다.",
+          "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail"
+        ],
+        "제조사 라인업": [
+          "WinFast HURRICANE은 240mm 길이와 금속 백플레이트를 갖춘 모델입니다. 동일 카드의 소음 실측은 확인되지 않았습니다.",
+          "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail"
+        ],
+        "냉각·전원": [
+          "최대 180W, 제조사 최소 파워 600W. 공식 페이지에 8핀 개수 표기가 엇갈려 실제 카드 연결부를 확인하세요.",
+          "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail"
+        ],
+        "1": [
+          true,
+          "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail"
+        ]
+      }
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "AGI AI818 M.2 NVMe 1TB 서린"
+      ],
+      "facts": {
+        "DRAM": [
+          "AGI 공식 사양은 HMB 지원을 표시합니다. 전용 DRAM 탑재 여부는 출고 품번별로 확인하세요.",
+          "https://agi-gear.com/product/ai818-m-2-pcie-gen4-ssd/"
+        ],
+        "낸드 유형": [
+          "제조사는 3D NAND로만 표기합니다. 같은 1TB에 여러 품번이 있어 TLC·QLC는 출고 품번을 확인해야 합니다.",
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
+        ],
+        "순차 읽기·쓰기": [
+          "AGI1T0G43AI818-CB 사양은 1TB 최대 읽기 4,700, 쓰기 2,800MB/s입니다. 출고 품번에 따라 다를 수 있습니다.",
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
+        ],
+        "내구성·보증": [
+          "공식 1TB 사양표에는 600TBW와 제한 보증 5년이 표시됩니다. 완본체의 적용 조건은 판매처가 안내합니다.",
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
+        ],
+        "4": [
+          true,
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
+        ]
+      }
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "NEWZEN SKULL 650EM 80PLUS Bronze ATX 3.1 블랙"
+      ],
+      "facts": {
+        "모듈러": [
+          "케이블 일체형인 650W Bronze ATX 3.1 모델입니다.",
+          "https://brand.danawa.com/brand.php?id=newzen&menu_seq=51485&page=174"
+        ],
+        "캐패시터": [
+          "뉴젠은 이 모델에 105°C 일본 브랜드 콘덴서를 안내합니다. 전체 캐패시터 구성과 같은 뜻은 아닙니다.",
+          "https://brand.danawa.com/brand.php?id=newzen&menu_seq=51485&page=174"
+        ],
+        "보증·이슈": [
+          "뉴젠 단품 안내와 서린 완본체 보증 조건은 각각 확인하세요.",
+          "https://seorincni.hgodo.com/SRC/Detail/common_after-service_m.jpg"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg"
+        ],
+        "2": [
+          false,
+          "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0010_261120_components_m.jpg"
+        ],
+        "3": [
+          false,
+          "https://brand.danawa.com/brand.php?id=newzen&menu_seq=51485&page=174"
+        ]
+      }
     }
   ]
 }
