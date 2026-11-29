@@ -11,6 +11,7 @@ import { type PriceItem } from "./mockPrices";
 import { assessMarketplaceFullPc } from "./marketplacePcQuality";
 import { OUTBOUND_LINKS } from "./outbound";
 import { pcCatalogConfiguration } from "./pcCatalogConfiguration";
+import { priceBenefits } from "./priceBenefits";
 import type { CatalogProduct } from "./productCatalog";
 import type { ProductPhoto } from "./productEditorial";
 import { getBoardPartExpansion, hasAsrockRyzen9000Advisory } from "./motherboardExpansion";
@@ -89,7 +90,12 @@ export type FullPcBoardRow = {
   tier: keyof typeof FULL_PC_TIERS;
   quality?: ReturnType<typeof assessMarketplaceFullPc>;
   priceBasket?: ReturnType<typeof dailyPartsBasket>;
-  priceComparison?: { points: number; basket: ReturnType<typeof dailyPartsBasket> & { total: number } };
+  priceComparison?: {
+    points: number;
+    purchaseTotal: number;
+    basket: ReturnType<typeof dailyPartsBasket> & { total: number };
+    discounts: (ReturnType<typeof priceBenefits>[number] & { total: number })[];
+  };
   priceHold: string | null;
   total: number | null;
   checkedToday: boolean;
@@ -145,12 +151,24 @@ export function buildFullPcBoard(items: readonly PriceItem[], now: number) {
       offer.checkedAt && isPcToday(offer.checkedAt, now) &&
       offer.availabilityCheckedAt && isPcToday(offer.availabilityCheckedAt, now)
       ? dailyPartsBasket(review, now) : null;
-    const priceComparison = basket?.total != null && total !== null
-      ? { points: Math.min(40, fullPcPricePoints(total, basket.total)), basket: { ...basket, total: basket.total } } : undefined;
-    const separateTotal = verifiedOffer?.hold === null && review && purchaseComparisonStillAvailable(review, now)
-      ? separatePcTotal(review, now) : null;
-    const savings = separateTotal && total !== null
-      ? { amount: separateTotal - total, percent: (separateTotal - total) / separateTotal * 100 } : undefined;
+    const shipping = offer?.shippingFee;
+    const benefits = basket && offer && typeof shipping === "number" ? priceBenefits(offer, now).flatMap(benefit => {
+      const delivered = benefit.amount + shipping;
+      return benefit.state === "observed" && Number.isSafeInteger(delivered) &&
+        benefit.amount > 0 && benefit.amount < offer.price ? [{ ...benefit, total: delivered }] : [];
+    }) : [];
+    const purchaseTotal = benefits.find(benefit => benefit.automatic)?.total ?? total;
+    const priceComparison = basket?.total != null && purchaseTotal !== null && Number.isSafeInteger(purchaseTotal)
+      ? { points: Math.min(40, fullPcPricePoints(purchaseTotal, basket.total)), purchaseTotal,
+        basket: { ...basket, total: basket.total },
+        discounts: benefits.filter(benefit => !benefit.automatic && benefit.total < purchaseTotal) } : undefined;
+    const assembly = review?.costComparison?.assembly;
+    const separateTotal = priceComparison && verifiedOffer?.hold === null && review && assembly &&
+      separatePcTotal(review, now) !== null && purchaseComparisonStillAvailable(review, now)
+      ? priceComparison.basket.total + assembly.price + assembly.shipping : null;
+    const savings = separateTotal && priceComparison
+      ? { amount: separateTotal - priceComparison.purchaseTotal,
+        percent: (separateTotal - priceComparison.purchaseTotal) / separateTotal * 100 } : undefined;
     const recommendation = !boardPurchaseHold && comparison && quality?.score != null && savings && savings.amount > 0 ? savings : undefined;
     return { product, review, offer, cpu, gpu, tier, quality, priceBasket: basket ?? undefined, priceComparison,
       total, checkedToday: !!offer?.checkedAt && isPcToday(offer.checkedAt, now),

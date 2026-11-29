@@ -1,7 +1,7 @@
 import type { PriceItem } from "./mockPrices";
 
 export type PriceBenefitFields = Pick<PriceItem, Extract<keyof PriceItem,
-  `${"instant" | "coupon" | "card"}${"Price" | "Note" | "StartsOn" | "EndsOn" | "EndsAt" | "RequiresCoupon"}`>>;
+  `${"instant" | "coupon" | "card"}${"Price" | "Note" | "StartsOn" | "EndsOn" | "EndsAt" | "RequiresCoupon"}` | "instantApplied">>;
 
 type PeriodState = "observed" | "expired" | "upcoming";
 
@@ -31,6 +31,7 @@ export function priceBenefits(item: PriceBenefitFields, now: number) {
     const end = ends.filter(date => date.on || date.at).sort((a, b) =>
       Date.parse(a.at ?? `${a.on}T00:00:00+09:00`) + (a.at ? 0 : 86_400_000) -
       Date.parse(b.at ?? `${b.on}T00:00:00+09:00`) - (b.at ? 0 : 86_400_000))[0];
-    return [{ kind, amount, note, state, startsOn, endsOn: end?.on, endsAt: end?.at }];
+    const automatic = kind === "instant" && item.instantApplied === true;
+    return [{ kind, amount, note, state, automatic, startsOn, endsOn: end?.on, endsAt: end?.at }];
   });
 }

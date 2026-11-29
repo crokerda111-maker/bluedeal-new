@@ -22,8 +22,8 @@ test('a coupon+card quote expires at the earlier coupon deadline in Korea time',
 
 test('the conditional basket applies one observed discount without assuming coupons stack', () => {
   const parts = [
-    { model: 'RAM', total: 600000, discounts: [{ kind: 'coupon', total: 580000 }] },
-    { model: 'SSD', total: 200000, discounts: [{ kind: 'card', total: 170000 }] },
+    { model: 'RAM', ordinary: { total: 600000 }, discounts: [{ kind: 'coupon', total: 580000 }] },
+    { model: 'SSD', ordinary: { total: 200000 }, discounts: [{ kind: 'card', total: 170000 }] },
   ];
   const example = bestSinglePartDiscount(parts);
   assert.equal(example.model, 'SSD');
@@ -77,4 +77,22 @@ test('the daily parts basket discards a newer sellout and compares coupon and ca
   assert.equal(chooseDailyPartQuote([twoUnitSale, { ...twoUnitSale, price: null, shipping: null,
     availability: 'out-of-stock', availabilityCheckedAt: '2026-11-25T09:25:00+09:00' }], 2, now), undefined);
   assert.equal(chooseDailyPartQuote([{ ...base, checkedAt: '2026-11-24T23:59:59+09:00' }], 1, now), undefined);
+});
+
+test('ordinary basket price uses the automatic order price including shipping and ignores uncertain stacking', () => {
+  const checkedAt = '2026-11-30T09:00:00+09:00';
+  const now = Date.parse(checkedAt);
+  const regular = { model: 'Fixture', quantity: 1, price: 100000, shipping: 0, checkedAt,
+    availabilityCheckedAt: checkedAt, availability: 'in-stock', source: 'https://www.11st.co.kr/products/10001' };
+  const promotion = { ...regular, price: 110000, shipping: 3000, source: 'https://www.11st.co.kr/products/10002',
+    orderBenefits: { instantApplied: true, instantPrice: 88000, instantNote: 'Public order total',
+      instantEndsAt: '2026-11-30T17:00:00+09:00', cardPrice: 85000, cardNote: 'One qualified card payment' } };
+  const membership = { ...regular, source: 'https://www.11st.co.kr/products/10003',
+    benefits: { instantPrice: 90000, instantNote: 'Member checkout only' } };
+  const result = chooseDailyPartQuote([regular, promotion, membership], 1, now);
+  assert.equal(result.total, 100000);
+  assert.equal(result.ordinary.total, 91000);
+  assert.equal(result.ordinary.source, promotion.source);
+  assert.equal(bestSinglePartDiscount([result]).saved, 3000);
+  assert.equal(chooseDailyPartQuote([regular, promotion], 1, Date.parse('2026-11-30T17:00:00+09:00')).ordinary.total, 100000);
 });

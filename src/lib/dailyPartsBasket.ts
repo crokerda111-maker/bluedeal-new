@@ -65,7 +65,7 @@ export function dailyPartsBasket(review: FullPcReview, now: number) {
     if (best) parts.push({ ...best, slot });
     else missing.push(slot);
   }
-  const total = parts.reduce((sum, part) => sum + part.total, 0);
+  const total = parts.reduce((sum, part) => sum + part.ordinary.total, 0);
   return { parts, missing, total: !missing.length && Number.isSafeInteger(total) ? total : null };
 }
 

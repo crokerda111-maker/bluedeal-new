@@ -22,6 +22,8 @@ export type PriceItem = {
   instantStartsOn?: string;
   instantEndsOn?: string;
   instantEndsAt?: string;
+  /** The ordinary order summary already includes this price without a membership, coupon, or payment requirement. */
+  instantApplied?: true;
   couponPrice?: number;
   couponNote?: string;
   couponStartsOn?: string;

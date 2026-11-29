@@ -51,18 +51,24 @@ export function chooseDailyPartQuote(offers: readonly PartOffer[], quantity: num
     priceBenefits(offer.orderBenefits ?? (quantity === 1 ? offer.benefits : undefined) ?? {}, now).filter(benefit =>
       benefit.state === "observed" && Number.isSafeInteger(benefit.amount) && benefit.amount > 0 &&
       benefit.amount < offer.total - offer.shipping
-    ).map(benefit => ({ ...benefit, total: benefit.amount + offer.shipping, source: offer.source, goCode: offer.goCode }))
+    ).map(benefit => ({
+      ...benefit, total: benefit.amount + offer.shipping, shipping: offer.shipping,
+      source: offer.source, goCode: offer.goCode, checkedAt: offer.checkedAt,
+    }))
   );
+  const automatic = promotions.filter(benefit => benefit.automatic).sort((a, b) => a.total - b.total)[0];
+  const ordinary = automatic && automatic.total < base.total ? automatic : base;
   const discounts = (["instant", "coupon", "card"] as const).flatMap(kind => {
-    const lowest = promotions.filter(benefit => benefit.kind === kind).sort((a, b) => a.total - b.total)[0];
-    return lowest && lowest.total < base.total ? [lowest] : [];
+    const lowest = promotions.filter(benefit => benefit.kind === kind && !benefit.automatic)
+      .sort((a, b) => a.total - b.total)[0];
+    return lowest ? [lowest] : [];
   });
-  return { ...base, discounts };
+  return { ...base, ordinary, discounts };
 }
 
 /** Show one observed discount at a time when cross-order limits are unknown. */
-export function bestSinglePartDiscount(parts: readonly Pick<NonNullable<ReturnType<typeof chooseDailyPartQuote>>, "model" | "total" | "discounts">[]) {
+export function bestSinglePartDiscount(parts: readonly Pick<NonNullable<ReturnType<typeof chooseDailyPartQuote>>, "model" | "ordinary" | "discounts">[]) {
   return parts.flatMap(part => part.discounts.map(discount => ({
-    ...discount, model: part.model, saved: part.total - discount.total,
+    ...discount, model: part.model, saved: part.ordinary.total - discount.total,
   }))).filter(discount => discount.saved > 0).sort((a, b) => b.saved - a.saved)[0];
 }

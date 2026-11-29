@@ -13,11 +13,11 @@ export default async function FullPcPriceAssessment({ row }: { row: FullPcBoardR
   const { priceComparison, priceBasket, priceHold, quality, total, offer } = row;
   const price = total === null ? "확인 필요" : fmtWon(total);
   const previous = !row.checkedToday || row.unavailable;
-  const partDifference = priceComparison && total !== null ? priceComparison.basket.total - total : null;
+  const partDifference = priceComparison ? priceComparison.basket.total - priceComparison.purchaseTotal : null;
   const discountExample = priceComparison ? bestSinglePartDiscount(priceComparison.basket.parts) : undefined;
   const discountedBasket = discountExample && priceComparison ? priceComparison.basket.total - discountExample.saved : null;
-  const discountedDifference = discountedBasket !== null && total !== null ? discountedBasket - total : null;
-  const quoteLinks = priceBasket?.parts.flatMap(part => [part, ...part.discounts]) ?? [];
+  const discountedDifference = discountedBasket !== null && priceComparison ? discountedBasket - priceComparison.purchaseTotal : null;
+  const quoteLinks = priceBasket?.parts.flatMap(part => [part.ordinary, ...part.discounts]) ?? [];
   const [affiliates, mappings] = await Promise.all([
     getOfferAffiliateCodes(quoteLinks),
     getStoredAffiliateMappings(quoteLinks.filter(link => !link.goCode).map(link => link.source)),
@@ -48,18 +48,30 @@ export default async function FullPcPriceAssessment({ row }: { row: FullPcBoardR
       </div>
     </dl>
     {priceComparison ? <div className="space-y-2 text-sm leading-6 text-white/80">
-      <p>당일 동일 부품 8종의 배송 포함 개별 기본가 합계는 <strong className="text-cyan-100">{fmtWon(priceComparison.basket.total)}</strong>입니다.</p>
+      <p>당일 동일 부품 8종의 배송 포함 일반 주문가 합계는 <strong className="text-cyan-100">{fmtWon(priceComparison.basket.total)}</strong>입니다.</p>
+      {priceComparison.purchaseTotal !== total ? <p>완본체 배송 포함 일반 주문가 <strong className="text-cyan-100">{fmtWon(priceComparison.purchaseTotal)}</strong> · 자동 적용 할인 반영</p> : null}
       {partDifference !== null ? <p>
-        개별 부품 기본가 대비 완본체 기본가는 {partDifference === 0 ? "같습니다." : <strong className="text-cyan-100">
+        개별 부품 주문가 대비 완본체 주문가는 {partDifference === 0 ? "같습니다." : <strong className="text-cyan-100">
           {fmtWon(Math.abs(partDifference))} ({Math.abs(partDifference / priceComparison.basket.total * 100).toFixed(1)}%) {partDifference > 0 ? "저렴합니다." : "높습니다."}
         </strong>}
       </p> : null}
-      <p className="text-xs text-white/70">가격 점수는 확인한 개별 부품 합계 ÷ 이 상품의 배송 포함 기본가 × 40이며, 최대 40점입니다. 개별가 기준에는 조립비, 운영체제, 본체 보증, 조건부 할인과 적립을 포함하지 않습니다.</p>
+      <p className="text-xs text-white/70">가격 점수는 개별 부품 주문가 합계 ÷ 완본체 주문가 × 40이며, 최대 40점입니다. 일반 주문 화면에 적용된 자동 할인을 포함합니다. 조립비, 운영체제, 본체 보증, 조건부 할인과 적립은 개별가에 포함되지 않습니다.</p>
       {discountExample && discountedBasket !== null && discountedDifference !== null ? <div className="rounded-lg border border-white/10 bg-white/5 p-3">
         <p className="font-medium text-cyan-100">단품 할인 적용 예시 · 배송 포함 {fmtWon(discountedBasket)}</p>
-        <p>{discountExample.model}의 {discountLabels[discountExample.kind]}를 적용하고 다른 부품은 기본가로 계산했습니다.</p>
-        <p>이 경우 완본체 기본가는 {discountedDifference === 0 ? "같습니다." : `${fmtWon(Math.abs(discountedDifference))} (${Math.abs(discountedDifference / discountedBasket * 100).toFixed(1)}%) ${discountedDifference > 0 ? "저렴합니다." : "높습니다."}`}</p>
+        <p>{discountExample.model}의 {discountLabels[discountExample.kind]}를 적용하고 다른 부품은 일반 주문가로 계산했습니다.</p>
+        <p>이 경우 완본체 일반 주문가는 {discountedDifference === 0 ? "같습니다." : `${fmtWon(Math.abs(discountedDifference))} (${Math.abs(discountedDifference / discountedBasket * 100).toFixed(1)}%) ${discountedDifference > 0 ? "저렴합니다." : "높습니다."}`}</p>
         <p className="text-xs text-white/75">{discountExample.note}</p>
+      </div> : null}
+      {priceComparison.discounts.length ? <div className="rounded-lg border border-white/10 bg-white/5 p-3">
+        <p className="font-medium text-cyan-100">완본체 할인 적용 예시</p>
+        {priceComparison.discounts.map(deal => {
+          const saved = priceComparison.basket.total - deal.total;
+          return <p key={deal.kind}>
+            {discountLabels[deal.kind]} 배송 포함 {fmtWon(deal.total)} · 개별 부품 일반 주문가보다
+            {" "}{saved === 0 ? "같은 가격" : `${fmtWon(Math.abs(saved))} (${(Math.abs(saved) / priceComparison.basket.total * 100).toFixed(1)}%) ${saved > 0 ? "낮음" : "높음"}`}
+            <span className="block text-xs text-white/75">{deal.note}</span>
+          </p>;
+        })}
       </div> : null}
     </div> : <p className="text-sm leading-6 text-amber-100">{priceBasket?.missing.length
       ? `당일 동일 옵션의 판매가·배송비 확인이 남은 부품 · ${priceBasket.missing.map(slot => PC_PARTS[slot]).join(", ")}`
@@ -71,8 +83,9 @@ export default async function FullPcPriceAssessment({ row }: { row: FullPcBoardR
         </p> : null}
         <ul className="divide-y divide-white/10">
           {priceBasket.parts.map(part => <li key={part.slot} className="break-words py-2">
-            <a {...quoteLink(part)} target="_blank" className="text-cyan-200 underline">{PC_PARTS[part.slot]} · {part.model}</a>
-            <span className="block text-xs text-white/75">{fmtWon(part.price)} × {part.quantity} · 배송 {fmtWon(part.shipping)} · {formatPriceTime(part.checkedAt)}</span>
+            <a {...quoteLink(part.ordinary)} target="_blank" className="text-cyan-200 underline">{PC_PARTS[part.slot]} · {part.model}</a>
+            <span className="block text-xs text-white/75">{fmtWon(part.ordinary.total)} 배송 포함 · {part.quantity}개 · 배송 {fmtWon(part.ordinary.shipping)} · {formatPriceTime(part.ordinary.checkedAt)}</span>
+            {"amount" in part.ordinary ? <p className="text-xs text-white/75">{part.ordinary.note}</p> : null}
             {part.discounts.map(discount => <p key={discount.kind} className="mt-1 text-xs">
               <a {...quoteLink(discount)} target="_blank" className="text-cyan-200 underline">
                 {discountLabels[discount.kind]} {fmtWon(discount.total)} 배송 포함

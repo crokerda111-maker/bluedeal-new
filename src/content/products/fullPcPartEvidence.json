@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-11-29",
+  "checkedOn": "2026-11-30",
   "parts": [
     {
       "slot": "cpu",
@@ -412,10 +412,29 @@
           "https://www.asrock.com/mb/AMD/B850M%20Pro-A%20WiFi/index.asp#Specification"
         ],
         "PCIe·레인 공유": [
-          "판매 구성은 NVMe M.2 3개 지원. 확장카드와 동시 사용 시 슬롯 조합과 CPU별 속도는 공식 매뉴얼 확인.",
+          "M.2 3개. 7000·9000 시리즈에서 기본 GPU 슬롯은 PCIe 5.0 ×16입니다. 세 번째 M.2에 SSD를 달면 보조 PCIe 슬롯 PCIE2가 비활성화됩니다.",
           "https://www.asrock.com/mb/AMD/B850M%20Pro-A%20WiFi/index.asp#Specification"
         ]
-      }
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.asrock.com/mb/AMD/B850M%20Pro-A%20WiFi/index.asp#Specification"
+        ],
+        "1": [
+          true,
+          "https://www.asrock.com/mb/AMD/B850M%20Pro-A%20WiFi/index.asp#Specification"
+        ],
+        "2": [
+          true,
+          "https://www.asrock.com/mb/AMD/B850M%20Pro-A%20WiFi/index.asp#Specification"
+        ],
+        "3": [
+          true,
+          "https://www.asrock.com/mb/AMD/B850M%20Pro-A%20WiFi/index.asp#Specification"
+        ]
+      },
+      "attention": "DDR5 4슬롯과 M.2 3개가 장점입니다. 세 번째 M.2를 쓰면 보조 PCIe 슬롯을 쓸 수 없어 캡처·확장카드 계획을 확인하세요."
     },
     {
       "slot": "board",
@@ -1125,14 +1144,29 @@
       ],
       "facts": {
         "방열·팬": [
-          "듀얼타워 공랭 설계. 부품표는 120 SE ARGB로 표기합니다.",
-          "https://www.thermalright.com/product/peerless-assassin-120-se/"
+          "AM4·AM5 지원 듀얼타워, 6mm 히트파이프 6개와 120mm ARGB 팬입니다.",
+          "https://www.thermalright.com/product/peerless-assassin-120-se-argb/"
         ],
         "장착·간섭": [
-          "앞쪽 팬과 높은 RAM 사이 여유를 확인하세요.",
-          "https://www.thermalright.com/product/peerless-assassin-120-se/"
+          "높이 155mm입니다. 전면 팬과 높은 램 방열판이 닿으면 팬을 올려야 하므로 측면 패널 여유를 함께 보세요.",
+          "https://www.thermalright.com/product/peerless-assassin-120-se-argb/"
+        ],
+        "소음 실측": [
+          "7800X3D 10분 부하 테스트에서 오픈 케이스 상단 20cm 기준 46dB, 밀폐 케이스를 책상 아래에 놓고 귀 위치에서 35dB를 측정했습니다. 두 환경의 수치는 따로 비교해야 합니다.",
+          "https://www.pcgamesn.com/thermalright/peerless-assassin-120-se-argb-review"
         ]
-      }
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.thermalright.com/product/peerless-assassin-120-se-argb/"
+        ],
+        "1": [
+          true,
+          "https://www.thermalright.com/product/peerless-assassin-120-se-argb/"
+        ]
+      },
+      "attention": "155mm 듀얼타워입니다. 높은 램 방열판은 전면 팬과 간섭할 수 있고, 7800X3D 실측에서는 팬 최대속도에서 소음이 들렸습니다."
     },
     {
       "slot": "cooler",
@@ -1229,7 +1263,7 @@
       ],
       "facts": {
         "흡기·팬": [
-          "전면 메시, 전면 140mm 두 개와 하단 120mm 두 개가 기본.",
+          "전면 메시, 전면 140mm 두 개와 파워 덮개 위 120mm 두 개가 기본입니다.",
           "https://lian-li.com/product/lancool-207/"
         ],
         "장착 한도": [
@@ -1239,9 +1273,17 @@
         "조립·이슈": [
           "제조사는 ATX 파워 길이 160mm 미만을 안내합니다. 파워 크기와 단자 위치를 확인하세요.",
           "https://lian-li.com/product/lancool-207/"
+        ],
+        "냉각·소음 실측": [
+          "GamersNexus의 기본 팬 1m·27dBA 정규화 실측에서 GPU 평균은 실내온도 대비 42°C, CPU는 41°C 높았습니다. 기본 팬 최대속도에서는 소음이 컸습니다.",
+          "https://gamersnexus.net/cases/lian-li-lancool-207-airflow-case-review-cable-management-build-quality-benchmarks"
         ]
       },
       "verified": {
+        "0": [
+          true,
+          "https://lian-li.com/product/lancool-207/"
+        ],
         "1": [
           true,
           "https://lian-li.com/product/lancool-207/"
@@ -1253,8 +1295,13 @@
         "3": [
           true,
           "https://lian-li.com/product/lancool-207/"
+        ],
+        "4": [
+          true,
+          "https://gamersnexus.net/cases/lian-li-lancool-207-airflow-case-review-cable-management-build-quality-benchmarks"
         ]
-      }
+      },
+      "attention": "기본 팬 4개로 그래픽카드와 CPU 냉각 실측이 좋은 편입니다. 팬을 최대로 돌릴 때는 소음이 크며, 파워 길이는 160mm 미만을 권장합니다."
     },
     {
       "slot": "case",
@@ -1533,7 +1580,25 @@
           "https://pg.asrock.com/MB/AMD/B650M%20PG%20Lightning/index.asp"
         ]
       },
-      "attention": "램 슬롯 4개, M.2 3개입니다. 세 번째 M.2는 PCIe 4.0 ×2라 고속 SSD의 최대 속도를 내려면 위쪽 슬롯이 유리합니다."
+      "attention": "램 슬롯 4개, M.2 3개입니다. 세 번째 M.2는 PCIe 4.0 ×2라 고속 SSD의 최대 속도를 내려면 위쪽 슬롯이 유리합니다.",
+      "verified": {
+        "0": [
+          true,
+          "https://pg.asrock.com/MB/AMD/B650M%20PG%20Lightning/index.asp#Specification"
+        ],
+        "1": [
+          true,
+          "https://pg.asrock.com/MB/AMD/B650M%20PG%20Lightning/index.asp#Specification"
+        ],
+        "2": [
+          true,
+          "https://pg.asrock.com/MB/AMD/B650M%20PG%20Lightning/index.asp#Specification"
+        ],
+        "3": [
+          true,
+          "https://pg.asrock.com/MB/AMD/B650M%20PG%20Lightning/index.asp#Specification"
+        ]
+      }
     },
     {
       "slot": "ram",
@@ -1676,10 +1741,32 @@
         "제조사 라인업": [
           "GAMING OC는 GIGABYTE의 일반 OC 라인입니다. 제조사가 같은 칩의 AORUS ELITE와 크기 및 클럭 사양을 따로 공시합니다.",
           "https://www.gigabyte.com/Comparison/Consumer/Result/3?pids=10038%2C10039"
+        ],
+        "칩 성능급": [
+          "Radeon RX 9070 XT, GDDR6 16GB입니다. QHD와 4K에서의 실제 프레임은 게임과 레이 트레이싱 설정에 따라 달라집니다.",
+          "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-OC-16GD/sp"
+        ],
+        "냉각·전원": [
+          "권장 850W와 8핀 전원 3개입니다. HWCooling 장시간 부하에서 Silent BIOS 39.7dBA, Performance BIOS 42dBA를 기록했습니다.",
+          "https://www.hwcooling.net/en/radeon-rx-9070-xt-gaming-oc-gigabytes-affordable-choice/9/"
         ]
       },
       "gpuCardGrade": "중급",
-      "attention": "GAMING OC는 같은 칩 안에서 중급으로 봅니다. AORUS ELITE와 크기와 냉각 설계가 달라 장착 공간과 소음 실측을 비교하세요."
+      "attention": "같은 RX 9070 XT 중 중급인 GAMING OC입니다. HWCooling 부하에서 Silent BIOS도 39.7dBA였으므로 조용한 시스템을 원하면 소음 실측을 비교하세요.",
+      "verified": {
+        "0": [
+          true,
+          "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-OC-16GD/sp"
+        ],
+        "1": [
+          true,
+          "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-OC-16GD/sp"
+        ],
+        "4": [
+          false,
+          "https://www.hwcooling.net/en/radeon-rx-9070-xt-gaming-oc-gigabytes-affordable-choice/9/"
+        ]
+      }
     },
     {
       "slot": "gpu",
@@ -2803,21 +2890,33 @@
           "https://agi-gear.com/product/ai818-m-2-pcie-gen4-ssd/"
         ],
         "순차 읽기·쓰기": [
-          "제품군 최대 5,200/4,700MB/s로 공시합니다. 용량별 수치가 다를 수 있습니다.",
-          "https://agi-gear.com/product/ai818-m-2-pcie-gen4-ssd/"
+          "1TB의 제조사 최대 순차 읽기 4,700MB/s, 쓰기 2,800MB/s입니다.",
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
         ],
         "내구성·보증": [
-          "제조사 5년 제한 보증. 제품군 사양표의 1,200TBW는 2TB에 해당합니다.",
-          "https://agi-gear.com/product/ai818-m-2-pcie-gen4-ssd/"
+          "1TB 600TBW, 제조사 제한 보증 5년입니다. 완본체 1년 하드웨어 보증과 별개 조건입니다.",
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
+        ],
+        "낸드 유형": [
+          "AGI의 1TB 데이터시트에는 3D NAND로 표기됩니다. 현재 출고품의 TLC·QLC는 세부 부품번호 확인이 필요합니다.",
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
         ]
       },
       "verified": {
         "0": [
           true,
-          "https://agi-gear.com/product/ai818-m-2-pcie-gen4-ssd/"
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
+        ],
+        "3": [
+          false,
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
+        ],
+        "4": [
+          true,
+          "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
         ]
       },
-      "attention": "1TB PCIe 4.0 SSD로 HMB를 공식 지원합니다. 대용량 쓰기가 잦다면 낸드·DRAM과 1TB 지속 쓰기 실측을 확인하세요."
+      "attention": "1TB는 공식 순차 읽기 4,700MB/s, 쓰기 2,800MB/s입니다. 대용량 쓰기가 잦다면 낸드 유형과 지속 쓰기 실측이 공개된 대안도 비교하세요."
     },
     {
       "slot": "cooler",
@@ -3561,6 +3660,10 @@
         "메모리 프로필": [
           "서린 기본 구성 안내 16GB 모듈 두 개, DDR5-5600 CL46",
           "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0043_261120_components_m.jpg"
+        ],
+        "A/S": [
+          "Apacer 일반 정책은 표준 데스크톱 메모리 3년 제한 보증으로 안내합니다. 출고 모듈의 국내 유통 보증은 구매 증빙의 조건을 확인하세요.",
+          "https://www.apacer.com/en/warranty/personal-warranty"
         ]
       },
       "verified": {

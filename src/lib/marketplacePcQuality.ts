@@ -93,8 +93,8 @@ const factLabels: Record<PcSlot, readonly string[]> = {
   ram: ["A/S", "IC·다이", "메모리 프로필", "이슈·구매 확인"],
   storage: ["낸드 유형", "DRAM", "DRAM·낸드", "낸드 구성 차이", "순차 읽기·쓰기", "내구성·보증", "펌웨어·이슈"],
   psu: ["모듈러", "캐패시터", "소음", "보증·이슈"],
-  cooler: ["방열·팬", "장착·간섭", "보증·이슈"],
-  case: ["흡기·팬", "장착 한도", "조립·이슈"],
+  cooler: ["방열·팬", "장착·간섭", "소음 실측", "보증·이슈"],
+  case: ["흡기·팬", "장착 한도", "냉각·소음 실측", "조립·이슈"],
 };
 
 export type MarketplacePartProfile = {
