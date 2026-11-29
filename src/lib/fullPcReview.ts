@@ -1,4 +1,5 @@
 import { isPcToday, PC_PARTS, PC_SCORE_RULES, type PcObservation, type PcSlot } from "./dailyPc";
+import type { PriceBenefitFields } from "./priceBenefits";
 
 const checks = {
   board: ["메모리 슬롯 4개 이상", "NVMe M.2 3개 이상", "2.5GbE 이상 유선랜"],
@@ -21,7 +22,7 @@ const integratedOfficeChecks: Record<RatedSlot, readonly string[]> = {
 
 type ComponentCheck = { results: (boolean | null)[]; fact: string; url: string };
 type CostEvidence = { price: number; shipping: number; checkedAt: string; source: string };
-type SeparatePart = CostEvidence & { model: string; quantity: number };
+type SeparatePart = CostEvidence & { model: string; quantity: number; benefits?: PriceBenefitFields };
 type SeparateAssembly = CostEvidence & { os: string; warranty: string };
 
 export type FullPcReview = {

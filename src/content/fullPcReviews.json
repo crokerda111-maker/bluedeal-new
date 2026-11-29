@@ -1981,7 +1981,7 @@
   {
     "productId": "reviewed-fullpc-gmarket-4886060771",
     "condition": "아싸컴 EV_A78D-A97T-C1T · 판매처 기본 구성",
-    "checkedOn": "2026-11-28",
+    "checkedOn": "2026-11-29",
     "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4886060771",
     "partsUrl": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-A97T-C1T_L_2611251625.jpg",
     "gpuSource": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20XT%20Challenger%2016GB/index.asp",
@@ -2057,7 +2057,23 @@
       "Windows 포함 여부는 구매 옵션에서 확인하세요."
     ],
     "priceOption": "EV_A78D-A97T-C1T · 옵티머스 DDR5-5600 32GB (16GB × 2) · GIGABYTE B650M K · TAMMUZ M830 PRO M.2 NVMe 1TB · Cooler Master MWE Gold 850 V3 (블랙)",
-    "comparisonStatus": "Windows 선택·동일 부품 개별 구매 비용 확인 필요"
+    "comparisonStatus": "Windows 선택·동일 부품 개별 구매 비용 확인 필요",
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "판매처 안내 기준 1년 무상 A/S, 조립비 40,000원 포함",
+      "source": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-A97T-C1T_L_2611251625.jpg"
+    },
+    "componentPrices": {
+      "case": {
+        "model": "DAVEN D7 Mesh 세븐팬 (블랙)",
+        "quantity": 1,
+        "price": 55000,
+        "shipping": 0,
+        "checkedAt": "2026-11-29T14:19:00Z",
+        "source": "https://www.11st.co.kr/products/9293275005"
+      }
+    },
+    "verdict": "7800X3D·RX 9070 XT와 16GB 두 장 구성입니다. 데이븐 전면 메시 케이스에 팬 7개가 기본입니다. 게임과 작업 파일을 많이 보관한다면 1TB SSD의 교체·증설 비용을 고려하세요."
   },
   {
     "productId": "reviewed-fullpc-11st-9514856123",

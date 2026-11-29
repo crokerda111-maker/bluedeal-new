@@ -1,7 +1,7 @@
 import reviews from "../content/fullPcReviews.json";
-import { normalizeOutboundUrl } from "./affiliate";
 import { CATALOG_PRODUCTS } from "./catalogData";
-import { isPcToday, PC_PARTS, type PcSlot } from "./dailyPc";
+import { PC_PARTS, type PcSlot } from "./dailyPc";
+import { chooseDailyPartQuote, type PartOffer } from "./dailyPartQuote";
 import type { FullPcReview } from "./fullPcReview";
 import { getLocalPrices } from "./localPrices";
 import { OUTBOUND_LINKS } from "./outbound";
@@ -13,7 +13,6 @@ const categories: Record<PcSlot, PriceCategoryKey> = {
 };
 const modelKey = (model: string) => model.normalize("NFC").trim().replace(/\s+/g, " ").toLowerCase();
 const slots = Object.keys(PC_PARTS) as PcSlot[];
-type PartOffer = { model: string; quantity: number; price: number; shipping: number; checkedAt: string; availabilityCheckedAt?: string; source: string };
 
 const offersByModel = new Map<string, PartOffer[]>();
 function addOffer(slot: PcSlot, offer: PartOffer) {
@@ -30,10 +29,10 @@ for (const slot of slots) {
     for (const listing of product.listings) {
       const item = items.get(listing.id);
       const origin = item?.goCode ? OUTBOUND_LINKS[item.goCode]?.originalUrl : undefined;
-      if (item?.availability !== "in-stock" || item.condition === "refurbished" || !item.checkedAt ||
-          !item.availabilityCheckedAt || item.shippingFee == null || !origin) continue;
-      addOffer(slot, { model: product.name, quantity: 1, price: item.price, shipping: item.shippingFee,
-        checkedAt: item.checkedAt, availabilityCheckedAt: item.availabilityCheckedAt, source: origin });
+      if (!item || item.condition === "refurbished" || !item.checkedAt || !item.availabilityCheckedAt || !origin) continue;
+      addOffer(slot, { model: product.name, quantity: 1, price: item.price, shipping: item.shippingFee ?? null,
+        checkedAt: item.checkedAt, availabilityCheckedAt: item.availabilityCheckedAt, availability: item.availability,
+        benefits: item, source: origin, goCode: item.goCode });
     }
   }
 }
@@ -41,27 +40,23 @@ for (const review of reviews as FullPcReview[]) {
   for (const slot of slots) {
     const quotes = [review.costComparison?.parts[slot], review.componentPrices?.[slot]];
     for (const quote of quotes) {
-      if (quote?.model === review.parts[slot]) addOffer(slot, quote);
+      if (quote?.model === review.parts[slot]) {
+        addOffer(slot, { ...quote, availability: "in-stock", availabilityCheckedAt: quote.checkedAt });
+      }
     }
   }
 }
 
 /** Only explicit model and quantity matches, with today's delivery-inclusive observations. */
 export function dailyPartsBasket(review: FullPcReview, now: number) {
-  const parts: (PartOffer & { slot: PcSlot; total: number })[] = [];
+  const parts: (NonNullable<ReturnType<typeof chooseDailyPartQuote>> & { slot: PcSlot })[] = [];
   const missing: PcSlot[] = [];
   for (const slot of slots) {
     const model = review.parts[slot];
     const quantity = review.quantities?.[slot] ?? 1;
     const offers = offersByModel.get(`${slot}:${modelKey(model)}`) ?? [];
-    const best = offers.filter(offer => offer.quantity === quantity && Number.isSafeInteger(offer.price) &&
-      offer.price > 0 && Number.isSafeInteger(offer.shipping) && offer.shipping >= 0 &&
-      Boolean(normalizeOutboundUrl(offer.source)) && isPcToday(offer.checkedAt, now) &&
-      isPcToday(offer.availabilityCheckedAt ?? offer.checkedAt, now))
-      .map(offer => ({ ...offer, slot, total: offer.price * quantity + offer.shipping }))
-      .filter(offer => Number.isSafeInteger(offer.total))
-      .sort((a, b) => a.total - b.total || Date.parse(b.checkedAt) - Date.parse(a.checkedAt))[0];
-    if (best) parts.push(best);
+    const best = chooseDailyPartQuote(offers, quantity, now);
+    if (best) parts.push({ ...best, slot });
     else missing.push(slot);
   }
   const total = parts.reduce((sum, part) => sum + part.total, 0);

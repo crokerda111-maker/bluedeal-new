@@ -1,5 +1,8 @@
 import type { PriceItem } from "./mockPrices";
 
+export type PriceBenefitFields = Pick<PriceItem, Extract<keyof PriceItem,
+  `${"instant" | "coupon" | "card"}${"Price" | "Note" | "StartsOn" | "EndsOn" | "EndsAt" | "RequiresCoupon"}`>>;
+
 type PeriodState = "observed" | "expired" | "upcoming";
 
 /** Promotion dates use Korea time. An undated quote is an observation, never a promise. */
@@ -10,7 +13,7 @@ function period(startsOn: string | undefined, endsOn: string | undefined, endsAt
   return "observed";
 }
 
-export function priceBenefits(item: PriceItem, now: number) {
+export function priceBenefits(item: PriceBenefitFields, now: number) {
   return (["instant", "coupon", "card"] as const).flatMap(kind => {
     const amount = item[`${kind}Price`]; const note = item[`${kind}Note`];
     if (typeof amount !== "number" || !note) return [];

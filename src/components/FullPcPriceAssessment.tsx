@@ -1,13 +1,21 @@
 import Link from "next/link";
+import { getOfferAffiliateCodes } from "../lib/affiliateStore";
 import type { FullPcBoardRow } from "../lib/marketFullPc";
 import { PC_PARTS } from "../lib/dailyPc";
 import { pcMarketGroup } from "../lib/pcMarketGroups";
 import { fmtWon, formatPriceTime } from "./PriceOffer";
 
-export default function FullPcPriceAssessment({ row }: { row: FullPcBoardRow }) {
+const discountLabels = { instant: "즉시할인가", coupon: "쿠폰 적용가", card: "카드 적용가" };
+
+export default async function FullPcPriceAssessment({ row }: { row: FullPcBoardRow }) {
   const { priceComparison, priceBasket, priceHold, quality, total, offer } = row;
   const price = total === null ? "확인 필요" : fmtWon(total);
   const previous = !row.checkedToday || row.unavailable;
+  const partDifference = priceComparison && total !== null ? priceComparison.basket.total - total : null;
+  const quoteLinks = priceBasket?.parts.flatMap(part => [part, ...part.discounts]) ?? [];
+  const affiliates = quoteLinks.some(link => link.goCode) ? await getOfferAffiliateCodes(quoteLinks) : new Set<string>();
+  const quoteHref = (quote: { source: string; goCode?: string }) => quote.goCode ? `/go/${quote.goCode}` : quote.source;
+  const quoteRel = (code?: string) => code && affiliates.has(code) ? "sponsored noopener noreferrer" : "noopener noreferrer";
 
   return <section id="fullpc-price-assessment" aria-labelledby="fullpc-price-title" className="space-y-3 rounded-xl border border-cyan-200/20 bg-slate-950/30 p-4">
     <h3 id="fullpc-price-title" className="font-semibold text-white">완본체 점수와 비교 근거</h3>
@@ -28,17 +36,33 @@ export default function FullPcPriceAssessment({ row }: { row: FullPcBoardRow }) 
       </div>
     </dl>
     {priceComparison ? <div className="space-y-2 text-sm leading-6 text-white/80">
-      <p>당일 동일 부품 8종의 배송 포함 개별 구매 합계는 <strong className="text-cyan-100">{fmtWon(priceComparison.basket.total)}</strong>입니다.</p>
+      <p>당일 동일 부품 8종의 배송 포함 개별 기본가 합계는 <strong className="text-cyan-100">{fmtWon(priceComparison.basket.total)}</strong>입니다.</p>
+      {partDifference !== null ? <p>
+        개별 부품 기본가 대비 완본체 기본가는 {partDifference === 0 ? "같습니다." : <strong className="text-cyan-100">
+          {fmtWon(Math.abs(partDifference))} ({Math.abs(partDifference / priceComparison.basket.total * 100).toFixed(1)}%) {partDifference > 0 ? "저렴합니다." : "높습니다."}
+        </strong>}
+      </p> : null}
       <p className="text-xs text-white/70">가격 점수는 확인한 개별 부품 합계 ÷ 이 상품의 배송 포함 기본가 × 40이며, 최대 40점입니다. 개별가 기준에는 조립비, 운영체제, 본체 보증, 조건부 할인과 적립을 포함하지 않습니다.</p>
     </div> : <p className="text-sm leading-6 text-amber-100">{priceHold ?? (priceBasket?.missing.length
       ? `당일 동일 옵션의 판매가·배송비 확인이 남은 부품 · ${priceBasket.missing.map(slot => PC_PARTS[slot]).join(", ")}`
       : "같은 부품 8종의 오늘 판매가와 배송비가 모두 확인되면 가격 점수를 표시합니다.")}</p>}
     {priceBasket?.parts.length ? <details className="rounded-lg border border-white/10 px-3 py-2 text-sm leading-6 text-white/80">
-        <summary className="cursor-pointer">부품별 가격·판매처</summary>
+        <summary className="cursor-pointer">부품별 가격·할인·판매처</summary>
+        {affiliates.size ? <p className="py-2 text-xs leading-5 text-white/75" role="note">
+          일부 구매 링크를 통해 구매가 이루어지면 블루딜이 일정 수수료를 받을 수 있습니다.
+        </p> : null}
         <ul className="divide-y divide-white/10">
           {priceBasket.parts.map(part => <li key={part.slot} className="break-words py-2">
-            <a href={part.source} target="_blank" rel="noopener noreferrer" className="text-cyan-200 underline">{PC_PARTS[part.slot]} · {part.model}</a>
+            <a href={quoteHref(part)} target="_blank" rel={quoteRel(part.goCode)} className="text-cyan-200 underline">{PC_PARTS[part.slot]} · {part.model}</a>
             <span className="block text-xs text-white/75">{fmtWon(part.price)} × {part.quantity} · 배송 {fmtWon(part.shipping)} · {formatPriceTime(part.checkedAt)}</span>
+            {part.discounts.map(discount => <p key={discount.kind} className="mt-1 text-xs">
+              <a href={quoteHref(discount)} target="_blank" rel={quoteRel(discount.goCode)} className="text-cyan-200 underline">
+                {discountLabels[discount.kind]} {fmtWon(discount.total)} 배송 포함
+              </a>
+              <span className="block text-white/75">{discount.note}
+                {discount.endsAt ? ` · ${formatPriceTime(discount.endsAt)} 종료` : discount.endsOn ? ` · ${discount.endsOn} 종료` : ""}
+              </span>
+            </p>)}
           </li>)}
         </ul>
       </details> : null}

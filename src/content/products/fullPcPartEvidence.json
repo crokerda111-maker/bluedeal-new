@@ -6,7 +6,8 @@
       "names": [
         "AMD Ryzen 7 9800X3D (국내 정품 표기)",
         "AMD Ryzen 7 9800X3D 멀티팩(정품)",
-        "AMD Ryzen 7 9800X3D"
+        "AMD Ryzen 7 9800X3D",
+        "[AMD] 라이젠7 그래니트 9800X3D (8코어/16스레드/4.7GHz/쿨러미포함) [멀티팩]"
       ],
       "facts": {
         "게이밍 등급": [
@@ -46,7 +47,8 @@
       "names": [
         "AMD Ryzen 7 7800X3D (국내 정품 표기)",
         "AMD Ryzen 7 7800X3D",
-        "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)"
+        "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)",
+        "[AMD] 라이젠7 라파엘 7800X3D (8코어/16스레드/4.2GHz/쿨러미포함) 멀티팩"
       ],
       "facts": {
         "게이밍 등급": [
@@ -85,7 +87,9 @@
       "slot": "cpu",
       "names": [
         "AMD Ryzen 5 7500F 멀티팩",
-        "AMD Ryzen 5 7500F"
+        "AMD Ryzen 5 7500F",
+        "[AMD] 라이젠5 라파엘 7500F (6코어/12스레드/3.7GHz/대리점정품/멀티팩) 쿨러포함",
+        "[AMD] 라이젠5 라파엘 7500F (6코어/12스레드/3.7GHz/대리점정품/멀티팩) 쿨러미포함"
       ],
       "facts": {
         "게이밍 등급": [
@@ -416,7 +420,8 @@
     {
       "slot": "board",
       "names": [
-        "ASUS TUF GAMING B850-PLUS WIFI 대원씨티에스"
+        "ASUS TUF GAMING B850-PLUS WIFI 대원씨티에스",
+        "ASUS TUF Gaming B850-PLUS WIFI"
       ],
       "facts": {
         "전원부": [
@@ -643,7 +648,8 @@
     {
       "slot": "storage",
       "names": [
-        "Kingston NV3 PCIe 4.0 NVMe 1TB"
+        "Kingston NV3 PCIe 4.0 NVMe 1TB",
+        "[Kingston] NV3 M.2 NVMe 2280 [1TB] PC"
       ],
       "facts": {
         "낸드 유형": [
@@ -1413,7 +1419,8 @@
     {
       "slot": "storage",
       "names": [
-        "ADATA LEGEND 960 PCIe 4.0 NVMe 1TB"
+        "ADATA LEGEND 960 PCIe 4.0 NVMe 1TB",
+        "[ADATA] LEGEND 960 M.2 NVMe 2280 파인인포 [1TB] 방열판 PC"
       ],
       "facts": {
         "DRAM·낸드": [
@@ -1545,7 +1552,8 @@
     {
       "slot": "cooler",
       "names": [
-        "오쓰 CV-420 블랙"
+        "오쓰 CV-420 블랙",
+        "[오쓰] CV-420 [CPU쿨러/벌크] [블랙]"
       ],
       "facts": {
         "방열·팬": [
@@ -1997,7 +2005,8 @@
     {
       "slot": "cooler",
       "names": [
-        "3RSYS Socoool RC1900 ARGB 솔더링 블랙"
+        "3RSYS Socoool RC1900 ARGB 솔더링 블랙",
+        "[3RSYS] Socoool RC1900 ARGB 솔더링 쌍철봉 [CPU쿨러] [블랙]"
       ],
       "facts": {
         "방열·팬": [
@@ -2028,6 +2037,725 @@
         ]
       },
       "attention": "157mm 듀얼타워 공랭입니다. 높은 튜닝램은 전면 팬을 올릴 여유와 측판 간섭을 함께 보세요."
+    },
+    {
+      "slot": "cpu",
+      "names": [
+        "AMD Ryzen 7 9700X"
+      ],
+      "facts": {
+        "코어·캐시": [
+          "Zen 5 8코어·16스레드, L3 32MB, 최대 부스트 5.5GHz, 화면 출력용 Radeon 내장 그래픽.",
+          "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html"
+        ],
+        "이슈·구매 확인": [
+          "AM5·DDR5가 필요하고 박스에 기본 쿨러가 포함되지 않습니다. 4개 DIMM 장착 시 AMD 공식 메모리 지원 속도는 DDR5-3600입니다.",
+          "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html"
+        ],
+        "1": [
+          true,
+          "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html"
+        ],
+        "3": [
+          true,
+          "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html"
+        ]
+      },
+      "attention": "8코어·16스레드로 게임과 작업을 함께 하기 무난합니다. 65W 기본 설정과 L3 32MB 구성입니다. CPU 병목이 큰 게임을 고른다면 X3D와 같은 조건의 실측도 비교하세요."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "[Kingston] KC3000 M.2 NVMe 2280 [1TB] PC"
+      ],
+      "facts": {
+        "낸드 유형": [
+          "3D TLC",
+          "https://www.kingston.com/datasheets/KC3000_kr.pdf"
+        ],
+        "DRAM": [
+          "전용 DRAM 탑재",
+          "https://www.kingston.com/datasheets/KC3000_kr.pdf"
+        ],
+        "순차 읽기·쓰기": [
+          "1TB SKC3000S/1024G, 최대 7,000/6,000MB/s.",
+          "https://www.kingston.com/datasheets/KC3000_kr.pdf"
+        ],
+        "내구성·보증": [
+          "1TB 800TBW, 제한 보증 5년.",
+          "https://www.kingston.com/datasheets/KC3000_kr.pdf"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.kingston.com/datasheets/KC3000_kr.pdf"
+        ],
+        "1": [
+          true,
+          "https://www.kingston.com/datasheets/KC3000_kr.pdf"
+        ],
+        "2": [
+          true,
+          "https://www.kingston.com/datasheets/KC3000_kr.pdf"
+        ],
+        "3": [
+          true,
+          "https://www.kingston.com/datasheets/KC3000_kr.pdf"
+        ],
+        "4": [
+          true,
+          "https://www.kingston.com/datasheets/KC3000_kr.pdf"
+        ]
+      },
+      "attention": "1TB는 TLC·전용 DRAM 조합으로 큰 파일을 자주 다룰 때 볼 만합니다. 최대 6.3W 쓰기 스펙이라 장시간 쓰기에는 보드 방열판과 통풍을 챙기세요."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "MSI PRO B650M-P",
+        "[MSI] PRO B650M-P (AMD B650/M-ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "M.2_1은 CPU 직결 PCIe 4.0 ×4, M.2_2는 칩셋 직결 PCIe 4.0 ×4입니다. 라이젠 7000·9000에서 주 그래픽 슬롯은 CPU 직결 PCIe 4.0 ×16.",
+          "https://www.msi.com/Motherboard/PRO-B650M-P/Specification"
+        ],
+        "BIOS·이슈": [
+          "9700X 등 라이젠 9000으로 교체할 때는 MSI CPU 지원표의 최소 BIOS 버전을 확인하세요.",
+          "https://www.msi.com/Motherboard/PRO-B650M-P/Specification"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.msi.com/Motherboard/PRO-B650M-P/Specification"
+        ],
+        "1": [
+          false,
+          "https://www.msi.com/Motherboard/PRO-B650M-P/Specification"
+        ],
+        "2": [
+          true,
+          "https://www.msi.com/Motherboard/PRO-B650M-P/Specification"
+        ],
+        "3": [
+          true,
+          "https://www.msi.com/Motherboard/PRO-B650M-P/Specification"
+        ]
+      },
+      "attention": "램 슬롯 4개와 2.5GbE를 갖췄습니다. M.2는 두 곳 모두 PCIe 4.0이고, SSD 셋을 계획했다면 확장카드나 기존 SSD 교체가 필요합니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "MSI PRO B650M-B"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "CPU 직결 NVMe M.2 한 곳은 PCIe 4.0 ×4입니다. 유선 네트워크는 2.5GbE입니다.",
+          "https://www.msi.com/Motherboard/PRO-B650M-B/Specification"
+        ],
+        "BIOS·이슈": [
+          "CPU 업그레이드 전 MSI CPU 지원표와 BIOS 버전을 함께 대조하세요.",
+          "https://www.msi.com/Motherboard/PRO-B650M-B/Specification"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://www.msi.com/Motherboard/PRO-B650M-B/Specification"
+        ],
+        "1": [
+          false,
+          "https://www.msi.com/Motherboard/PRO-B650M-B/Specification"
+        ],
+        "2": [
+          true,
+          "https://www.msi.com/Motherboard/PRO-B650M-B/Specification"
+        ],
+        "3": [
+          false,
+          "https://www.msi.com/Motherboard/PRO-B650M-B/Specification"
+        ]
+      },
+      "attention": "램 슬롯 2개와 NVMe 슬롯 1개 구성입니다. 16GB 두 장을 쓰는 기본 구성에서는 램 증설 때 기존 모듈을 교체해야 합니다."
+    },
+    {
+      "slot": "case",
+      "names": [
+        "DAVEN D7 Mesh 세븐팬 (블랙)",
+        "[DAVEN] D7 Mesh 세븐팬 [미들타워] [블랙]"
+      ],
+      "facts": {
+        "흡기·팬": [
+          "전면 메시와 기본 120mm RGB 7팬.",
+          "https://daven.co.kr/board/notice/270"
+        ],
+        "장착 한도": [
+          "VGA 최대 400mm, 공랭 170mm, 상단·전면 360mm 라디에이터 지원.",
+          "https://daven.co.kr/board/notice/270"
+        ],
+        "조립·이슈": [
+          "전면 라디에이터를 달 때 그래픽카드 공간을 별도로 확인하세요.",
+          "https://daven.co.kr/board/notice/270"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://daven.co.kr/board/notice/270"
+        ],
+        "1": [
+          true,
+          "https://daven.co.kr/board/notice/270"
+        ],
+        "2": [
+          true,
+          "https://daven.co.kr/board/notice/270"
+        ],
+        "3": [
+          true,
+          "https://daven.co.kr/board/notice/270"
+        ]
+      },
+      "attention": "전면 메시와 기본 120mm RGB 팬 7개, 그래픽카드 지지대가 강점입니다. 팬 조절이 중요하면 별도 출시한 ARGB PWM 모델과 구분하세요."
+    },
+    {
+      "slot": "case",
+      "names": [
+        "NZXT S5 RGB DELUXE"
+      ],
+      "facts": {
+        "흡기·팬": [
+          "측면 역방향 360mm 일체 프레임 3팬, 하단 역방향 120mm 1팬, 뒤 120mm 1팬.",
+          "https://nzxt.com/en-intl/products/s5-rgb-deluxe?market=intl"
+        ],
+        "장착 한도": [
+          "GPU 415mm, 공랭 162mm, 상단 라디에이터 최대 360mm, ATX 파워 최대 200mm.",
+          "https://nzxt.com/en-intl/products/s5-rgb-deluxe?market=intl"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://nzxt.com/en-intl/products/s5-rgb-deluxe?market=intl"
+        ],
+        "1": [
+          true,
+          "https://nzxt.com/en-intl/products/s5-rgb-deluxe?market=intl"
+        ],
+        "2": [
+          true,
+          "https://nzxt.com/en-intl/products/s5-rgb-deluxe?market=intl"
+        ],
+        "3": [
+          false,
+          "https://nzxt.com/en-intl/products/s5-rgb-deluxe?market=intl"
+        ]
+      },
+      "attention": "유리 전면과 측면·하단 흡기로 구성된 케이스입니다. 큰 그래픽카드는 415mm까지 들어가고, 공랭 쿨러는 162mm 한도여서 앞팬을 높여 달 때 주의하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "3RSYS Socoool RC1400 Quiet 쌍철봉",
+        "3RSYS Socoool RC1400 Quiet 쌍철봉 (블랙)"
+      ],
+      "facts": {
+        "방열·팬": [
+          "듀얼타워, 120mm 팬 2개. 제조사 표기 팬 최대 소음 24dBA.",
+          "https://www.3rsys.com/shop/item.php?ca_id=102010&it_id=1742184774&page=1"
+        ],
+        "장착·간섭": [
+          "AM4·AM5 및 LGA1851·1700 지원. RAM 방열판이 높으면 앞팬과 측판 사이 여유를 재세요.",
+          "https://www.3rsys.com/shop/item.php?ca_id=102010&it_id=1742184774&page=1"
+        ],
+        "보증·이슈": [
+          "히트싱크 5년·팬 3년. 제조사 공지에 2025년 12월부터 팬 변경 명시.",
+          "https://www.3rsys.com/shop/item.php?ca_id=102010&it_id=1742184774&page=1"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.3rsys.com/shop/item.php?ca_id=102010&it_id=1742184774&page=1"
+        ],
+        "1": [
+          true,
+          "https://www.3rsys.com/shop/item.php?ca_id=102010&it_id=1742184774&page=1"
+        ],
+        "2": [
+          true,
+          "https://www.3rsys.com/shop/item.php?ca_id=102010&it_id=1742184774&page=1"
+        ]
+      },
+      "attention": "높이 151mm라 듀얼타워 중 비교적 낮습니다. 3RSYS가 2025년 12월 팬 변경을 공지했으므로 교체 팬이나 소음 비교는 출고분을 확인하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "[ID-COOLING] FROZN A620 PRO XE 데이븐 [CPU쿨러] [블랙]"
+      ],
+      "facts": {
+        "방열·팬": [
+          "120mm PWM 팬 두 개, 공식 팬 최대 27.2dBA.",
+          "https://www.idcooling.com/product/detail?id=595&name=FROZN+A620+PRO+XE+BLACK"
+        ],
+        "장착·간섭": [
+          "AM4·AM5, LGA1851·1700·1200 지원, 129×142×157mm.",
+          "https://www.idcooling.com/product/detail?id=595&name=FROZN+A620+PRO+XE+BLACK"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.idcooling.com/product/detail?id=595&name=FROZN+A620+PRO+XE+BLACK"
+        ],
+        "1": [
+          true,
+          "https://www.idcooling.com/product/detail?id=595&name=FROZN+A620+PRO+XE+BLACK"
+        ]
+      },
+      "attention": "157mm 듀얼타워 공랭으로 120mm 팬 두 개와 6mm 히트파이프 6개를 사용합니다. 높은 램은 전면 팬과 간섭 여유를 먼저 확인하세요."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "[FSP] VITA GD 80PLUS GOLD ATX 3.1 (PCIe5.1) 블랙 [850W]"
+      ],
+      "facts": {
+        "모듈러": [
+          "ATX 3.1, 80 PLUS Gold, 고정형 케이블. 네이티브 12V-2x6.",
+          "https://www.fsplifestyle.com/jp/product/VITAGD850W.html"
+        ],
+        "캐패시터": [
+          "FSP 제품군 카탈로그는 일본산 전해 캐패시터를 표기합니다. 개별 제조사·생산분은 공통 사양에서 특정되지 않습니다.",
+          "https://www.fsp-group.com/download/catalog/retail.pdf"
+        ],
+        "소음": [
+          "120mm 팬을 사용합니다. 같은 850W GD 모델의 공인 시험에서 확인 가능한 평균 소음 근거가 필요합니다.",
+          "https://www.fsplifestyle.com/jp/product/VITAGD850W.html"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://www.fsplifestyle.com/jp/product/VITAGD850W.html"
+        ],
+        "2": [
+          true,
+          "https://www.fsplifestyle.com/jp/product/VITAGD850W.html"
+        ],
+        "3": [
+          false,
+          "https://www.fsplifestyle.com/jp/product/VITAGD850W.html"
+        ]
+      },
+      "attention": "850W Gold의 기본형입니다. 12V-2x6 직결 케이블이 포함되고 케이블은 고정식이라 사용하지 않는 선을 뒤로 모아야 합니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "GIGABYTE B850M AORUS ELITE WIFI6E 피씨디렉트",
+        "[GIGABYTE] B850M AORUS ELITE WIFI6E 제이씨현 (AMD B850/M-ATX)"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "라이젠 7000·9000에서 그래픽 PCIe 5.0 ×16, M2A_CPU Gen5 ×4, M2B_CPU Gen4 ×4.",
+          "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-rev-1x/sp"
+        ],
+        "BIOS·이슈": [
+          "리비전과 유통사를 확인하면 해당 CPU 지원 목록과 보증 접수처를 정확히 찾을 수 있습니다.",
+          "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-rev-1x/sp"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-rev-1x/sp"
+        ],
+        "1": [
+          false,
+          "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-rev-1x/sp"
+        ],
+        "2": [
+          true,
+          "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-rev-1x/sp"
+        ],
+        "3": [
+          true,
+          "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-rev-1x/sp"
+        ]
+      },
+      "attention": "램 슬롯 4개, 라이젠 7000·9000 기준 CPU 직결 M.2 Gen5와 Gen4 각 한 개입니다. NVMe를 세 개 이상 쓸 예정이면 PCIe 확장이나 기존 드라이브 교체가 필요합니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "ASRock B850M-X R2.0"
+      ],
+      "facts": {
+        "전원부": [
+          "제조사 표기 6+1+1 구성, VCore Dr.MOS.",
+          "https://asrock.com/MB/AMD/B850M-X%20R2.0/index.us.asp"
+        ],
+        "PCIe·레인 공유": [
+          "PCIe 5.0 ×16 그래픽 슬롯과 CPU 직결 M.2 두 개. 라이젠 8000은 슬롯별 지원 대역폭이 다릅니다.",
+          "https://asrock.com/MB/AMD/B850M-X%20R2.0/index.us.asp"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://asrock.com/MB/AMD/B850M-X%20R2.0/index.us.asp"
+        ],
+        "1": [
+          false,
+          "https://asrock.com/MB/AMD/B850M-X%20R2.0/index.us.asp"
+        ],
+        "2": [
+          true,
+          "https://asrock.com/MB/AMD/B850M-X%20R2.0/index.us.asp"
+        ],
+        "3": [
+          true,
+          "https://asrock.com/MB/AMD/B850M-X%20R2.0/index.us.asp"
+        ]
+      },
+      "attention": "램 슬롯 두 개라 기본 16GB 두 장을 더 큰 용량으로 바꿀 때 기존 램을 빼야 합니다. 라이젠 7000·9000에서는 M.2 Gen5·Gen4를 함께 쓸 수 있습니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "MSI PRO A620AM-B EVO"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "Ryzen 7000·9000의 그래픽 슬롯 PCIe 4.0 ×16 및 M.2 PCIe 4.0 ×4 한 개. 2.5GbE 내장.",
+          "https://jp.msi.com/Motherboard/PRO-A620AM-B-EVO/Specification"
+        ],
+        "BIOS·이슈": [
+          "CUDIMM은 클럭 드라이버 우회 모드만 지원하며 CPU에 따른 부팅 제한을 MSI가 명시합니다.",
+          "https://jp.msi.com/Motherboard/PRO-A620AM-B-EVO/Specification"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://jp.msi.com/Motherboard/PRO-A620AM-B-EVO/Specification"
+        ],
+        "1": [
+          false,
+          "https://jp.msi.com/Motherboard/PRO-A620AM-B-EVO/Specification"
+        ],
+        "2": [
+          true,
+          "https://jp.msi.com/Motherboard/PRO-A620AM-B-EVO/Specification"
+        ],
+        "3": [
+          false,
+          "https://jp.msi.com/Motherboard/PRO-A620AM-B-EVO/Specification"
+        ]
+      },
+      "attention": "A620A 보드의 확장 슬롯은 DDR5 2개와 NVMe 1개입니다. 게임 설치 공간이 부족해지면 기본 512GB SSD 교체나 SATA 저장장치 추가를 고려하세요."
+    },
+    {
+      "slot": "case",
+      "names": [
+        "Fractal Design Pop 2 Air Black TG RGB"
+      ],
+      "facts": {
+        "흡기·팬": [
+          "전면·상단 메시, RGB 기본 팬 3개 및 GPU 에어 가이드.",
+          "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-black-tg-rgb/"
+        ],
+        "장착 한도": [
+          "그래픽카드 최대 416mm, 공랭 170mm, 상단 라디에이터 최대 360mm.",
+          "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-black-tg-rgb/"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-black-tg-rgb/"
+        ],
+        "1": [
+          true,
+          "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-black-tg-rgb/"
+        ],
+        "2": [
+          true,
+          "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-black-tg-rgb/"
+        ],
+        "3": [
+          true,
+          "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-black-tg-rgb/"
+        ]
+      },
+      "attention": "전면·상단 메시와 GPU로 바람을 보내는 내부 가이드가 장점입니다. 수랭 라디에이터를 얹을 때는 보드·램 높이와 간섭을 확인하세요."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "AGI AI838 NVMe 1TB 서린"
+      ],
+      "facts": {
+        "DRAM": [
+          "공식 데이터시트에 외장 DRAM 버퍼를 명시합니다.",
+          "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI838_0128-1.pdf"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI838_0128-1.pdf"
+        ],
+        "2": [
+          true,
+          "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI838_0128-1.pdf"
+        ]
+      },
+      "attention": "PCIe 4.0 1TB에 전용 DRAM을 갖췄습니다. 같은 판매명으로 보이는 방열판·품번 차이는 구매 전에 제품 스티커로 확인하세요."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "ESSENCORE KLEVV FIT V BLACK AMD DDR5-6000 CL28 32GB (16GB × 2 키트)"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "32GB 2×16GB 키트, 6000 CL28 옵션. Intel XMP와 AMD EXPO 지원. 제품 사양의 기본 SPD는 DDR5-4800.",
+          "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
+        ],
+        "A/S": [
+          "제조사 제한적 평생 보증. 국내 완본체는 유통사·판매처 보증 경로 확인.",
+          "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
+        ],
+        "1": [
+          true,
+          "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
+        ],
+        "2": [
+          true,
+          "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
+        ],
+        "4": [
+          true,
+          "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
+        ]
+      },
+      "attention": "16GB 두 장과 33.2mm 낮은 방열판이 장점입니다. DDR5-6000 CL28 사용에는 BIOS 프로필 설정이 필요하고, 구매 전 해당 보드의 호환 목록을 확인하세요."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "CORSAIR CX750 80 PLUS Bronze"
+      ],
+      "facts": {
+        "모듈러": [
+          "CP-9020279 기준 고정 케이블입니다. 판매처 부품표에 제품 번호가 생략돼 출고 리비전과 일치 여부는 확인이 필요합니다.",
+          "https://www.corsair.com/us/en/p/psu/cp-9020279-na/cx-series-cx750-750-watt-80-plus-bronze-atx-power-supply-cp-9020279-na"
+        ],
+        "보증·이슈": [
+          "CP-9020279의 제조사 표기는 5년입니다. 완본체 판매처 보증과 국내 유통 조건을 확인하세요.",
+          "https://www.corsair.com/us/en/p/psu/cp-9020279-na/cx-series-cx750-750-watt-80-plus-bronze-atx-power-supply-cp-9020279-na"
+        ]
+      },
+      "verified": {
+        "2": [
+          false,
+          "https://www.corsair.com/us/en/p/psu/cp-9020279-na/cx-series-cx750-750-watt-80-plus-bronze-atx-power-supply-cp-9020279-na"
+        ]
+      },
+      "attention": "브론즈 750W CX750입니다. 같은 모델명으로 다른 생산분이 있을 수 있으니 세부 규격과 GPU 전원 커넥터는 출고품 라벨을 확인하세요."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "컴이지 KINGDOM New PM M.2 NVMe 1TB"
+      ],
+      "facts": {
+        "낸드 유형": [
+          "TLC (국내 벌크 판매 사양 표기)",
+          "https://kjwwang.com/shop/product_detail.html?pd_no=126416"
+        ],
+        "순차 읽기·쓰기": [
+          "판매처 표기 3,556/2,837MB/s. 상품 표기에서 DRAM 유무는 확인되지 않습니다.",
+          "https://kjwwang.com/shop/product_detail.html?pd_no=126416"
+        ],
+        "내구성·보증": [
+          "벌크 단품 판매처 표기 3년.",
+          "https://kjwwang.com/shop/product_detail.html?pd_no=126416"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://kjwwang.com/shop/product_detail.html?pd_no=126416"
+        ],
+        "3": [
+          false,
+          "https://kjwwang.com/shop/product_detail.html?pd_no=126416"
+        ],
+        "4": [
+          false,
+          "https://kjwwang.com/shop/product_detail.html?pd_no=126416"
+        ]
+      },
+      "attention": "국내 벌크 1TB 판매 사양 표기 기준 순차 읽기 3,556MB/s, 쓰기 2,837MB/s입니다. 대용량 쓰기가 잦으면 같은 모델의 지속 쓰기 실측과 A/S 범위를 먼저 확인하세요."
+    },
+    {
+      "slot": "cpu",
+      "names": [
+        "[INTEL] 인텔 코어 Ultra 5 프로세서 250K PLUS (애로우 레이크/4.2GHz/30MB) [정품벌크/쿨러미포함]"
+      ],
+      "facts": {
+        "코어·캐시": [
+          "6P+12E, 18스레드, 30MB 스마트 캐시, 최대 5.3GHz. 화면 출력용 Intel Graphics.",
+          "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html"
+        ],
+        "이슈·구매 확인": [
+          "LGA1851과 DDR5를 사용합니다. 벌크 CPU나 완본체의 보증은 판매처에 확인하세요.",
+          "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html"
+        ],
+        "1": [
+          false,
+          "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html"
+        ],
+        "3": [
+          true,
+          "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html"
+        ]
+      },
+      "attention": "P코어 6개와 E코어 12개가 동시 작업을 나눠 맡습니다. 오래 걸리는 CPU 렌더링이나 컴파일을 자주 하면 P코어가 더 많은 구성과 비교할 만합니다."
+    },
+    {
+      "slot": "cpu",
+      "names": [
+        "[INTEL] 인텔 코어 Ultra 7 프로세서 270K PLUS (애로우 레이크/3.7GHz/36MB) [정품벌크/쿨러미포함]"
+      ],
+      "facts": {
+        "코어·캐시": [
+          "8P+16E, 24스레드, 36MB 스마트 캐시, 최대 5.5GHz. 화면 출력용 Intel Graphics.",
+          "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html"
+        ],
+        "이슈·구매 확인": [
+          "LGA1851과 DDR5를 사용합니다. 조립PC는 판매처가 적용한 전력 제한과 BIOS를 확인하세요.",
+          "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html"
+        ],
+        "1": [
+          true,
+          "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html"
+        ],
+        "3": [
+          true,
+          "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html"
+        ]
+      },
+      "attention": "P코어 8개와 E코어 16개로 CPU 멀티스레드 작업을 게임과 병행할 때 여유가 있습니다. 오래 부하가 걸리면 전력 설정과 냉각을 확인하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "써멀테이크 UX400"
+      ],
+      "facts": {
+        "방열·팬": [
+          "싱글타워, 6mm 히트파이프 4개와 120mm 팬 1개.",
+          "https://thermaltake.com/en-tw/products/ux400-cpu-cooler"
+        ],
+        "장착·간섭": [
+          "소켓 장착 키트와 방열판 높이를 확인하면 램이나 측판과의 간섭을 줄일 수 있습니다.",
+          "https://thermaltake.com/en-tw/products/ux400-cpu-cooler"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://thermaltake.com/en-tw/products/ux400-cpu-cooler"
+        ],
+        "1": [
+          false,
+          "https://thermaltake.com/en-tw/products/ux400-cpu-cooler"
+        ]
+      },
+      "attention": "히트파이프 4개와 120mm 팬 한 개를 쓰는 싱글타워입니다. CPU 부하가 길어지는 작업을 많이 한다면 조립 상태의 온도와 팬 소음을 확인하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "Thermalright AQUA ELITE 360 ARGB V3 벌크 서린 블랙"
+      ],
+      "facts": {
+        "방열·팬": [
+          "360mm 라디에이터, 펌프 표기 최대 2,800RPM, 120mm 팬의 제조사 표기 최대 25.6dBA.",
+          "https://www.thermalright.com/product/aqua-elite-360-v3/"
+        ],
+        "장착·간섭": [
+          "AM4·AM5와 LGA1851·1700 지원. 보드 상단 전원부 방열판과 램 높이, 라디에이터·팬 합산 두께를 확인하세요.",
+          "https://www.thermalright.com/product/aqua-elite-360-v3/"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.thermalright.com/product/aqua-elite-360-v3/"
+        ],
+        "1": [
+          true,
+          "https://www.thermalright.com/product/aqua-elite-360-v3/"
+        ]
+      },
+      "attention": "360mm 라디에이터 장착 공간이 필요한 3열 수랭입니다. 조립PC 벌크품은 별도 보증기간과 펌프 교체 접수처를 확인하세요."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "GeForce RTX 5070 Ti 16GB",
+        "GeForce RTX 5070 Ti OC 16GB (제조사 미표기)"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "GeForce RTX 5070 Ti, 16GB GDDR7.",
+          "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/"
+        ],
+        "이슈·구매 확인": [
+          "제조사·제품별로 장착 크기, 팬 성능과 보증이 달라집니다.",
+          "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5070-family/"
+        ]
+      },
+      "attention": "RTX 5070 Ti 16GB는 칩 성능을 확인할 수 있습니다. 출고 카드 제조사와 세부 모델이 빠져 냉각·소음·장착 길이·보증은 판매처 확인이 필요합니다."
     }
   ]
 }

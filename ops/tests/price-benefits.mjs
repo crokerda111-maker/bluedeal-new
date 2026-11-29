@@ -1,7 +1,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { registerHooks } from 'node:module';
 import { priceBenefits } from '../../src/lib/priceBenefits.ts';
 import { filterPrices, readPriceFilters } from '../../src/lib/priceFilters.ts';
+
+registerHooks({ resolve(specifier, context, next) {
+  if (['./affiliate', './dailyPc', './pcModelNames', './priceBenefits'].includes(specifier)) {
+    return next(`${specifier}.ts`, context);
+  }
+  return next(specifier, context);
+} });
+const { chooseDailyPartQuote } = await import('../../src/lib/dailyPartQuote.ts');
 
 const offer={id:'fixture',name:'Fixture',price:400000,shippingFee:3000,couponPrice:376000,couponNote:'당일 발급 쿠폰',couponStartsOn:'2026-11-20',couponEndsOn:'2026-11-25',cardPrice:366000,cardNote:'쿠폰+대상 카드',cardRequiresCoupon:true,cardEndsOn:'2026-11-30'};
 
@@ -35,4 +44,22 @@ test('combined card quotes respect an exact coupon cutoff',()=>{
   const quotes=priceBenefits(mixed,Date.parse('2026-11-25T04:00:00+09:00'));
   assert.ok(quotes.every(q=>q.state==='expired'));
   assert.equal(quotes[1].endsAt,mixed.couponEndsAt);assert.equal(quotes[1].endsOn,undefined);
+});
+
+test('the daily parts basket discards a newer sellout and compares coupon and card prices with delivery', () => {
+  const now = Date.parse('2026-11-25T10:00:00+09:00');
+  const checkedAt = '2026-11-25T09:00:00+09:00';
+  const base = { model: 'Test 1TB', quantity: 1, price: 390000, shipping: 3000, checkedAt,
+    availabilityCheckedAt: checkedAt, availability: 'in-stock', source: 'https://www.11st.co.kr/products/10001', goCode: 'base' };
+  const sale = { ...base, price: 400000, shipping: 5000, source: 'https://www.11st.co.kr/products/10002', goCode: 'promo', benefits: offer };
+  const cheap = { ...base, price: 330000, source: 'https://www.11st.co.kr/products/10003' };
+  const soldOut = { ...cheap, availability: 'out-of-stock', availabilityCheckedAt: '2026-11-25T09:20:00+09:00' };
+  const basket = chooseDailyPartQuote([cheap, sale, soldOut, base], 1, now);
+  assert.equal(basket.total, 393000);
+  assert.equal(basket.goCode, 'base');
+  assert.deepEqual(basket.discounts.map(({ kind, total, goCode }) => [kind, total, goCode]),
+    [['coupon', 381000, 'promo'], ['card', 371000, 'promo']]);
+  assert.equal(chooseDailyPartQuote([soldOut, { ...cheap, quantity: 2 }], 2, now), undefined);
+  assert.deepEqual(chooseDailyPartQuote([{ ...sale, quantity: 2 }], 2, now).discounts, []);
+  assert.equal(chooseDailyPartQuote([{ ...base, checkedAt: '2026-11-24T23:59:59+09:00' }], 1, now), undefined);
 });
