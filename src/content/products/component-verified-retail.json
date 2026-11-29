@@ -118,5 +118,29 @@
       "observedAt": "2026-11-29T04:22:00Z",
       "kind": "retailer-listing"
     }
+  },
+  {
+    "productId": "reviewed-msi-mag-x870e-tomahawk-max-wifi",
+    "listingId": "motherboard-compuzone-1377854",
+    "checkedAt": "2026-11-29T08:27:00.000Z",
+    "seller": "컴퓨존",
+    "source": {
+      "label": "컴퓨존 컴퓨존 단품 판매 상세",
+      "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1377854",
+      "observedAt": "2026-11-29T08:27:00.000Z",
+      "kind": "retailer-listing"
+    }
+  },
+  {
+    "productId": "reviewed-msi-mag-x870e-tomahawk-max-wifi",
+    "listingId": "motherboard-ssg-1000884757174",
+    "checkedAt": "2026-11-29T08:27:00.000Z",
+    "seller": "인컴씨엔에스",
+    "source": {
+      "label": "SSG 인컴씨엔에스 단품 판매 상세",
+      "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000884757174&salestrNo=6005&siteNo=6004",
+      "observedAt": "2026-11-29T08:27:00.000Z",
+      "kind": "retailer-listing"
+    }
   }
 ]

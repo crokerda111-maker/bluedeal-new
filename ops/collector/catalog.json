@@ -2172,6 +2172,18 @@
       "category": "fullpc",
       "seller": "넥스피씨",
       "sourceUrl": "https://www.11st.co.kr/products/9000304399"
+    },
+    {
+      "id": "motherboard-compuzone-1377854",
+      "category": "motherboard",
+      "seller": "컴퓨존",
+      "sourceUrl": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1377854"
+    },
+    {
+      "id": "motherboard-ssg-1000884757174",
+      "category": "motherboard",
+      "seller": "인컴씨엔에스",
+      "sourceUrl": "https://www.ssg.com/item/itemView.ssg?itemId=1000884757174&salestrNo=6005&siteNo=6004"
     }
   ]
 }

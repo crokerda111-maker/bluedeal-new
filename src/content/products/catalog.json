@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogHash": "4a976c3937e9869bfefab46313cd27877934dc15622c1d57720276785e799cd6",
+  "catalogHash": "d5101c9bc12cc13c074912400c179ef643b7867ae2122917671dd898e9d4203a",
   "entries": 848,
   "products": [
     {
@@ -71981,7 +71981,7 @@
         "CPU 지원표에서 정확한 모델과 필요한 BIOS 버전을 확인하세요."
       ],
       "lifecycle": "unknown",
-      "domesticState": "unverified",
+      "domesticState": "listing-observed",
       "manufacturerPartNumber": null,
       "listObservedAt": null,
       "sources": [
@@ -71990,13 +71990,38 @@
           "url": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification",
           "observedAt": "2026-11-27T00:00:00+09:00",
           "kind": "manufacturer-specifications"
+        },
+        {
+          "label": "컴퓨존 컴퓨존 단품 판매 상세",
+          "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1377854",
+          "observedAt": "2026-11-29T08:27:00.000Z",
+          "kind": "retailer-listing"
+        },
+        {
+          "label": "SSG 인컴씨엔에스 단품 판매 상세",
+          "url": "https://www.ssg.com/item/itemView.ssg?itemId=1000884757174&salestrNo=6005&siteNo=6004",
+          "observedAt": "2026-11-29T08:27:00.000Z",
+          "kind": "retailer-listing"
         }
       ],
       "strengths": [],
       "issues": [],
       "reviewSummary": null,
       "reviewSources": [],
-      "listings": [],
+      "listings": [
+        {
+          "id": "motherboard-compuzone-1377854",
+          "merchant": "컴퓨존",
+          "seller": "컴퓨존",
+          "pricePage": "/prices/motherboard#motherboard-compuzone-1377854"
+        },
+        {
+          "id": "motherboard-ssg-1000884757174",
+          "merchant": "SSG",
+          "seller": "인컴씨엔에스",
+          "pricePage": "/prices/motherboard#motherboard-ssg-1000884757174"
+        }
+      ],
       "facts": [
         {
           "key": "wireless",

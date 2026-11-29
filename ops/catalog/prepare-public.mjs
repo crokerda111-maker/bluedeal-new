@@ -97,7 +97,7 @@ const retailPrices = await Promise.all(['ram','cpu','ssd','motherboard','gpu','c
 base.products = linkDistributorOffers(base.products, retail.links, retailPrices);
 const componentOffers = JSON.parse(await fs.readFile(path.join(root, 'src/content/products/component-verified-retail.json'), 'utf8'));
 const outbound = JSON.parse(await fs.readFile(path.join(root, 'src/content/outbound.generated.json'), 'utf8'));
-const componentMerchants = new Map([['G마켓', 'gmarket'], ['11번가', '11st']]);
+const componentMerchants = new Map([['G마켓', 'gmarket'], ['11번가', '11st'], ['컴퓨존', 'compuzone'], ['SSG', 'ssg']]);
 const listingOwners = new Map(base.products.flatMap(product => product.listings.map(listing => [listing.id, product.id])));
 for (const { productId, listingId, checkedAt, source, seller } of componentOffers) {
   const product = base.products.find(item => item.id === productId);
