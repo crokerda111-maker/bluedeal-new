@@ -1,7 +1,7 @@
 {
   "category": "cpu",
-  "updatedAt": "2026-11-27T13:49:53.732Z",
-  "generatedAt": "2026-11-27T13:49:53.732Z",
+  "updatedAt": "2026-11-29T12:17:00.000Z",
+  "generatedAt": "2026-11-29T12:17:00.000Z",
   "items": [
     {
       "id": "amd-ryzen-5-9600x-multipack",
@@ -323,7 +323,7 @@
       "id": "amd-ryzen-7-9800x3d-multipack-gmarket-4281373613",
       "name": "AMD Ryzen 7 9800X3D 멀티팩 정품",
       "spec": "9800X3D 멀티팩 정품 · 유통사·보증·쿨러 구성 판매처 확인",
-      "price": 574910,
+      "price": 574210,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -334,18 +334,18 @@
       "shippingNote": "기본 배송비 · 도서산간·묶음 수량에 따른 추가비는 판매처 확인",
       "priceNote": "정품 멀티팩 수량 1개를 선택했을 때 표시된 쿠폰 적용 전 상품가입니다. 배송비 3,000원과 사후 적립은 상품가에 포함하지 않았습니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-26T00:15:00.000Z",
-      "updatedAt": "2026-11-26T00:15:00.000Z",
+      "checkedAt": "2026-11-29T12:17:00.000Z",
+      "updatedAt": "2026-11-29T12:17:00.000Z",
       "availability": "in-stock",
-      "couponPrice": 569910,
+      "couponPrice": 569210,
       "couponNote": "50만원 이상 구매 시 최대 5,000원인 5% 중복쿠폰 적용 표시가입니다. 쿠폰 발급과 적용 여부는 결제 화면에서 확인하세요.",
       "couponEndsOn": "2026-12-04",
-      "cardPrice": 518620,
+      "cardPrice": 517990,
       "cardNote": "쿠폰 적용 후 스마일페이 대상 카드 7만원 이상 결제 시 9%, 최대 20만원 할인 표시가입니다. 카드 종류와 일일 한도는 주문서에서 확인하세요.",
       "cardStartsOn": "2026-11-26",
       "cardEndsOn": "2026-11-30",
       "cardRequiresCoupon": true,
-      "availabilityCheckedAt": "2026-11-26T00:15:00.000Z"
+      "availabilityCheckedAt": "2026-11-29T12:17:00.000Z"
     },
     {
       "id": "reviewed-amd-5800x3d-anniversary-retailer-compuzone-1359462",
