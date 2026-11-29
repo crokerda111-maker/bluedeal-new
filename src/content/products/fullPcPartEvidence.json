@@ -444,25 +444,37 @@
       ],
       "facts": {
         "전원부": [
-          "제조사 표기 14+2+1 전원부와 80A 전력 스테이지입니다.",
-          "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/"
+          "Ryzen 9 9950X Cinebench R23 30분 실측에서 세 곳의 전원부 측정점 피크는 63.9~68.8°C였습니다. 리뷰어는 같은 테스트에서 일시적인 점수 저하도 보고했습니다.",
+          "https://chimolog.co/asus-b850-tuf/"
         ],
         "PCIe·레인 공유": [
-          "M.2_3 사용 시 보조 PCIEX16(G4)이 꺼집니다. CPU 직결 M.2_1·M.2_2를 우선 사용하면 됩니다.",
+          "램 슬롯 4개, M.2 3개, 2.5GbE입니다. M.2_3을 사용하면 보조 PCIEX16(G4)가 비활성화됩니다.",
           "https://www.asus.com/uk/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/"
         ],
         "BIOS·이슈": [
-          "SSD 두 개와 확장카드를 같이 쓸 경우 장착 슬롯을 확인하세요.",
-          "https://www.asus.com/uk/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/"
+          "ASUS는 9800X3D와 AMD 800 시리즈 메인보드 관련 사례를 검토한다고 밝혔습니다. 9800X3D와 사용 시 출고 BIOS와 업데이트 안내를 확인하세요.",
+          "https://press.asus.com/news/statements/official-asus-statement-on-recent-asus-amd-800-series-motherboard-and-amd-ryzen-9800-x3-d-concerns"
         ]
       },
       "verified": {
+        "0": [
+          true,
+          "https://www.asus.com/uk/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/"
+        ],
+        "1": [
+          true,
+          "https://www.asus.com/uk/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/"
+        ],
+        "2": [
+          true,
+          "https://www.asus.com/uk/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/"
+        ],
         "3": [
           true,
           "https://www.asus.com/uk/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/"
         ]
       },
-      "attention": "세 번째 M.2 사용 시 보조 PCIe 슬롯 비활성화"
+      "attention": "기본 GPU 슬롯을 유지하면서 SSD를 두 개 이상 쓸 수 있습니다. 세 번째 M.2와 보조 PCIe 슬롯은 동시에 사용할 수 없어 캡처카드나 확장카드 설치에 주의하세요."
     },
     {
       "slot": "board",
@@ -673,19 +685,19 @@
       ],
       "facts": {
         "낸드 유형": [
-          "TLC·QLC 출고분 확인 필요",
+          "1TB에서 TLC와 QLC 사례가 모두 보고됐습니다. 판매 페이지가 낸드를 고정 보증하는지 확인하세요.",
           "https://www.tomshardware.com/pc-components/ssds/kingston-nv3-ssd-review"
         ],
         "DRAM·낸드": [
-          "전용 DRAM 없이 HMB 사용. 같은 모델 내 낸드를 단일 종류로 단정하기 어렵습니다.",
-          "https://www.tomshardware.com/pc-components/ssds/kingston-nv3-ssd-review"
+          "SNV3S/1000G 실측 샘플은 QLC이며 전용 DRAM이 없습니다. 이 결과는 테스트한 1TB 샘플에 해당합니다.",
+          "https://www.ssd-tester.com/kingston_nv3_1tb.html"
         ],
         "순차 읽기·쓰기": [
-          "제조사 최대 6,000 / 4,000MB/s (1TB).",
+          "제조사 1TB 사양은 최대 순차 읽기 6,000MB/s, 쓰기 4,000MB/s입니다.",
           "https://www.kingston.com/datasheets/SNV3S_us.pdf"
         ],
         "내구성·보증": [
-          "1TB 320TBW, 제한 보증 최대 5년. 보증 조건은 데이터시트 각주 참고.",
+          "1TB 320TBW입니다. 제조사 현행 영문 자료는 5년 제한 보증을 안내하며 구매처의 국내 유통 조건을 확인하세요.",
           "https://www.kingston.com/datasheets/SNV3S_us.pdf"
         ],
         "펌웨어·이슈": [
@@ -694,9 +706,13 @@
         ]
       },
       "verified": {
+        "0": [
+          true,
+          "https://www.kingston.com/datasheets/SNV3S_us.pdf"
+        ],
         "2": [
           false,
-          "https://www.tomshardware.com/pc-components/ssds/kingston-nv3-ssd-review"
+          "https://www.ssd-tester.com/kingston_nv3_1tb.html"
         ],
         "3": [
           true,
@@ -707,7 +723,7 @@
           "https://www.kingston.com/datasheets/SNV3S_us.pdf"
         ]
       },
-      "attention": "DRAM 없음 · 1TB 내구성 320TBW"
+      "attention": "같은 NV3 1TB에서도 TLC·QLC 출고 사례가 있습니다. 쓰기 작업량이 많다면 낸드가 고정된 SSD나 600TBW 이상 옵션을 비교하세요."
     },
     {
       "slot": "storage",
@@ -948,11 +964,11 @@
       ],
       "facts": {
         "모듈러": [
-          "MWE Gold V3는 일체형과 풀모듈러가 모두 있어 출고품 품번 확인이 필요합니다.",
+          "850W 비모듈러 ATX 3.1 모델은 케이블이 고정입니다. 12V-2x6 1개, PCIe 6+2핀 4개를 공시합니다.",
           "https://www.coolermaster.com/en-global/products/mwe-gold-v3-atx-3-1-non-modular-series.html"
         ],
         "보증·이슈": [
-          "제조사는 일체형의 보증을 5년으로 안내합니다. 완제품 판매처의 A/S와 출고 파워 품번을 확인하세요.",
+          "비모듈러 시리즈의 제조사 보증은 5년입니다. 완본체 보증과 국내 유통 보증 조건은 따로 확인하세요.",
           "https://www.coolermaster.com/en-global/products/mwe-gold-v3-atx-3-1-non-modular-series.html"
         ]
       },
@@ -964,8 +980,13 @@
         "2": [
           true,
           "https://www.coolermaster.com/en-global/products/mwe-gold-v3-atx-3-1-non-modular-series.html"
+        ],
+        "3": [
+          false,
+          "https://www.coolermaster.com/en-global/products/mwe-gold-v3-atx-3-1-non-modular-series.html"
         ]
-      }
+      },
+      "attention": "850W Gold 등급이고 12V-2x6를 지원합니다. 케이블이 고정되어 작은 케이스에서는 남는 선을 정리할 공간이 필요합니다."
     },
     {
       "slot": "psu",
@@ -1948,11 +1969,33 @@
       ],
       "facts": {
         "PCIe·레인 공유": [
-          "Ryzen 9000 기준 M.2 세 곳은 Gen5 ×4 / Gen4 ×4 / Gen4 ×2입니다.",
+          "Ryzen 7000·9000에서 기본 GPU 슬롯 PCIe 5.0 ×16, M.2 세 개 중 세 번째는 PCIe 4.0 ×2입니다. 유선랜은 1GbE입니다.",
           "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/"
+        ],
+        "BIOS·이슈": [
+          "ASUS는 9800X3D와 AMD 800 시리즈 메인보드 관련 사례를 조사한다고 공지했고 최신 BIOS를 권고합니다. 출고 BIOS 버전을 확인하세요.",
+          "https://press.asus.com/news/statements/official-asus-statement-on-recent-asus-amd-800-series-motherboard-and-amd-ryzen-9800-x3-d-concerns"
         ]
       },
-      "attention": "램 슬롯 4개, M.2 세 곳입니다. 세 번째 M.2는 Gen4 ×2라 빠른 SSD를 추가할 때 슬롯 위치를 보세요."
+      "attention": "램 슬롯 4개와 M.2 3개를 갖췄습니다. 유선랜이 1GbE이고 세 번째 M.2는 PCIe 4.0 ×2라 고속 NAS와 고성능 SSD를 쓸 때 포트를 확인하세요.",
+      "verified": {
+        "0": [
+          true,
+          "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/"
+        ],
+        "1": [
+          true,
+          "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/"
+        ],
+        "2": [
+          false,
+          "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/"
+        ],
+        "3": [
+          true,
+          "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/"
+        ]
+      }
     },
     {
       "slot": "psu",
