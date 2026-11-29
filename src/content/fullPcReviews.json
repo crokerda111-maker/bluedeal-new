@@ -1766,10 +1766,10 @@
       "ram": {
         "results": [
           false,
-          false,
+          null,
           false
         ],
-        "fact": "기본 16GB 한 모듈 · DDR5-5600",
+        "fact": "판매처 기본 사양 DDR5-5600 16GB",
         "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY146KF5616G1000G_261102.jpg"
       },
       "storage": {
@@ -1807,7 +1807,7 @@
       }
     },
     "notes": [
-      "메모리는 16GB 한 장입니다. 게임에 따라 16GB 두 장 구성과 총비용을 비교하세요.",
+      "기본 메모리는 16GB입니다. 증설하려면 출고 모듈 개수와 빈 슬롯을 먼저 확인하세요.",
       "14600KF 벌크의 부품 보증과 인텔 안정화 BIOS 적용 여부는 판매처 안내에서 확인하세요."
     ],
     "comparisonStatus": "동일 부품의 배송 포함 개별 구매가와 동일 보증 조립비 확인 필요",

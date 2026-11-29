@@ -557,11 +557,11 @@
           "https://cynex.hgodo.com/cynexpc/db/event/mos/CY146KF5616G1000G_261102.jpg"
         ],
         "메모리 프로필": [
-          "판매처 부품표에 DDR5-5600 16GB 모듈 두 개로 표기돼 있습니다.",
+          "판매처 부품표는 DDR5-5600 16GB로 표기합니다. 출고 모듈 수는 명시하지 않습니다.",
           "https://cynex.hgodo.com/cynexpc/db/event/mos/CY146KF5616G1000G_261102.jpg"
         ]
       },
-      "attention": "16GB 한 장 · 용량과 2모듈 기준 모두 미달"
+      "attention": "기본 16GB · DDR5-5600"
     },
     {
       "slot": "ram",

@@ -907,16 +907,21 @@ try {
       return $;
     }
     const budget = await details('reviewed-fullpc-gmarket-4864796475');
-    assert.match(budget('[data-part-quality="ram"]').text(), /(?:0\/5점|충족 0 · 확인 [1-5]\/5).*절충 사양.*16GB 한 장/);
-    assert.match(budget('[data-part-quality="ram"] dialog').text(), /IC·다이.*확인할 수 없/);
+    const budgetRam = budget('[data-part-quality="ram"]');
+    assert.equal(budgetRam.find('strong.tabular-nums').text(), '0/5점');
+    assert.match(budgetRam.find('dialog').text(), /IC·다이.*확인할 수 없.*출고 모듈 수는 명시하지 않습니다/);
+    assert.match(budgetRam.find('dialog').text(), /채점 기준 2\/5개 확인/);
+    assert.doesNotMatch(budgetRam.text(), /16GB 한 장|16GB 한 모듈|모듈 두 개|메모리 모듈 2개 이상/);
     assert.match(budget('[data-part-quality="cpu"]').text(), /0x12F/);
     const reviewed = await details('reviewed-fullpc-gmarket-3951478263');
-    assert.match(reviewed('[data-part-quality="psu"]').text(), /충족 3 · 확인 3\/5/);
+    assert.equal(reviewed('[data-part-quality="psu"] strong.tabular-nums').text(), '3/5점');
+    assert.match(reviewed('[data-part-quality="psu"] dialog').text(), /채점 기준 3\/5개 확인/);
     assert.match(reviewed('[data-part-quality="board"]').text(), /16\+2\+2.*M2D_SB/);
     assert.match(reviewed('[data-part-quality="ram"]').text(), /제한적 평생 보증.*같은 키트 품번에도 다른 IC/);
-    assert.match(reviewed('#fullpc-price-assessment').text(), /종합 순위 대기/);
+    const priceAssessment = reviewed('#fullpc-price-assessment');
+    assert.equal(priceAssessment.find('dt').filter((_, label) => reviewed(label).text() === '가격 점수').next('dd').text(), '—');
     const basicSsd = await details('reviewed-fullpc-11st-9423305936');
-    assert.match(basicSsd('[data-part-quality="storage"]').text(), /절충 사양.*DRAM 없음.*320TBW/);
+    assert.match(basicSsd('[data-part-quality="storage"]').text(), /DRAM 없음.*320TBW/);
   });
 
   await check('price snapshot status identifies its own release without URLs or private configuration', async () => {
