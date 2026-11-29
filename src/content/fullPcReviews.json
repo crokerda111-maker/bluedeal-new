@@ -2408,7 +2408,7 @@
   {
     "productId": "reviewed-fullpc-gmarket-4827700467",
     "condition": "서린컴퓨터 SRC0043 · 기본 구성",
-    "checkedOn": "2026-11-28",
+    "checkedOn": "2026-11-30",
     "sellerUrl": "https://item.gmarket.co.kr/Item?goodsCode=4827700467",
     "partsUrl": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0043_261120_components_m.jpg",
     "gpuSource": "https://www.gigabyte.com/Graphics-Card/GV-R9070XTGAMING-OC-16GD/sp",
@@ -2483,13 +2483,14 @@
       "Free DOS 기본. 부품 교체가 필요하면 발송 전 구매자에게 확인한다고 판매처가 안내합니다.",
       "그래픽카드 권장 850W와 파워 표기 정격이 같습니다. 출고 시 GPU 전원 케이블 연결을 확인하세요."
     ],
-    "priceOption": "SRC0043_261120 기본 사양 · Apacer DDR5-5600 CL46 32GB (16GB × 2) · Windows 미포함",
+    "priceOption": "SRC0043_261120 · Apacer DDR5-5600 CL46 32GB (16GB × 2) · GIGABYTE B650M K 피씨디렉트 · AGI AI818 M.2 NVMe 서린 1TB · NEWZEN SKULL 850XM 풀모듈러 ATX 3.1 80 PLUS Gold 블랙",
     "purchaseTerms": {
       "os": "Windows 미포함",
       "warranty": "구매 후 1년 정상 사용 중 하드웨어 고장 무상 A/S",
       "source": "https://seorincni.hgodo.com/SRC/Detail/common_after-service_m.jpg"
     },
-    "comparisonStatus": "동일 부품 개별 구매 총액 확인 필요"
+    "comparisonStatus": "동일 구성 단품 8종의 배송 포함 가격을 확인했습니다. 동등한 조립·본체 보증 비용은 별도 비교입니다.",
+    "verdict": "7800X3D와 RX 9070 XT의 조합입니다. 16GB 램 두 장과 850W 골드 파워가 기본이며, 본체를 고를 때는 부품 구매가에 조립과 방문·택배 보증 비용을 함께 비교하세요."
   },
   {
     "productId": "reviewed-fullpc-gmarket-4864804103",
