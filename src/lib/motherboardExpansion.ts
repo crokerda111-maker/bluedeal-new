@@ -36,7 +36,7 @@ export const getBoardPartExpansion = (name: string) => byPartName.get(partKey(na
 export const getMotherboardMedia = (id: string) => (media as Record<string, MotherboardMedia | undefined>)[id];
 
 export const asrockRyzen9000Advisory = {
-  title: "ASRock AM5 + 라이젠 9000 구매 비추천",
+  title: "ASRock AM5 + 라이젠 9000 CPU 손상·부팅 실패 사례",
   summary: "ASRock AM5 보드에 장착한 라이젠 9000에서 CPU 접점의 물리적 손상 사례와 부팅 실패가 보고됐습니다. ASRock은 CPU 손상 사례를 조사했다고 밝혔고, 이후 부팅 실패를 개선하는 BIOS를 배포했습니다. 이 BIOS 공지에서 CPU 손상 재발 방지 여부는 확인할 수 없습니다.",
   advice: "라이젠 9000으로 새로 조립한다면 블루딜은 다른 제조사의 AM5 보드를 권합니다. 이미 사용 중이라면 정확한 보드 모델의 BIOS 안내와 국내 유통사 A/S 조건을 확인하세요.",
   sources: [

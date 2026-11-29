@@ -8,6 +8,7 @@ import MotherboardExpansion from "./MotherboardExpansion";
 import PcPartDetailsDrawer from "./PcPartDetailsDrawer";
 
 const sourceStyle = "text-cyan-200 underline underline-offset-4";
+const noiseDescription = ["", "팬 소리가 큰 편", "팬 소리가 들리는 편", "보통", "조용한 편", "매우 조용한 편"];
 
 const purchaseChecks: Record<PcSlot, string> = {
   cpu: "CPU를 교체할 계획이면 보드의 지원 목록과 필요한 BIOS 버전을 확인하세요.",
@@ -29,17 +30,26 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
       {review.purchaseTerms ? <p className="mt-1 text-white/75">{review.purchaseTerms.os} · {review.purchaseTerms.warranty} <a className={sourceStyle} href={review.purchaseTerms.source} target="_blank" rel="noopener noreferrer">조건 출처<span className="sr-only"> (새 창)</span></a></p> : null}
       {review.configurationConflict ? <p className="mt-2 rounded-lg bg-amber-500/10 p-3 text-amber-100">{review.configurationConflict}</p> : null}
     </div>
+    {review.verdict ? <div className="rounded-lg border border-cyan-200/20 bg-cyan-100/5 p-3 text-white/90">
+      <span className="font-semibold text-cyan-100">블루딜 총평</span> · {review.verdict}
+    </div> : null}
     <section aria-labelledby="fullpc-part-quality-title" className="space-y-2">
       <h3 id="fullpc-part-quality-title" className="font-semibold text-white">부품별 5점 평가</h3>
       <div className="divide-y divide-white/10 rounded-xl border border-white/15 bg-slate-950/25">
-        {quality.slots.map(({ slot, points, checked, failed, criteria, facts, attention }) => {
+        {quality.slots.map(({ slot, points, checked, failed, criteria, facts, attention, gpuGrade, noise }) => {
           const editorial = getPartEditorial(review.parts[slot]);
           const board = slot === "board" && !review.configurationConflict ? getBoardPartExpansion(review.parts.board) : undefined;
           const stateColor = failed.length ? "text-amber-100" : points >= 4 ? "text-cyan-100" : "text-white/70";
           const nand = !review.configurationConflict ? facts.find(item => item.label === "낸드 유형")?.evidence?.[0] : undefined;
-          const summary = hasAsrockRyzen9000Advisory(board, review.parts.cpu) ? asrockRyzen9000Advisory.title : board?.sharing ?? attention ?? (failed.length ? `미충족 · ${failed.map(item => item.label).join(", ")}` :
-            facts.find(item => item.evidence && (item.label === "게이밍 등급" || item.label === "제조사 라인업"))?.evidence?.[0]);
-          return <div key={slot} data-part-quality={slot} className="px-3 pt-3 sm:px-4">
+          const officialIssue = facts.find(item => item.label === "공식 이슈")?.evidence;
+          const relevantIssue = review.configurationConflict ? undefined
+            : officialIssue ? { text: officialIssue[0], source: officialIssue[1] } : editorial?.issue;
+          const summary = review.configurationConflict ? undefined
+            : hasAsrockRyzen9000Advisory(board, review.parts.cpu) ? asrockRyzen9000Advisory.title
+            : attention ?? board?.sharing ?? failed[0]?.tradeoff ??
+              facts.find(item => item.evidence && (item.label === "게이밍 등급" || item.label === "제조사 라인업"))?.evidence?.[0] ??
+              editorial?.caution ?? purchaseChecks[slot];
+          return <div key={slot} data-part-quality={slot} className="px-3 py-3 sm:px-4">
             <div className="grid min-w-0 gap-x-3 gap-y-1 sm:grid-cols-[minmax(0,1fr)_auto]">
               <span className="min-w-0 break-words">
                 <span className="mr-2 font-semibold text-cyan-100">{PC_PARTS[slot]}</span>{" "}{review.parts[slot]}
@@ -49,13 +59,22 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
                 <strong className="tabular-nums">{checked > 0 && !review.configurationConflict ? `${points}/5점` : "—"}</strong>
               </span>
             </div>
-            <div className="flex flex-wrap items-center gap-x-1">
-              {summary ? <span className={`min-w-0 break-words text-xs ${stateColor}`}>{summary}</span> : null}
+            {gpuGrade ? <p className="mt-1 text-xs font-medium text-cyan-100" data-gpu-grade>
+              {gpuGrade.performance ? `칩 성능 ${gpuGrade.performance} · ` : ""}
+              {gpuGrade.card ? `같은 칩 내 제품 등급 ${gpuGrade.card}` : "제품 등급은 세부 모델 확인 필요"}
+            </p> : null}
+            {summary ? <p className="mt-1 break-words text-sm leading-6 text-white/85" data-part-summary>{summary}</p> : null}
+            {noise ? <p data-psu-noise className="mt-1 text-xs leading-5 text-cyan-100">
+              파워 소음 {noise.score}/5점 · {noiseDescription[noise.score]} · {noise.averageDbA}dBA ({noise.voltage}V 평균) · {noise.measuredOn} 시험{" "}
+              <a className={sourceStyle} href={noise.source} target="_blank" rel="noopener noreferrer">Cybenetics<span className="sr-only"> (새 창)</span></a>
+            </p> : null}
+            {relevantIssue ? <p className="mt-1 break-words text-xs text-amber-100">{relevantIssue.text} <a className={sourceStyle} href={relevantIssue.source} target="_blank" rel="noopener noreferrer">이슈 출처<span className="sr-only"> (새 창)</span></a></p> : null}
+            <div className="mt-1">
               <PcPartDetailsDrawer part={PC_PARTS[slot]} model={review.parts[slot]}>
               <div className="space-y-3">
               {slot !== "cpu" && slot !== "gpu" && review.tested[slot]?.fact ? <p className="break-words text-white/75">{review.tested[slot].fact}</p> : null}
               <dl className="grid gap-2 sm:grid-cols-2">
-                {facts.flatMap(({ label, evidence }) => !evidence || (board && (label === "PCIe·레인 공유" || (label === "전원부" && board.power))) ? [] : [
+                {facts.flatMap(({ label, evidence }) => !evidence || label === "공식 이슈" || (board && (label === "PCIe·레인 공유" || (label === "전원부" && board.power))) ? [] : [
                   <div key={label} className="min-w-0 rounded-lg bg-white/5 p-2.5">
                     <dt className="font-medium text-cyan-100">{label}</dt>
                     <dd className="break-words text-white/75">{evidence[0]} <a className={sourceStyle} href={evidence[1]} target="_blank" rel="noopener noreferrer">출처<span className="sr-only"> (새 창)</span></a></dd>
@@ -63,15 +82,15 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
                 ])}
               </dl>
               {board ? <MotherboardExpansion profile={board} system cpu={review.parts.cpu} /> : null}
-              <p className="font-medium text-white">채점 기준 {checked}/5개 확인</p>
+              {noise ? <p className="text-xs leading-5 text-white/75">소음 점수는 파워 단품 평균 기준입니다. 블루딜은 25dBA 미만을 5점으로 두고 5dBA씩 올라갈 때마다 1점씩 낮춥니다.</p> : null}
+              <p className="font-medium text-white">사양과 사용상 고려할 점</p>
               <ul className="space-y-1 text-xs leading-5 text-white/80">
-                {criteria.filter(({ met }) => met !== null).map(({ label, met, source }) => <li key={label}>
-                  <span className={met ? "text-cyan-100" : "text-amber-100"}>{met ? "충족" : "미충족"}</span> · {label}
+                {criteria.filter(({ met }) => met !== null).map(({ label, met, source, tradeoff }) => <li key={label}>
+                  <span className={met ? "text-cyan-100" : "text-amber-100"}>{met ? label : tradeoff}</span>
                   {source ? <> <a className={sourceStyle} href={source} target="_blank" rel="noopener noreferrer">근거<span className="sr-only"> (새 창)</span></a></> : null}
                 </li>)}
               </ul>
               <p className="text-white/75"><span className="font-medium text-amber-100">구매 전 확인</span> · {editorial?.caution ?? purchaseChecks[slot]}</p>
-              {editorial?.issue ? <p className="text-amber-100">{editorial.issue.text} <a className={sourceStyle} href={editorial.issue.source} target="_blank" rel="noopener noreferrer">이슈 출처<span className="sr-only"> (새 창)</span></a></p> : null}
               </div>
               </PcPartDetailsDrawer>
             </div>

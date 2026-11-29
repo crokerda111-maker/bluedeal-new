@@ -93,7 +93,8 @@ export type FullPcBoardRow = {
   gpu?: string;
   tier: keyof typeof FULL_PC_TIERS;
   quality?: ReturnType<typeof assessMarketplaceFullPc>;
-  priceComparison?: { points: number; basket: NonNullable<ReturnType<typeof dailyPartsBasket>> };
+  priceBasket?: ReturnType<typeof dailyPartsBasket>;
+  priceComparison?: { points: number; basket: ReturnType<typeof dailyPartsBasket> & { total: number } };
   priceHold: string | null;
   total: number | null;
   checkedToday: boolean;
@@ -150,10 +151,10 @@ export function buildFullPcBoard(items: readonly PriceItem[], now: number) {
       offer.checkedAt && isPcToday(offer.checkedAt, now) &&
       offer.availabilityCheckedAt && isPcToday(offer.availabilityCheckedAt, now)
       ? dailyPartsBasket(review, now) : null;
-    const priceComparison = basket && total !== null
-      ? { points: Math.min(40, fullPcPricePoints(total, basket.total)), basket } : undefined;
+    const priceComparison = basket?.total != null && total !== null
+      ? { points: Math.min(40, fullPcPricePoints(total, basket.total)), basket: { ...basket, total: basket.total } } : undefined;
     const recommendation = !boardPurchaseHold && comparison && quality?.score != null && savings && savings.amount > 0 ? savings : undefined;
-    return { product, review, offer, cpu, gpu, tier, quality, priceComparison,
+    return { product, review, offer, cpu, gpu, tier, quality, priceBasket: basket ?? undefined, priceComparison,
       total, checkedToday: !!offer?.checkedAt && isPcToday(offer.checkedAt, now),
       unavailable, boardPurchaseHold, comparison, priceHold, savings, recommendation, merchant: verifiedOffer?.merchant };
   });

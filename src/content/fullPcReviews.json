@@ -2554,7 +2554,8 @@
       "warranty": "하드웨어 이상 기준 1년 무상·2년 유상, 부품 제조사 보증 범위 적용",
       "source": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg"
     },
-    "priceOption": "CY75F5616G1T_261126 · KLEVV DDR5-5600 CL46 16GB · HIKSEMI FUTURE Lite 1TB · Windows 미포함"
+    "priceOption": "CY75F5616G1T_261126 · KLEVV DDR5-5600 CL46 16GB · HIKSEMI FUTURE Lite 1TB · Windows 미포함",
+    "verdict": "FHD 게임 위주 기본형입니다. 방송·편집을 같이 켠다면 16GB 램부터 증설하고, 큰 파일을 자주 쓰면 QLC SSD의 지속 쓰기 성능도 비교하세요."
   },
   {
     "productId": "reviewed-fullpc-gmarket-3450089354",
@@ -2799,6 +2800,273 @@
     "priceOption": "E352 · ABKO U30P 마린+ 디스플레이 블랙 · DDR5-5600 16GB × 1 · M.2 NVMe SSD 2TB · Windows 미포함",
     "quantities": {
       "ram": 1
-    }
+    },
+    "verdict": "9700X와 5070 Ti의 성능급에 비해 DDR5-5600 16GB 한 장은 여러 작업을 같이 하기엔 여유가 적습니다. GPU와 SSD의 세부 모델이 구성값을 판단하는 데 필요합니다."
+  },
+  {
+    "productId": "reviewed-fullpc-11st-8148462758",
+    "condition": "씨넥스 CY98X3D57Ti32G1TK_261102 · Windows 미포함 기본 구성",
+    "checkedOn": "2026-11-29",
+    "sellerUrl": "https://www.11st.co.kr/products/8148462758",
+    "partsUrl": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY98X3D57Ti32G1TK_261102.jpg",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "gpu": "GIGABYTE GeForce RTX 5070 Ti WINDFORCE OC SFF D7 16GB",
+      "board": "ASUS B850M MAX GAMING WIFI",
+      "ram": "ESSENCORE KLEVV DDR5-5600 CL46 32GB (16GB×2)",
+      "storage": "Kingston NV3 PCIe 4.0 NVMe 1TB",
+      "psu": "darkFlash 퍼펙트모스트 850W 80 PLUS Gold 풀모듈러 ATX 3.1 블랙",
+      "cooler": "darkFlash Ellsworth D31 PRO ARGB 블랙",
+      "case": "darkFlash DK900 Air MESH RGB 세븐팬 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          true,
+          null
+        ],
+        "fact": "DDR5 슬롯 4개, M.2 3개",
+        "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "DDR5-5600 CL46 16GB 두 장",
+        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY98X3D57Ti32G1TK_261102.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "Kingston NV3 PCIe 4.0 1TB",
+        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY98X3D57Ti32G1TK_261102.jpg"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "850W Gold 풀모듈러. GPU 카드 권장 출력 750W.",
+        "url": "https://www.cybenetics.com/evaluations/psus/2979/cert/"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 듀얼타워 공랭",
+        "url": "https://www.darkflash.co.kr/product/detail2.html?cate_no=56&display_group=1&product_no=1012"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "메시와 기본 팬 7개",
+        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY98X3D57Ti32G1TK_261102.jpg"
+      }
+    },
+    "gpuSource": "https://www.gigabyte.com/us/Graphics-Card/GV-N507TWF3OC-16GD/sp",
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "판매처 무상 1년·유상 2년, 부품 유통사 규정 적용",
+      "source": "https://cynex.hgodo.com/cynexpc/etc/as.jpg"
+    },
+    "notes": [
+      "그래픽카드는 별도 동봉됩니다. 수령 후 장착을 해야 합니다.",
+      "NV3의 낸드 생산분을 확인하세요. 저장 작업이 많다면 지속 쓰기 성능도 비교할 만합니다."
+    ],
+    "verdict": "QHD 게임에서 9800X3D와 5070 Ti, 32GB의 조합이 강점입니다. 파워는 소음 시험 근거가 있고 SSD는 생산분 확인이 필요한 NV3입니다. 그래픽카드는 수령 후 직접 장착해야 합니다.",
+    "componentPrices": {
+      "psu": {
+        "model": "darkFlash 퍼펙트모스트 850W 80 PLUS Gold 풀모듈러 ATX 3.1 블랙",
+        "quantity": 1,
+        "price": 119000,
+        "shipping": 3000,
+        "checkedAt": "2026-11-29T13:54:00Z",
+        "source": "https://www.darkflash.co.kr/product/%ED%8D%BC%ED%8E%99%ED%8A%B8%EB%AA%A8%EC%8A%A4%ED%8A%B8-850w-80plus%EA%B3%A8%EB%93%9C-%ED%92%80%EB%AA%A8%EB%93%88%EB%9F%AC-atx31-%EB%B8%94%EB%9E%99/786/"
+      },
+      "cooler": {
+        "model": "darkFlash Ellsworth D31 PRO ARGB 블랙",
+        "quantity": 1,
+        "price": 43000,
+        "shipping": 3000,
+        "checkedAt": "2026-11-29T13:54:00Z",
+        "source": "https://www.darkflash.co.kr/product/ellsworth-d31-pro-argb-%EB%B8%94%EB%9E%99/1012/category/56/display/3/"
+      },
+      "case": {
+        "model": "darkFlash DK900 Air MESH RGB 세븐팬 블랙",
+        "quantity": 1,
+        "price": 45000,
+        "shipping": 3000,
+        "checkedAt": "2026-11-29T13:54:00Z",
+        "source": "https://www.darkflash.co.kr/product/dk900-air-mesh-rgb-%EC%84%B8%EB%B8%90%ED%8C%AC-%EB%B8%94%EB%9E%99/1111/category/24/display/1/"
+      }
+    },
+    "priceOption": "씨넥스 CY98X3D57Ti32G1TK_261102 · Windows 미포함 기본 구성 · AMD Ryzen 7 9800X3D · GIGABYTE GeForce RTX 5070 Ti WINDFORCE OC SFF D7 16GB · ASUS B850M MAX GAMING WIFI · ESSENCORE KLEVV DDR5-5600 CL46 32GB (16GB×2) · Kingston NV3 PCIe 4.0 NVMe 1TB · darkFlash 퍼펙트모스트 850W 80 PLUS Gold 풀모듈러 ATX 3.1 블랙 · darkFlash Ellsworth D31 PRO ARGB 블랙 · darkFlash DK900 Air MESH RGB 세븐팬 블랙"
+  },
+  {
+    "productId": "reviewed-fullpc-11st-8813146141",
+    "condition": "아싸컴 9800X3D·MANLI 5070 Ti · Windows 미포함 기본 구성",
+    "checkedOn": "2026-11-29",
+    "sellerUrl": "https://www.11st.co.kr/products/8813146141",
+    "partsUrl": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/MANLI_03_11131140.jpg",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "gpu": "MANLI GeForce RTX 5070 Ti Nebula D7 16GB",
+      "board": "ASUS TUF Gaming B850-PLUS WIFI",
+      "ram": "CORSAIR VENGEANCE DDR5-5600 CL40 32GB (16GB × 2)",
+      "storage": "KIOXIA EXCERIA PRO G2 PCIe 5.0 NVMe 1TB",
+      "psu": "Cooler Master ELITE GOLD 850",
+      "cooler": "3RSYS Socoool RC1900 ARGB 솔더링 블랙",
+      "case": "NZXT S5 RGB DELUXE"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개, M.2 3개, 2.5GbE",
+        "url": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-plus-wifi/techspec/"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "DDR5-5600 CL40 16GB 두 장",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/MANLI_03_11131140.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "KIOXIA EXCERIA PRO G2 1TB",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/MANLI_03_11131140.jpg"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "850W Gold 풀모듈러. GPU는 750W급 이상 권장.",
+        "url": "https://www.coolermaster.com/en-global/products/elite-gold-850.html"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 듀얼타워",
+        "url": "https://3rsys.com/shop/item.php?it_id=1701066030"
+      },
+      "case": {
+        "results": [
+          null,
+          null
+        ],
+        "fact": "NZXT S5 RGB DELUXE",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/MANLI_03_11131140.jpg"
+      }
+    },
+    "gpuSource": "https://storage.googleapis.com/www.taiwantradeshow.com.tw/product/202503/T-41080987.pdf",
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "무상 1년, 이후 유상 실비",
+      "source": "https://www.11st.co.kr/products/8813146141"
+    },
+    "notes": [
+      "판매처 부품표는 RC1900 공랭을 기본으로 표기합니다. 대표 이미지에는 수랭이 연출돼 있습니다.",
+      "판매가에 조립 서비스 40,000원이 포함됩니다. 판매처는 주문 시 확인한 사양대로 출고한다고 안내합니다."
+    ],
+    "verdict": "32GB와 TLC·전용 DRAM의 KIOXIA SSD가 장점입니다. 기본 쿨러는 RC1900 듀얼타워 공랭입니다. 같은 부품값을 비교할 때 NZXT 케이스의 정확한 단품 여부를 확인해야 합니다.",
+    "priceOption": "아싸컴 9800X3D·MANLI 5070 Ti · Windows 미포함 기본 구성 · AMD Ryzen 7 9800X3D · MANLI GeForce RTX 5070 Ti Nebula D7 16GB · ASUS TUF Gaming B850-PLUS WIFI · CORSAIR VENGEANCE DDR5-5600 CL40 32GB (16GB × 2) · KIOXIA EXCERIA PRO G2 PCIe 5.0 NVMe 1TB · Cooler Master ELITE GOLD 850 · 3RSYS Socoool RC1900 ARGB 솔더링 블랙 · NZXT S5 RGB DELUXE"
+  },
+  {
+    "productId": "reviewed-fullpc-11st-9480175624",
+    "condition": "파이온PC AXIS DX98D-NX57TN · SSD·Windows 추가 없는 기본 구성",
+    "checkedOn": "2026-11-29",
+    "sellerUrl": "https://www.11st.co.kr/products/9480175624",
+    "partsUrl": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/9800X3D/AXIS_DX98D-NX57TN_spec.jpg",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "gpu": "GeForce RTX 5070 Ti OC 16GB (제조사 미표기)",
+      "board": "ASUS TUF Gaming B850M-PLUS II (사양표 표기)",
+      "ram": "LEXAR DDR5-5600 32GB (16GB × 2)",
+      "storage": "LEXAR PCIe 4.0 NVMe 1TB (품번 미표기)",
+      "psu": "MSI MAG A850GN 850W Gold ATX 3.1",
+      "cooler": "3RSYS Socoool RC1400N Quiet 쌍철봉 블랙",
+      "case": "잘만 N30 백사십 PLUS 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          null,
+          null,
+          null
+        ],
+        "fact": "메인보드 모델이 표시 위치에 따라 달라집니다.",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/9800X3D/AXIS_DX98D-NX57TN_spec.jpg"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "LEXAR DDR5-5600 16GB 두 장",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/9800X3D/AXIS_DX98D-NX57TN_spec.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "LEXAR Gen4 1TB, 세부 모델 미표기",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/9800X3D/AXIS_DX98D-NX57TN_spec.jpg"
+      },
+      "psu": {
+        "results": [
+          null,
+          true,
+          true
+        ],
+        "fact": "MSI MAG A850GN 850W",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/9800X3D/AXIS_DX98D-NX57TN_spec.jpg"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 듀얼타워",
+        "url": "https://3rsys.com/shop/item.php?it_id=1742184901"
+      },
+      "case": {
+        "results": [
+          null,
+          null
+        ],
+        "fact": "잘만 N30 백사십 PLUS 블랙",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/9800X3D/AXIS_DX98D-NX57TN_spec.jpg"
+      }
+    },
+    "notes": [
+      "사양표 기준 FreeDOS입니다. 일부 부품 제조사는 재고에 따라 달라질 수 있다고 안내합니다."
+    ],
+    "configurationConflict": "사양표의 보드는 ASUS TUF B850M-PLUS II지만 같은 판매 페이지의 상세 이미지에는 TUF B650EM-E WIFI가 나옵니다. GPU 제조사와 SSD 품번도 출고 전 확인해야 합니다.",
+    "verdict": "CPU·GPU 성능급과 32GB 용량은 갖췄습니다. 메인보드 두 표기가 엇갈리고 SSD와 그래픽카드 세부 모델이 공개되지 않아 출고 부품을 확인한 뒤 가격을 비교하세요.",
+    "priceOption": "파이온PC AXIS DX98D-NX57TN · SSD·Windows 추가 없는 기본 구성 · AMD Ryzen 7 9800X3D · GeForce RTX 5070 Ti OC 16GB (제조사 미표기) · ASUS TUF Gaming B850M-PLUS II (사양표 표기) · LEXAR DDR5-5600 32GB (16GB × 2) · LEXAR PCIe 4.0 NVMe 1TB (품번 미표기) · MSI MAG A850GN 850W Gold ATX 3.1 · 3RSYS Socoool RC1400N Quiet 쌍철봉 블랙 · 잘만 N30 백사십 PLUS 블랙"
   }
 ]

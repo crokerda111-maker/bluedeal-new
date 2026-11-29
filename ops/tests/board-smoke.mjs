@@ -900,9 +900,9 @@ try {
       for (const part of parts.toArray()) {
         const dialog = $(part).find('dialog').first();
         assert.equal($(part).find('button[aria-haspopup="dialog"]').attr('aria-controls'), dialog.attr('id'));
-        const checked = dialog.text().match(/채점 기준 ([0-5])\/5개 확인/);
-        assert.ok(checked);
-        assert.ok(dialog.find('ul li').length >= Number(checked[1]));
+        assert.ok(dialog.find('ul li').length <= 5);
+        assert.equal($(part).find('[data-part-summary]').length, 1);
+        assert.doesNotMatch($(part).text(), /미충족|채점 기준 [0-5]\/5개 확인/);
       }
       return $;
     }
@@ -910,16 +910,17 @@ try {
     const budgetRam = budget('[data-part-quality="ram"]');
     assert.equal(budgetRam.find('strong.tabular-nums').text(), '0/5점');
     assert.match(budgetRam.find('dialog').text(), /IC·다이.*확인할 수 없.*출고 모듈 수는 명시하지 않습니다/);
-    assert.match(budgetRam.find('dialog').text(), /채점 기준 2\/5개 확인/);
+    assert.equal(budgetRam.find('dialog ul li').length, 2);
     assert.doesNotMatch(budgetRam.text(), /16GB 한 장|16GB 한 모듈|모듈 두 개|메모리 모듈 2개 이상/);
     assert.match(budget('[data-part-quality="cpu"]').text(), /0x12F/);
     const reviewed = await details('reviewed-fullpc-gmarket-3951478263');
     assert.equal(reviewed('[data-part-quality="psu"] strong.tabular-nums').text(), '3/5점');
-    assert.match(reviewed('[data-part-quality="psu"] dialog').text(), /채점 기준 3\/5개 확인/);
+    assert.equal(reviewed('[data-part-quality="psu"] dialog ul li').length, 3);
     assert.match(reviewed('[data-part-quality="board"]').text(), /16\+2\+2.*M2D_SB/);
     assert.match(reviewed('[data-part-quality="ram"]').text(), /제한적 평생 보증.*같은 키트 품번에도 다른 IC/);
     const priceAssessment = reviewed('#fullpc-price-assessment');
-    assert.equal(priceAssessment.find('dt').filter((_, label) => reviewed(label).text() === '가격 점수').next('dd').text(), '—');
+    assert.match(priceAssessment.find('dt').filter((_, label) => reviewed(label).text() === '가격 점수').next('dd').text(),
+      /가격 비교 근거 확인 필요|오늘 단품가 [0-8]\/8종 확인/);
     const basicSsd = await details('reviewed-fullpc-11st-9423305936');
     assert.match(basicSsd('[data-part-quality="storage"]').text(), /DRAM 없음.*320TBW/);
   });

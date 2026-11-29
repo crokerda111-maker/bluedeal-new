@@ -3,6 +3,7 @@ import { connection } from "next/server";
 import { getOfferAffiliateCodes } from "../lib/affiliateStore";
 import { previousFullPcRanks } from "../lib/fullPcRankStore";
 import { buildFullPcBoard, buildHalfPcBoard, getFullPcPhoto, groupComparableFullPcs, orderFullPcBoard, type FullPcBoardRow } from "../lib/marketFullPc";
+import { asrockRyzen9000Advisory } from "../lib/motherboardExpansion";
 import { desktopGpuBenchmarks, groupMarketPcs, hasCurrentMarketPrice, homeMarketPcs, marketPcsUnderBudget, parsePcBudget, pcMarketGroup } from "../lib/pcMarketGroups";
 import type { PcKind } from "../lib/dailyPc";
 import type { PriceItem } from "../lib/mockPrices";
@@ -33,19 +34,21 @@ function PcCard({ row, now, affiliate, home, movement }: { row: FullPcBoardRow; 
         <Link prefetch={false} href={`/products/${product.id}#fullpc-configuration`} className="hover:underline focus-visible:underline">{product.name}</Link>
       </Heading>
       {row.cpu || row.gpu ? <p className="mt-1 break-words text-sm leading-6 text-white/80">{[row.cpu, row.gpu].filter(Boolean).join(" · ")}</p> : null}
+      {review?.verdict ? <p className="mt-2 break-words text-sm leading-6 text-white/85">{review.verdict}</p> : null}
       {product.features.includes("그래픽카드 동봉·미장착") ? <p className="mt-2 text-xs leading-5 text-amber-100">그래픽카드 동봉 · 수령 후 장착 필요</p> : null}
-      {row.boardPurchaseHold ? <p className="mt-2 text-xs leading-5 text-amber-100">ASRock AM5 + 라이젠 9000 · CPU 손상 사례 근거로 구매 비추천</p> : null}
+      {row.boardPurchaseHold ? <p className="mt-2 text-xs leading-5 text-amber-100">{asrockRyzen9000Advisory.title}</p> : null}
       {!half ? <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
         <div className="min-w-0 rounded-lg border border-white/10 bg-white/5 px-2 py-2 sm:px-3">
           <dt className="text-xs text-white/75">부품 점수</dt>
           <dd data-fullpc-parts-score className="mt-1 font-semibold tabular-nums text-cyan-100">
-            {quality?.displayScore != null ? `${quality.displayScore}/40점` : "—"}
+            {quality?.displayScore != null ? `${quality.displayScore}/40점` : review?.configurationConflict ? "출고 구성 확인 필요" : "판매처 부품표 확인 필요"}
           </dd>
         </div>
         <div className="min-w-0 rounded-lg border border-white/10 bg-white/5 px-2 py-2 sm:px-3">
           <dt className="text-xs text-white/75">가격 점수</dt>
           <dd data-fullpc-price-score className="mt-1 font-semibold tabular-nums text-cyan-100">
-            {priceComparison ? `${priceComparison.points.toFixed(1)}/40점` : "—"}
+            {priceComparison ? `${priceComparison.points.toFixed(1)}/40점` : row.priceBasket
+              ? `오늘 단품가 ${row.priceBasket.parts.length}/8종 확인` : "가격 비교 근거 확인 필요"}
           </dd>
         </div>
       </dl> : null}

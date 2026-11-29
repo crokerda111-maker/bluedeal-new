@@ -39,14 +39,17 @@ for (const slot of slots) {
 }
 for (const review of reviews as FullPcReview[]) {
   for (const slot of slots) {
-    const quote = review.costComparison?.parts[slot];
-    if (quote?.model === review.parts[slot]) addOffer(slot, quote);
+    const quotes = [review.costComparison?.parts[slot], review.componentPrices?.[slot]];
+    for (const quote of quotes) {
+      if (quote?.model === review.parts[slot]) addOffer(slot, quote);
+    }
   }
 }
 
 /** Only explicit model and quantity matches, with today's delivery-inclusive observations. */
 export function dailyPartsBasket(review: FullPcReview, now: number) {
   const parts: (PartOffer & { slot: PcSlot; total: number })[] = [];
+  const missing: PcSlot[] = [];
   for (const slot of slots) {
     const model = review.parts[slot];
     const quantity = review.quantities?.[slot] ?? 1;
@@ -58,9 +61,9 @@ export function dailyPartsBasket(review: FullPcReview, now: number) {
       .map(offer => ({ ...offer, slot, total: offer.price * quantity + offer.shipping }))
       .filter(offer => Number.isSafeInteger(offer.total))
       .sort((a, b) => a.total - b.total || Date.parse(b.checkedAt) - Date.parse(a.checkedAt))[0];
-    if (!best) return null;
-    parts.push(best);
+    if (best) parts.push(best);
+    else missing.push(slot);
   }
   const total = parts.reduce((sum, part) => sum + part.total, 0);
-  return Number.isSafeInteger(total) ? { parts, total } : null;
+  return { parts, missing, total: !missing.length && Number.isSafeInteger(total) ? total : null };
 }

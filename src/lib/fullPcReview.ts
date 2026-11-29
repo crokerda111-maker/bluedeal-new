@@ -38,7 +38,9 @@ export type FullPcReview = {
   notes: string[];
   purchaseTerms?: { os: string; warranty: string; source: string };
   costComparison?: { parts: Record<PcSlot, SeparatePart>; assembly: SeparateAssembly };
+  componentPrices?: Partial<Record<PcSlot, SeparatePart>>;
   comparisonStatus?: string;
+  verdict?: string;
   notForSale?: boolean;
   configurationConflict?: string;
   priceOption?: string;

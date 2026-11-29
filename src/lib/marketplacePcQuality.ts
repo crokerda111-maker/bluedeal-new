@@ -1,6 +1,7 @@
 import data from "../content/products/fullPcPartEvidence.json";
 import { PC_PARTS, type PcSlot } from "./dailyPc";
 import type { FullPcReview } from "./fullPcReview";
+import { fullPcGpuChip, fullPcTier } from "./fullPcTiers";
 
 export const marketplacePartChecks = {
   cpu: ["게임용 CPU 코어 6개 이상 (인텔은 P코어)", "게임용 CPU 코어 8개 이상 (인텔은 P코어)", "독립 게임 실측 상위권", "화면 출력용 내장 그래픽", "판매 옵션의 CPU 단품 보증 확인"],
@@ -22,9 +23,72 @@ const officeChecks: Partial<Record<PcSlot, readonly string[]>> = {
   case: ["기본 팬 1개 이상", ...marketplacePartChecks.case.slice(1)],
 };
 
+const partTradeoffs: Record<PcSlot, readonly string[]> = {
+  cpu: [
+    "게임에 방송이나 편집을 함께 돌리면 CPU 여유가 줄어들 수 있습니다.",
+    "게임과 CPU 렌더링·인코딩을 동시에 하면 코어 여유가 적습니다.",
+    "CPU에 민감한 게임에서 높은 프레임을 유지하기는 상대적으로 어렵습니다.",
+    "화면을 출력하려면 외장 그래픽카드가 필요합니다.",
+    "CPU만 고장 났을 때 제조사 단품 보증을 받기 어렵습니다.",
+  ],
+  gpu: [
+    "출고 카드가 달라질 수 있어 소음, 장착 크기, 국내 A/S를 미리 판단하기 어렵습니다.",
+    "고해상도나 고화질 텍스처에서 VRAM이 부족할 수 있습니다.",
+    "4K에서 프레임을 확보하려면 게임에 따라 그래픽 옵션을 낮춰야 할 수 있습니다.",
+    "기본 파워 출력이 카드 제조사 권장값보다 낮아 파워 교체 비용을 고려해야 합니다.",
+    "같은 카드 실측에서 부하 소음이 커 조용한 PC가 필요하면 주의하세요.",
+  ],
+  board: [
+    "메모리 슬롯이 적어 증설할 때 기존 램을 빼야 할 수 있습니다.",
+    "M.2 슬롯이 적어 SSD를 여러 개 쓰려면 기존 SSD 교체나 추가 카드가 필요할 수 있습니다.",
+    "고속 NAS로 큰 파일을 옮길 때 유선랜 속도가 제한될 수 있습니다.",
+    "SSD 장착 위치에 따라 그래픽카드 슬롯 대역폭이 줄어들 수 있습니다.",
+    "CPU 부하가 오래 이어지면 전원부 온도가 올라 케이스 내부 통풍이 중요합니다.",
+  ],
+  ram: [
+    "게임과 방송·편집을 함께 켜면 램이 부족할 수 있습니다.",
+    "램 한 장 구성은 두 채널을 쓰는 구성보다 메모리 대역폭 여유가 적습니다.",
+    "메모리에 민감한 게임에서는 빠른 메모리 구성보다 프레임 여유가 적을 수 있습니다.",
+    "출고 메모리 다이가 달라지면 같은 오버클럭 설정이 동작하지 않을 수 있습니다.",
+    "장기간 쓸 때 제조사 단품 보증을 받을 수 있는 기간이 짧습니다.",
+  ],
+  storage: [
+    "대형 게임이나 작업 파일을 여러 개 보관하면 공간이 빨리 찰 수 있습니다.",
+    "대용량 파일을 계속 쓰면 캐시가 찬 뒤 속도가 떨어질 수 있습니다.",
+    "전용 DRAM이 없어 많은 파일을 동시에 처리하거나 쓰기 작업을 계속할 때 성능이 달라질 수 있습니다.",
+    "큰 파일을 자주 옮긴다면 더 빠른 SSD와 차이가 날 수 있습니다.",
+    "쓰기 작업이 많은 용도라면 내구성 한도와 실사용 보증기간을 확인하세요.",
+  ],
+  psu: [
+    "그래픽카드를 계속 쓰려면 권장 출력에 맞는 파워로 바꾸는 비용을 고려하세요.",
+    "고출력 그래픽카드로 바꿀 때 보조전원 규격과 케이블을 함께 확인해야 합니다.",
+    "전력 효율을 중시한다면 한 단계 높은 인증 제품과 실제 효율을 비교하세요.",
+    "사용하지 않는 케이블까지 남아 좁은 케이스에서 선정리가 번거로울 수 있습니다.",
+    "부하가 지속되면 파워 팬 소음이 커 조용한 환경에 불리할 수 있습니다.",
+  ],
+  cooler: [
+    "현재 CPU 소켓과 맞지 않아 호환되는 쿨러나 장착 키트가 필요합니다.",
+    "렌더링처럼 CPU를 오래 쓰면 온도와 팬 소음의 여유가 줄어들 수 있습니다.",
+    "쿨러 고장 시 적용받는 단품 보증기간이 짧습니다.",
+    "오래 부하가 걸리는 작업을 하면 실측에서 확인된 온도와 소음을 함께 보세요.",
+    "램 방열판이나 케이스와 간섭하면 부품 교체나 장착 위치 조정이 필요합니다.",
+  ],
+  case: [
+    "기본 팬이 적어 발열이 큰 부품을 쓰면 팬을 더 다는 비용이 들 수 있습니다.",
+    "흡기구가 좁으면 발열이 큰 부품에서 팬 속도와 소음이 올라갈 수 있습니다.",
+    "긴 그래픽카드로 업그레이드하려면 케이스 장착 길이를 먼저 확인하세요.",
+    "높은 타워형 CPU 쿨러는 측면 패널과 간섭할 수 있습니다.",
+    "기본 팬 구성의 냉각과 소음이 아쉬울 수 있어 실측 조건을 함께 보세요.",
+  ],
+};
+
+const gpuPerformanceGrades = {
+  entry: "하급", balanced: "중급", high: "상급", office: null, unknown: null,
+} as const;
+
 const factLabels: Record<PcSlot, readonly string[]> = {
   cpu: ["게이밍 등급", "코어·캐시", "이슈·구매 확인"],
-  gpu: ["칩 성능급", "제조사 라인업", "냉각·전원", "이슈·구매 확인"],
+  gpu: ["칩 성능급", "제조사 라인업", "냉각·전원", "이슈·구매 확인", "공식 이슈"],
   board: ["전원부", "PCIe·레인 공유", "BIOS·이슈"],
   ram: ["A/S", "IC·다이", "메모리 프로필", "이슈·구매 확인"],
   storage: ["낸드 유형", "DRAM", "DRAM·낸드", "낸드 구성 차이", "순차 읽기·쓰기", "내구성·보증", "펌웨어·이슈"],
@@ -39,6 +103,8 @@ export type MarketplacePartProfile = {
   facts: Record<string, readonly [text: string, source: string]>;
   verified?: Record<string, readonly [met: boolean, source: string]>;
   attention?: string;
+  gpuCardGrade?: "하급" | "중급" | "상급";
+  psuNoise?: { averageDbA: number; voltage: number; measuredOn: string; source: string };
 };
 export const marketplacePartProfiles = data.parts as unknown as readonly MarketplacePartProfile[];
 const evidence = new Map<PcSlot, Map<string, MarketplacePartProfile>>();
@@ -66,19 +132,25 @@ function previouslyVerified(review: FullPcReview, slot: PcSlot, index: number) {
 }
 
 export function assessMarketplaceFullPc(review: FullPcReview) {
+  const chip = fullPcGpuChip(review.parts.gpu);
   const slots = (Object.keys(PC_PARTS) as PcSlot[]).map(slot => {
     const profile = evidence.get(slot)?.get(review.parts[slot]);
     const labels = (review.integratedOffice && officeChecks[slot]) || marketplacePartChecks[slot];
     const criteria = labels.map((label, index) => {
       const verified = profile?.verified?.[index];
       const partEvidence = verified ? { met: verified[0], source: verified[1] } : previouslyVerified(review, slot, index);
-      return { label, met: partEvidence?.met ?? null, source: partEvidence?.source };
+      return { label, met: partEvidence?.met ?? null, source: partEvidence?.source, tradeoff: partTradeoffs[slot][index] };
     });
     const points = criteria.filter(item => item.met === true).length;
     const checked = criteria.filter(item => item.met !== null).length;
     const failed = criteria.filter(item => item.met === false);
+    const noise = slot === "psu" && !review.configurationConflict ? profile?.psuNoise : undefined;
+    const noiseScore = noise ? Math.max(1, 5 - Math.floor(Math.max(0, noise.averageDbA - 20) / 5)) : null;
     return {
       slot, points, checked, failed, criteria, attention: profile?.attention,
+      noise: noise && noiseScore ? { ...noise, score: noiseScore } : undefined,
+      gpuGrade: slot === "gpu" && !review.configurationConflict && chip && chip !== "내장그래픽"
+        ? { performance: gpuPerformanceGrades[fullPcTier(chip)], card: profile?.gpuCardGrade } : null,
       facts: factLabels[slot].map(label => ({ label, evidence: profile?.facts[label] })),
     };
   });
