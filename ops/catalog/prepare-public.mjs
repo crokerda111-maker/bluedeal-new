@@ -97,14 +97,16 @@ const retailPrices = await Promise.all(['ram','cpu','ssd','motherboard','gpu','c
 base.products = linkDistributorOffers(base.products, retail.links, retailPrices);
 const componentOffers = JSON.parse(await fs.readFile(path.join(root, 'src/content/products/component-verified-retail.json'), 'utf8'));
 const outbound = JSON.parse(await fs.readFile(path.join(root, 'src/content/outbound.generated.json'), 'utf8'));
+const componentMerchants = new Map([['G마켓', 'gmarket'], ['11번가', '11st']]);
 const listingOwners = new Map(base.products.flatMap(product => product.listings.map(listing => [listing.id, product.id])));
 for (const { productId, listingId, checkedAt, source, seller } of componentOffers) {
   const product = base.products.find(item => item.id === productId);
   const offer = retailPrices.find(payload => payload.category === product?.category)?.items.find(item => item.id === listingId);
+  const merchant = componentMerchants.get(offer?.source);
   const merchantLink = outbound[offer?.goCode];
   const owner = listingOwners.get(listingId);
-  if (!product || !offer || offer.seller !== seller || offer.source !== 'G마켓' ||
-      merchantLink?.merchant !== 'gmarket' || merchantLink.originalUrl !== source.url ||
+  if (!product || !offer || offer.seller !== seller || !merchant ||
+      merchantLink?.merchant !== merchant || merchantLink.originalUrl !== source.url ||
       !Number.isFinite(Date.parse(checkedAt)) || !(Date.parse(offer.checkedAt) >= Date.parse(checkedAt)) ||
       (owner && owner !== productId)) {
     throw new Error(`INVALID_COMPONENT_RETAIL_LINK ${listingId}`);

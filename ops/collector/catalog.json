@@ -2148,6 +2148,18 @@
       "category": "fullpc",
       "seller": "포유컴퓨터",
       "sourceUrl": "https://www.11st.co.kr/products/6763230378"
+    },
+    {
+      "id": "gpu-gmarket-4764270433",
+      "category": "gpu",
+      "seller": "게이밍컴퓨터",
+      "sourceUrl": "https://item.gmarket.co.kr/Item?goodsCode=4764270433"
+    },
+    {
+      "id": "gpu-11st-9582251057",
+      "category": "gpu",
+      "seller": "SCM스토어",
+      "sourceUrl": "https://www.11st.co.kr/products/9582251057"
     }
   ]
 }

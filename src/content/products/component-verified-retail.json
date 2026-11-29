@@ -94,5 +94,29 @@
       "observedAt": "2026-11-27T13:59:39.099Z",
       "kind": "retailer-listing"
     }
+  },
+  {
+    "productId": "distributor-inovia-1291",
+    "listingId": "gpu-gmarket-4764270433",
+    "checkedAt": "2026-11-29T04:22:00Z",
+    "seller": "게이밍컴퓨터",
+    "source": {
+      "label": "G마켓 게이밍컴퓨터 TWIN X2 OC 수량 1 판매 상세",
+      "url": "https://item.gmarket.co.kr/Item?goodsCode=4764270433",
+      "observedAt": "2026-11-29T04:22:00Z",
+      "kind": "retailer-listing"
+    }
+  },
+  {
+    "productId": "distributor-inovia-1291",
+    "listingId": "gpu-11st-9582251057",
+    "checkedAt": "2026-11-29T04:22:00Z",
+    "seller": "SCM스토어",
+    "source": {
+      "label": "11번가 SCM스토어 TWIN X2 OC 수량 1 판매 상세",
+      "url": "https://www.11st.co.kr/products/9582251057",
+      "observedAt": "2026-11-29T04:22:00Z",
+      "kind": "retailer-listing"
+    }
   }
 ]

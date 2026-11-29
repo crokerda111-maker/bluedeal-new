@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogHash": "87456d1993c64a291709ed3d9bb548935f3c145083464bf6a43d2a7e602a1512",
+  "catalogHash": "af81ca4c6fb1bb66d2d6af3f5e2790dd56b92e6f80838726129da53030f57ecd",
   "entries": 846,
   "products": [
     {
@@ -64160,7 +64160,7 @@
         "그래픽카드 길이·장착 슬롯·전원 단자는 해당 제조사의 카드별 사양을 확인하세요."
       ],
       "lifecycle": "unknown",
-      "domesticState": "unverified",
+      "domesticState": "listing-observed",
       "manufacturerPartNumber": null,
       "sources": [
         {
@@ -64174,6 +64174,18 @@
           "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/compare/",
           "observedAt": "2026-11-22T00:00:00+09:00",
           "kind": "manufacturer-specifications"
+        },
+        {
+          "label": "G마켓 게이밍컴퓨터 TWIN X2 OC 수량 1 판매 상세",
+          "url": "https://item.gmarket.co.kr/Item?goodsCode=4764270433",
+          "observedAt": "2026-11-29T04:22:00Z",
+          "kind": "retailer-listing"
+        },
+        {
+          "label": "11번가 SCM스토어 TWIN X2 OC 수량 1 판매 상세",
+          "url": "https://www.11st.co.kr/products/9582251057",
+          "observedAt": "2026-11-29T04:22:00Z",
+          "kind": "retailer-listing"
         }
       ],
       "listObservedAt": null,
@@ -64181,7 +64193,20 @@
       "issues": [],
       "reviewSummary": null,
       "reviewSources": [],
-      "listings": [],
+      "listings": [
+        {
+          "id": "gpu-gmarket-4764270433",
+          "merchant": "G마켓",
+          "seller": "게이밍컴퓨터",
+          "pricePage": "/prices/gpu#gpu-gmarket-4764270433"
+        },
+        {
+          "id": "gpu-11st-9582251057",
+          "merchant": "11번가",
+          "seller": "SCM스토어",
+          "pricePage": "/prices/gpu#gpu-11st-9582251057"
+        }
+      ],
       "facts": [
         {
           "key": "chip",
