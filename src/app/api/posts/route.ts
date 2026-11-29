@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { postJson } from "../../../lib/postAccess";
+import { postJson, publicPost } from "../../../lib/postAccess";
 import type { BoardKey, Post, PostType } from "../../../lib/postTypes";
 import { getBoardByKey, getAllowedTypes, POST_TYPE_OPTIONS } from "../../../lib/boardConfig";
 import { isAdminRequest } from "../../../lib/adminAuth";
@@ -22,11 +22,7 @@ function isValidPostType(t: any): t is PostType {
 
 function maskPrivateInList(posts: Post[]): Post[] {
   return posts.map((p) => {
-    if (!p.isPrivate) {
-      // never expose password hash
-      const { passwordHash, ...rest } = p as any;
-      return rest as Post;
-    }
+    if (!p.isPrivate) return publicPost(p);
     const { passwordHash, ...rest } = p as any;
     return {
       ...(rest as Post),

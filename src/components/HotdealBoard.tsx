@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { HOTDEAL_CATEGORIES, coupangDealGroup, hotdealCategory, hotdealPrice, isActiveHotdeal, isFeaturedHotdeal, isHotdealAuthor, isRecommendedHotdeal } from "../lib/hotdeal";
+import { HOTDEAL_CATEGORIES, coupangDealGroup, hotdealCategory, hotdealPrice, isActiveHotdeal, isFeaturedHotdeal, isHotdealAuthor, isRecommendedHotdeal, publicHotdealSourceName } from "../lib/hotdeal";
 import type { HotdealCategory } from "../lib/hotdeal";
 import { dealPhoto } from "../lib/hotdealImages";
 import type { Post } from "../lib/postTypes";
@@ -38,6 +38,7 @@ function DealCard({ post, now }: { post: Post; now: number }) {
   const ended = deal && now >= Date.parse(deal.validUntil);
   const recommended = isRecommendedHotdeal(deal, now);
   const curated = !recommended && isFeaturedHotdeal(deal, now) ? deal.sourceReview : undefined;
+  const sourceName = publicHotdealSourceName(curated);
   const category = HOTDEAL_CATEGORIES.find(item => item.value === hotdealCategory(post.extra?.category))?.label;
   const price = hotdealPrice(post);
   const author = deal ? post.authorName : isHotdealAuthor(post.authorName) ? "커뮤니티 회원" : post.authorName ?? "익명";
@@ -53,7 +54,7 @@ function DealCard({ post, now }: { post: Post; now: number }) {
             {typeof post.extra?.store === "string" ? <span>{post.extra.store}</span> : null}
             <span className={recommended ? "font-medium text-emerald-200" : ""}>
               {recommended ? deal.lowestIn30Days ? "30일 관측 최저" : "최저가 근처 확인" :
-                active && deal.coupangTrackedLow ? "로우차트 관측 최저" : curated ? `${curated.name} 소개가` : ended ? "종료" : active ? "비교 근거 미확인" : deal ? "가격 재확인 필요" : "커뮤니티 제보"}
+                active && deal.coupangTrackedLow ? "로우차트 관측 최저" : sourceName ? `${sourceName} 소개가` : curated ? "특가 소개" : ended ? "종료" : active ? "비교 근거 미확인" : deal ? "가격 재확인 필요" : "커뮤니티 제보"}
             </span>
           </div>
           <h2 className="text-sm font-semibold leading-snug [overflow-wrap:anywhere] group-hover:text-cyan-200 sm:text-base">{post.title}</h2>

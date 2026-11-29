@@ -1,7 +1,7 @@
 import "server-only";
 
 import { ALL_BOARDS, boardKeyToPath } from "./boardConfig";
-import { HOTDEAL_CATEGORIES, hotdealCategory, hotdealPrice, isFeaturedHotdeal } from "./hotdeal";
+import { HOTDEAL_CATEGORIES, hotdealCategory, hotdealPrice, isFeaturedHotdeal, publicHotdealSourceName } from "./hotdeal";
 import { listOnlinePostsByBoard } from "./onlinePosts";
 import { formatKoreanDate } from "./postStorage";
 import type { Post } from "./postTypes";
@@ -49,7 +49,7 @@ export async function loadHomeFeed(): Promise<HomeFeedData> {
       date: formatDealDate(post.createdAt),
       excerpt: (post.content ?? "").trim().replace(/\s+/g, " ").slice(0, 140),
       price: hotdealPrice(post) || "가격 확인",
-      priceSource: post.hotdeal?.sourceReview?.name,
+      priceSource: publicHotdealSourceName(post.hotdeal?.sourceReview),
     }));
   });
 

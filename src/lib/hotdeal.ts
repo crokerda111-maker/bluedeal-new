@@ -31,6 +31,9 @@ export type HotdealSourceReview = {
   basis: "price-comparison" | "published-discount";
 };
 
+type PublishedHotdealSource = Pick<HotdealSourceReview, "publishedAt" | "basis"> &
+  Partial<Pick<HotdealSourceReview, "name" | "url">>;
+
 export type CoupangTrackedLow = {
   url: string;
   checkedAt: string;
@@ -44,7 +47,7 @@ export type VerifiedHotdeal = {
   shipping: number;
   conditions: string;
   image?: string;
-  sourceReview?: HotdealSourceReview;
+  sourceReview?: PublishedHotdealSource;
   coupangTrackedLow?: CoupangTrackedLow;
   priceEvidence?: HotdealPriceEvidence;
   lowestIn30Days?: { observations: number };
@@ -57,6 +60,10 @@ export function hotdealCategory(value: unknown): HotdealCategory {
 
 export function isActiveHotdeal(deal: VerifiedHotdeal, now: number): boolean {
   return Date.parse(deal.checkedAt) <= now && now < Date.parse(deal.validUntil);
+}
+
+export function publicHotdealSourceName(source?: PublishedHotdealSource): string | undefined {
+  return source?.name === "G마켓 공식 행사관" ? source.name : undefined;
 }
 
 export function isRecommendedHotdeal(deal: VerifiedHotdeal | undefined, now: number): deal is VerifiedHotdeal & { priceEvidence: HotdealPriceEvidence } {

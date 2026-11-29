@@ -3,6 +3,7 @@ import "server-only";
 import { cache } from "react";
 import type { BoardKey, Post } from "./postTypes";
 import { getOnlinePostById } from "./onlinePosts";
+import { publicPost } from "./postAccess";
 import { getPostLinkInfo } from "./postLinkInfo";
 import { pageMetadata } from "./site";
 
@@ -26,8 +27,7 @@ export async function getPostPageInfo(id: string, boardKey: BoardKey) {
 export async function getPublicPostDetail(id: string, boardKey: BoardKey): Promise<Post | null> {
   const post = await getPostForPage(id, boardKey);
   if (!post || post.isPrivate || post.boardKey === "inquiry") return null;
-  const { passwordHash, ...visible } = post;
-  return { ...visible, linkInfo: await getPostLinkInfo(post) };
+  return { ...publicPost(post), linkInfo: await getPostLinkInfo(post) };
 }
 
 export function postPageMetadata(post: NonNullable<Awaited<ReturnType<typeof getPostPageInfo>>>, boardTitle: string, path: string) {

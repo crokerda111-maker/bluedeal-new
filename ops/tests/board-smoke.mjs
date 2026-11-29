@@ -505,8 +505,16 @@ try {
       const id = published.data.id;
       const disclosure = await request(disclosureApp.base, 'GET', '/api/posts/' + id);
       const post = disclosure.data.post;
-      assert.equal(post.hotdeal.sourceReview.name, '핫딜모음');
-      assert.equal(post.hotdeal.sourceReview.url, sourceUrl);
+      assert.deepEqual(post.hotdeal.sourceReview, { publishedAt: sourceReview.publishedAt, basis: sourceReview.basis });
+      assert.equal(post.extra.notesSource, undefined);
+      const adminPost = (await request(disclosureApp.base, 'GET', '/api/posts/' + id, undefined, session)).data.post;
+      assert.equal(adminPost.hotdeal.sourceReview.name, '핫딜모음');
+      assert.equal(adminPost.hotdeal.sourceReview.url, sourceUrl);
+      const list = await request(disclosureApp.base, 'GET', '/api/posts?boardKey=hotdeal&paged=1');
+      assert.deepEqual(list.data.posts.find(item => item.id === id)?.hotdeal.sourceReview, post.hotdeal.sourceReview);
+      const detail = await fetch(disclosureApp.base + '/community/hotdeal/' + id);
+      assert.equal(detail.status, 200);
+      assert.ok(!(await detail.text()).includes('hotdeal.zip/example-discount-ab19'));
       assert.equal(post.hotdeal.image, 'https://gdimg.gmarket.co.kr/990101966/still/600');
       assert.equal(post.hotdeal.priceEvidence, undefined);
       assert.equal(post.hotdeal.lowestIn30Days, undefined);
@@ -514,7 +522,7 @@ try {
       const target = await fetch(disclosureApp.base + post.extra.dealLink, { redirect: 'manual' });
       assert.equal(target.headers.get('location'), productUrl);
       const homepage = await request(disclosureApp.base, 'GET', '/api/home-feed');
-      assert.ok(homepage.data.deals.some(item => item.priceSource === '핫딜모음' && item.href.endsWith(id)));
+      assert.ok(homepage.data.deals.some(item => item.priceSource === undefined && item.href.endsWith(id)));
       assert.equal((await request(disclosureApp.base, 'DELETE', '/api/posts/' + id, undefined, session)).status, 200);
 
       const compuzone = 'https://m.compuzone.co.kr/product/product_detail.htm?ProductNo=1252712';
