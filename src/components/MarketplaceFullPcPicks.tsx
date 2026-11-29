@@ -148,9 +148,8 @@ export default async function MarketplaceFullPcPicks({
       </p> : null}
 
       {home ? <>
-        {spotlights.some(row => !row.recommendation) ? <p className="text-sm leading-6 text-white/75">구매 전 확인이 필요한 후보는 카드에 이유와 가격 확인일을 표시합니다.</p> : null}
         {spotlights.length ? <FullPcSpotlights cards={spotlights.map(row => ({ key: pcMarketGroup(row).key, card: card(row) }))} /> :
-          <p className="text-sm text-amber-100">판매가와 CPU·GPU 조합을 확인한 후보가 없습니다.</p>}
+          <p className="text-sm text-white/75">오늘 부품 구성과 가격을 검증해 추천할 완본체가 아직 없습니다.</p>}
       </> : <>
         <form action={route + "#" + section} method="get" className="grid gap-3 rounded-xl border border-white/15 bg-slate-950/30 p-4 sm:grid-cols-[minmax(10rem,1fr)_minmax(10rem,1.4fr)_auto] sm:items-end">
           <div className="min-w-0">
@@ -205,7 +204,7 @@ export default async function MarketplaceFullPcPicks({
             {rest.length ? <ul className="divide-y divide-white/10">{rest.map(card)}</ul> : null}
           </details>;
         })}
-        {!half ? <p className="text-xs leading-5 text-white/70">가격 점수는 같은 CPU·GPU·VRAM·운영체제의 당일 배송 포함 가격을 상품 2대 이상에서 확인하면 계산합니다.</p> : null}
+        {!half ? <p className="text-xs leading-5 text-white/70">가격 점수는 동일 부품 8종의 당일 배송 포함 개별 구매가와 완본체의 배송 포함 기본가를 비교해 계산합니다.</p> : null}
       </>}
     </section>
   );

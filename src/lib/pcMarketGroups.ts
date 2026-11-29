@@ -47,25 +47,21 @@ export function hasCurrentMarketPrice(row: FullPcBoardRow, now: number) {
 }
 
 export function homeMarketPcs(ordered: readonly FullPcBoardRow[], now: number) {
-  const eligible = ordered.filter(row => {
-    const group = pcMarketGroup(row);
-    return group.gpu && group.gpu !== "내장그래픽" && !row.unavailable && !row.boardPurchaseHold &&
-      !row.review?.configurationConflict && row.offer && row.offer.source !== "컴퓨존" &&
-      row.offer.condition !== "refurbished" && !fullPcBestCpu(row.cpu, row.product.name).excluded;
-  });
-  const checked = eligible.filter(row => hasCurrentMarketPrice(row, now));
-  const distinct = new Map<string, FullPcBoardRow>();
-  for (const row of [...checked, ...eligible]) {
-    const key = pcMarketGroup(row).key;
-    if (!distinct.has(key)) distinct.set(key, row);
+  const distinct = new Map<string, { row: FullPcBoardRow; points: number }>();
+  for (const row of ordered) {
+    if (!row.recommendation || !row.priceComparison || row.quality?.score == null || row.priceHold || !hasCurrentMarketPrice(row, now) ||
+        row.offer?.source === "컴퓨존" || fullPcBestCpu(row.cpu, row.product.name).excluded) continue;
+    const { key, gpu } = pcMarketGroup(row);
+    if (!gpu || gpu === "내장그래픽") continue;
+    const points = row.quality.score * 1.5 + row.priceComparison.points;
+    const previous = distinct.get(key);
+    if (!previous || points > previous.points) distinct.set(key, { row, points });
   }
-  const rows = [...distinct.values()];
+  const rows = [...distinct.values()].map(({ row }) => row);
+  if (!rows.length) return rows;
   const seed = Math.imul(Math.floor(now / 300_000), 2654435761) >>> 0;
-  const rotate = (items: FullPcBoardRow[]) => {
-    const offset = items.length ? seed % items.length : 0;
-    return [...items.slice(offset), ...items.slice(0, offset)];
-  };
-  return [...rotate(rows.filter(row => hasCurrentMarketPrice(row, now))), ...rotate(rows.filter(row => !hasCurrentMarketPrice(row, now)))].slice(0, 9);
+  const offset = seed % rows.length;
+  return [...rows.slice(offset), ...rows.slice(0, offset)].slice(0, 9);
 }
 
 export function parsePcBudget(raw: string): number | null {

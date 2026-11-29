@@ -17,17 +17,26 @@ const { default: fullPcSnapshot } = await import("../../src/content/fullPcVerifi
 const at = "2026-11-22T00:03:00Z";
 const now = Date.parse("2026-11-22T01:00:00Z");
 
-test("메인 후보는 서로 다른 모델 조합으로 묶고 인텔 14세대는 제외한다", () => {
+test("메인 베스트는 검증된 추천만 서로 다른 모델 조합으로 묶고 인텔 14세대는 제외한다", () => {
   const candidate = (id, cpu, gpu) => ({
     product: { id, category: "fullpc", name: cpu + " " + gpu }, cpu, gpu, total: 2000000, checkedToday: true,
     offer: { source: "G마켓", availability: "in-stock", availabilityCheckedAt: at },
+    recommendation: { amount: 200_000, percent: 9 },
+    priceComparison: { points: 40 },
+    quality: { score: 28 },
+    priceHold: null,
   });
   const a = candidate("a", "Ryzen 9600X", "GeForce RTX 5070 Ti 16GB");
   assert.deepEqual(pcMarketGroup(a), { key: "ryzen-9600x-rtx-5070-ti", label: "Ryzen 9600X + RTX 5070 Ti", gpu: "RTX 5070 TI" });
   assert.match(pcMarketGroup({ ...a, product: { ...a.product, category: "halfpc" } }).label, /외장 GPU 미포함/);
-  const list = homeMarketPcs([a, { ...a, product: { ...a.product, id: "duplicate" } },
+  const list = homeMarketPcs([{ ...a, product: { ...a.product, id: "lower-score" }, quality: { score: 27 } }, a,
     candidate("b", "Ryzen 9800X3D", "RTX 5080"), candidate("c", "Ryzen 7500F", "RTX 5060"),
-    candidate("d", "Intel Core i5-14600KF", "GeForce RTX 5060")], now);
+    candidate("d", "Intel Core i5-14600KF", "GeForce RTX 5060"),
+    { ...candidate("missing-components", "Ryzen 9700X", "RTX 5070 Ti"), recommendation: undefined },
+    { ...candidate("missing-price", "Ryzen 7800X3D", "RX 9070 XT"), priceComparison: undefined },
+    { ...candidate("partial-score", "Ryzen 9700X", "RTX 5080"), quality: { score: null, displayScore: 7 } },
+    { ...candidate("stale", "Ryzen 7900X", "RTX 5080"), checkedToday: false },
+    { ...candidate("power-unverified", "Ryzen 7600", "RTX 5070"), priceHold: "기본 파워 확인 필요" }], now);
   assert.deepEqual(list.map(row => row.product.id).sort(), ["a", "b", "c"]);
 });
 

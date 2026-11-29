@@ -36,11 +36,15 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
           const editorial = getPartEditorial(review.parts[slot]);
           const board = slot === "board" && !review.configurationConflict ? getBoardPartExpansion(review.parts.board) : undefined;
           const stateColor = failed.length ? "text-amber-100" : points >= 4 ? "text-cyan-100" : "text-white/70";
+          const nand = !review.configurationConflict ? facts.find(item => item.label === "낸드 유형")?.evidence?.[0] : undefined;
           const summary = hasAsrockRyzen9000Advisory(board, review.parts.cpu) ? asrockRyzen9000Advisory.title : board?.sharing ?? attention ?? (failed.length ? `미충족 · ${failed.map(item => item.label).join(", ")}` :
             facts.find(item => item.evidence && (item.label === "게이밍 등급" || item.label === "제조사 라인업"))?.evidence?.[0]);
           return <div key={slot} data-part-quality={slot} className="px-3 pt-3 sm:px-4">
             <div className="grid min-w-0 gap-x-3 gap-y-1 sm:grid-cols-[minmax(0,1fr)_auto]">
-              <span className="min-w-0 break-words"><span className="mr-2 font-semibold text-cyan-100">{PC_PARTS[slot]}</span>{" "}{review.parts[slot]}</span>
+              <span className="min-w-0 break-words">
+                <span className="mr-2 font-semibold text-cyan-100">{PC_PARTS[slot]}</span>{" "}{review.parts[slot]}
+                {slot === "storage" ? <span className="ml-2 text-xs text-cyan-100">· {nand ?? "TLC·QLC 미확인"}</span> : null}
+              </span>
               <span className={`text-xs sm:text-right sm:text-sm ${stateColor}`}>
                 <strong className="tabular-nums">{checked > 0 && !review.configurationConflict ? `${points}/5점` : "—"}</strong>
               </span>
@@ -74,7 +78,7 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
           </div>;
         })}
       </div>
-      <p className="text-xs text-white/70">추가 사양·평가 근거 확인 {quality.checkedOn} KST</p>
+      <p className="text-xs text-white/70">부품 평가 자료 업데이트 {quality.checkedOn} KST</p>
     </section>
     {review.costComparison && separateTotal !== null ? <details className="rounded-xl border border-white/15 p-4 text-white/80">
       <summary className="cursor-pointer font-medium text-cyan-100">개별 구매 확인 기록 {fmtWon(separateTotal)} · 부품 8종, 배송, 조립, 동일 보증·OS 조건</summary>
