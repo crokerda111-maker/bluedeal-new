@@ -5212,6 +5212,38 @@
         ]
       },
       "attention": "24GB는 16GB보다 여유가 있습니다. 게임과 방송·편집을 함께 하거나 듀얼채널을 원하면 출고 장수와 증설 조건을 확인하세요."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "PALIT GeForce RTX 5070 Ti GamingPro-S D7 16GB"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "RTX 5070 Ti · GDDR7 16GB · 256비트 메모리 버스입니다.",
+          "https://www.palit.com/palit/vgapro.php?id=5605&lang=en&pn=NE7507T019T2-GB2031U&tab=sp"
+        ],
+        "제조사 라인업": [
+          "GamingPro-S는 2.5슬롯 설계의 GamingPro 제품입니다.",
+          "https://www.palit.com/palit/vgapro.php?id=5605&lang=en&pn=NE7507T019T2-GB2031U&tab=sp"
+        ],
+        "냉각·전원": [
+          "331.9mm, 16핀 보조전원 1개, 권장 750W를 명시합니다.",
+          "https://www.palit.com/palit/vgapro.php?id=5605&lang=en&pn=NE7507T019T2-GB2031U&tab=sp"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/7497.jpg"
+        ],
+        "1": [
+          true,
+          "https://www.palit.com/palit/vgapro.php?id=5605&lang=en&pn=NE7507T019T2-GB2031U&tab=sp"
+        ]
+      },
+      "gpuCardGrade": "중급",
+      "attention": "이 모델은 길이가 331.9mm입니다. 출고 상태와 16핀 케이블이 옆판에 눌리지 않는지 확인하세요."
     }
   ]
 }

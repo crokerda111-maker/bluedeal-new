@@ -1,8 +1,30 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-11-30T23:28:00+09:00",
-  "generatedAt": "2026-11-30T23:28:00+09:00",
+  "updatedAt": "2026-11-30T23:37:00+09:00",
+  "generatedAt": "2026-11-30T23:37:00+09:00",
   "items": [
+    {
+      "id": "reviewed-fullpc-11st-9436482668-offer",
+      "name": "포유컴 7497 · 9800X3D · RTX 5070 Ti · 32GB · 512GB 완본체",
+      "spec": "7497 기본 구성 · DDR5-4800 32GB (16GB × 2) · JG WK NVMe 512GB · WIZMAX 850W Gold ATX 3.1 · FreeDOS",
+      "price": 4464950,
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "goCode": "lpBCwBjrsKfoCzc-",
+      "source": "11번가",
+      "seller": "포유컴퓨터",
+      "shippingFee": 0,
+      "shippingNote": "CJ대한통운 기본 무료배송 · 제주 4,000원, 도서산간 10,000원 추가",
+      "priceNote": "판매처에 기본 판매가와 4% 할인 표시가가 함께 표시됩니다. 추가 카드·광고 쿠폰·적립은 합산하지 않았습니다.",
+      "instantPrice": 4286260,
+      "instantNote": "포유컴 7497 기본 구성 1대의 판매처 4% 할인 표시가입니다. 주문서에서 적용 여부를 확인하세요.",
+      "officialUrl": null,
+      "checkedAt": "2026-11-30T23:37:00+09:00",
+      "updatedAt": "2026-11-30T23:37:00+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-11-30T23:37:00+09:00"
+    },
     {
       "id": "reviewed-fullpc-gmarket-4507947713-offer",
       "name": "퍼플랩 AX78-R97 · 7800X3D · RX 9070 · 24GB · 1TB 완본체",

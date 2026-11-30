@@ -3752,5 +3752,85 @@
     },
     "comparisonStatus": "동일 부품 8개의 당일 구매 비용과 같은 보증 조건의 조립비가 확보되면 절약률을 계산합니다.",
     "priceOption": "AX78-R97 기본 구성 · KLEVV DDR5-5600 CL46 24GB · ASRock B650M PG Lightning · CN700 Pro 1TB · Zalman MegaMax II 800W Bronze"
+  },
+  {
+    "productId": "reviewed-fullpc-11st-9436482668",
+    "condition": "포유컴 7497 · 11번가 기본 32GB·512GB 구성",
+    "checkedOn": "2026-11-30",
+    "sellerUrl": "https://www.11st.co.kr/products/9436482668",
+    "partsUrl": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/7497.jpg",
+    "gpuSource": "https://www.palit.com/palit/vgapro.php?id=5605&lang=en&pn=NE7507T019T2-GB2031U&tab=sp",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "gpu": "PALIT GeForce RTX 5070 Ti GamingPro-S D7 16GB",
+      "board": "GIGABYTE B850M GAMING X (Wi-Fi 6E 표기)",
+      "ram": "지티엠코리아 DDR5-4800 32GB (16GB × 2)",
+      "storage": "제이지이노베이션 JG WK M.2 NVMe 512GB",
+      "psu": "마이크로닉스 WIZMAX 850W 80PLUS Gold ATX 3.1",
+      "cooler": "3RSYS Socoool RC1400 Quiet 쌍철봉 (블랙)",
+      "case": "ZALMAN i8 백사십 터보"
+    },
+    "quantities": {
+      "ram": 2
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          null
+        ],
+        "fact": "판매처 Wi-Fi 6E 표기 · 제조사 사양의 DDR5 4슬롯·스토리지 M.2 2개",
+        "url": "https://www.gigabyte.com/us/Motherboard/B850M-GAMING-X-WIFI6E-rev-11/sp"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "DDR5-4800 32GB · 16GB 두 장",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/7497.jpg"
+      },
+      "storage": {
+        "results": [
+          false,
+          null
+        ],
+        "fact": "JG WK 512GB · M.2 NVMe",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/7497.jpg"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "WIZMAX 정격 850W · ATX 3.1 · Gold · PALIT 권장 750W 충족",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/7497.jpg"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "RC1400 Quiet 쌍철봉 · AM5 듀얼타워 공랭",
+        "url": "https://3rshop.co.kr/front/productdetail.php?code=028014000000&productcode=028014000000000093"
+      },
+      "case": {
+        "results": [
+          null,
+          null
+        ],
+        "fact": "포유컴 7497 판매처 표의 잘만 i8 백사십 터보",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/7497.jpg"
+      }
+    },
+    "notes": [
+      "512GB SSD는 게임을 여러 개 설치할 때 공간이 부족해질 수 있습니다.",
+      "판매처 부품표의 32GB는 16GB 모듈 두 장입니다. 출고 메인보드 리비전과 보증 범위를 확인하세요."
+    ],
+    "comparisonStatus": "같은 부품 8개의 당일 구매 비용과 이 판매 옵션의 보증·조립 조건을 확인한 뒤 절약률을 계산합니다.",
+    "priceOption": "7497 기본 구성 · DDR5-4800 32GB (16GB × 2) · JG WK NVMe 512GB · WIZMAX 850W Gold ATX 3.1 · FreeDOS"
   }
 ]

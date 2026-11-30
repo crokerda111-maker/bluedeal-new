@@ -492,5 +492,140 @@
       }
     ],
     "referenceCode": "BD-F94AB7C969"
+  },
+  {
+    "id": "reviewed-fullpc-11st-9436482668",
+    "name": "포유컴 7497 · 9800X3D · RTX 5070 Ti · 32GB · 512GB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "포유컴",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "9800X3D · RTX 5070 Ti 16GB",
+      "DDR5 32GB (16GB×2)",
+      "850W Gold ATX 3.1"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 7 9800X3D"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "PALIT GeForce RTX 5070 Ti GamingPro-S D7 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "GIGABYTE B850M GAMING X (Wi-Fi 6E 표기)"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "지티엠코리아 DDR5-4800 32GB (16GB × 2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "제이지이노베이션 JG WK M.2 NVMe 512GB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "마이크로닉스 WIZMAX 850W 80PLUS Gold ATX 3.1"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "3RSYS Socoool RC1400 Quiet 쌍철봉 (블랙)"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "ZALMAN i8 백사십 터보"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "FreeDOS · Windows 미포함"
+      }
+    ],
+    "description": "Ryzen 7 9800X3D와 PALIT RTX 5070 Ti GamingPro-S에 16GB 메모리 두 장(총 32GB)과 850W Gold 파워를 조합했습니다. 기본 SSD는 512GB여서 여러 대형 게임을 설치한다면 저장공간 추가 비용을 함께 보세요.",
+    "notes": [
+      "판매처 부품표의 메모리는 16GB 두 장이며 DDR5-4800입니다. 메인보드는 Wi-Fi 6E 표기이며 출고 리비전은 주문 전에 확인하세요.",
+      "포유컴퓨터의 맞춤PC 일반 안내는 구성부품 기본 1년 무상 A/S입니다. 이 11번가 상품의 출장비·배송비 및 세부 보증 범위는 판매처에 확인하세요.",
+      "FreeDOS 기본 구성입니다. Windows는 별도로 설치해야 합니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "7497",
+    "sources": [
+      {
+        "label": "11번가 · 포유컴퓨터 판매 페이지",
+        "url": "https://www.11st.co.kr/products/9436482668",
+        "kind": "retailer-listing",
+        "observedAt": "2026-11-30T23:37:00+09:00"
+      },
+      {
+        "label": "포유컴 7497 기본 부품표",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/7497.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-11-30T23:37:00+09:00"
+      },
+      {
+        "label": "PALIT GamingPro-S 공식 사양",
+        "url": "https://www.palit.com/palit/vgapro.php?id=5605&lang=en&pn=NE7507T019T2-GB2031U&tab=sp",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-11-30T23:37:00+09:00"
+      },
+      {
+        "label": "포유컴퓨터 맞춤PC A/S 안내",
+        "url": "https://www.foryoucom.co.kr/shop/customer.html?incurl=customer_04.php",
+        "kind": "retailer-listing",
+        "observedAt": "2026-11-30T23:37:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-11-30T23:37:00+09:00",
+    "strengths": [
+      {
+        "title": "RTX 5070 Ti와 권장 출력을 충족하는 850W 파워",
+        "detail": "PALIT GamingPro-S 제조사 권장 출력은 750W입니다. 판매처 표의 850W ATX 3.1 파워는 이 권장 출력을 충족합니다.",
+        "conditions": "포유컴 7497 기본 장착 부품",
+        "sources": [
+          {
+            "label": "포유컴 7497 기본 부품표",
+            "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/7497.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-11-30T23:37:00+09:00"
+          },
+          {
+            "label": "PALIT GamingPro-S 공식 사양",
+            "url": "https://www.palit.com/palit/vgapro.php?id=5605&lang=en&pn=NE7507T019T2-GB2031U&tab=sp",
+            "kind": "manufacturer-support",
+            "observedAt": "2026-11-30T23:37:00+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "기본 SSD 512GB",
+        "summary": "대형 게임과 녹화 영상 등을 함께 보관하면 공간이 빨리 찰 수 있습니다.",
+        "conditions": "기본 JG WK 512GB 구성",
+        "action": "주로 사용하는 게임 크기와 추가 SSD 비용을 함께 비교하세요.",
+        "sources": [
+          {
+            "label": "포유컴 7497 기본 부품표",
+            "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/7497.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-11-30T23:37:00+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-9436482668-offer",
+        "merchant": "11번가",
+        "seller": "포유컴퓨터",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-9436482668-offer"
+      }
+    ],
+    "referenceCode": "BD-6DAD21DA36"
   }
 ]
