@@ -1058,12 +1058,38 @@
         "FASTRO MS150 M.2 NVMe 1000GB"
       ],
       "facts": {
+        "낸드 유형": [
+          "제조사 MS-150 1TB 데이터시트 기준 삼성 V5 3D TLC.",
+          "https://gzhls.at/blob/ldb/9/7/c/6/def172d7d3587d0c447a2194bcf520a3508c.pdf"
+        ],
+        "DRAM": [
+          "데이터시트의 SM2263XT와 HMB 사양은 시스템 메모리를 이용하는 설계입니다.",
+          "https://gzhls.at/blob/ldb/9/7/c/6/def172d7d3587d0c447a2194bcf520a3508c.pdf"
+        ],
         "순차 읽기·쓰기": [
-          "동일 제품명인 MEGA FASTRO MS150 1TB 시험 자료의 표기 사양은 PCIe 3.0, 2,400/1,700MB/s입니다.",
-          "https://www.youtube.com/watch?v=CiRDPs8Kwck"
+          "PCIe 3.0 ×4, 최대 읽기 2,400MB/s·쓰기 1,700MB/s.",
+          "https://gzhls.at/blob/ldb/9/7/c/6/def172d7d3587d0c447a2194bcf520a3508c.pdf"
+        ],
+        "내구성·보증": [
+          "제조사 MS-150 1TB 데이터시트 기준 700TBW.",
+          "https://gzhls.at/blob/ldb/9/7/c/6/def172d7d3587d0c447a2194bcf520a3508c.pdf"
         ]
       },
-      "attention": "순차 속도·DRAM·내구성 자료 부족"
+      "attention": "데이터시트상 TLC에 HMB를 사용합니다. 게임 저장용으로 쓸 수 있지만 큰 파일을 자주 옮기면 순차 속도가 아쉬울 수 있습니다.",
+      "verified": {
+        "1": [
+          true,
+          "https://gzhls.at/blob/ldb/9/7/c/6/def172d7d3587d0c447a2194bcf520a3508c.pdf"
+        ],
+        "2": [
+          false,
+          "https://gzhls.at/blob/ldb/9/7/c/6/def172d7d3587d0c447a2194bcf520a3508c.pdf"
+        ],
+        "3": [
+          false,
+          "https://gzhls.at/blob/ldb/9/7/c/6/def172d7d3587d0c447a2194bcf520a3508c.pdf"
+        ]
+      }
     },
     {
       "slot": "psu",
@@ -2236,8 +2262,8 @@
       ],
       "facts": {
         "방열·팬": [
-          "듀얼타워 공랭입니다. 제조사 표기 팬 수치는 조립된 본체 실측과 구분합니다.",
-          "https://www.darkflash.co.kr/product/detail2.html?cate_no=56&display_group=1&product_no=1012"
+          "듀얼타워 공랭 · 6개 히트파이프 · 120mm 팬 · 높이 154.5mm. 팬 소음 제조사 표기는 30.2dBA입니다.",
+          "https://www.darkflash.com/product/d31-pro"
         ],
         "장착·간섭": [
           "9800X3D 사용기에서 높은 방열판 램과 전면 팬이 닿아 팬을 올려 장착했습니다.",
@@ -2245,6 +2271,10 @@
         ]
       },
       "verified": {
+        "0": [
+          true,
+          "https://www.darkflash.com/product/d31-pro"
+        ],
         "1": [
           true,
           "https://www.darkflash.co.kr/product/detail2.html?cate_no=56&display_group=1&product_no=1012"
@@ -2256,7 +2286,8 @@
       "slot": "case",
       "names": [
         "darkFlash DK900 Air MESH RGB 세븐팬 블랙",
-        "darkFlash DK900 Air MESH RGB 세븐팬"
+        "darkFlash DK900 Air MESH RGB 세븐팬",
+        "darkFlash DK900 Air MESH RGB 세븐팬 화이트"
       ],
       "facts": {
         "흡기·팬": [
@@ -4883,6 +4914,225 @@
         ]
       },
       "attention": "850W로 이 카드의 권장 용량을 충족합니다. 케이블이 고정형이고 효율은 Bronze급이라 선정리와 전력 효율을 중요하게 보면 아쉽습니다."
+    },
+    {
+      "slot": "cpu",
+      "names": [
+        "AMD Ryzen 5 7500X3D"
+      ],
+      "facts": {
+        "게이밍 등급": [
+          "3D V-Cache를 갖춘 6코어 게임용 CPU입니다.",
+          "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500x3d.html"
+        ],
+        "코어·캐시": [
+          "Zen 4 · 6코어 12스레드 · L3 96MB · 65W TDP · 화면 출력용 내장 그래픽 · AM5와 DDR5.",
+          "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500x3d.html"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500x3d.html"
+        ],
+        "1": [
+          false,
+          "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500x3d.html"
+        ],
+        "3": [
+          true,
+          "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500x3d.html"
+        ]
+      },
+      "attention": "게임용 3D V-Cache가 장점입니다. 게임과 CPU 인코딩·렌더링을 동시에 돌리면 8코어급보다 여유가 적습니다."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "MANLI GeForce RTX 5070 Ti Polar Fox OC D7 16GB"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "RTX 5070 Ti · GDDR7 16GB. QHD 고주사율이나 4K에서 옵션을 조절해 쓰는 구성입니다.",
+          "https://manli.com/upload/2025/02/21/ia6jjubxrm9p51740104550.pdf"
+        ],
+        "제조사 라인업": [
+          "MANLI의 화이트 Polar Fox OC로, 3팬과 유휴 상태 팬 정지 기능을 갖췄습니다.",
+          "https://manli.com/upload/2025/02/21/ia6jjubxrm9p51740104550.pdf"
+        ],
+        "냉각·전원": [
+          "16핀 보조전원 1개, 제조사 권장 파워 750W.",
+          "https://manli.com/upload/2025/02/21/ia6jjubxrm9p51740104550.pdf"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://manli.com/upload/2025/02/21/ia6jjubxrm9p51740104550.pdf"
+        ],
+        "1": [
+          true,
+          "https://manli.com/upload/2025/02/21/ia6jjubxrm9p51740104550.pdf"
+        ]
+      },
+      "attention": "같은 RTX 5070 Ti 중 화이트 3팬 OC 모델입니다. 이 완본체는 동봉 배송이므로 수령 후 GPU 장착과 16핀 연결이 필요합니다.",
+      "gpuCardGrade": "상급"
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "GIGABYTE Radeon RX 9070 GRE GAMING OC D6 12GB"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "RX 9070 GRE · GDDR6 12GB, 192비트. 높은 해상도와 텍스처에서는 16GB 모델보다 여유가 적습니다.",
+          "https://www.gigabyte.com/kr/Graphics-Card/GV-R907GREGAMING-OC-12GD/sp"
+        ],
+        "제조사 라인업": [
+          "GIGABYTE GAMING OC 라인으로 팩토리 오버클럭이 적용돼 있습니다.",
+          "https://www.gigabyte.com/kr/Graphics-Card/GV-R907GREGAMING-OC-12GD/sp"
+        ],
+        "냉각·전원": [
+          "길이 288mm · PCIe 8핀 2개 · 제조사 권장 파워 750W.",
+          "https://www.gigabyte.com/kr/Graphics-Card/GV-R907GREGAMING-OC-12GD/sp"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.gigabyte.com/kr/Graphics-Card/GV-R907GREGAMING-OC-12GD/sp"
+        ],
+        "1": [
+          true,
+          "https://www.gigabyte.com/kr/Graphics-Card/GV-R907GREGAMING-OC-12GD/sp"
+        ]
+      },
+      "attention": "QHD용으로 볼 만한 12GB 카드입니다. 이 완본체는 GPU 동봉 배송으로 수령 후 장착이 필요합니다.",
+      "gpuCardGrade": "중급"
+    },
+    {
+      "slot": "board",
+      "names": [
+        "GIGABYTE B850M DS3H"
+      ],
+      "facts": {
+        "전원부": [
+          "rev. 1.0 공식 사양은 8+2+2(코어부 4+4 병렬), 60A DrMOS입니다.",
+          "https://www.gigabyte.com/kr/Motherboard/B850M-DS3H-rev-10"
+        ],
+        "PCIe·레인 공유": [
+          "Ryzen 7000에서 그래픽카드 PCIe 5.0 ×16, CPU 직결 M.2 두 개(PCIe 5.0 ×4와 PCIe 4.0 ×4), 2.5GbE 유선랜.",
+          "https://www.gigabyte.com/kr/Motherboard/B850M-DS3H-rev-10/sp"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.gigabyte.com/kr/Motherboard/B850M-DS3H-rev-10/sp"
+        ],
+        "1": [
+          false,
+          "https://www.gigabyte.com/kr/Motherboard/B850M-DS3H-rev-10/sp"
+        ],
+        "2": [
+          true,
+          "https://www.gigabyte.com/kr/Motherboard/B850M-DS3H-rev-10/sp"
+        ],
+        "3": [
+          true,
+          "https://www.gigabyte.com/kr/Motherboard/B850M-DS3H-rev-10/sp"
+        ]
+      },
+      "attention": "DDR5 슬롯은 4개라 증설하기 쉽습니다. M.2는 2개여서 NVMe SSD를 3개 이상 쓰려면 추가 카드가 필요합니다."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "FASTRO DDR5-5600 32GB (16GB × 2)"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "DDR5-5600 CL46-46-46-90, 1.10V, 방열판 없는 16GB UDIMM 두 장.",
+          "https://cynexpc.com/shop/product_detail.html?pd_no=205373"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://cynexpc.com/shop/product_detail.html?pd_no=205373"
+        ],
+        "1": [
+          true,
+          "https://cynexpc.com/shop/product_detail.html?pd_no=205373"
+        ],
+        "2": [
+          false,
+          "https://cynexpc.com/shop/product_detail.html?pd_no=205373"
+        ]
+      },
+      "attention": "16GB 두 장이면 게임과 브라우저를 함께 켤 때 여유가 있습니다. 메모리에 민감한 게임은 DDR5-6000 저지연 구성과 차이가 날 수 있습니다."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "darkFlash 퍼펙트모스트 850W 80 PLUS Gold 풀모듈러 ATX 3.1 화이트"
+      ],
+      "facts": {
+        "모듈러": [
+          "850W ATX 3.1, 풀모듈러 및 80 PLUS Gold입니다.",
+          "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/34763/"
+        ],
+        "보증·이슈": [
+          "국내 수입사가 화이트를 포함한 850W 모델에 ETA Platinum·LAMBDA A− 인증을 안내합니다. 단품 무상 보증은 10년입니다.",
+          "https://darkflash.co.kr/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/8/40796/"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/34763/"
+        ],
+        "2": [
+          true,
+          "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/34763/"
+        ],
+        "3": [
+          true,
+          "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/34763/"
+        ],
+        "4": [
+          true,
+          "https://darkflash.co.kr/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/8/40796/"
+        ]
+      },
+      "attention": "풀모듈러 골드 파워이며 이 GPU 제조사의 권장 출력 750W를 넘습니다. 그래픽카드 장착에 이 파워 전용 케이블을 사용하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "darkFlash Ellsworth D31 PRO ARGB 화이트"
+      ],
+      "facts": {
+        "방열·팬": [
+          "듀얼타워 공랭 · 6개 히트파이프 · 120mm 팬 · 높이 154.5mm. 팬 소음 제조사 표기는 30.2dBA입니다.",
+          "https://www.darkflash.com/product/d31-pro"
+        ],
+        "장착·간섭": [
+          "높은 방열판을 단 램으로 바꾸면 전면 팬 위치와 케이스 높이 한도를 함께 확인하세요.",
+          "https://www.darkflash.com/product/d31-pro"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.darkflash.com/product/d31-pro"
+        ],
+        "1": [
+          true,
+          "https://www.darkflash.com/product/d31-pro"
+        ]
+      },
+      "attention": "냉각 면적을 늘린 듀얼타워입니다. 높은 램 때문에 전면 팬을 올릴 때는 케이스 높이 한도를 확인하세요."
     }
   ]
 }
