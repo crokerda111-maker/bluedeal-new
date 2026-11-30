@@ -3832,5 +3832,169 @@
     ],
     "comparisonStatus": "같은 부품 8개의 당일 구매 비용과 이 판매 옵션의 보증·조립 조건을 확인한 뒤 절약률을 계산합니다.",
     "priceOption": "7497 기본 구성 · DDR5-4800 32GB (16GB × 2) · JG WK NVMe 512GB · WIZMAX 850W Gold ATX 3.1 · FreeDOS"
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-4827531814",
+    "condition": "서린 SRC0042_261120 · G마켓 기본 블랙 16GB × 1·1TB 구성",
+    "checkedOn": "2026-12-01",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4827531814",
+    "partsUrl": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0042_261120_components_m.jpg",
+    "gpuSource": "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500F 멀티팩",
+      "gpu": "Leadtek WinFast RTX 5060 Ti HURRICANE D7 8GB",
+      "board": "GIGABYTE B650M K 피씨디렉트",
+      "ram": "GeIL PRISTINE V DDR5-5200 CL42 16GB × 1",
+      "storage": "AGI AI818 M.2 NVMe 서린 1TB",
+      "psu": "MSI MAG A600DN 80 PLUS Standard",
+      "cooler": "Thermalright Assassin X 120 Refined SE 서린",
+      "case": "LIAN LI LANCOOL 207 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개 · PCIe 4.0 M.2 슬롯 2개 · 2.5GbE",
+        "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-10/sp"
+      },
+      "ram": {
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "fact": "GeIL DDR5-5200 CL42 16GB 한 장",
+        "url": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0042_261120_components_m.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AGI AI818 1TB · PCIe 4.0 ×4 NVMe",
+        "url": "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          false
+        ],
+        "fact": "MSI 600W · Leadtek 최소 600W · 80 PLUS Standard",
+        "url": "https://www.msi.com/Power-Supply/MAG-A600DN/Specification"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "AM5 지원 싱글타워 공랭 · 120mm 팬 · 6mm 히트파이프 4개",
+        "url": "https://www.thermalright.com/product/assassin-x-120-refined-se/"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "LANCOOL 207 블랙 · 전면 메시 · 기본 팬 4개",
+        "url": "https://lian-li.com/product/lancool-207/"
+      }
+    },
+    "notes": [
+      "기본 RAM은 16GB 한 장입니다. 게임과 영상 편집·방송을 함께 켜면 용량과 메모리 대역폭 여유가 줄 수 있습니다.",
+      "리드텍 그래픽카드는 8GB 모델입니다. 고해상도 텍스처를 쓰거나 QHD로 올릴 때는 게임에 따라 그래픽 설정을 조정해야 할 수 있습니다.",
+      "정격 600W 파워는 기본 그래픽카드의 최소 요구 출력과 같습니다. 소비전력이 더 큰 그래픽카드로 바꾸면 파워와 보조전원도 함께 확인하세요.",
+      "판매처는 부품 수급으로 변경이 필요할 때 주문자 확인 후 진행한다고 안내합니다. 기본 구성은 FreeDOS이며 Windows 라이선스는 별도입니다."
+    ],
+    "priceOption": "SRC0042_261120 · GeIL DDR5-5200 CL42 16GB × 1 · Leadtek RTX 5060 Ti 8GB · AGI AI818 1TB · MSI MAG A600DN · FreeDOS",
+    "comparisonStatus": "동일 부품의 당일 배송 포함 구매가와 동일 조건 조립·보증 비용이 확보되면 절약률을 계산합니다.",
+    "verdict": "전면 메시 케이스와 1TB SSD를 기본 제공합니다. 8GB 그래픽카드와 RAM 16GB 한 장은 장시간 게임·방송을 병행하거나 QHD 고해상도 텍스처를 쓸 때 고려할 부분입니다. 기본 파워는 현재 카드 권장 출력에 맞춰져 있습니다."
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-4379169920",
+    "condition": "퍼플랩 AX78-FX570TA · G마켓 기본 32GB (16GB × 2)·1TB 구성",
+    "checkedOn": "2026-12-01",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4379169920",
+    "partsUrl": "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/RTX50/AX78-FX570TA/AX78-FX570TA_04.jpg",
+    "gpuSource": "https://www.palit.com/palit/vgapro.php?id=5605&lang=en&pn=NE7507T019T2-GB2031U&tab=sp",
+    "parts": {
+      "cpu": "AMD Ryzen 7 7800X3D (국내 정품 표기)",
+      "gpu": "PALIT GeForce RTX 5070 Ti GamingPro-S D7 16GB",
+      "board": "GIGABYTE B650M K",
+      "ram": "ESSENCORE KLEVV DDR5-5600 CL46 32GB (16GB × 2)",
+      "storage": "ADATA LEGEND 960 PCIe 4.0 NVMe 1TB",
+      "psu": "Cooler Master MWE GOLD 850 V3 ATX 3.1",
+      "cooler": "3RSYS Socoool RC1400 Quiet 쌍철봉",
+      "case": "darkFlash DRX70 MESH RGB 강화유리 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 DIMM 4개 · PCIe 4.0 M.2 2개 · 2.5GbE",
+        "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-10/sp"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "KLEVV DDR5-5600 CL46 · 16GB × 2",
+        "url": "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/RTX50/AX78-FX570TA/AX78-FX570TA_04.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "ADATA LEGEND 960 1TB · PCIe 4.0 NVMe",
+        "url": "https://webapi3.adata.com/storage/downloadfile/datasheet_legend_960_pcie_gen4_x4_m2_2280_ssd_20250630.pdf"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "정격 850W · Palit 권장 750W · ATX 3.1 · Gold",
+        "url": "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/RTX50/AX78-FX570TA/AX78-FX570TA_04.jpg"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 호환 듀얼타워 · 높이 151mm",
+        "url": "https://www.3rsys.com/shop/item.php?ca_id=102010&it_id=1742184774&page=1"
+      },
+      "case": {
+        "results": [
+          null,
+          true
+        ],
+        "fact": "DRX70 전면 메시 케이스",
+        "url": "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/RTX50/AX78-FX570TA/AX78-FX570TA_04.jpg"
+      }
+    },
+    "notes": [
+      "판매처 부품표 기준 DDR5 16GB 두 장이며 Windows는 판매 페이지의 추가 옵션입니다.",
+      "그래픽카드는 파손 방지를 위해 본체에 장착하지 않은 상태로 별도 발송될 수 있습니다. 수령 후 장착 지원 여부를 확인하세요.",
+      "파워의 표기 정격은 850W로 Palit의 권장 750W를 충족합니다. 정확한 파워 품번과 모듈러 여부는 출고 구성을 확인하세요."
+    ],
+    "purchaseTerms": {
+      "os": "Windows 미포함 · 별도 구매 옵션",
+      "warranty": "퍼플랩 신품 기준 구매일부터 하드웨어 무상 A/S 1년 · 사용자 과실·소프트웨어 등 제외",
+      "source": "https://perflab.co.kr/article/as-%EB%AC%B8%EC%9D%98/5/60/"
+    },
+    "priceOption": "AX78-FX570TA 기본 구성 · KLEVV DDR5-5600 CL46 32GB (16GB × 2) · Palit RTX 5070 Ti GamingPro-S 16GB · ADATA LEGEND 960 1TB",
+    "comparisonStatus": "같은 부품의 당일 개별 구매가와 동일한 보증·조립 비용을 확인하면 절약률을 계산합니다.",
+    "verdict": "7800X3D와 16GB 그래픽카드에 RAM 32GB 두 장, DRAM 탑재 LEGEND 960 1TB를 조합했습니다. 그래픽카드 별도 배송 여부와 Windows 추가 비용을 확인하세요."
   }
 ]

@@ -5244,6 +5244,109 @@
       },
       "gpuCardGrade": "중급",
       "attention": "이 모델은 길이가 331.9mm입니다. 출고 상태와 16핀 케이블이 옆판에 눌리지 않는지 확인하세요."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "Leadtek WinFast RTX 5060 Ti HURRICANE D7 8GB"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "RTX 5060 Ti 8GB GDDR7입니다. 고해상도 고화질 텍스처를 쓰면 VRAM 여유가 줄 수 있습니다.",
+          "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail"
+        ],
+        "제조사 라인업": [
+          "HURRICANE의 길이는 240mm입니다. 금속 백플레이트를 적용했습니다.",
+          "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail"
+        ],
+        "냉각·전원": [
+          "최대 180W, 제조사 최소 파워 600W입니다. 실제 카드의 보조전원 단자를 확인하세요.",
+          "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail"
+        ],
+        "1": [
+          false,
+          "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail"
+        ]
+      }
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "GeIL PRISTINE V DDR5-5200 CL42 16GB × 1"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "DDR5-5200 CL42 16GB 모듈 한 장입니다.",
+          "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0042_261120_components_m.jpg"
+        ],
+        "A/S": [
+          "서린 정식 유통 16GB 단품의 품질보증 표기는 라이프타임입니다. 실제 접수 시 유통 라벨과 구매 증빙을 확인하세요.",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1050615"
+        ]
+      },
+      "verified": {
+        "4": [
+          true,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1050615"
+        ]
+      },
+      "attention": "RAM 16GB 한 장이라 게임과 방송·편집을 함께 켜면 용량과 대역폭이 빠듯할 수 있습니다."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "MSI MAG A600DN 80 PLUS Standard"
+      ],
+      "facts": {
+        "모듈러": [
+          "케이블 고정형입니다. 120mm 하이드로 베어링 팬을 사용합니다.",
+          "https://www.msi.com/Power-Supply/MAG-A600DN/Specification"
+        ]
+      },
+      "verified": {
+        "2": [
+          false,
+          "https://www.msi.com/Power-Supply/MAG-A600DN/Specification"
+        ],
+        "3": [
+          false,
+          "https://www.msi.com/Power-Supply/MAG-A600DN/Specification"
+        ]
+      },
+      "attention": "정격 600W로 기본 그래픽카드 제조사의 최소 권장치에 맞습니다. 그래픽카드 교체 시 출력과 케이블 규격을 비교하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "Thermalright Assassin X 120 Refined SE 서린"
+      ],
+      "facts": {
+        "방열·팬": [
+          "120mm 팬 1개, 6mm 히트파이프 4개의 높이 148mm 싱글타워 공랭입니다.",
+          "https://www.thermalright.com/product/assassin-x-120-refined-se/"
+        ],
+        "장착·간섭": [
+          "판매처가 AM5 CPU와 같이 조립한 구성입니다. 케이스의 제조사 공랭 장착 높이는 180mm입니다.",
+          "https://lian-li.com/product/lancool-207/"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.thermalright.com/product/assassin-x-120-refined-se/"
+        ],
+        "1": [
+          false,
+          "https://www.thermalright.com/product/assassin-x-120-refined-se/"
+        ]
+      },
+      "attention": "120mm 싱글타워입니다. 장시간 렌더링이나 고발열 CPU로 바꿀 계획이면 부하 온도와 소음을 비교하세요."
     }
   ]
 }
