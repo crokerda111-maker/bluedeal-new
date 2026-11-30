@@ -1224,14 +1224,33 @@
       ],
       "facts": {
         "방열·팬": [
-          "판매표의 듀얼타워 공랭 구성. LGA1700 방식으로 장착.",
-          "https://cynex.hgodo.com/cynexpc/db/event/mos/CY146KF5616G1000G_261102.jpg"
+          "AM5·AM4 및 LGA1851·1700 지원 듀얼타워 공랭입니다. 120mm 팬 두 개를 사용합니다.",
+          "https://ultimake.co.kr/press/23767"
         ],
         "장착·간섭": [
-          "메모리·옆판과 앞쪽 팬 간섭, 부하 시 팬 곡선을 확인하세요.",
-          "https://cynex.hgodo.com/cynexpc/db/event/mos/CY146KF5616G1000G_261102.jpg"
+          "높이 153mm입니다. 앞쪽 팬을 올릴 때는 램과 옆판에 남는 공간을 확인하세요.",
+          "https://ultimake.co.kr/press/23767"
+        ],
+        "보증·이슈": [
+          "공식 유통품은 팬 포함 국내 무상 5년입니다.",
+          "https://ultimake.co.kr/press/23767"
         ]
-      }
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://ultimake.co.kr/press/23767"
+        ],
+        "1": [
+          true,
+          "https://ultimake.co.kr/press/23767"
+        ],
+        "2": [
+          true,
+          "https://ultimake.co.kr/press/23767"
+        ]
+      },
+      "attention": "153mm 듀얼타워입니다. 램에 높은 방열판을 추가하면 앞쪽 팬을 올릴 수 있는지 확인하세요."
     },
     {
       "slot": "cooler",
@@ -4724,6 +4743,146 @@
         ]
       },
       "attention": "그래픽카드를 교체할 때 길이 325mm, 파워는 길이 150mm 한도를 확인하세요."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "PowerColor Radeon RX 9070 XT Reaper D6 16GB"
+      ],
+      "facts": {
+        "제조사 라인업": [
+          "Reaper는 PowerColor RX 9070 XT의 기본형 라인입니다.",
+          "https://powercolor.com/faq.htm"
+        ],
+        "냉각·전원": [
+          "공식 파워 권장은 750W입니다. 씨넥스 판매 옵션은 미장착 상태로 배송됩니다.",
+          "https://www.powercolor.com/product-detail212.htm"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.powercolor.com/product-detail212.htm"
+        ],
+        "1": [
+          true,
+          "https://www.powercolor.com/product-detail212.htm"
+        ]
+      },
+      "gpuCardGrade": "하급",
+      "attention": "같은 RX 9070 XT 중 가격을 낮춘 기본형입니다. 이 완본체 옵션은 카드 장착이 필요합니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "ASUS PRIME B850M-A-CSM"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "Ryzen 7000·9000 기준 그래픽 슬롯은 PCIe 5.0 x16이고 NVMe M.2 3개를 지원합니다. M.2는 Gen5 1개와 Gen4 2개입니다.",
+          "https://www.asus.com/jp/motherboards-components/motherboards/csm/prime-b850m-a-csm/techspec/"
+        ],
+        "BIOS·이슈": [
+          "DDR5 슬롯 4개와 2.5GbE 유선랜을 지원합니다. CPU 지원표에서 사용할 CPU의 BIOS 버전을 확인하세요.",
+          "https://www.asus.com/jp/motherboards-components/motherboards/csm/prime-b850m-a-csm/techspec/"
+        ]
+      },
+      "verified": {
+        "3": [
+          true,
+          "https://www.asus.com/jp/motherboards-components/motherboards/csm/prime-b850m-a-csm/techspec/"
+        ]
+      },
+      "attention": "M.2가 3개라 SSD 확장에 좋습니다. 무선 네트워크가 필요하면 별도 어댑터가 필요합니다."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "SK hynix PC801 M.2 NVMe 1TB"
+      ],
+      "facts": {
+        "낸드 유형": [
+          "SK hynix PC801 제품군은 176단 V7 낸드를 사용합니다.",
+          "https://product.skhynix.com/products/ssd/cssd/pc801_bc901.go?appTypCd=APX02"
+        ],
+        "순차 읽기·쓰기": [
+          "제조사는 제품군 최대 순차 읽기 7,000MB/s를 표기합니다. 판매 구성의 세부 부품번호별 수치는 확인이 필요합니다.",
+          "https://product.skhynix.com/products/ssd/cssd/pc801_bc901.go?appTypCd=APX02"
+        ],
+        "내구성·보증": [
+          "이 완본체의 PC801은 판매처 보증 범위를 확인하세요.",
+          "https://cynex.hgodo.com/cynexpc/etc/as.jpg"
+        ]
+      },
+      "attention": "PCIe 4.0 OEM SSD 1TB입니다. 단품으로 따로 구매할 때는 동일 모델 번호와 보증 주체를 확인하세요."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "마이크로닉스 Classic II EV 850W 80PLUS Gold 풀모듈러 ATX3.1"
+      ],
+      "facts": {
+        "모듈러": [
+          "850W 풀모듈러 모델이며 Cybenetics ATX 3.1 과도 부하 시험을 통과했습니다.",
+          "https://www.cybenetics.com/evaluations/psus/3293/en/"
+        ],
+        "소음": [
+          "230V의 1,450개 이상 부하 조합에서 평균 28.76dBA였습니다. 정격 출력 80~100% 구간 평균은 35.2dBA입니다.",
+          "https://www.cybenetics.com/evaluations/psus/3293/en/"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://www.cybenetics.com/evaluations/psus/3293/en/"
+        ],
+        "3": [
+          true,
+          "https://www.cybenetics.com/evaluations/psus/3293/en/"
+        ],
+        "4": [
+          true,
+          "https://www.cybenetics.com/evaluations/psus/3293/en/"
+        ]
+      },
+      "psuNoise": {
+        "voltage": 230,
+        "averageDbA": 28.76,
+        "measuredOn": "2026-06-08",
+        "source": "https://www.cybenetics.com/evaluations/psus/3293/en/"
+      },
+      "attention": "230V 시험 평균 28.76dBA로 보통 부하에서 비교적 조용합니다. 정격에 가까운 부하에서는 팬 소음이 더 커집니다."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "NEWZEN SKULL 850EM 80PLUS브론즈 ATX3.1 블랙"
+      ],
+      "facts": {
+        "모듈러": [
+          "850W ATX 3.1 80 PLUS Bronze 모델입니다. 카드 권장 용량에 맞지만 케이블은 고정형입니다.",
+          "https://quasarzone.com/bbs/qn_partner/views/2218462"
+        ],
+        "보증·이슈": [
+          "배송 받는 부품과 단품 보증 조건은 판매처 표기를 기준으로 확인하세요.",
+          "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0037_261120_components_m.jpg"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://quasarzone.com/bbs/qn_partner/views/2218462"
+        ],
+        "2": [
+          false,
+          "https://quasarzone.com/bbs/qn_partner/views/2218462"
+        ],
+        "3": [
+          false,
+          "https://quasarzone.com/bbs/qn_partner/views/2218462"
+        ]
+      },
+      "attention": "850W로 이 카드의 권장 용량을 충족합니다. 케이블이 고정형이고 효율은 Bronze급이라 선정리와 전력 효율을 중요하게 보면 아쉽습니다."
     }
   ]
 }

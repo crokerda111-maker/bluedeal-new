@@ -1,0 +1,175 @@
+[
+  {
+    "id": "reviewed-fullpc-11st-8148401882",
+    "name": "씨넥스 CY98X3D97XT32G1T_261124 · 9800X3D · RX 9070 XT · 32GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "씨넥스",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "판매처 부품표 확인",
+      "기본 무료배송",
+      "그래픽카드 동봉·미장착"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 7 9800X3D"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "PowerColor Radeon RX 9070 XT Reaper D6 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "ASUS PRIME B850M-A-CSM"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "ESSENCORE KLEVV DDR5-5600 CL46 32GB (16GB×2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "SK hynix PC801 M.2 NVMe 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "마이크로닉스 Classic II EV 850W 80PLUS Gold 풀모듈러 ATX3.1"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "PCCOOLER CPS RT620 PRO 카본스틸 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "darkFlash DK900 Air MESH RGB 세븐팬 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "FreeDOS · Windows 미포함"
+      }
+    ],
+    "description": "게임용 9800X3D와 RX 9070 XT에 32GB 램을 조합했습니다. 850W 파워는 230V 소음 실측 근거가 있고 보드에 M.2 슬롯이 3개 있어 저장장치 증설이 쉽습니다. Reaper는 같은 GPU 중 기본형이고 카드가 장착되지 않은 상태로 배송됩니다. 직접 장착이 부담스러우면 주문 전에 장착 배송 가능 여부를 확인하세요.",
+    "notes": [
+      "그래픽카드는 동봉되어 도착합니다. 수령 후 본체에 직접 장착해야 합니다.",
+      "PC801은 OEM SSD입니다. SSD 보증은 판매처에 문의하고, 교체·증설 시 메인보드의 남은 M.2 슬롯을 활용할 수 있습니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "CY98X3D97XT32G1T_261124",
+    "sources": [
+      {
+        "label": "11번가 판매 페이지·가격 확인",
+        "url": "https://www.11st.co.kr/products/8148401882",
+        "kind": "retailer-listing",
+        "observedAt": "2026-11-30T11:15:00+09:00"
+      },
+      {
+        "label": "판매처 기본 부품표",
+        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY98X3D97XT32G1T_261124.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-11-30T11:15:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-11-30T11:15:00+09:00",
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-8148401882-offer",
+        "merchant": "11번가",
+        "seller": "씨넥스몰 · (주)씨넥스존",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8148401882-offer"
+      }
+    ],
+    "referenceCode": "BD-99A09A54DD"
+  },
+  {
+    "id": "reviewed-fullpc-11st-9214806420",
+    "name": "서린컴퓨터 SRC0037_261120 · 9800X3D · RX 9070 XT · 32GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "서린컴퓨터",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "판매처 부품표 확인",
+      "기본 무료배송"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 7 9800X3D (멀티팩 정품 표기)"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GIGABYTE Radeon RX 9070 XT GAMING OC D6 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "GIGABYTE B850M AORUS ELITE WIFI6E 피씨디렉트"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "Apacer DDR5-5600 CL46 32GB (16GB × 2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "AGI AI818 M.2 NVMe 서린 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "NEWZEN SKULL 850EM 80PLUS브론즈 ATX3.1 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "Thermalright Peerless Assassin 120 SE ARGB 서린"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "LIAN LI LANCOOL 207 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "FreeDOS · Windows 미포함"
+      }
+    ],
+    "description": "같은 RX 9070 XT 중 GAMING OC 카드를 쓰고, Wi-Fi 6E와 2.5GbE를 지원합니다. 메모리는 16GB 두 장 구성이고 케이스는 흡기 구조가 좋습니다. SSD가 두 개를 넘는다면 M.2 슬롯이 부족할 수 있고, 850W Bronze 파워는 이 카드의 권장 용량에 맞췄지만 상위 그래픽카드로 바꿀 때는 재검토가 필요합니다.",
+    "notes": [
+      "그래픽카드 보조전원은 PCIe 8핀 3개입니다. 향후 카드를 바꿀 때 파워의 보조전원 구성과 권장 출력을 다시 확인하세요.",
+      "판매처가 부품 변경을 안내하면 모델과 국내 유통사가 기존 구성과 같은지 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "SRC0037_261120",
+    "sources": [
+      {
+        "label": "11번가 판매 페이지·가격 확인",
+        "url": "https://www.11st.co.kr/products/9214806420",
+        "kind": "retailer-listing",
+        "observedAt": "2026-11-30T11:15:00+09:00"
+      },
+      {
+        "label": "판매처 기본 부품표",
+        "url": "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0037_261120_components_m.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-11-30T11:15:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-11-30T11:15:00+09:00",
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-9214806420-offer",
+        "merchant": "11번가",
+        "seller": "서린씨앤아이",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-9214806420-offer"
+      }
+    ],
+    "referenceCode": "BD-7F5FCD7FBB"
+  }
+]

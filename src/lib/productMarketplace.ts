@@ -1,8 +1,8 @@
-import catalog from "../content/products/catalog.json";
 import caseMarketOptions from "../content/products/caseMarketplaceOptions.json";
 import reviewed from "../content/products/marketplaceListings.json";
 import originalOutbound from "../content/outbound.generated.json";
 import { normalizeOutboundUrl } from "./affiliate";
+import { CATALOG_PRODUCTS } from "./catalogData";
 import type { PriceItem } from "./mockPrices";
 import type { Merchant, OutboundLink } from "./outbound";
 import { getCaseOptions } from "./productEditorial";
@@ -66,7 +66,7 @@ for (const row of exactReviewed) {
   byAddress.set(address.code, existing);
 }
 
-const offerOwners = new Map(catalog.products.flatMap(product =>
+const offerOwners = new Map(CATALOG_PRODUCTS.flatMap(product =>
   product.listings.map(offer => [offer.id, product.id] as const)));
 const recordedByAddress = new Map<string, OutboundLink[]>();
 for (const link of Object.values(recorded)) {
@@ -78,7 +78,7 @@ for (const link of Object.values(recorded)) {
   }
 }
 
-for (const product of catalog.products) {
+for (const product of CATALOG_PRODUCTS) {
   if (product.kind === "product-family" || product.kind === "listed-wattage-option") continue;
   for (const source of product.sources) {
     if (source.kind !== "retailer-listing" || !source.observedAt) continue;
