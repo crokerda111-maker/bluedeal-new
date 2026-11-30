@@ -51,11 +51,16 @@ export default async function FullPcPriceAssessment({ row }: { row: FullPcBoardR
       <p>당일 동일 부품 8종의 배송 포함 일반 주문가 합계는 <strong className="text-cyan-100">{fmtWon(priceComparison.basket.total)}</strong>입니다.</p>
       {priceComparison.purchaseTotal !== total ? <p>완본체 배송 포함 일반 주문가 <strong className="text-cyan-100">{fmtWon(priceComparison.purchaseTotal)}</strong> · 자동 적용 할인 반영</p> : null}
       {partDifference !== null ? <p>
-        개별 부품 주문가 대비 완본체 주문가는 {partDifference === 0 ? "같습니다." : <strong className="text-cyan-100">
+        동일 부품 직접 구매 대비 완본체는 {partDifference === 0 ? "같은 가격입니다." : <strong className="text-cyan-100">
           {fmtWon(Math.abs(partDifference))} ({Math.abs(partDifference / priceComparison.basket.total * 100).toFixed(1)}%) {partDifference > 0 ? "저렴합니다." : "높습니다."}
         </strong>}
       </p> : null}
-      <p className="text-xs text-white/70">가격 점수는 개별 부품 주문가 합계 ÷ 완본체 주문가 × 40이며, 최대 40점입니다. 일반 주문 화면에 적용된 자동 할인을 포함합니다. 조립비, 운영체제, 본체 보증, 조건부 할인과 적립은 개별가에 포함되지 않습니다.</p>
+      {row.savings ? <p className="rounded-lg bg-white/5 p-3">
+        같은 조립·운영체제·보증 조건까지 맞춘 총비용 비교 · <strong className="text-cyan-100">
+          {row.savings.amount === 0 ? "같은 가격" : `${fmtWon(Math.abs(row.savings.amount))} (${Math.abs(row.savings.percent).toFixed(1)}%) ${row.savings.amount > 0 ? "절약" : "추가 비용"}`}
+        </strong>
+      </p> : <p className="text-xs text-white/70">같은 조립·운영체제·보증 조건의 총비용 비교는 별도 견적이 확인되면 표시합니다.</p>}
+      <p className="text-xs text-white/70">가격 점수는 개별 부품 주문가 합계 ÷ 완본체 주문가 × 40이며, 최대 40점입니다. 일반 주문 화면에 적용된 자동 할인을 포함합니다. 쿠폰·카드 조건은 아래에서 확인하세요.</p>
       {discountExample && discountedBasket !== null && discountedDifference !== null ? <div className="rounded-lg border border-white/10 bg-white/5 p-3">
         <p className="font-medium text-cyan-100">단품 할인 적용 예시 · 배송 포함 {fmtWon(discountedBasket)}</p>
         <p>{discountExample.model}의 {discountLabels[discountExample.kind]}를 적용하고 다른 부품은 일반 주문가로 계산했습니다.</p>

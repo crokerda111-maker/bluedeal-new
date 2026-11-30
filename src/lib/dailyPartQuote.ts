@@ -18,6 +18,13 @@ export type PartOffer = {
   goCode?: string;
 };
 
+export function partOfferSource(raw: string) {
+  const url = normalizeOutboundUrl(raw);
+  if (url) return url;
+  // Hi-Mart is used for verified retail quotes. Keep this out of the affiliate redirect allowlist.
+  return /^https:\/\/www\.e-himart\.co\.kr\/app\/goods\/goodsDetail\?goodsNo=\d{10}$/.test(raw) ? raw : null;
+}
+
 function compareObservation(a: PartOffer, b: PartOffer) {
   return Date.parse(b.availabilityCheckedAt) - Date.parse(a.availabilityCheckedAt) ||
     Number(b.availability !== "in-stock") - Number(a.availability !== "in-stock") ||
@@ -37,7 +44,7 @@ export function chooseDailyPartQuote(offers: readonly PartOffer[], quantity: num
   if (!Number.isSafeInteger(quantity) || quantity < 1) return undefined;
   const newestByListing = new Map<string, PartOffer>();
   for (const offer of [...offers].sort(compareObservation)) {
-    const key = normalizeOutboundUrl(offer.source);
+    const key = partOfferSource(offer.source);
     if (!key || !isPcToday(offer.availabilityCheckedAt, now) || Date.parse(offer.checkedAt) > now) continue;
     if (offer.availability === "in-stock" && offer.quantity !== quantity) continue;
     if (!newestByListing.has(key)) newestByListing.set(key, offer);

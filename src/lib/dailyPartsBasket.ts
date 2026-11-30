@@ -1,9 +1,8 @@
 import reviews from "../content/fullPcReviews.json";
 import verifiedOffers from "../content/products/fullPcPartOffers.json";
-import { normalizeOutboundUrl } from "./affiliate";
 import { CATALOG_PRODUCTS } from "./catalogData";
 import { PC_PARTS, type PcSlot } from "./dailyPc";
-import { chooseDailyPartQuote, type PartOffer } from "./dailyPartQuote";
+import { chooseDailyPartQuote, partOfferSource, type PartOffer } from "./dailyPartQuote";
 import type { FullPcReview } from "./fullPcReview";
 import { getLocalPrices } from "./localPrices";
 import { OUTBOUND_LINKS } from "./outbound";
@@ -74,9 +73,10 @@ export function purchaseComparisonStillAvailable(review: FullPcReview, now: numb
   return !!parts && slots.every(slot => {
     const recorded = parts[slot];
     if (!recorded || (slot === "ram" && review.quantities?.ram === undefined)) return false;
-    const source = normalizeOutboundUrl(recorded.source);
+    const source = partOfferSource(recorded.source);
+    if (!source) return false;
     const observations = offersByModel.get(`${slot}:${modelKey(recorded.model)}`) ?? [];
-    const current = chooseDailyPartQuote(observations.filter(offer => normalizeOutboundUrl(offer.source) === source), recorded.quantity, now);
+    const current = chooseDailyPartQuote(observations.filter(offer => partOfferSource(offer.source) === source), recorded.quantity, now);
     return current?.price === recorded.price && current.shipping === recorded.shipping;
   });
 }

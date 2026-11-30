@@ -635,5 +635,17 @@
     "shipping": 2500,
     "checkedAt": "2026-11-30T09:05:00+09:00",
     "availabilityCheckedAt": "2026-11-30T09:05:00+09:00"
+  },
+  {
+    "slot": "psu",
+    "model": "NEWZEN SKULL 650EM 80PLUS Bronze ATX 3.1 블랙",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0059138354",
+    "seller": "페이코리아",
+    "availability": "in-stock",
+    "quantity": 1,
+    "price": 59000,
+    "shipping": 3000,
+    "checkedAt": "2026-11-30T09:23:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:23:00+09:00"
   }
 ]

@@ -96,3 +96,15 @@ test('ordinary basket price uses the automatic order price including shipping an
   assert.equal(bestSinglePartDiscount([result]).saved, 3000);
   assert.equal(chooseDailyPartQuote([regular, promotion], 1, Date.parse('2026-11-30T17:00:00+09:00')).ordinary.total, 100000);
 });
+
+test('a verified Hi-Mart product can replace a sold-out source in the basket', () => {
+  const checkedAt = '2026-11-30T09:24:00+09:00';
+  const now = Date.parse(checkedAt);
+  const source = 'https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0059138354';
+  const live = { model: 'PSU Black', quantity: 1, price: 59000, shipping: 3000, checkedAt,
+    availabilityCheckedAt: checkedAt, availability: 'in-stock', source };
+  const sold = { ...live, availability: 'out-of-stock', source: 'https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1215616' };
+  const otherPath = { ...live, price: 10000, source: 'https://www.e-himart.co.kr/app/display/main' };
+  const unverifiedQuery = { ...live, price: 10000, source: source + '&redirect=elsewhere' };
+  assert.equal(chooseDailyPartQuote([live, sold, otherPath, unverifiedQuery], 1, now).ordinary.total, 62000);
+});
