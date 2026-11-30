@@ -3670,5 +3670,87 @@
     },
     "verdict": "7500X3D와 RX 9070 GRE 12GB는 QHD 게임용으로 볼 만합니다. 기본 램이 총 16GB라 게임과 다른 작업을 함께 하면 먼저 늘릴 부분입니다. SSD는 데이터시트상 TLC이지만 PCIe 3.0이라 큰 파일을 자주 옮기는 용도에는 느린 편입니다.",
     "priceOption": "CY75X3D97GRE16G1T_261113 블랙 기본 구성 · 16GB · NVMe 1TB · Windows 미포함 · GPU 동봉·미장착"
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-4507947713",
+    "condition": "퍼플랩 AX78-R97 · G마켓 기본 24GB·1TB 구성",
+    "checkedOn": "2026-11-30",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4507947713",
+    "partsUrl": "https://gi.esmplus.com/rentgroup/Market/AMD/AX78-R97/AX78-R97_04.jpg",
+    "gpuSource": "https://asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20Challenger%2016GB/",
+    "parts": {
+      "cpu": "AMD Ryzen 7 7800X3D (국내 정품 표기)",
+      "gpu": "ASRock Radeon RX 9070 Challenger D6 16GB",
+      "board": "ASRock B650M PG Lightning",
+      "ram": "ESSENCORE KLEVV DDR5-5600 CL46 24GB",
+      "storage": "COLORFUL CN700 Pro M.2 NVMe 1TB",
+      "psu": "Zalman MegaMax II 800W 80PLUS Bronze",
+      "cooler": "PCCOOLER CPS RT620 PRO ARGB 카본스틸 블랙",
+      "case": "darkFlash DK900 Air MESH RGB 세븐팬 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개 · NVMe M.2 슬롯 3개 · 2.5GbE",
+        "url": "https://www.asrock.com/mb/amd/B650M%20PG%20Lightning/"
+      },
+      "ram": {
+        "results": [
+          false,
+          null,
+          false
+        ],
+        "fact": "KLEVV DDR5-5600 CL46 · 총 24GB",
+        "url": "https://gi.esmplus.com/rentgroup/Market/AMD/AX78-R97/AX78-R97_04.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "COLORFUL CN700 Pro 1TB · PCIe 4.0 NVMe",
+        "url": "https://gi.esmplus.com/rentgroup/Market/AMD/AX78-R97/AX78-R97_04.jpg"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "MegaMax II 800W · ATX 3.1 · 80 PLUS Bronze · 그래픽카드 권장 700W 충족",
+        "url": "https://www.zalman.com/KO/Product/ProductDetail.do?productSeq=1611"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "PCCOOLER RT620 PRO ARGB · AM5 지원 듀얼타워 공랭",
+        "url": "https://cpspccooler.com/product/rt620pro-argb/"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "DK900 Air 전면 메시 · 기본 팬 7개",
+        "url": "https://gi.esmplus.com/rentgroup/Market/AMD/AX78-R97/AX78-R97_03.jpg"
+      }
+    },
+    "notes": [
+      "판매처 부품표의 메모리 총용량은 24GB입니다. 출고 모듈 수는 주문 전 확인하세요.",
+      "출고 시 그래픽카드가 별도로 포장되는지 확인하세요."
+    ],
+    "purchaseTerms": {
+      "os": "FreeDOS · Windows 미포함",
+      "warranty": "퍼플랩 공식 기준 신품은 구매일부터 하드웨어 무상 A/S 1년 · 사용자 과실·소프트웨어 등 제외",
+      "source": "https://perflab.co.kr/article/as-%EB%AC%B8%EC%9D%98/5/60/"
+    },
+    "comparisonStatus": "동일 부품 8개의 당일 구매 비용과 같은 보증 조건의 조립비가 확보되면 절약률을 계산합니다.",
+    "priceOption": "AX78-R97 기본 구성 · KLEVV DDR5-5600 CL46 24GB · ASRock B650M PG Lightning · CN700 Pro 1TB · Zalman MegaMax II 800W Bronze"
   }
 ]

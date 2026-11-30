@@ -1230,7 +1230,8 @@
     {
       "slot": "cooler",
       "names": [
-        "PCCOOLER CPS RT620 PRO ARGB 카본스틸"
+        "PCCOOLER CPS RT620 PRO ARGB 카본스틸",
+        "PCCOOLER CPS RT620 PRO ARGB 카본스틸 블랙"
       ],
       "facts": {
         "방열·팬": [
@@ -5133,6 +5134,84 @@
         ]
       },
       "attention": "냉각 면적을 늘린 듀얼타워입니다. 높은 램 때문에 전면 팬을 올릴 때는 케이스 높이 한도를 확인하세요."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "ASRock Radeon RX 9070 Challenger D6 16GB"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "RX 9070 16GB GDDR6를 탑재합니다. QHD와 4K에서 필요한 그래픽 옵션은 게임마다 다릅니다.",
+          "https://asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20Challenger%2016GB/"
+        ],
+        "제조사 라인업": [
+          "ASRock의 RX 9070 Challenger 기본형입니다.",
+          "https://asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20Challenger%2016GB/"
+        ],
+        "냉각·전원": [
+          "3팬, 8핀 보조전원 2개, 권장 파워 700W입니다.",
+          "https://asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20Challenger%2016GB/"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://gi.esmplus.com/rentgroup/Market/AMD/AX78-R97/AX78-R97_04.jpg"
+        ],
+        "1": [
+          true,
+          "https://asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20Challenger%2016GB/"
+        ]
+      },
+      "gpuCardGrade": "하급",
+      "attention": "Challenger는 이 칩의 기본형입니다. 판매처 출고 안내에서 카드 장착 여부를 확인하세요."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "Zalman MegaMax II 800W 80PLUS Bronze"
+      ],
+      "facts": {
+        "보증·이슈": [
+          "ZM800-GV2SE · 정격 800W · ATX 3.1 · 80 PLUS Bronze · PCIe 8핀 케이블 2개를 표기합니다.",
+          "https://www.zalman.com/KO/Product/ProductDetail.do?productSeq=1611"
+        ]
+      },
+      "verified": {
+        "1": [
+          true,
+          "https://www.zalman.com/KO/Product/ProductDetail.do?productSeq=1611"
+        ],
+        "2": [
+          false,
+          "https://www.zalman.com/KO/Product/ProductDetail.do?productSeq=1611"
+        ]
+      },
+      "attention": "정격 800W로 기본 그래픽카드의 권장 출력을 충족합니다. 효율을 중시한다면 Gold 인증 대안과 비교하세요."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "ESSENCORE KLEVV DDR5-5600 CL46 24GB"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "DDR5-5600 CL46 표준 UDIMM이며 완본체 부품표에서 총 24GB로 표기합니다.",
+          "https://gi.esmplus.com/rentgroup/Market/AMD/AX78-R97/AX78-R97_04.jpg"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://gi.esmplus.com/rentgroup/Market/AMD/AX78-R97/AX78-R97_04.jpg"
+        ],
+        "2": [
+          false,
+          "https://klevv.com/kko/products_details/memory/D5_UDIMM"
+        ]
+      },
+      "attention": "24GB는 16GB보다 여유가 있습니다. 게임과 방송·편집을 함께 하거나 듀얼채널을 원하면 출고 장수와 증설 조건을 확인하세요."
     }
   ]
 }

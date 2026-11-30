@@ -345,5 +345,152 @@
       }
     ],
     "referenceCode": "BD-967C12E395"
+  },
+  {
+    "id": "reviewed-fullpc-gmarket-4507947713",
+    "name": "퍼플랩 AX78-R97 · 7800X3D · RX 9070 · 24GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "퍼플랩",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "7800X3D · RX 9070 16GB",
+      "DDR5 24GB · NVMe 1TB",
+      "800W Bronze 파워 · 무료배송"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 7 7800X3D (국내 정품 표기)"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "ASRock Radeon RX 9070 Challenger D6 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "ASRock B650M PG Lightning"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "ESSENCORE KLEVV DDR5-5600 CL46 24GB"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "COLORFUL CN700 Pro M.2 NVMe 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "Zalman MegaMax II 800W 80PLUS Bronze"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "PCCOOLER CPS RT620 PRO ARGB 카본스틸 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "darkFlash DK900 Air MESH RGB 세븐팬 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "FreeDOS · Windows 미포함"
+      }
+    ],
+    "description": "라이젠 7 7800X3D와 RX 9070 16GB를 조합한 QHD 게이밍 완본체입니다. Challenger는 ASRock의 기본형이고, 파워의 정격 800W는 그래픽카드 제조사 권장 700W를 충족합니다. DDR5-5600 CL46 24GB와 1TB NVMe SSD가 기본입니다.",
+    "notes": [
+      "메모리 총용량은 24GB입니다. 출고 모듈 장수와 듀얼채널 구성 여부는 주문 전에 판매처에 확인하세요.",
+      "주문제작 상품입니다. 판매처는 그래픽카드를 본체와 별도로 보낼 수 있다고 안내합니다. 수령 후 직접 장착해야 하는지 확인하세요.",
+      "Windows는 별도입니다. 신품 하드웨어 무상 A/S는 퍼플랩의 공식 보증 조건을 따릅니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "AX78-R97",
+    "sources": [
+      {
+        "label": "G마켓 · 퍼플랩 판매 페이지",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4507947713",
+        "kind": "retailer-listing",
+        "observedAt": "2026-11-30T23:28:00+09:00"
+      },
+      {
+        "label": "퍼플랩 AX78-R97 기본 부품표",
+        "url": "https://gi.esmplus.com/rentgroup/Market/AMD/AX78-R97/AX78-R97_04.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-11-30T23:28:00+09:00"
+      },
+      {
+        "label": "ASRock RX 9070 Challenger 제조사 사양",
+        "url": "https://asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20Challenger%2016GB/",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-11-30T23:28:00+09:00"
+      },
+      {
+        "label": "잘만 MegaMax II 800W 제조사 사양",
+        "url": "https://www.zalman.com/KO/Product/ProductDetail.do?productSeq=1611",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-11-30T23:28:00+09:00"
+      },
+      {
+        "label": "퍼플랩 공식 A/S 보증 기준",
+        "url": "https://perflab.co.kr/article/as-%EB%AC%B8%EC%9D%98/5/60/",
+        "kind": "retailer-listing",
+        "observedAt": "2026-11-30T23:28:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-11-30T23:28:00+09:00",
+    "strengths": [
+      {
+        "title": "RX 9070 16GB에 권장 출력을 충족하는 파워",
+        "detail": "ASRock RX 9070 Challenger는 보조전원 8핀 2개와 700W 파워를 권장합니다. 기본 잘만 정격은 800W입니다.",
+        "conditions": "판매처 기본 부품표의 그래픽카드와 파워 기준",
+        "sources": [
+          {
+            "label": "퍼플랩 AX78-R97 기본 부품표",
+            "url": "https://gi.esmplus.com/rentgroup/Market/AMD/AX78-R97/AX78-R97_04.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-11-30T23:28:00+09:00"
+          },
+          {
+            "label": "ASRock RX 9070 Challenger 제조사 사양",
+            "url": "https://asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20Challenger%2016GB/",
+            "kind": "manufacturer-support",
+            "observedAt": "2026-11-30T23:28:00+09:00"
+          },
+          {
+            "label": "잘만 MegaMax II 800W 제조사 사양",
+            "url": "https://www.zalman.com/KO/Product/ProductDetail.do?productSeq=1611",
+            "kind": "manufacturer-support",
+            "observedAt": "2026-11-30T23:28:00+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "그래픽카드의 출고 방식 확인",
+        "summary": "판매처는 배송 중 파손 우려가 있으면 그래픽카드를 장착하지 않고 본체와 따로 보낼 수 있다고 안내합니다.",
+        "conditions": "퍼플랩 주문제작 기본 구성",
+        "action": "직접 장착이 어렵다면 주문 전에 장착 배송이 가능한지 확인하세요.",
+        "sources": [
+          {
+            "label": "퍼플랩 AX78-R97 기본 부품표",
+            "url": "https://gi.esmplus.com/rentgroup/Market/AMD/AX78-R97/AX78-R97_04.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-11-30T23:28:00+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-4507947713-offer",
+        "merchant": "G마켓",
+        "seller": "퍼플랩",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4507947713-offer"
+      }
+    ],
+    "referenceCode": "BD-F94AB7C969"
   }
 ]
