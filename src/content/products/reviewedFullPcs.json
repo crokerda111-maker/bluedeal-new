@@ -948,5 +948,160 @@
       }
     ],
     "referenceCode": "BD-4D5C535837"
+  },
+  {
+    "id": "reviewed-fullpc-11st-9436092258",
+    "name": "포유컴 0544 · 7500F · RTX 5060 Ti 8GB · 16GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "포유컴퓨터",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "7500F · RTX 5060 Ti 8GB",
+      "DDR5-4800 총 16GB · NVMe 1TB",
+      "잘만 N6 백사십 블랙 · FreeDOS"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 7500F"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GAINWARD GeForce RTX 5060 Ti Ghost D7 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "MSI PRO B650M-B"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "지티엠코리아 DDR5-4800 16GB"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "컴이지 KINGDOM New PM M.2 NVMe 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "잘만 DecaMax 600W 80PLUS Standard"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "써멀테이크 UX400"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "ZALMAN N6 백사십 (블랙)"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "FreeDOS · Windows 미포함"
+      }
+    ],
+    "description": "라이젠 7500F와 RTX 5060 Ti 8GB를 조합한 완본체입니다. NVMe SSD 1TB와 기본 팬이 6개인 메시 케이스가 들어갑니다. 게임과 방송·편집을 함께 한다면 16GB 메모리에서 32GB로 늘리는 비용을 먼저 확인하세요.",
+    "notes": [
+      "RAM은 총 16GB입니다. 게임과 방송·편집을 같이 하면 메모리 여유가 적을 수 있으니 출고 모듈 수와 32GB 증설 비용을 확인하세요.",
+      "RTX 5060 Ti 8GB 옵션입니다. QHD에서 고해상도 텍스처를 사용하는 게임은 설정에 따라 그래픽 메모리 여유가 줄 수 있습니다.",
+      "MSI PRO B650M-B에는 램 슬롯 2개와 NVMe M.2 슬롯 1개가 있습니다. SSD를 늘릴 계획이라면 기존 슬롯의 사용 여부부터 보세요.",
+      "600W Standard 파워와 싱글타워 쿨러를 사용합니다. 전력 소모가 큰 그래픽카드로 바꿀 때는 파워 출력과 전원 단자도 대조하세요.",
+      "기본 구성은 FreeDOS로 Windows 설치·라이선스가 별도입니다. 본체 무상 보증 기간과 방문·택배 비용은 판매처에 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "0544",
+    "sources": [
+      {
+        "label": "11번가 · 포유컴퓨터 판매 페이지",
+        "url": "https://www.11st.co.kr/products/9436092258",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-01T07:20:00+09:00"
+      },
+      {
+        "label": "포유컴 0544 기본 부품표",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/0544.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-01T07:20:00+09:00"
+      },
+      {
+        "label": "MSI PRO B650M-B 공식 사양",
+        "url": "https://www.msi.com/Motherboard/PRO-B650M-B/Specification",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T07:20:00+09:00"
+      },
+      {
+        "label": "잘만 DecaMax 600W 공식 사양",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T07:20:00+09:00"
+      },
+      {
+        "label": "써멀테이크 UX400 공식 사양",
+        "url": "https://thermaltake.com/en-tw/products/ux400-cpu-cooler",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T07:20:00+09:00"
+      },
+      {
+        "label": "잘만 N6 백사십 공식 사양",
+        "url": "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T07:20:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-01T07:20:00+09:00",
+    "strengths": [
+      {
+        "title": "전면 메시와 기본 팬 6개",
+        "detail": "전면 120mm 3개, 상단 120mm 2개, 후면 140mm 1개가 들어가는 케이스입니다.",
+        "conditions": "판매처 부품표의 잘만 N6 백사십 블랙 기준",
+        "sources": [
+          {
+            "label": "포유컴 0544 기본 부품표",
+            "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/0544.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T07:20:00+09:00"
+          },
+          {
+            "label": "잘만 N6 백사십 공식 사양",
+            "url": "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736",
+            "kind": "manufacturer-support",
+            "observedAt": "2026-12-01T07:20:00+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "메모리 16GB와 슬롯 2개",
+        "detail": "RAM은 총 16GB입니다. 게임과 방송·편집을 같이 하면 메모리 여유가 적을 수 있으니 출고 모듈 수와 32GB 증설 비용을 확인하세요.",
+        "conditions": "기본 DDR5-4800 16GB 구성",
+        "action": "32GB로 바꿀 때 현재 모듈 장수와 판매처 추가금을 확인하세요.",
+        "sources": [
+          {
+            "label": "포유컴 0544 기본 부품표",
+            "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/0544.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T07:20:00+09:00"
+          },
+          {
+            "label": "MSI PRO B650M-B 공식 사양",
+            "url": "https://www.msi.com/Motherboard/PRO-B650M-B/Specification",
+            "kind": "manufacturer-support",
+            "observedAt": "2026-12-01T07:20:00+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-9436092258-offer",
+        "merchant": "11번가",
+        "seller": "포유컴퓨터",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-9436092258-offer"
+      }
+    ],
+    "referenceCode": "BD-A7E3CF8A9A"
   }
 ]

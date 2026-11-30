@@ -3996,5 +3996,85 @@
     "priceOption": "AX78-FX570TA 기본 구성 · KLEVV DDR5-5600 CL46 32GB (16GB × 2) · Palit RTX 5070 Ti GamingPro-S 16GB · ADATA LEGEND 960 1TB",
     "comparisonStatus": "같은 부품의 당일 개별 구매가와 동일한 보증·조립 비용을 확인하면 절약률을 계산합니다.",
     "verdict": "7800X3D와 16GB 그래픽카드에 RAM 32GB 두 장, DRAM 탑재 LEGEND 960 1TB를 조합했습니다. 그래픽카드 별도 배송 여부와 Windows 추가 비용을 확인하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-11st-9436092258",
+    "condition": "포유컴 0544 · 11번가 기본 블랙 16GB·1TB 구성",
+    "checkedOn": "2026-12-01",
+    "sellerUrl": "https://www.11st.co.kr/products/9436092258",
+    "partsUrl": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/0544.jpg",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500F",
+      "gpu": "GAINWARD GeForce RTX 5060 Ti Ghost D7 8GB",
+      "board": "MSI PRO B650M-B",
+      "ram": "지티엠코리아 DDR5-4800 16GB",
+      "storage": "컴이지 KINGDOM New PM M.2 NVMe 1TB",
+      "psu": "잘만 DecaMax 600W 80PLUS Standard",
+      "cooler": "써멀테이크 UX400",
+      "case": "ZALMAN N6 백사십 (블랙)"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          false,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 2개 · PCIe 4.0 NVMe M.2 슬롯 1개 · 2.5GbE",
+        "url": "https://www.msi.com/Motherboard/PRO-B650M-B/Specification"
+      },
+      "ram": {
+        "results": [
+          false,
+          null,
+          false
+        ],
+        "fact": "DDR5-4800 총 16GB, 출고 모듈 수 미표기",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/0544.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "컴이지 KINGDOM New PM 1TB · M.2 NVMe",
+        "url": "https://kjwwang.com/shop/product_detail.html?pd_no=126416"
+      },
+      "psu": {
+        "results": [
+          null,
+          null,
+          false
+        ],
+        "fact": "DecaMax 600W · 80 PLUS Standard",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "AM5 지원 싱글타워 · 6mm 히트파이프 4개 · 120mm 팬",
+        "url": "https://thermaltake.com/en-tw/products/ux400-cpu-cooler"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "잘만 N6 백사십 블랙 · 전면 메시 · 기본 팬 6개",
+        "url": "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736"
+      }
+    },
+    "notes": [
+      "RAM은 총 16GB입니다. 게임과 방송·편집을 같이 하면 메모리 여유가 적을 수 있으니 출고 모듈 수와 32GB 증설 비용을 확인하세요.",
+      "RTX 5060 Ti 8GB 옵션입니다. QHD에서 고해상도 텍스처를 사용하는 게임은 설정에 따라 그래픽 메모리 여유가 줄 수 있습니다.",
+      "MSI PRO B650M-B에는 램 슬롯 2개와 NVMe M.2 슬롯 1개가 있습니다. SSD를 늘릴 계획이라면 기존 슬롯의 사용 여부부터 보세요.",
+      "600W Standard 파워와 싱글타워 쿨러를 사용합니다. 전력 소모가 큰 그래픽카드로 바꿀 때는 파워 출력과 전원 단자도 대조하세요.",
+      "기본 구성은 FreeDOS로 Windows 설치·라이선스가 별도입니다. 본체 무상 보증 기간과 방문·택배 비용은 판매처에 확인하세요."
+    ],
+    "priceOption": "0544 기본 구성 · 지티엠코리아 DDR5-4800 16GB · GAINWARD RTX 5060 Ti Ghost D7 8GB · KINGDOM New PM 1TB · DecaMax 600W · FreeDOS",
+    "comparisonStatus": "출고 RAM 장수, 동일 보증 조건과 배송 포함 부품·조립 비용을 확인하면 절약률을 계산합니다.",
+    "verdict": "그래픽카드와 1TB SSD 모델을 확인할 수 있고 케이스에 기본 팬 6개가 들어갑니다. RAM 16GB와 램 슬롯 2개, NVMe 슬롯 1개는 구매 후 증설 계획이 있을 때 확인할 부분입니다."
   }
 ]
