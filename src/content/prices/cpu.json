@@ -1,6 +1,6 @@
 {
   "category": "cpu",
-  "updatedAt": "2026-11-29T12:17:00.000Z",
+  "updatedAt": "2026-11-30T13:26:00+09:00",
   "generatedAt": "2026-11-29T12:17:00.000Z",
   "items": [
     {
@@ -370,7 +370,7 @@
       "id": "amd-ryzen-7-9800x3d-multipack",
       "name": "AMD Ryzen 7 9800X3D 멀티팩 정품",
       "spec": "9800X3D 멀티팩 정품 · 유통사·보증·쿨러 구성 판매처 확인",
-      "price": 567140,
+      "price": 567900,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -379,14 +379,18 @@
       "seller": "여운스토어G",
       "shippingFee": 3000,
       "shippingNote": "기본 배송비 · 도서산간·묶음 수량에 따른 추가비는 판매처 확인",
-      "priceNote": "판매 페이지에 자동 반영된 할인가 567,140원입니다. 결제수단 할인과 포인트 적립은 별도입니다.",
+      "priceNote": "판매가 631,000원에서 판매자 할인 6,310원과 G마켓 추가할인 56,790원이 적용된 기본 수량 1 결제 요약입니다. 쿠폰·결제수단 할인·적립은 별도입니다.",
       "officialUrl": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html",
-      "checkedAt": "2026-11-25T00:27:05.165Z",
-      "updatedAt": "2026-11-25T00:27:05.165Z",
+      "checkedAt": "2026-11-30T13:24:00+09:00",
+      "updatedAt": "2026-11-30T13:24:00+09:00",
       "availability": "in-stock",
-      "cardPrice": 565640,
-      "cardNote": "NH농협카드 결제 시 최대 1,500원 할인으로 표시됐습니다. 대상 카드와 최종 적용가는 주문서에서 확인하세요.",
-      "availabilityCheckedAt": "2026-11-25T00:27:05.165Z"
+      "cardPrice": 512240,
+      "cardNote": "쿠폰가에 대상 3개 카드사의 스마일페이 9% 즉시할인 적용 시 표시가입니다. 7만원 이상, 최대 20만원, 11월 30일까지 일일 한도 내 적용합니다.",
+      "availabilityCheckedAt": "2026-11-30T13:24:00+09:00",
+      "couponPrice": 562900,
+      "couponNote": "5% 중복할인 쿠폰 5,000원 적용 시 판매처 표시가입니다. 발급과 주문 적용 가능 여부를 확인하세요.",
+      "cardEndsOn": "2026-11-30",
+      "cardRequiresCoupon": true
     },
     {
       "id": "amd-ryzen-7-9800x3d-multipack-ssg-1000641961836",
@@ -400,13 +404,13 @@
       "source": "SSG.COM",
       "seller": "아이코다(주)",
       "shippingFee": 3000,
-      "shippingNote": "기본3000원 · 제주/도서산간4000원 추가 안내",
-      "priceNote": "구매 영역의 공개 판매가 585,000원입니다. 카드 적립 혜택은 상품가에서 차감하지 않았습니다.",
+      "shippingNote": "기본 배송비 3,000원, 제주·도서산간은 각 4,000원 추가 표시",
+      "priceNote": "아이코다(주) 상품의 기본 수량 1 결제 요약 585,000원입니다. 충전결제 적립은 별도입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-26T00:15:00.000Z",
-      "updatedAt": "2026-11-26T00:15:00.000Z",
+      "checkedAt": "2026-11-30T13:26:00+09:00",
+      "updatedAt": "2026-11-30T13:26:00+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-11-26T00:15:00.000Z"
+      "availabilityCheckedAt": "2026-11-30T13:26:00+09:00"
     },
     {
       "id": "amd-ryzen-7-9800x3d-multipack-gmarket-4846619766",
