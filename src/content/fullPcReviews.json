@@ -3257,5 +3257,64 @@
       "source": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N56TE-C1T_11171040.jpg"
     },
     "priceOption": "EV_A78D-N56TE-C1T 블랙 · RAM·보드·파워 기본 · 수량 1 · Windows 미포함"
+  },
+  {
+    "productId": "reviewed-fullpc-himart-0061972750",
+    "condition": "하이마트 PLX-ASSONG_1027(32G) · 기본 구성 · 일시 품절",
+    "checkedOn": "2026-11-30",
+    "sellerUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0061972750",
+    "partsUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0061972750",
+    "gpuSource": "https://www.asus.com/ie/motherboards-components/graphics-cards/prime/prime-rtx5070ti-o16g/techspec/",
+    "notForSale": true,
+    "parts": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "gpu": "ASUS PRIME GeForce RTX 5070 Ti OC D7 16GB 대원씨티에스",
+      "board": "ASUS B850M MAX GAMING WIFI",
+      "ram": "GeIL PRISTINE V DDR5-5600 CL46 32GB (16GB × 2)",
+      "storage": "ESSENCORE KLEVV CRAS C930 M.2 NVMe 1TB",
+      "psu": "ZALMAN GigaMax III 850W (ZM850-GV3)",
+      "cooler": "ZALMAN CNPS15X BP ARGB (블랙)",
+      "case": "darkFlash DS500 RGB (블랙)"
+    },
+    "quantities": { "ram": 2 },
+    "tested": {
+      "board": {
+        "results": [true, true, false],
+        "fact": "인텍앤컴퍼니 유통 모델. DDR5 슬롯 4개, M.2 3개, 1GbE.",
+        "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/"
+      },
+      "ram": {
+        "results": [true, true, false],
+        "fact": "16GB 두 장, 합계 32GB. DDR5-5600 CL46 기본 메모리.",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0061972750"
+      },
+      "storage": {
+        "results": [true, true],
+        "fact": "1TB TLC, 전용 DRAM. 7,400MB/s 읽기와 6,400MB/s 쓰기 제조사 최대 사양.",
+        "url": "https://www.klevv.com/ken/support/spec?product=cras_c930"
+      },
+      "psu": {
+        "results": [true, true, false],
+        "fact": "정격 850W로 ASUS 권장 750W 이상. ATX 3.1 및 80 PLUS Bronze.",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"
+      },
+      "cooler": {
+        "results": [true, true],
+        "fact": "AM5 지원 듀얼 타워 공랭. 제조사 표기 본체 높이 159mm.",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?pageIndex=1&pageSize=10&pageUnit=12&productSeq=1814&searchCategory1=4&searchCategory2=48&searchCategory3=-99&searchKey=&searchWord="
+      },
+      "case": {
+        "results": [true, null],
+        "fact": "기본 120mm 팬 3개. 그래픽카드 최대 405mm·공랭 최대 165mm.",
+        "url": "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"
+      }
+    },
+    "notes": [
+      "하이마트 부품표에서 ASUS PRIME 5070 Ti 16GB 대원씨티에스, 인텍앤컴퍼니 보드와 GeIL 16GB 두 장을 확인했습니다.",
+      "상품에는 구매일 기준 1년 출장 A/S 스티커가 명시됩니다. Windows 포함 여부는 확인이 필요합니다.",
+      "판매처는 현재 일시 품절로 안내합니다. 재입고 후 출고 구성과 가격을 다시 확인하세요."
+    ],
+    "comparisonStatus": "일시 품절로 당일 가격 점수에서 제외합니다.",
+    "verdict": "9800X3D와 RTX 5070 Ti 16GB, 32GB 메모리의 조합입니다. C930은 TLC와 전용 DRAM이 강점이고, 파워는 850W Bronze입니다. 공랭 높이는 159mm로 케이스 한도까지 6mm 여유가 있어 높은 메모리로 교체할 때 팬 위치를 확인하세요."
   }
 ]
