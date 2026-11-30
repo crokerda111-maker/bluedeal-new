@@ -510,5 +510,130 @@
       "cardEndsOn": "2026-11-30",
       "cardNote": "1,466,000원 단일 주문에 토스페이 대상 삼성카드 5% 적용 계산가입니다. 로그인, 80만원 이상, 행사 최대 3회 조건이며 최종 적용은 토스에서 확인하세요."
     }
+  },
+  {
+    "slot": "gpu",
+    "model": "Leadtek WinFast RTX 5060 Ti HURRICANE D7 16GB",
+    "source": "https://itempage3.auction.co.kr/detailview.aspx?ItemNo=F549264055",
+    "seller": "서린씨앤아이",
+    "availability": "in-stock",
+    "quantity": 1,
+    "price": 880000,
+    "shipping": 2500,
+    "checkedAt": "2026-11-30T09:00:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:00:00+09:00"
+  },
+  {
+    "slot": "ram",
+    "model": "GeIL PRISTINE V DDR5-5200 CL42 32GB (16GB × 2)",
+    "source": "https://item.gmarket.co.kr/Item?goodscode=3517259615",
+    "seller": "서린씨앤아이",
+    "availability": "out-of-stock",
+    "quantity": 2,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-11-30T09:01:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:01:00+09:00"
+  },
+  {
+    "slot": "ram",
+    "model": "GeIL PRISTINE V DDR5-5200 CL42 32GB (16GB × 2)",
+    "source": "https://item.gmarket.co.kr/Item?goodsCode=3082556734",
+    "seller": "다이스2",
+    "availability": "out-of-stock",
+    "quantity": 2,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-11-30T09:01:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:01:00+09:00"
+  },
+  {
+    "slot": "ram",
+    "model": "GeIL PRISTINE V DDR5-5200 CL42 32GB (16GB × 2)",
+    "source": "https://www.ssg.com/item/itemView.ssg?itemId=1000558600308",
+    "seller": "새론웨이",
+    "availability": "out-of-stock",
+    "quantity": 2,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-11-30T09:03:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:03:00+09:00"
+  },
+  {
+    "slot": "ram",
+    "model": "GeIL PRISTINE V DDR5-5200 CL42 32GB (16GB × 2)",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1050615",
+    "seller": "컴퓨존",
+    "availability": "in-stock",
+    "quantity": 2,
+    "price": 332560,
+    "shipping": 2500,
+    "checkedAt": "2026-11-30T09:04:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:04:00+09:00"
+  },
+  {
+    "slot": "psu",
+    "model": "NEWZEN SKULL 650EM 80PLUS Bronze ATX 3.1 블랙",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1215616",
+    "seller": "컴퓨존",
+    "availability": "out-of-stock",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-11-30T09:02:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:02:00+09:00"
+  },
+  {
+    "slot": "cooler",
+    "model": "ZALMAN CNPS12X BP 휨제로 ARGB (블랙)",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1370323",
+    "seller": "컴퓨존",
+    "availability": "out-of-stock",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-11-30T09:05:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:05:00+09:00"
+  },
+  {
+    "slot": "cooler",
+    "model": "ZALMAN CNPS12X BP 휨제로 ARGB (블랙)",
+    "source": "https://item.gmarket.co.kr/Item?goodscode=4891128131",
+    "seller": "1등 아이코다",
+    "availability": "in-stock",
+    "quantity": 1,
+    "price": 38380,
+    "shipping": 3000,
+    "checkedAt": "2026-11-30T09:06:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:06:00+09:00",
+    "orderBenefits": {
+      "instantPrice": 34930,
+      "instantApplied": true,
+      "instantNote": "수량 1 주문 요약의 자동 할인가입니다. 기본 배송비 3,000원이며, 7만원 이상 결제 대상 카드 할인은 상품 1개에 적용되지 않습니다."
+    }
+  },
+  {
+    "slot": "cooler",
+    "model": "ZALMAN CNPS12X BP 휨제로 ARGB (블랙)",
+    "source": "https://item.gmarket.co.kr/Item?goodscode=4805249553",
+    "seller": "신세계몰",
+    "availability": "in-stock",
+    "quantity": 1,
+    "price": 37000,
+    "shipping": 2500,
+    "checkedAt": "2026-11-30T09:06:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:06:00+09:00"
+  },
+  {
+    "slot": "case",
+    "model": "ZALMAN N6 백사십 (블랙)",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1290811",
+    "seller": "컴퓨존",
+    "availability": "in-stock",
+    "quantity": 1,
+    "price": 37300,
+    "shipping": 2500,
+    "checkedAt": "2026-11-30T09:05:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T09:05:00+09:00"
   }
 ]

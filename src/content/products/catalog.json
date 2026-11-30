@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogHash": "8ffc1ce00bd747a7bc72f41e094e4464c5c68acf6f10210715987234611f75ed",
+  "catalogHash": "26e22b5f92f475d36b4aa664d38353226e4a916a646024d8aa92193574ed1866",
   "entries": 849,
   "products": [
     {
@@ -56035,7 +56035,7 @@
         },
         {
           "label": "메인보드",
-          "value": "GIGABYTE B650M K"
+          "value": "GIGABYTE B650M K 피씨디렉트"
         },
         {
           "label": "메모리",
@@ -56043,7 +56043,7 @@
         },
         {
           "label": "SSD",
-          "value": "AGI AI818 M.2 NVMe 1TB 서린"
+          "value": "AGI AI818 M.2 NVMe 서린 1TB"
         },
         {
           "label": "파워",
@@ -56066,7 +56066,8 @@
       "notes": [
         "Windows 라이선스가 포함되지 않습니다. 판매처는 부품 수급에 따라 구성 변경이 필요하면 구매자에게 확인한다고 안내합니다.",
         "기본 파워의 정격 650W는 Leadtek의 최소 600W보다 높습니다. 출고 그래픽카드의 전원 커넥터와 연결 상태를 주문 전 확인하세요.",
-        "AGI AI818은 HMB를 지원합니다. AGI는 같은 1TB에 복수 품번을 안내하므로 출고 품번을 확인해야 TLC·QLC와 해당 모델의 속도를 확정할 수 있습니다."
+        "AGI AI818은 HMB를 지원합니다. AGI는 같은 1TB에 복수 품번을 안내하므로 출고 품번을 확인해야 TLC·QLC와 해당 모델의 속도를 확정할 수 있습니다.",
+        "구매 후 1년 정상 사용 중 발생한 하드웨어 고장은 무상 A/S 대상입니다. 배송비 지원 범위는 구매 후 3개월을 기준으로 달라집니다."
       ],
       "lifecycle": "unknown",
       "domesticState": "listing-observed",
@@ -56101,6 +56102,12 @@
           "url": "https://agi-gear.com/wp-content/uploads/2025/12/Datasheet_AI818_1217.pdf",
           "observedAt": "2026-11-30T03:16:00+09:00",
           "kind": "manufacturer-support"
+        },
+        {
+          "label": "11번가 판매처 하드웨어 무상보증 안내",
+          "url": "https://seorincni.hgodo.com/SRC/Detail/common_after-service_m.jpg",
+          "observedAt": "2026-11-30T09:02:00+09:00",
+          "kind": "retailer-listing"
         }
       ],
       "listObservedAt": null,
@@ -101318,11 +101325,11 @@
         },
         {
           "label": "쿨러",
-          "value": "ZALMAN CNPS12X BP 힐제로 ARGB (블랙)"
+          "value": "ZALMAN CNPS12X BP 휨제로 ARGB (블랙)"
         },
         {
           "label": "케이스",
-          "value": "ZALMAN N6 BLACK"
+          "value": "ZALMAN N6 백사십 (블랙)"
         },
         {
           "label": "운영체제",

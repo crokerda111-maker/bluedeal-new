@@ -3096,9 +3096,9 @@
     "parts": {
       "cpu": "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)",
       "gpu": "Leadtek WinFast RTX 5060 Ti HURRICANE D7 16GB",
-      "board": "GIGABYTE B650M K",
+      "board": "GIGABYTE B650M K 피씨디렉트",
       "ram": "GeIL PRISTINE V DDR5-5200 CL42 32GB (16GB × 2)",
-      "storage": "AGI AI818 M.2 NVMe 1TB 서린",
+      "storage": "AGI AI818 M.2 NVMe 서린 1TB",
       "psu": "NEWZEN SKULL 650EM 80PLUS Bronze ATX 3.1 블랙",
       "cooler": "Thermalright Peerless Assassin 120 SE ARGB 서린",
       "case": "LIAN LI LANCOOL 207 블랙"
@@ -3109,12 +3109,12 @@
     "tested": {
       "board": {
         "results": [
-          null,
-          null,
+          true,
+          false,
           null
         ],
-        "fact": "B650M K · 실제 출고 리비전에 따라 확장 슬롯 구성이 달라질 수 있습니다.",
-        "url": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        "fact": "피씨디렉트 유통 모델을 기본 부품표에서 확인했습니다. 메모리 슬롯 4개와 M.2 두 자리이고, BIOS는 실제 보드 리비전에 맞춰야 합니다.",
+        "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-10/sp"
       },
       "ram": {
         "results": [
@@ -3166,7 +3166,12 @@
     ],
     "comparisonStatus": "이 구성의 개별 구매 비용 비교에는 당일 같은 부품의 배송 포함 가격과 동등한 조립·보증 견적이 필요합니다.",
     "verdict": "7800X3D와 16GB 그래픽카드, RAM 두 장이 기본입니다. B650M K 확장성, AI818 출고 품번, Bronze 파워를 비교하고 Windows 비용도 예산에 더하세요.",
-    "priceOption": "SRC0010_261120 블랙 · RTX 5060 Ti 16GB · DDR5 32GB (16GB × 2) · NVMe 1TB · Windows 미포함"
+    "priceOption": "SRC0010_261120 블랙 · RTX 5060 Ti 16GB · DDR5 32GB (16GB × 2) · NVMe 1TB · Windows 미포함",
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "구매 후 1년 정상 사용 중 하드웨어 고장 무상 A/S",
+      "source": "https://seorincni.hgodo.com/SRC/Detail/common_after-service_m.jpg"
+    }
   },
   {
     "productId": "reviewed-fullpc-gmarket-4577329514",
@@ -3182,8 +3187,8 @@
       "ram": "CORSAIR VENGEANCE DDR5-5600 CL40 32GB (16GB × 2)",
       "storage": "Kingston NV3 PCIe 4.0 NVMe 1TB",
       "psu": "NZXT C650 Gold",
-      "cooler": "ZALMAN CNPS12X BP 힐제로 ARGB (블랙)",
-      "case": "ZALMAN N6 BLACK"
+      "cooler": "ZALMAN CNPS12X BP 휨제로 ARGB (블랙)",
+      "case": "ZALMAN N6 백사십 (블랙)"
     },
     "quantities": {
       "ram": 2

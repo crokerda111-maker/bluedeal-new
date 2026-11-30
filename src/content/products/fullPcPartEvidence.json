@@ -2999,7 +2999,8 @@
     {
       "slot": "cooler",
       "names": [
-        "ZALMAN CNPS12X BP 힐제로 ARGB (블랙)"
+        "ZALMAN CNPS12X BP 힐제로 ARGB (블랙)",
+        "ZALMAN CNPS12X BP 휨제로 ARGB (블랙)"
       ],
       "facts": {
         "방열·팬": [
@@ -4518,11 +4519,12 @@
     {
       "slot": "case",
       "names": [
-        "ZALMAN N6 BLACK"
+        "ZALMAN N6 BLACK",
+        "ZALMAN N6 백사십 (블랙)"
       ],
       "facts": {
         "흡기·팬": [
-          "기본 팬 6개입니다. 전면 120mm 3개, 상단 120mm 2개, 후면 140mm 1개를 제공합니다.",
+          "전면 메시와 기본 팬 6개를 제공합니다. 앞 120mm 3개, 위 120mm 2개, 뒤 140mm 1개입니다.",
           "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736"
         ],
         "장착 한도": [
@@ -4534,6 +4536,10 @@
         "0": [
           true,
           "https://www.zalman.com/KO/Product/ProductDetail.do?active=pro_featureTab&productSeq=1736"
+        ],
+        "1": [
+          true,
+          "https://kbench.com/index.php?q=node/272517"
         ],
         "2": [
           false,
