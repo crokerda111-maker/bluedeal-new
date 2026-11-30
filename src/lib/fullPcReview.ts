@@ -49,26 +49,32 @@ export type FullPcReview = {
   detailDigest?: string;
 };
 
-export function separatePcTotal(review: FullPcReview, now?: number) {
+export function separatePcTotal(
+  review: FullPcReview,
+  now?: number,
+  currentPartTotal?: (slot: PcSlot, part: SeparatePart) => number | undefined,
+) {
   const comparison = review.costComparison;
   const terms = review.purchaseTerms;
   if (!comparison?.assembly || !comparison.parts || !terms?.os.trim() || !terms.warranty.trim() ||
       comparison.assembly.os !== terms.os || comparison.assembly.warranty !== terms.warranty) return null;
 
-  function valid(evidence: CostEvidence) {
+  function valid(evidence: CostEvidence, checkToday: boolean) {
     return /^https:\/\/[^\s/]+(?:\/|$)/.test(evidence.source) && Number.isFinite(Date.parse(evidence.checkedAt)) &&
-      (now === undefined || isPcToday(evidence.checkedAt, now)) && Number.isSafeInteger(evidence.price) &&
+      (!checkToday || now === undefined || isPcToday(evidence.checkedAt, now)) && Number.isSafeInteger(evidence.price) &&
       evidence.price >= 0 && Number.isSafeInteger(evidence.shipping) && evidence.shipping >= 0;
   }
 
-  if (!valid(comparison.assembly) || comparison.assembly.price === 0) return null;
+  if (!valid(comparison.assembly, true) || comparison.assembly.price === 0) return null;
   let total = comparison.assembly.price + comparison.assembly.shipping;
   for (const slot of Object.keys(PC_PARTS) as PcSlot[]) {
     const part = comparison.parts[slot];
     if (!part || !part.model.trim() || part.model !== review.parts[slot] ||
         part.quantity !== (review.quantities?.[slot] ?? 1) || !Number.isSafeInteger(part.quantity) ||
-        part.quantity < 1 || !valid(part) || part.price === 0) return null;
-    total += part.price * part.quantity + part.shipping;
+        part.quantity < 1 || !valid(part, !currentPartTotal) || part.price === 0) return null;
+    const amount = currentPartTotal ? currentPartTotal(slot, part) : part.price * part.quantity + part.shipping;
+    if (amount === undefined || !Number.isSafeInteger(amount) || amount <= 0) return null;
+    total += amount;
   }
   return Number.isSafeInteger(total) ? total : null;
 }

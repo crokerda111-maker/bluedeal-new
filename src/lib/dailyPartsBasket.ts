@@ -3,7 +3,7 @@ import verifiedOffers from "../content/products/fullPcPartOffers.json";
 import { CATALOG_PRODUCTS } from "./catalogData";
 import { PC_PARTS, type PcSlot } from "./dailyPc";
 import { chooseDailyPartQuote, partOfferSource, type PartOffer } from "./dailyPartQuote";
-import type { FullPcReview } from "./fullPcReview";
+import { separatePcTotal, type FullPcReview } from "./fullPcReview";
 import { getLocalPrices } from "./localPrices";
 import { OUTBOUND_LINKS } from "./outbound";
 import type { PriceCategoryKey } from "./priceCategories";
@@ -68,15 +68,13 @@ export function dailyPartsBasket(review: FullPcReview, now: number) {
   return { parts, missing, total: !missing.length && Number.isSafeInteger(total) ? total : null };
 }
 
-export function purchaseComparisonStillAvailable(review: FullPcReview, now: number) {
-  const parts = review.costComparison?.parts;
-  return !!parts && slots.every(slot => {
-    const recorded = parts[slot];
-    if (!recorded || (slot === "ram" && review.quantities?.ram === undefined)) return false;
+export function dailySeparatePcTotal(review: FullPcReview, now: number) {
+  if (review.quantities?.ram === undefined) return null;
+  return separatePcTotal(review, now, (slot, recorded) => {
     const source = partOfferSource(recorded.source);
-    if (!source) return false;
+    if (!source) return undefined;
     const observations = offersByModel.get(`${slot}:${modelKey(recorded.model)}`) ?? [];
     const current = chooseDailyPartQuote(observations.filter(offer => partOfferSource(offer.source) === source), recorded.quantity, now);
-    return current?.price === recorded.price && current.shipping === recorded.shipping;
+    return current?.ordinary.total;
   });
 }

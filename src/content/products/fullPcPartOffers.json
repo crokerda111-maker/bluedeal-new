@@ -647,5 +647,17 @@
     "shipping": 3000,
     "checkedAt": "2026-11-30T09:23:00+09:00",
     "availabilityCheckedAt": "2026-11-30T09:23:00+09:00"
+  },
+  {
+    "slot": "psu",
+    "model": "Cooler Master MWE Gold 850 V3 (블랙)",
+    "source": "https://www.ssg.com/item/itemView.ssg?itemId=1000647032573",
+    "seller": "주식회사 브라보세컨즈",
+    "availability": "in-stock",
+    "quantity": 1,
+    "price": 99000,
+    "shipping": 2500,
+    "checkedAt": "2026-11-30T10:24:00+09:00",
+    "availabilityCheckedAt": "2026-11-30T10:24:00+09:00"
   }
 ]

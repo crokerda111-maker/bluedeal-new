@@ -4,8 +4,8 @@ import marketplaceNotes from "../content/products/pcMarketplaceNotes.json";
 import { normalizeOutboundUrl } from "./affiliate";
 import { CATALOG_PRODUCTS, getCatalogProduct } from "./catalogData";
 import { isPcToday, kstDay } from "./dailyPc";
-import { dailyPartsBasket, purchaseComparisonStillAvailable } from "./dailyPartsBasket";
-import { separatePcTotal, type FullPcReview } from "./fullPcReview";
+import { dailyPartsBasket, dailySeparatePcTotal } from "./dailyPartsBasket";
+import type { FullPcReview } from "./fullPcReview";
 import { FULL_PC_TIERS, fullPcComparisonKey, fullPcGpuChip, fullPcPricePoints, fullPcTier } from "./fullPcTiers";
 import { type PriceItem } from "./mockPrices";
 import { assessMarketplaceFullPc } from "./marketplacePcQuality";
@@ -162,10 +162,7 @@ export function buildFullPcBoard(items: readonly PriceItem[], now: number) {
       ? { points: Math.min(40, fullPcPricePoints(purchaseTotal, basket.total)), purchaseTotal,
         basket: { ...basket, total: basket.total },
         discounts: benefits.filter(benefit => !benefit.automatic && benefit.total < purchaseTotal) } : undefined;
-    const assembly = review?.costComparison?.assembly;
-    const separateTotal = priceComparison && verifiedOffer?.hold === null && review && assembly &&
-      separatePcTotal(review, now) !== null && purchaseComparisonStillAvailable(review, now)
-      ? priceComparison.basket.total + assembly.price + assembly.shipping : null;
+    const separateTotal = priceComparison && verifiedOffer?.hold === null && review ? dailySeparatePcTotal(review, now) : null;
     const savings = separateTotal && priceComparison
       ? { amount: separateTotal - priceComparison.purchaseTotal,
         percent: (separateTotal - priceComparison.purchaseTotal) / separateTotal * 100 } : undefined;

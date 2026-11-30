@@ -114,6 +114,10 @@ test("개별 견적은 8종 동일 모델·수량과 당일 배송비, 조립 �
   const assembly = { ...review.purchaseTerms, price: 40_000, shipping: 6_000, checkedAt: at, source };
   review.costComparison = { parts, assembly };
   assert.equal(separatePcTotal(review, now), 970_000);
+  const currentPartTotal = (slot, part) => slot === "ram" ? 180_000 : part.price * part.quantity + part.shipping;
+  assert.equal(separatePcTotal(review, now, currentPartTotal), 947_000);
+  assert.equal(separatePcTotal(review, now, (slot, part) => slot === "ram" ? undefined : currentPartTotal(slot, part)), null);
+  assert.equal(separatePcTotal(review, now + 86_400_000, currentPartTotal), null);
   assert.equal(separatePcTotal(review, now + 86_400_000), null);
   assert.equal(separatePcTotal({ ...review, costComparison: { parts, assembly: { ...assembly, warranty: "조립 보증 없음" } } }, now), null);
   assert.equal(separatePcTotal({ ...review, costComparison: { parts, assembly: { ...assembly, os: "Windows 11 Home" } } }, now), null);
