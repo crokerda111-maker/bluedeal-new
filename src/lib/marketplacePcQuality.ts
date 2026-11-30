@@ -1,11 +1,11 @@
 import data from "../content/products/fullPcPartEvidence.json";
 import { PC_PARTS, type PcSlot } from "./dailyPc";
 import type { FullPcReview } from "./fullPcReview";
-import { fullPcGpuChip, fullPcTier } from "./fullPcTiers";
+import { fullPcGpuChip, fullPcGpuRasterBenchmark, fullPcTier } from "./fullPcTiers";
 
 export const marketplacePartChecks = {
   cpu: ["게임용 CPU 코어 6개 이상 (인텔은 P코어)", "게임용 CPU 코어 8개 이상 (인텔은 P코어)", "독립 게임 실측 상위권", "화면 출력용 내장 그래픽", "판매 옵션의 CPU 단품 보증 확인"],
-  gpu: ["정확한 제조사·카드 모델 명시", "VRAM 12GB 이상", "독립 다중 게임 실측의 4K 평균 60fps 이상", "기본 파워가 카드 제조사 권장 출력 충족", "동일 카드의 부하 소음 35dBA 이하 실측"],
+  gpu: ["정확한 제조사·카드 모델 명시", "VRAM 12GB 이상", "11개 게임 네이티브 4K 래스터 실측 60fps 이상", "기본 파워가 카드 제조사 권장 출력 충족", "동일 카드의 부하 소음 35dBA 이하 실측"],
   board: ["메모리 슬롯 4개 이상", "NVMe M.2 3개 이상", "2.5GbE 이상 유선랜", "그래픽 슬롯 대역폭 희생 없이 NVMe 2개 이상 사용", "장시간 CPU 부하에서 전원부 온도 85°C 이하 실측"],
   ram: ["총 32GB 이상", "메모리 모듈 2개 이상", "DDR5-6000 이상·CL36 이하", "출고 메모리 IC와 다이 리비전 고정·확인", "제조사 보증 5년 이상 또는 제한적 평생 보증"],
   storage: ["SSD 1TB 이상", "TLC 낸드 확인", "전용 DRAM 탑재", "같은 용량에서 순차 읽기 5,000MB/s 이상", "보증 5년 이상·1TB당 600TBW 이상"],
@@ -89,7 +89,7 @@ const gpuPerformanceGrades = {
 const factLabels: Record<PcSlot, readonly string[]> = {
   cpu: ["게이밍 등급", "코어·캐시", "이슈·구매 확인"],
   gpu: ["칩 성능급", "제조사 라인업", "냉각·전원", "이슈·구매 확인", "공식 이슈"],
-  board: ["전원부", "PCIe·레인 공유", "BIOS·이슈"],
+  board: ["전원부", "장시간 부하", "PCIe·레인 공유", "BIOS·이슈"],
   ram: ["A/S", "IC·다이", "메모리 프로필", "이슈·구매 확인"],
   storage: ["낸드 유형", "DRAM", "DRAM·낸드", "낸드 구성 차이", "순차 읽기·쓰기", "내구성·보증", "펌웨어·이슈"],
   psu: ["모듈러", "캐패시터", "소음", "보증·이슈"],
@@ -133,12 +133,14 @@ function previouslyVerified(review: FullPcReview, slot: PcSlot, index: number) {
 
 export function assessMarketplaceFullPc(review: FullPcReview) {
   const chip = fullPcGpuChip(review.parts.gpu);
+  const raster = review.configurationConflict ? null : fullPcGpuRasterBenchmark(review.parts.gpu);
   const slots = (Object.keys(PC_PARTS) as PcSlot[]).map(slot => {
     const profile = evidence.get(slot)?.get(review.parts[slot]);
     const labels = (review.integratedOffice && officeChecks[slot]) || marketplacePartChecks[slot];
     const criteria = labels.map((label, index) => {
       const verified = label === marketplacePartChecks[slot][index] ? profile?.verified?.[index] : undefined;
-      const partEvidence = verified ? { met: verified[0], source: verified[1] } : previouslyVerified(review, slot, index);
+      const partEvidence = slot === "gpu" && index === 2 && raster ? { met: raster.uhd >= 60, source: raster.source }
+        : verified ? { met: verified[0], source: verified[1] } : previouslyVerified(review, slot, index);
       return { label, met: partEvidence?.met ?? null, source: partEvidence?.source, tradeoff: partTradeoffs[slot][index] };
     });
     const points = criteria.filter(item => item.met === true).length;
@@ -146,12 +148,17 @@ export function assessMarketplaceFullPc(review: FullPcReview) {
     const failed = criteria.filter(item => item.met === false);
     const noise = slot === "psu" && !review.configurationConflict ? profile?.psuNoise : undefined;
     const noiseScore = noise ? Math.max(1, 5 - Math.floor(Math.max(0, noise.averageDbA - 20) / 5)) : null;
+    const facts = factLabels[slot].map(label => ({ label, evidence: profile?.facts[label] }));
+    if (slot === "gpu" && raster) facts.push({ label: "게임 실측", evidence: [
+      `같은 GPU·VRAM 조합으로 테스트한 11개 게임의 네이티브 QHD ${raster.qhd}fps, 4K ${raster.uhd}fps(기하평균)입니다. 게임별 높음·울트라 래스터 설정입니다.`,
+      raster.source,
+    ] });
     return {
       slot, points, checked, failed, criteria, attention: profile?.attention,
       noise: noise && noiseScore ? { ...noise, score: noiseScore } : undefined,
       gpuGrade: slot === "gpu" && !review.configurationConflict && chip && chip !== "내장그래픽"
-        ? { performance: gpuPerformanceGrades[fullPcTier(chip)], card: profile?.gpuCardGrade } : null,
-      facts: factLabels[slot].map(label => ({ label, evidence: profile?.facts[label] })),
+        ? { performance: gpuPerformanceGrades[fullPcTier(chip)], card: profile?.gpuCardGrade, raster } : null,
+      facts,
     };
   });
   const confirmed = slots.reduce((total, slot) => total + slot.points, 0);

@@ -63,6 +63,10 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
               {gpuGrade.performance ? `칩 성능 ${gpuGrade.performance} · ` : ""}
               {gpuGrade.card ? `같은 칩 내 제품 등급 ${gpuGrade.card}` : "제품 등급은 세부 모델 확인 필요"}
             </p> : null}
+            {gpuGrade?.raster ? <p className="mt-1 text-xs leading-5 text-white/80">
+              같은 칩·VRAM의 11개 게임 실측 · QHD {gpuGrade.raster.qhd}fps · 4K {gpuGrade.raster.uhd}fps{" "}
+              <a className={sourceStyle} href={gpuGrade.raster.source} target="_blank" rel="noopener noreferrer">측정 조건<span className="sr-only"> (새 창)</span></a>
+            </p> : null}
             {summary ? <p className="mt-1 break-words text-sm leading-6 text-white/85" data-part-summary>{summary}</p> : null}
             {noise ? <p data-psu-noise className="mt-1 text-xs leading-5 text-cyan-100">
               파워 소음 {noise.score}/5점 · {noiseDescription[noise.score]} · {noise.averageDbA}dBA ({noise.voltage}V 평균) · {noise.measuredOn} 시험{" "}

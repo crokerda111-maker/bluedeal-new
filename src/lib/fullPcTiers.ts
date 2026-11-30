@@ -59,12 +59,41 @@ export function fullPcBestCpu(cpu: string | undefined, name: string) {
   return { excluded, preferred };
 }
 
+const gpuRasterFps: Readonly<Record<string, readonly [qhd: number, uhd: number]>> = {
+  "RTX 5060 8GB": [59.8, 21.8],
+  "RTX 5060 TI 8GB": [68.6, 28.1],
+  "RTX 5060 TI 16GB": [73.4, 40.2],
+  "RTX 5070 12GB": [96.4, 54.3],
+  "RTX 5070 TI 16GB": [116.8, 68.6],
+  "RTX 5080 16GB": [128.3, 77.4],
+  "RTX 5090 32GB": [167.3, 110.8],
+  "RX 9060 XT 8GB": [62.5, 29.7],
+  "RX 9060 XT 16GB": [67.3, 35.2],
+  "RX 9070 16GB": [104, 57.7],
+  "RX 9070 XT 16GB": [116.5, 65.8],
+};
+
+function fullPcGpuMemory(label: string) {
+  const amounts = [...new Set([...label.matchAll(/(?<![A-Z\d])(\d{1,2})\s*GB?(?![A-Z\d])/gi)].map(match => match[1]))];
+  return amounts.length === 1 ? amounts[0] : null;
+}
+
+export function fullPcGpuRasterBenchmark(gpuLabel: string) {
+  const chip = fullPcGpuChip(gpuLabel);
+  const memory = fullPcGpuMemory(gpuLabel);
+  const recorded = gpuRasterFps[`${chip} ${memory}GB`];
+  return recorded ? {
+    qhd: recorded[0], uhd: recorded[1],
+    source: "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+  } : null;
+}
+
 export function fullPcComparisonKey(cpuLabel: string, gpuLabel: string, osLabel: string) {
   const cpu = cpuModel(cpuLabel);
   const gpu = fullPcGpuChip(gpuLabel);
   const os = /\bFREE\s*DOS\b|WINDOWS\s*(?:미포함|미설치|미탑재)|윈도우\s*(?:미포함|미설치|미탑재)/i.test(osLabel)
     ? "OS 미포함" : explicitOs(osLabel);
-  const memory = gpuLabel.match(/(?<!\d)(\d{1,2})\s*GB\b/i)?.[1];
+  const memory = fullPcGpuMemory(gpuLabel);
   if (!cpu || !gpu || !os || (gpu !== "내장그래픽" && !memory)) return null;
   return [cpu, gpu === "내장그래픽" ? gpu : `${gpu} ${memory}GB`, os].join(" · ");
 }

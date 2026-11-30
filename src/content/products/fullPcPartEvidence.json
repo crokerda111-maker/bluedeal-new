@@ -932,11 +932,11 @@
       ],
       "facts": {
         "낸드 유형": [
-          "QLC (국내 판매 사양)",
+          "QLC (오버시스템의 이전 판매 사양)",
           "https://oversystem.co.kr/stuff/stuff_view/14529"
         ],
         "DRAM": [
-          "제조사 1TB 사양에서 전용 DRAM 표기를 찾을 수 없습니다.",
+          "제조사는 1TB 제품의 낸드를 3D NAND로 안내합니다. 씨넥스 기본 부품표만으로는 출고품의 낸드 등급과 전용 DRAM 여부를 확정하기 어렵습니다.",
           "https://www.hiksemitech.com/kr/hiksemi/all-products/solid-state-drive/consumer-ssd/hs-ssd-future-lite.html"
         ],
         "순차 읽기·쓰기": [
@@ -949,10 +949,6 @@
         ]
       },
       "verified": {
-        "1": [
-          false,
-          "https://oversystem.co.kr/stuff/stuff_view/14529"
-        ],
         "3": [
           true,
           "https://www.hiksemitech.com/kr/hiksemi/all-products/solid-state-drive/consumer-ssd/hs-ssd-future-lite.html"
@@ -962,7 +958,7 @@
           "https://www.hiksemitech.com/kr/hiksemi/all-products/solid-state-drive/consumer-ssd/hs-ssd-future-lite.html"
         ]
       },
-      "attention": "국내 사양은 QLC입니다. 게임 설치용으로 볼 수 있고, 대용량 파일을 계속 쓰는 작업이라면 캐시 소진 후의 지속 쓰기 성능을 확인하세요."
+      "attention": "국내 판매 기록에는 QLC 사양이 있습니다. 사진이나 라벨로 출고형을 확인하고, 영상 작업처럼 오래 쓰는 용도라면 지속 쓰기 실측도 비교하세요."
     },
     {
       "slot": "storage",
@@ -1130,18 +1126,30 @@
     {
       "slot": "cooler",
       "names": [
-        "3RSYS RC1500 ARGB 쌍철봉 LITE"
+        "3RSYS RC1500 ARGB 쌍철봉 LITE",
+        "3RSYS RC1500 ARGB 쌍철봉 LITE WHITE"
       ],
       "facts": {
         "방열·팬": [
-          "AM5 지원 듀얼타워 공랭.",
-          "https://3rsys.com/shop/item.php?it_id=1781068291"
+          "AM5·AM4와 인텔 LGA1851·1700을 지원합니다. 듀얼타워 공랭에 120mm 팬 두 개를 쓰며 제조사 표기 최대 팬 소음은 27.8dBA입니다.",
+          "https://www.3rshop.co.kr/front/productdetail.php?code=024004000000&productcode=024004000000000118"
         ],
         "장착·간섭": [
-          "쿨러 높이 158mm. 메모리 간섭 때문에 팬을 올리면 높이가 달라집니다.",
-          "https://3rsys.com/shop/item.php?it_id=1781068291"
+          "기본 높이는 158mm입니다. 램 방열판에 닿아 전면 팬을 올리면 쿨러에 필요한 공간이 늘어납니다.",
+          "https://www.3rshop.co.kr/front/productdetail.php?code=024004000000&productcode=024004000000000118"
         ]
-      }
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.3rshop.co.kr/front/productdetail.php?code=024004000000&productcode=024004000000000118"
+        ],
+        "1": [
+          true,
+          "https://www.3rshop.co.kr/front/productdetail.php?code=024004000000&productcode=024004000000000118"
+        ]
+      },
+      "attention": "158mm 듀얼타워에 120mm 팬 두 개를 씁니다. 램 방열판이 높은 제품으로 바꿀 땐 전면 팬과 옆판의 여유를 확인하세요."
     },
     {
       "slot": "cooler",
@@ -1629,9 +1637,13 @@
         "PCIe·레인 공유": [
           "M.2 두 번째 슬롯은 PCIe 4.0 ×4, 세 번째는 PCIe 4.0 ×2입니다. 빠른 SSD의 위치를 정할 때 슬롯 사양을 확인하세요.",
           "https://pg.asrock.com/MB/AMD/B650M%20PG%20Lightning/index.asp"
+        ],
+        "장시간 부하": [
+          "TechSpot의 Ryzen 9 7950X 1시간 Cinebench 2024 테스트에서는 165W 전력 제한 상태에서 전원부 측정 지점이 95°C였습니다.",
+          "https://www.techspot.com/review/2828-amd-b650-motherboard-budget/"
         ]
       },
-      "attention": "램 슬롯 4개, M.2 3개입니다. 세 번째 M.2는 PCIe 4.0 ×2라 고속 SSD의 최대 속도를 내려면 위쪽 슬롯이 유리합니다.",
+      "attention": "램 슬롯 4개와 M.2 3개를 제공합니다. Ryzen 9에서 렌더링을 오래 돌릴 계획이라면 전원부 실측이 더 여유 있는 보드도 비교하세요.",
       "verified": {
         "0": [
           true,
@@ -1648,6 +1660,10 @@
         "3": [
           true,
           "https://pg.asrock.com/MB/AMD/B650M%20PG%20Lightning/index.asp#Specification"
+        ],
+        "4": [
+          false,
+          "https://www.techspot.com/review/2828-amd-b650-motherboard-budget/"
         ]
       }
     },

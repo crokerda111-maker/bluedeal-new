@@ -2572,7 +2572,7 @@
       "source": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg"
     },
     "priceOption": "CY75F5616G1T_261126 · KLEVV DDR5-5600 CL46 16GB · HIKSEMI FUTURE Lite 1TB · Windows 미포함",
-    "verdict": "FHD 게임 위주 기본형입니다. 방송·편집을 같이 켠다면 16GB 램부터 증설하고, 큰 파일을 자주 쓰면 QLC SSD의 지속 쓰기 성능도 비교하세요."
+    "verdict": "FHD 게임 위주 기본형입니다. 방송·편집을 같이 켠다면 16GB 램의 증설을 먼저 고려하세요. 대용량 쓰기 작업이 잦다면 SSD 출고 품번과 지속 쓰기 실측이 공개된 모델을 비교하세요."
   },
   {
     "productId": "reviewed-fullpc-gmarket-3450089354",

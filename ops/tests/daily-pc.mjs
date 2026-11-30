@@ -9,7 +9,7 @@ registerHooks({ resolve(specifier, context, next) {
 } });
 const { parseCompuzonePc, discoverCompuzonePcs, compuzonePcUrl } = await import("../../src/lib/pcCompuzone.ts");
 const { matchFullPcObservation, scoreFullPcParts, separatePcTotal } = await import("../../src/lib/fullPcReview.ts");
-const { fullPcBestCpu, fullPcGpuChip, fullPcTier, fullPcComparisonKey, fullPcPricePoints, rankComparableFullPcs } = await import("../../src/lib/fullPcTiers.ts");
+const { fullPcBestCpu, fullPcGpuChip, fullPcGpuRasterBenchmark, fullPcTier, fullPcComparisonKey, fullPcPricePoints, rankComparableFullPcs } = await import("../../src/lib/fullPcTiers.ts");
 const { homeMarketPcs, marketPcsUnderBudget, parsePcBudget, pcMarketGroup } = await import("../../src/lib/pcMarketGroups.ts");
 const { default: fullPcReviews } = await import("../../src/content/fullPcReviews.json", { with: { type: "json" } });
 const { default: fullPcSnapshot } = await import("../../src/content/fullPcVerifiedSnapshot.json", { with: { type: "json" } });
@@ -64,6 +64,15 @@ test("급수 분류는 RTX·RX 모델을 식별하고 복수 선택형 제목은
   assert.equal(fullPcTier(fullPcGpuChip("GeForce RTX 5080 D7 16GB")), "high");
   assert.equal(fullPcTier(fullPcGpuChip("내장 그래픽 사용")), "office");
   assert.equal(fullPcTier(fullPcGpuChip("RTX 5060 / RTX 5080 선택")), "unknown");
+});
+
+test("GPU 실측은 정확한 칩과 VRAM을 구분하고 복수 옵션 표기에는 적용하지 않는다", () => {
+  assert.equal(fullPcGpuRasterBenchmark("GeForce RTX 5060 Ti 16GB")?.uhd, 40.2);
+  assert.equal(fullPcGpuRasterBenchmark("GeForce RTX 5060 Ti 8GB")?.uhd, 28.1);
+  assert.equal(fullPcGpuRasterBenchmark("GeForce RTX 5060 8G VENTUS 2X OC")?.uhd, 21.8);
+  assert.equal(fullPcGpuRasterBenchmark("Radeon RX 9070 XT 16GB")?.uhd, 65.8);
+  assert.equal(fullPcGpuRasterBenchmark("GeForce RTX 5060 Ti 8GB/16GB"), null);
+  assert.equal(fullPcComparisonKey("AMD Ryzen 9800X3D", "RTX 5060 Ti 8GB/16GB", "Windows 미포함"), null);
 });
 
 test("메인 베스트는 인텔 14세대를 제외하고 실속형 우선 CPU를 식별한다", () => {
