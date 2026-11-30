@@ -7,8 +7,11 @@ import { SHOPPING_EVENTS, shoppingEventDates, shoppingEventStatus } from "../../
 
 export default async function MonthlyEvents({ now }: { now: number }) {
   const today = kstDay(now);
-  const events = SHOPPING_EVENTS.filter(event => (event.announceOn ?? event.startsOn) <= today && today <= event.endsOn);
-  const mappings = await getStoredAffiliateMappings(events.map(event => event.officialUrl));
+  const events = SHOPPING_EVENTS
+    .filter(event => (event.announceOn ?? event.startsOn) <= today)
+    .map(event => ({ event, status: shoppingEventStatus(event, now) }))
+    .filter(({ status }) => status !== "종료");
+  const mappings = await getStoredAffiliateMappings(events.filter(({ status }) => status === "진행").map(({ event }) => event.officialUrl));
 
   return (
     <section aria-labelledby="monthly-events-title" className="space-y-4">
@@ -18,8 +21,8 @@ export default async function MonthlyEvents({ now }: { now: number }) {
       </div>
       {events.length ? (
         <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          {events.map(event => {
-            const affiliate = mappings.get(normalizeOutboundUrl(event.officialUrl) ?? "");
+          {events.map(({ event, status }) => {
+            const affiliate = status === "진행" ? mappings.get(normalizeOutboundUrl(event.officialUrl) ?? "") : undefined;
             const directHref = affiliate ? `/go/${affiliate.code}` : event.officialUrl;
             const disclosure = `home-event-${event.id}`;
             return (
@@ -27,7 +30,7 @@ export default async function MonthlyEvents({ now }: { now: number }) {
                 ? "grid gap-4 rounded-2xl border border-amber-400/25 bg-gradient-to-br from-[#142833] via-[#141e30] to-[#302014] p-4 sm:col-span-full sm:grid-cols-[minmax(0,1fr)_minmax(0,320px)] sm:items-center sm:p-6"
                 : "rounded-2xl border border-white/15 bg-slate-950/40 p-4"}>
                 <div>
-                  <p className="text-xs font-semibold text-amber-200">{shoppingEventDates(event)} · {shoppingEventStatus(event, today)}</p>
+                  <p className="text-xs font-semibold text-amber-200">{shoppingEventDates(event)} · {status}</p>
                   {affiliate && !event.path ? <p id={disclosure} className="mt-1 text-xs leading-5 text-slate-200">이 링크를 통해 구매하면 블루딜이 수수료를 받을 수 있습니다.</p> : null}
                   {event.path ? (
                     <Link href={event.path} prefetch={false} className="mt-2 inline-block text-lg font-semibold text-white hover:underline sm:text-xl">{event.title} →</Link>

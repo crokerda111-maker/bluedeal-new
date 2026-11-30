@@ -1,4 +1,5 @@
 import { GMARKET_BLACK_FRIDAY } from "./gmarketBlackFriday";
+import { kstDay } from "./dailyPc";
 
 const ALIEXPRESS_BLACK_FRIDAY_ANNOUNCEMENT = "https://www.prnewswire.com/kr/news-releases/uC54CuB9ACuC775uC2A4uD504uB808uC2A4u002Cu002DuAD11uAD70uC81Cu002DuC5F4uAE30u002DuC787uB294u002Du0027uBE14uB799uD504uB77CuC774uB370uC774u0027-302944740.html";
 
@@ -51,6 +52,8 @@ export type ShoppingEvent = {
   officialUrl: string;
   startsOn: string;
   endsOn: string;
+  startsAt?: string;
+  endsAt?: string;
   path?: string;
   announceOn?: string;
   payment?: {
@@ -80,6 +83,46 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     officialUrl: "https://m.auction.co.kr/n/showroom/160",
     startsOn: "2026-11-26",
     endsOn: "2026-11-30",
+  },
+  {
+    id: "gmarket-december-first-sale",
+    store: "G마켓",
+    title: "G마켓 12월 월첫세일",
+    description: "12월 1일부터 4일간 열리는 월초 행사입니다. 대상 상품, 쿠폰 한도와 중복 조건은 행사관에서 확인하세요.",
+    officialUrl: "https://m.gmarket.co.kr/n/showroom/170",
+    startsOn: "2026-12-01",
+    endsOn: "2026-12-04",
+  },
+  {
+    id: "auction-december-first-sale",
+    store: "옥션",
+    title: "옥션 12월 월첫세일",
+    description: "12월 월초 행사입니다. 할인 적용 상품과 쿠폰 조건은 옥션 행사관에서 확인하세요.",
+    officialUrl: "https://m.auction.co.kr/n/showroom/171",
+    startsOn: "2026-12-01",
+    endsOn: "2026-12-04",
+  },
+  {
+    id: "11st-december-msi-time-deal",
+    store: "11번가",
+    title: "11번가 MSI PRO MP275 E14L 모니터 타임딜",
+    description: "오후 3시 편성입니다. 공개 가격과 재고는 쇼킹 타임딜에서 확인하세요.",
+    officialUrl: "https://m.11st.co.kr/display-view/deal/timeDeal",
+    startsOn: "2026-12-01",
+    endsOn: "2026-12-01",
+    startsAt: "2026-12-01T15:00:00+09:00",
+    announceOn: "2026-11-30",
+  },
+  {
+    id: "gmarket-december-perflab-live",
+    store: "G마켓",
+    title: "G마켓 G라이브 AMD × 퍼플랩 조립PC",
+    description: "오후 8시 편성입니다. 완본체 구성, 방송 특가와 구매 조건은 방송에서 확인하세요.",
+    officialUrl: "https://m.gmarket.co.kr/n/live",
+    startsOn: "2026-12-01",
+    endsOn: "2026-12-01",
+    startsAt: "2026-12-01T20:00:00+09:00",
+    announceOn: "2026-11-30",
   },
   {
     id: "coupang-digital-black-friday",
@@ -167,12 +210,25 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
   },
 ];
 
-export function shoppingEventStatus(event: ShoppingEvent, today: string) {
-  return today > event.endsOn ? "종료" : today < event.startsOn ? "예정" : "진행";
+export function shoppingEventStatus(event: ShoppingEvent, now: number) {
+  const today = kstDay(now);
+  if (today > event.endsOn || (event.endsAt && now >= Date.parse(event.endsAt))) return "종료";
+  if (today < event.startsOn || (event.startsAt && now < Date.parse(event.startsAt))) return "예정";
+  if (event.startsAt && !event.endsAt && event.startsOn === event.endsOn) return "편성 시각 경과";
+  return "진행";
 }
 
-export function shoppingEventDates({ startsOn, endsOn }: ShoppingEvent) {
+const eventTime = new Intl.DateTimeFormat("ko-KR", {
+  timeZone: "Asia/Seoul",
+  hourCycle: "h23",
+  hour: "2-digit",
+  minute: "2-digit",
+});
+
+export function shoppingEventDates({ startsOn, endsOn, startsAt, endsAt }: ShoppingEvent) {
   const dateLabel = (date: string) => `${Number(date.slice(5, 7))}월 ${Number(date.slice(8))}일`;
-  if (startsOn === endsOn) return dateLabel(startsOn);
-  return `${dateLabel(startsOn)}~${startsOn.slice(0, 7) === endsOn.slice(0, 7) ? `${Number(endsOn.slice(8))}일` : dateLabel(endsOn)}`;
+  const start = startsAt ? `${dateLabel(startsOn)} ${eventTime.format(new Date(startsAt))}` : dateLabel(startsOn);
+  if (startsOn === endsOn) return endsAt ? `${start}~${eventTime.format(new Date(endsAt))}` : start;
+  const end = startsOn.slice(0, 7) === endsOn.slice(0, 7) ? `${Number(endsOn.slice(8))}일` : dateLabel(endsOn);
+  return endsAt ? `${start}~${end} ${eventTime.format(new Date(endsAt))}` : `${start}~${end}`;
 }

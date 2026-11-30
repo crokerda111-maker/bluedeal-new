@@ -14,13 +14,14 @@ export const metadata = pageMetadata(
 const weekdays = ["일", "월", "화", "수", "목", "금", "토"];
 async function loadCalendar(searchParams: Promise<{ month?: string | string[] }>) {
   const { month } = await searchParams;
-  const today = kstDay(Date.now());
+  const now = Date.now();
+  const today = kstDay(now);
   const selected = typeof month === "string" && /^20\d{2}-(0[1-9]|1[0-2])$/.test(month) ? month : today.slice(0, 7);
   const [year, monthNumber] = selected.split("-").map(Number);
   const firstWeekday = new Date(Date.UTC(year, monthNumber - 1, 1)).getUTCDay();
   const dayCount = new Date(Date.UTC(year, monthNumber, 0)).getUTCDate();
   const monthAt = (offset: number) => new Date(Date.UTC(year, monthNumber - 1 + offset, 1)).toISOString().slice(0, 7);
-  return { today, selected, year, monthNumber, firstWeekday, dayCount, previous: monthAt(-1), next: monthAt(1) };
+  return { now, today, selected, year, monthNumber, firstWeekday, dayCount, previous: monthAt(-1), next: monthAt(1) };
 }
 
 export default async function EventsPage({ searchParams }: { searchParams: Promise<{ month?: string | string[] }> }) {
@@ -29,10 +30,16 @@ export default async function EventsPage({ searchParams }: { searchParams: Promi
   const lastDate = `${calendar.selected}-${calendar.dayCount}`;
   const events = SHOPPING_EVENTS.filter(event =>
     event.startsOn <= lastDate && event.endsOn >= firstDate && (!event.announceOn || event.announceOn <= calendar.today)
-  ).sort((a, b) =>
-    Number(a.endsOn < calendar.today) - Number(b.endsOn < calendar.today) || a.endsOn.localeCompare(b.endsOn)
   );
-  const mappings = await getStoredAffiliateMappings(events.filter(event => !event.path && event.endsOn >= calendar.today).map(event => event.officialUrl));
+  const entries = events.map(event => ({ event, status: shoppingEventStatus(event, calendar.now) }))
+    .sort((a, b) =>
+      Number(a.status === "종료") - Number(b.status === "종료") ||
+      a.event.endsOn.localeCompare(b.event.endsOn) ||
+      (a.event.startsAt ?? "").localeCompare(b.event.startsAt ?? "")
+    );
+  const mappings = await getStoredAffiliateMappings(entries
+    .filter(({ event, status }) => !event.path && status === "진행")
+    .map(({ event }) => event.officialUrl));
   const weekCount = Math.ceil((calendar.firstWeekday + calendar.dayCount) / 7);
 
   return (
@@ -81,9 +88,8 @@ export default async function EventsPage({ searchParams }: { searchParams: Promi
         <h2 id="calendar-events-title" className="text-xl font-semibold">{calendar.monthNumber}월 행사 목록</h2>
         {events.length ? (
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
-            {events.map(event => {
-              const status = shoppingEventStatus(event, calendar.today);
-              const affiliate = status === "종료" ? undefined : mappings.get(normalizeOutboundUrl(event.officialUrl) ?? "");
+            {entries.map(({ event, status }) => {
+              const affiliate = status === "진행" ? mappings.get(normalizeOutboundUrl(event.officialUrl) ?? "") : undefined;
               const disclosure = `event-disclosure-${event.id}`;
               return (
                 <li key={event.id} id={event.id} className="scroll-mt-20 rounded-2xl border border-white/15 bg-slate-950/40 p-4">
