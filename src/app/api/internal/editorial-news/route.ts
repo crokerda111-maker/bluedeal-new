@@ -10,10 +10,16 @@ const sources = new Set(["arstechnica.com", "nvidianews.nvidia.com", "blogs.nvid
 const reviews = ["translation", "koreanEditing", "proofreading", "sensitiveContext"] as const;
 const day = 86_400_000;
 
+function isOfficialManufacturerPage(url: URL) {
+  return (url.hostname === "newsroom.amd.com" && /^\/news\/[a-z0-9-]+\/?$/i.test(url.pathname)) ||
+    (url.hostname === "www.gigabyte.com" && /^\/Graphics-Card\/GV-[a-z0-9-]+(?:\/sp)?\/?$/i.test(url.pathname));
+}
+
 function publishedSource(value: unknown): string {
   if (typeof value !== "string" || value.length > 300 || /\s/.test(value)) throw new PostValidationError("공식 원문 주소를 입력해 주세요.");
   const url = URL.parse(value);
-  if (!url || url.protocol !== "https:" || url.username || url.password || url.port || url.pathname === "/" || !sources.has(url.hostname)) {
+  if (!url || url.protocol !== "https:" || url.username || url.password || url.port || url.pathname === "/" ||
+      (!sources.has(url.hostname) && !isOfficialManufacturerPage(url))) {
     throw new PostValidationError("등록된 출처의 기사 주소가 필요합니다.");
   }
   return url.origin + url.pathname;

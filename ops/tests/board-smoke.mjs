@@ -594,6 +594,17 @@ try {
       assert.equal(repeat.data.id,created.data.id);
       assert.equal((await request(disclosureApp.base,'GET','/api/posts/'+created.data.id)).data.post.content.includes(sourceUrl),true);
       assert.equal((await request(disclosureApp.base,'DELETE','/api/posts/'+created.data.id,undefined,cookie)).status,200);
+      for (const manufacturer of [
+        'https://newsroom.amd.com/news/local-fixture',
+        'https://www.gigabyte.com/Graphics-Card/GV-LOCAL-FIXTURE/sp',
+      ]) {
+        const verified = await request(disclosureApp.base, 'POST', route, { ...draft, sourceUrl: manufacturer }, cookie);
+        assert.equal(verified.status, 201);
+        const article = await request(disclosureApp.base, 'GET', '/api/posts/' + verified.data.id);
+        assert.ok(article.data.post.content.includes(manufacturer));
+        assert.equal((await request(disclosureApp.base, 'DELETE', '/api/posts/' + verified.data.id, undefined, cookie)).status, 200);
+      }
+      assert.equal((await request(disclosureApp.base, 'POST', route, { ...draft, sourceUrl: 'https://www.gigabyte.com/Support' }, cookie)).status, 422);
       const prices = await request(disclosureApp.base,'GET','/api/prices/observations');
       assert.equal(prices.data.service,'BLUEDEAL');
       assert(prices.data.observations.some(row=>row.category==='fullpc'&&Number.isInteger(row.price)));
