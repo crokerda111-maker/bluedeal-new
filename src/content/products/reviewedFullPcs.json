@@ -1903,5 +1903,172 @@
       }
     ],
     "referenceCode": "BD-4CED5411AC"
+  },
+  {
+    "id": "reviewed-fullpc-gmarket-4685921699",
+    "name": "퍼플랩 AVR5-R76 · 5600T · RX 7600 8GB · 16GB · 512GB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "퍼플랩",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "Zen 3 6코어 12스레드 5600T로 표기된 기본 부품표와 RX 7600 8GB 조합",
+      "DDR4-3200 CL22 16GB 한 장, Gen3 NVMe 512GB, Windows 미설치",
+      "전면 메시 케이스와 120mm 팬 싱글 타워 쿨러"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 5600T (국내 정품 표기)"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "ASRock Radeon RX 7600 Challenger OC 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "GIGABYTE A520M K V2"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "컴이지 킹덤 DDR4-3200 CL22 16GB (16GB × 1)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "COLORFUL CN600 M.2 NVMe 512GB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "잘만 DecaMax 600W 80PLUS STANDARD"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "잘만 CNPS9X OPTIMA2 RGB"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "앱코 G20 에픽 강화유리 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미포함 (FreeDOS 안내)"
+      }
+    ],
+    "description": "FHD 게임용 완본체입니다. 판매 제목과 출고 부품표의 CPU 표기가 달라 실제 출고 모델을 확인해 주세요.",
+    "notes": [
+      "판매 제목과 상품정보 고시에는 5600, 판매처 기본 부품표에는 국내 정품 5600T로 적혀 있습니다. 출고 전 실제 CPU 품번을 주문 옵션에서 확인하세요.",
+      "기본 16GB는 한 장입니다. 게임과 브라우저·방송을 함께 켜면 램 용량과 대역폭이 빠듯할 수 있습니다. 기본 SSD는 표제의 500GB 표기와 달리 부품표와 옵션에서 512GB로 확인했습니다.",
+      "Windows 미설치입니다. 판매처는 GPU를 별도 포장해 발송할 수 있다고 안내합니다. 본체 무상 A/S 기간과 GPU 장착 발송 여부는 주문 전에 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "AVR5-R76",
+    "sources": [
+      {
+        "label": "퍼플랩 G마켓 판매 페이지",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4685921699",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-01T20:20:00+09:00"
+      },
+      {
+        "label": "퍼플랩 기본 부품표",
+        "url": "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/AVR5-R76/AVR5-R76_04.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-01T20:20:00+09:00"
+      },
+      {
+        "label": "AMD Ryzen 5 5600T 공식 사양",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600t.html",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-01T20:20:00+09:00"
+      },
+      {
+        "label": "ASRock RX 7600 Challenger 공식 사양",
+        "url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-01T20:20:00+09:00"
+      },
+      {
+        "label": "GIGABYTE A520M K V2 매뉴얼",
+        "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-k-series_e.pdf",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-01T20:20:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-01T20:20:00+09:00",
+    "strengths": [
+      {
+        "title": "그래픽카드 세부 모델 명시",
+        "detail": "ASRock RX 7600 Challenger OC 8GB로, 8핀 보조전원 1개와 550W 파워 권장 조건이 확인됩니다.",
+        "conditions": "판매처 기본 부품표 기준",
+        "sources": [
+          {
+            "label": "퍼플랩 기본 부품표",
+            "url": "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/AVR5-R76/AVR5-R76_04.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T20:20:00+09:00"
+          },
+          {
+            "label": "ASRock 공식 사양",
+            "url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp",
+            "kind": "manufacturer-specification",
+            "observedAt": "2026-12-01T20:20:00+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "5600과 5600T 표기 차이",
+        "detail": "판매 제목은 5600, 기본 부품표는 국내 정품 5600T입니다.",
+        "conditions": "판매번호 4685921699 기본 구성",
+        "action": "주문 전 판매처에 실제 출고 CPU 품번을 확인하세요.",
+        "sources": [
+          {
+            "label": "퍼플랩 G마켓 판매 페이지",
+            "url": "https://item.gmarket.co.kr/Item?goodscode=4685921699",
+            "kind": "retailer-listing",
+            "observedAt": "2026-12-01T20:20:00+09:00"
+          },
+          {
+            "label": "퍼플랩 기본 부품표",
+            "url": "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/AVR5-R76/AVR5-R76_04.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T20:20:00+09:00"
+          }
+        ]
+      },
+      {
+        "title": "램 한 장과 512GB SSD",
+        "detail": "게임과 방송·편집을 병행하면 메모리가 부족할 수 있고 대형 게임을 여러 개 설치하면 저장 공간이 빠르게 찹니다.",
+        "conditions": "기본 16GB 단일 메모리 및 512GB SSD",
+        "action": "증설 시 같은 램과 추가 저장 수단을 포함해 가격을 비교하세요.",
+        "sources": [
+          {
+            "label": "퍼플랩 G마켓 판매 페이지",
+            "url": "https://item.gmarket.co.kr/Item?goodscode=4685921699",
+            "kind": "retailer-listing",
+            "observedAt": "2026-12-01T20:20:00+09:00"
+          },
+          {
+            "label": "퍼플랩 기본 부품표",
+            "url": "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/AVR5-R76/AVR5-R76_04.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T20:20:00+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-4685921699-offer",
+        "merchant": "G마켓",
+        "seller": "퍼플랩",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4685921699-offer"
+      }
+    ],
+    "referenceCode": "BD-AVR5R7601"
   }
 ]

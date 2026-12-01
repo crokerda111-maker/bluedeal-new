@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-11-30",
+  "checkedOn": "2026-12-01",
   "parts": [
     {
       "slot": "storage",
@@ -5347,6 +5347,235 @@
         ]
       },
       "attention": "120mm 싱글타워입니다. 장시간 렌더링이나 고발열 CPU로 바꿀 계획이면 부하 온도와 소음을 비교하세요."
+    },
+    {
+      "slot": "cpu",
+      "names": [
+        "AMD Ryzen 5 5600T (국내 정품 표기)"
+      ],
+      "facts": {
+        "게이밍 등급": [
+          "Zen 3 기반 6코어 CPU입니다. 게임과 CPU 인코딩을 동시에 돌릴 때 코어 여유가 적을 수 있습니다.",
+          "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600t.html"
+        ],
+        "코어·캐시": [
+          "6코어 12스레드, 최대 부스트 4.5GHz, L3 32MB, 65W. 화면 출력에는 외장 그래픽카드가 필요합니다.",
+          "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600t.html"
+        ],
+        "이슈·구매 확인": [
+          "판매처 기본 부품표에 국내 정품 5600T로 표기됩니다. 단품 보증은 유통 라벨과 증빙을 확인하세요.",
+          "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/AVR5-R76/AVR5-R76_04.jpg"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600t.html"
+        ],
+        "1": [
+          false,
+          "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600t.html"
+        ],
+        "3": [
+          false,
+          "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-5-5600t.html"
+        ]
+      },
+      "attention": "판매 제목의 5600과 부품표의 5600T가 달라 출고 전 CPU 모델을 확인하세요."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "ASRock Radeon RX 7600 Challenger OC 8GB"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "RX 7600 8GB GDDR6로, 고해상도에서 텍스처 설정에 따라 VRAM 여유가 줄어듭니다.",
+          "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp"
+        ],
+        "제조사 라인업": [
+          "ASRock Challenger OC 듀얼팬 카드입니다. 길이 269.2mm, 두께 40.3mm입니다.",
+          "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp"
+        ],
+        "냉각·전원": [
+          "8핀 보조전원 1개, 권장 파워 550W입니다. 기본 파워 표기 600W가 출력 요건을 넘습니다.",
+          "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp"
+        ],
+        "1": [
+          false,
+          "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp"
+        ]
+      },
+      "gpuCardGrade": "하급",
+      "attention": "FHD 중심의 8GB 카드입니다. 판매처가 그래픽카드를 본체와 별도 포장할 수 있어 장착 발송 여부를 확인하세요."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "GIGABYTE A520M K V2"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "그래픽 슬롯은 PCIe 3.0 x16, M.2는 PCIe 3.0 x4 지원 슬롯 1개입니다. SATA 포트 4개와 1GbE 유선랜을 제공합니다.",
+          "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-k-series_e.pdf"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-k-series_e.pdf"
+        ],
+        "1": [
+          false,
+          "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-k-series_e.pdf"
+        ],
+        "2": [
+          false,
+          "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-k-series_e.pdf"
+        ],
+        "3": [
+          false,
+          "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-k-series_e.pdf"
+        ]
+      },
+      "attention": "M.2 슬롯 하나에 기본 SSD가 들어갑니다. 저장 공간을 늘리려면 기존 M.2를 교체하거나 SATA 저장장치를 추가하세요."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "컴이지 킹덤 DDR4-3200 CL22 16GB (16GB × 1)"
+      ],
+      "facts": {
+        "메모리 프로필": [
+          "DDR4-3200 CL22 16GB 한 장입니다. 기본 옵션에는 두 번째 모듈이 포함되지 않습니다.",
+          "https://item.gmarket.co.kr/Item?goodscode=4685921699"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://item.gmarket.co.kr/Item?goodscode=4685921699"
+        ],
+        "1": [
+          false,
+          "https://item.gmarket.co.kr/Item?goodscode=4685921699"
+        ],
+        "2": [
+          false,
+          "https://item.gmarket.co.kr/Item?goodscode=4685921699"
+        ]
+      },
+      "attention": "16GB 한 장이라 게임·방송·브라우저를 함께 켜면 용량과 메모리 대역폭 여유가 적습니다."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "COLORFUL CN600 M.2 NVMe 512GB"
+      ],
+      "facts": {
+        "DRAM·낸드": [
+          "판매처는 CN600 512GB만 표시합니다. COLORFUL은 512GB의 세부 버전을 따로 안내하므로 출고품 라벨로 리비전을 확인하세요.",
+          "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/AVR5-R76/AVR5-R76_04.jpg"
+        ]
+      },
+      "verified": {
+        "0": [
+          false,
+          "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/AVR5-R76/AVR5-R76_04.jpg"
+        ],
+        "3": [
+          false,
+          "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-k-series_e.pdf"
+        ]
+      },
+      "attention": "기본 SSD 512GB는 대형 게임과 작업 파일을 함께 저장하는 경우 여유가 적습니다."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "잘만 DecaMax 600W 80PLUS STANDARD"
+      ],
+      "facts": {
+        "캐패시터": [
+          "잘만 공식 사양은 105°C 캐패시터를 표기합니다. 제조사·국가는 공식 페이지에서 확인되지 않습니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
+        ],
+        "모듈러": [
+          "ATX 2.31, 80 PLUS Standard 등급의 600W 모델입니다. 공식 구성은 고정 케이블입니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
+        ]
+      },
+      "verified": {
+        "1": [
+          false,
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
+        ],
+        "2": [
+          false,
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
+        ],
+        "3": [
+          false,
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
+        ]
+      },
+      "attention": "RX 7600의 권장 550W는 넘지만, 고출력 GPU로 바꿀 계획이라면 보조전원과 출력 여유를 같이 보세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "잘만 CNPS9X OPTIMA2 RGB"
+      ],
+      "facts": {
+        "방열·팬": [
+          "싱글 타워, 히트파이프 4개, 120mm PWM 팬입니다. 제조사 표기 팬 최대 소음은 29.5dB(A)±10%입니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1595"
+        ],
+        "장착·간섭": [
+          "AM4에 장착할 수 있으며 높이는 155mm입니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1595"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1595"
+        ],
+        "1": [
+          false,
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1595"
+        ]
+      },
+      "attention": "155mm 싱글 타워입니다. 장시간 렌더링처럼 CPU를 계속 쓰는 용도라면 팬 소음과 온도에 여유를 둔 구성을 비교하세요."
+    },
+    {
+      "slot": "case",
+      "names": [
+        "앱코 G20 에픽 강화유리 블랙"
+      ],
+      "facts": {
+        "흡기·팬": [
+          "전면 메시와 기본 팬 6개가 제공되는 G20 에픽 강화유리 모델입니다.",
+          "https://kbench.com/?q=node%2F251367"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://kbench.com/?q=node%2F251367"
+        ],
+        "1": [
+          true,
+          "https://kbench.com/?q=node%2F251367"
+        ]
+      },
+      "attention": "전면 메시와 기본 팬 6개가 장점입니다. 길이가 긴 그래픽카드나 높은 쿨러로 바꿀 때 장착 한도를 확인하세요."
     }
   ]
 }

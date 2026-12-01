@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-01T19:21:00+09:00",
-  "generatedAt": "2026-12-01T19:21:00+09:00",
+  "updatedAt": "2026-12-01T20:20:00+09:00",
+  "generatedAt": "2026-12-01T20:20:00+09:00",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4379169920-offer",
@@ -1557,6 +1557,35 @@
       "availabilityCheckedAt": "2026-12-01T19:21:00+09:00",
       "couponPrice": 1171170,
       "couponNote": "판매 화면에서 같은 기본 구성 1대에 자동 적용된 상품 쿠폰을 확인했습니다. 별도의 광고 쿠폰과 사후 적립은 합산하지 않았습니다."
+    },
+    {
+      "id": "reviewed-fullpc-gmarket-4685921699-offer",
+      "name": "퍼플랩 AVR5-R76 · 5600T · RX 7600 8GB · 16GB · 512GB 완본체",
+      "spec": "기본 블랙 · DDR4-3200 CL22 16GB 1장 · COLORFUL CN600 NVMe 512GB · Windows 미포함",
+      "price": 968550,
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "goCode": "tigafQoRKjxGjPc8",
+      "source": "G마켓",
+      "seller": "퍼플랩",
+      "shippingFee": 0,
+      "shippingNote": "로젠택배 기본 무료배송 · 제주·도서산간은 판매처 확인",
+      "priceNote": "수량 1의 기본 옵션 다섯 가지를 선택했을 때 표시된 합계입니다. 상품 상단의 할인 전 기준가는 1,019,520원이며 배송지별 배송비는 별도입니다.",
+      "officialUrl": null,
+      "checkedAt": "2026-12-01T20:20:00+09:00",
+      "updatedAt": "2026-12-01T20:20:00+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-01T20:20:00+09:00",
+      "couponPrice": 932960,
+      "couponNote": "판매 화면의 월첫세일 PC 8% 쿠폰과 5% 중복 쿠폰(최대 5,000원) 적용 표시가입니다. 선택 합계와 별도로 표시되며 주문서에서 각 쿠폰의 적용을 확인하세요.",
+      "couponStartsOn": "2026-12-01",
+      "couponEndsOn": "2026-12-04",
+      "cardPrice": 849000,
+      "cardNote": "쿠폰가에서 대상 꼭 현대·스마일카드, G마켓 삼성 또는 IBK 나라사랑카드의 스마일페이 결제로 9% 적용 시 표시가. 7만 원 이상·최대 20만 원·일일 한도, 12월 4일까지.",
+      "cardRequiresCoupon": true,
+      "cardStartsOn": "2026-12-01",
+      "cardEndsOn": "2026-12-04"
     }
   ]
 }

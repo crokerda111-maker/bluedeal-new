@@ -9,6 +9,7 @@ import { createOnlinePost } from "./onlinePosts";
 import { createOrReuseOutboundCode, getOutboundRow } from "./onlineOutbound";
 import { PostValidationError } from "./postInput";
 import type { Merchant } from "./outbound";
+import { SHOPPING_EVENTS } from "./shoppingEvents";
 
 const STORE_LABELS: Partial<Record<Merchant, string>> = {
   coupang: "쿠팡", aliexpress: "알리익스프레스", "11st": "11번가", gmarket: "G마켓",
@@ -16,6 +17,7 @@ const STORE_LABELS: Partial<Record<Merchant, string>> = {
 };
 const HOUR = 60 * 60 * 1000;
 const DAY = 24 * HOUR;
+const perflabLive = SHOPPING_EVENTS.find(event => event.id === "gmarket-december-perflab-live");
 
 function requiredText(value: unknown, label: string, max: number): string {
   if (typeof value !== "string" || !value.trim() || value.trim().length > max) {
@@ -70,6 +72,11 @@ function reviewedSource(input: unknown, checked: number, until: number, merchant
       /^\d+$/.test(url.searchParams.get("no") ?? "")) name = "디시인사이드";
   if (merchant === "gmarket" && url.href === GMARKET_BLACK_FRIDAY.officialUrl && basis === "published-discount" &&
       published >= GMARKET_BLACK_FRIDAY.startsAt && until <= GMARKET_BLACK_FRIDAY.endsAt) name = "G마켓 공식 행사관";
+  if (merchant === "gmarket" && perflabLive?.startsAt && url.href === perflabLive.officialUrl &&
+      basis === "published-discount" && published >= Date.parse(perflabLive.startsAt) &&
+      until <= Date.parse(perflabLive.endsAt ?? `${perflabLive.endsOn}T23:59:59+09:00`)) {
+    name = "G마켓 공식 라이브";
+  }
   if (!name) throw new PostValidationError("지원하는 공개 핫딜 원글의 상세 주소를 입력해 주세요.");
   url.hash = "";
   return { name, url: url.href, publishedAt: new Date(published).toISOString(), basis };
