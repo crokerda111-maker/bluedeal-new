@@ -4167,5 +4167,95 @@
     "configurationConflict": "판매 제목에는 500GB, 부품표에는 타무즈 M740Q 512GB로 표시됩니다. 구매 전 출고 SSD를 확인하세요.",
     "comparisonStatus": "판매 제목과 부품표의 SSD 용량이 달라 출고 옵션을 확인한 뒤 절약률을 비교할 수 있습니다.",
     "verdict": "FHD 게임 위주로 볼 구성입니다. 높은 해상도의 텍스처에서는 8GB 그래픽 메모리, 대형 게임 여러 개를 설치할 때는 512GB 저장 공간이 제한이 될 수 있습니다."
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-4839539723",
+    "condition": "아싸컴 EV_A98D-A97T-C1T · 기본 화이트 부품 유지 · 일반 택배",
+    "checkedOn": "2026-12-01",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4839539723",
+    "partsUrl": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97T-C1T_LW_11201115.jpg",
+    "gpuSource": "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070xt-o16g-white/techspec/",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9800X3D (국내 정품 표기)",
+      "gpu": "ASUS PRIME Radeon RX 9070 XT White OC 16GB",
+      "board": "GIGABYTE B850M AORUS ELITE WIFI6E ICE",
+      "ram": "Patriot Signature Premium EVO White DDR5-6000 CL30 32GB (16GB × 2)",
+      "storage": "KIOXIA EXCERIA PRO G2 PCIe 5.0 NVMe 1TB",
+      "psu": "Cooler Master MWE Gold 850 V3 (화이트)",
+      "cooler": "3RSYS RC1500 ARGB 쌍철봉 LITE WHITE",
+      "case": "ZALMAN i8 백사십 터보 화이트"
+    },
+    "quantities": {
+      "ram": 2
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개 · NVMe M.2 슬롯 2개 · 2.5GbE · 6+6 병렬 방식의 12+2+2 전원부",
+        "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "화이트 방열판 · DDR5-6000 CL30 16GB × 2. 기본 출고에서 메모리 프로필이 적용되는지는 판매처에 확인하세요.",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97T-C1T_LW_11201115.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "TLC · PCIe 5.0 ×4 NVMe 1TB · 최대 14,400/12,700MB/s · 600TBW",
+        "url": "https://europe.kioxia.com/en-europe/personal/ssd/exceria-pro-g2.html"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "850W · ATX 3.1 · 80 PLUS Gold · 비모듈러 화이트 · PCIe 6+2핀 커넥터 4개",
+        "url": "https://legacy.coolermaster.com/ko-kr/products/mwe-gold-v3-atx-3-1-white-edition-non-modular-series/"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 · 높이 158mm 듀얼 타워 · 120mm 팬 2개 · 제조사 표기 최대 팬 소음 27.8dBA",
+        "url": "https://www.3rshop.co.kr/front/productdetail.php?code=024004000000&productcode=024004000000000118"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "화이트 전면 메시 · 140mm 팬 전면 3개와 후면 1개 · GPU 최대 410mm · 공랭 쿨러 최대 180mm",
+        "url": "https://ssoncom.co.kr/shop/product_detail.html?pd_no=220557"
+      }
+    },
+    "notes": [
+      "그래픽카드는 2.5슬롯 ASUS PRIME 화이트 기본형 OC 모델이에요. 보조전원 8핀 세 개가 필요하며 출고 시 카드 장착 상태와 연결 방식을 확인하세요.",
+      "정격 850W Gold 화이트 파워는 케이블 일체형이에요. ASUS의 권장 파워는 750W이며, 이 구성의 조립 상태에서 측정한 소음 자료는 제시되지 않았어요.",
+      "B850M AORUS ELITE WIFI6E ICE는 DDR5 슬롯 4개, NVMe M.2 슬롯 2개, 2.5GbE를 지원해요. NVMe SSD를 세 개 이상 장착할 계획이면 확장 구성을 확인하세요.",
+      "SSD는 키오시아 EXCERIA PRO G2 1TB예요. TLC 낸드와 별도 DRAM을 쓰고 제조사 기준 최대 순차 읽기·쓰기 14,400·12,700MB/s예요. Gen5 사용 시 M.2 방열판을 활용하세요.",
+      "3RSYS 공랭은 158mm 듀얼 타워예요. 높이가 큰 램으로 교체하면 전면 팬이 닿는지 확인하세요.",
+      "판매처 구성표에 조립비 40,000원 포함과 본체 1년 무상 A/S가 표시돼요. 구매 전에 Windows 포함 여부와 최종 출고 구성, 지역별 배송 조건을 확인하세요."
+    ],
+    "purchaseTerms": {
+      "os": "기본 옵션의 Windows 포함 여부는 판매처 확인",
+      "warranty": "판매처 구성표 기준 본체 1년 무상 A/S",
+      "source": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97T-C1T_LW_11201115.jpg"
+    },
+    "priceOption": "기본 화이트 구성 1대 · ASUS PRIME RX 9070 XT White OC · DDR5-6000 CL30 16GB × 2 · NVMe 1TB",
+    "comparisonStatus": "동일 부품의 당일 배송비 포함 개별 구매가와 같은 보증 조건의 조립비를 확보하면 절약률을 계산합니다.",
+    "verdict": "9800X3D와 RX 9070 XT에 32GB 램 두 장 구성, TLC Gen5 SSD를 조합한 게이밍 PC예요. 전면 메시와 기본 팬 4개가 있는 화이트 케이스를 씁니다. 파워는 케이블 일체형이고 M.2 슬롯은 두 개예요."
   }
 ]

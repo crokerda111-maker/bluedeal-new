@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-01T09:34:05+09:00",
-  "generatedAt": "2026-12-01T09:34:05+09:00",
+  "updatedAt": "2026-12-01T15:24:00+09:00",
+  "generatedAt": "2026-12-01T15:24:00+09:00",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4379169920-offer",
@@ -1406,6 +1406,34 @@
       "updatedAt": "2026-12-01T09:34:05+09:00",
       "availability": "in-stock",
       "availabilityCheckedAt": "2026-12-01T09:34:05+09:00"
+    },
+    {
+      "id": "reviewed-fullpc-gmarket-4839539723-offer",
+      "name": "아싸컴 라이젠 7 9800X3D · RX 9070 XT 16GB · B850M 화이트 완본체",
+      "spec": "기본 화이트 구성 1대 · ASUS PRIME RX 9070 XT White OC · DDR5-6000 CL30 16GB × 2 · NVMe 1TB",
+      "price": 3477410,
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "source": "G마켓",
+      "seller": "전체판매1위_아싸컴",
+      "shippingFee": 0,
+      "shippingNote": "일반 택배 기본 무료배송 · 지역별 추가 배송 조건은 판매처에서 확인",
+      "priceNote": "아싸컴 기본 화이트 부품 유지 1대 기준. 부품표에 조립비 40,000원 포함 표기.",
+      "couponPrice": 3194220,
+      "couponNote": "월첫세일 PC 8% 쿠폰과 5% 중복 쿠폰(최대 5,000원) 적용 시의 판매처 표시가예요. 발급 여부는 주문서에서 확인하세요.",
+      "couponStartsOn": "2026-12-01",
+      "couponEndsOn": "2026-12-04",
+      "cardPrice": 2994220,
+      "cardNote": "대상 꼭 현대·스마일, 삼성카드×스마일페이 또는 IBK 나라사랑×스마일페이 9% 적용 표시가예요. 7만 원 이상, 최대 20만 원, 12월 4일까지이며 대상과 남은 혜택은 결제 시 확인하세요.",
+      "cardStartsOn": "2026-12-01",
+      "cardEndsOn": "2026-12-04",
+      "officialUrl": null,
+      "checkedAt": "2026-12-01T15:24:00+09:00",
+      "updatedAt": "2026-12-01T15:24:00+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-01T15:24:00+09:00",
+      "goCode": "7tL-uvokEd2k0AWO"
     }
   ]
 }
