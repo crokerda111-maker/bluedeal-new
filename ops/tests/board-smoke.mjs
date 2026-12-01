@@ -496,6 +496,9 @@ try {
       };
       for (const source of [
         { ...sourceReview, url: 'https://hotdeal.zip/인기' },
+        { ...sourceReview, url: 'https://zod.kr/deal' },
+        { ...sourceReview, url: 'https://zod.kr/go/123456' },
+        { ...sourceReview, url: 'https://zod.kr/deal/123456?redirect=other' },
         { ...sourceReview, url: 'https://example.invalid/example-ab19' },
         { ...sourceReview, status: 'ended' }, { ...sourceReview, basis: 'popular' },
         { ...sourceReview, publishedAt: new Date(now - 25 * 3600000).toISOString() },
@@ -524,6 +527,15 @@ try {
       const homepage = await request(disclosureApp.base, 'GET', '/api/home-feed');
       assert.ok(homepage.data.deals.some(item => item.priceSource === undefined && item.href.endsWith(id)));
       assert.equal((await request(disclosureApp.base, 'DELETE', '/api/posts/' + id, undefined, session)).status, 200);
+
+      const zodUrl = 'https://zod.kr/deal/123456';
+      const zodDeal = await request(disclosureApp.base, 'POST', route, { ...draft, sourceReview: { ...sourceReview, url: zodUrl } }, session);
+      assert.equal(zodDeal.status, 201);
+      const zodPost = await request(disclosureApp.base, 'GET', '/api/posts/' + zodDeal.data.id);
+      assert.deepEqual(zodPost.data.post.hotdeal.sourceReview, { publishedAt: sourceReview.publishedAt, basis: sourceReview.basis });
+      const zodAdmin = await request(disclosureApp.base, 'GET', '/api/posts/' + zodDeal.data.id, undefined, session);
+      assert.equal(zodAdmin.data.post.hotdeal.sourceReview.url, zodUrl);
+      assert.equal((await request(disclosureApp.base, 'DELETE', '/api/posts/' + zodDeal.data.id, undefined, session)).status, 200);
 
       const compuzone = 'https://m.compuzone.co.kr/product/product_detail.htm?ProductNo=1252712';
       const invalid = await request(disclosureApp.base, 'POST', route, { ...draft, productUrl: compuzone + '&ProductNo=1252713' }, session);

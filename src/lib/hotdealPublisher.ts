@@ -61,6 +61,7 @@ function reviewedSource(input: unknown, checked: number, until: number, merchant
   const path = url.pathname;
   let name: string | undefined;
   if (url.hostname === "hotdeal.zip" && /^\/[^/]+-[a-z\d]{4,8}\/?$/i.test(path)) name = "핫딜모음";
+  if (url.hostname === "zod.kr" && /^\/deal\/\d+\/?$/.test(path) && !url.search) name = "조드";
   if (url.hostname === "quasarzone.com" && /^\/bbs\/qb_saleinfo\/views\/\d+\/?$/.test(path)) name = "퀘이사존";
   if (url.hostname === "www.ppomppu.co.kr" && path === "/zboard/view.php" &&
       url.searchParams.get("id") === "ppomppu" && /^\d+$/.test(url.searchParams.get("no") ?? "")) name = "뽐뿌";
