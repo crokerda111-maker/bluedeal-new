@@ -4679,5 +4679,84 @@
     "priceOption": "기본 블랙 · DDR4-3200 CL22 16GB 1장 · COLORFUL CN600 NVMe 512GB · Windows 미포함",
     "comparisonStatus": "동일 출고 부품 8종과 동일 보증의 개별 구매·조립 총액 확인이 필요합니다.",
     "verdict": "FHD 게임에 맞춘 구성입니다. 할인 조건이 맞더라도 게임과 방송을 같이 하거나 대형 게임을 여러 개 설치할 예정이면 램·저장장치 추가 비용까지 보세요."
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-4436095345",
+    "condition": "G마켓 성남컴마트 · 기본 블랙 구성 수량 1대",
+    "checkedOn": "2026-12-01",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4436095345",
+    "partsUrl": "https://item.gmarket.co.kr/Item?goodscode=4436095345",
+    "gpuSource": "https://www.palit.com/palit/vgapro.php?id=5545&lang=en&pn=NE7506T019P1-GB2062D&tab=sp",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500F 멀티팩",
+      "gpu": "PALIT GeForce RTX 5060 Ti Dual D7 8GB 이엠텍",
+      "board": "GIGABYTE B650M K",
+      "ram": "GeIL PRISTINE V DDR5-5600 CL46 16GB",
+      "storage": "Lexar NM790 M.2 NVMe 1TB",
+      "psu": "맥스엘리트 STARS GEMINI 750W 80 PLUS Bronze ATX 3.1",
+      "cooler": "DEEPCOOL AG400 G2",
+      "case": "darkFlash DS500 RGB (블랙)"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개, PCIe 4.0 M.2 두 개, 2.5GbE 유선랜",
+        "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-10/sp"
+      },
+      "ram": {
+        "results": [
+          false,
+          null,
+          false
+        ],
+        "fact": "판매처 기본 DDR5-5600 CL46 총 16GB",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4436095345"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "Lexar NM790 1TB · PCIe 4.0 x4 NVMe",
+        "url": "https://resources.lexar.com/download/1048/documents/13165/lexar-productsheet-ssd-nm790-en-202410.pdf"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "판매처 정격 750W ATX 3.1 Bronze 표기, Palit 해당 카드 권장 600W",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4436095345"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "AM5 지원, 싱글 타워 120mm PWM 팬과 히트파이프 4개",
+        "url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AG400-G2-Superior-Performance-4-Heatpipe-Single-Tower-CPU-Cooler/2025/22515.shtml"
+      },
+      "case": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "측면·후면 120mm 기본 팬 3개, 전면 강화유리",
+        "url": "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"
+      }
+    },
+    "notes": [
+      "DDR5 16GB가 기본입니다. 게임과 여러 앱을 한꺼번에 쓴다면 32GB 구성과 가격을 비교하세요. 모듈 장수는 판매처에 확인해야 합니다.",
+      "판매 설명에 조립·설치 공임 5만 원이 적혀 있습니다. 현재 1대 표시가에 공임이 포함되는지, Windows·Office·한컴 정품 라이선스가 제공되는지는 주문 전에 확인하세요.",
+      "그래픽카드 제조사 권장 파워 용량은 600W입니다. 기본 파워는 정격 750W Bronze로 표시됩니다."
+    ],
+    "priceOption": "PALIT RTX 5060 Ti Dual D7 8GB · GeIL DDR5-5600 CL46 16GB · Lexar NM790 1TB · DS500 RGB 블랙",
+    "comparisonStatus": "동일 부품 8종의 당일 배송 포함 가격과 같은 보증·설치 조건의 조립비 확인 후 합계를 계산합니다.",
+    "verdict": "FHD 중심 게임에 맞춘 구성입니다. 8GB 그래픽 메모리와 시스템 RAM 16GB를 기준으로 필요한 업그레이드 비용을 함께 보세요."
   }
 ]

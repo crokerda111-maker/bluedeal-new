@@ -2070,5 +2070,161 @@
       }
     ],
     "referenceCode": "BD-AVR5R7601"
+  },
+  {
+    "id": "reviewed-fullpc-gmarket-4436095345",
+    "name": "성남컴마트 · 7500F · RTX 5060 Ti 8GB · 16GB · 1TB 블랙 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "성남컴마트",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "7500F · Palit RTX 5060 Ti 8GB",
+      "DDR5-5600 16GB · Lexar NM790 1TB",
+      "B650M K · 정격 750W Bronze"
+    ],
+    "specifications": [
+      {
+        "label": "CPU",
+        "value": "AMD Ryzen 5 7500F 멀티팩"
+      },
+      {
+        "label": "그래픽카드",
+        "value": "PALIT GeForce RTX 5060 Ti Dual D7 8GB 이엠텍"
+      },
+      {
+        "label": "메인보드",
+        "value": "GIGABYTE B650M K 제이씨현"
+      },
+      {
+        "label": "메모리",
+        "value": "GeIL PRISTINE V DDR5-5600 CL46 16GB"
+      },
+      {
+        "label": "SSD",
+        "value": "Lexar NM790 M.2 NVMe 1TB"
+      },
+      {
+        "label": "파워",
+        "value": "맥스엘리트 STARS GEMINI 750W 80 PLUS Bronze ATX 3.1"
+      },
+      {
+        "label": "쿨러",
+        "value": "DEEPCOOL AG400 G2"
+      },
+      {
+        "label": "케이스",
+        "value": "darkFlash DS500 RGB (블랙)"
+      }
+    ],
+    "description": "라이젠 5 7500F와 RTX 5060 Ti 8GB를 조합한 블랙 완본체입니다. Lexar NM790 1TB와 B650M K가 기본으로 표기됩니다.",
+    "notes": [
+      "DDR5 16GB가 기본입니다. 게임과 여러 앱을 한꺼번에 쓴다면 32GB 구성과 가격을 비교하세요. 모듈 장수는 판매처에 확인해야 합니다.",
+      "판매 설명에 조립·설치 공임 5만 원이 적혀 있습니다. 현재 1대 표시가에 공임이 포함되는지, Windows·Office·한컴 정품 라이선스가 제공되는지는 주문 전에 확인하세요.",
+      "2대 이상 구매 할인은 1대 가격에 넣지 않았습니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": null,
+    "listObservedAt": null,
+    "sources": [
+      {
+        "label": "G마켓 성남컴마트 기본 구성·1대 판매가·배송비",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4436095345",
+        "observedAt": "2026-12-01T23:23:00+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "성남컴마트 판매 상세 기본 부품 8종",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4436095345",
+        "observedAt": "2026-12-01T23:23:00+09:00",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "Palit RTX 5060 Ti Dual 8GB 공식 사양",
+        "url": "https://www.palit.com/palit/vgapro.php?id=5545&lang=en&pn=NE7506T019P1-GB2062D&tab=sp",
+        "observedAt": "2026-12-01T23:23:00+09:00",
+        "kind": "manufacturer-support"
+      },
+      {
+        "label": "Lexar NM790 1TB 공식 데이터시트",
+        "url": "https://resources.lexar.com/download/1048/documents/13165/lexar-productsheet-ssd-nm790-en-202410.pdf",
+        "observedAt": "2026-12-01T23:23:00+09:00",
+        "kind": "manufacturer-support"
+      },
+      {
+        "label": "DeepCool AG400 G2 공식 사양",
+        "url": "https://www.deepcool.com/products/Cooling/cpuaircoolers/AG400-G2-Superior-Performance-4-Heatpipe-Single-Tower-CPU-Cooler/2025/22515.shtml",
+        "observedAt": "2026-12-01T23:23:00+09:00",
+        "kind": "manufacturer-support"
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "strengths": [
+      {
+        "title": "기본 NVMe SSD 1TB",
+        "detail": "Lexar NM790 1TB는 PCIe 4.0 x4이며 제조사 최대 읽기 7,400MB/s·쓰기 6,500MB/s입니다.",
+        "conditions": "판매처 기본 1TB 및 제조사 순차 전송 사양",
+        "sources": [
+          {
+            "label": "성남컴마트 판매 상세 기본 부품 8종",
+            "url": "https://item.gmarket.co.kr/Item?goodscode=4436095345",
+            "observedAt": "2026-12-01T23:23:00+09:00",
+            "kind": "retailer-component-table"
+          },
+          {
+            "label": "Lexar NM790 1TB 공식 데이터시트",
+            "url": "https://resources.lexar.com/download/1048/documents/13165/lexar-productsheet-ssd-nm790-en-202410.pdf",
+            "observedAt": "2026-12-01T23:23:00+09:00",
+            "kind": "manufacturer-support"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "그래픽 메모리 8GB와 시스템 RAM 16GB",
+        "summary": "고해상도 텍스처나 게임과 여러 프로그램을 같이 쓰는 상황에선 메모리 사용량을 먼저 보세요.",
+        "conditions": "판매처 기본 구성",
+        "action": "고해상도 게임이라면 RTX 5060 Ti 16GB, 여러 앱을 함께 쓴다면 RAM 32GB 구성과 총액을 비교하세요.",
+        "sources": [
+          {
+            "label": "성남컴마트 판매 상세 기본 부품 8종",
+            "url": "https://item.gmarket.co.kr/Item?goodscode=4436095345",
+            "observedAt": "2026-12-01T23:23:00+09:00",
+            "kind": "retailer-component-table"
+          },
+          {
+            "label": "Palit RTX 5060 Ti Dual 8GB 공식 사양",
+            "url": "https://www.palit.com/palit/vgapro.php?id=5545&lang=en&pn=NE7506T019P1-GB2062D&tab=sp",
+            "observedAt": "2026-12-01T23:23:00+09:00",
+            "kind": "manufacturer-support"
+          }
+        ]
+      },
+      {
+        "title": "설치 공임과 정품 소프트웨어",
+        "summary": "판매 설명에 조립·설치 공임 5만 원이 적혀 있습니다. 현재 1대 표시가에 공임이 포함되는지, Windows·Office·한컴 정품 라이선스가 제공되는지는 주문 전에 확인하세요.",
+        "conditions": "판매처 1대 기본 가격 및 설명 기준",
+        "action": "공임 포함 여부, 정품 라이선스와 본체 보증 기간을 구매 전 판매처에 확인하세요.",
+        "sources": [
+          {
+            "label": "G마켓 성남컴마트 기본 구성·1대 판매가·배송비",
+            "url": "https://item.gmarket.co.kr/Item?goodscode=4436095345",
+            "observedAt": "2026-12-01T23:23:00+09:00",
+            "kind": "retailer-listing"
+          }
+        ]
+      }
+    ],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-4436095345-offer",
+        "merchant": "G마켓",
+        "seller": "성남컴마트",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4436095345-offer"
+      }
+    ]
   }
 ]

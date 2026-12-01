@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-01T20:20:00+09:00",
-  "generatedAt": "2026-12-01T20:20:00+09:00",
+  "updatedAt": "2026-12-01T23:23:00+09:00",
+  "generatedAt": "2026-12-01T23:23:00+09:00",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4379169920-offer",
@@ -1586,6 +1586,26 @@
       "cardRequiresCoupon": true,
       "cardStartsOn": "2026-12-01",
       "cardEndsOn": "2026-12-04"
+    },
+    {
+      "id": "reviewed-fullpc-gmarket-4436095345-offer",
+      "name": "성남컴마트 · 7500F · RTX 5060 Ti 8GB · 16GB · 1TB 블랙 완본체",
+      "spec": "PALIT RTX 5060 Ti Dual D7 8GB · GeIL DDR5-5600 CL46 16GB · Lexar NM790 1TB · DS500 RGB 블랙",
+      "price": 1624000,
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "source": "G마켓",
+      "seller": "성남컴마트",
+      "shippingFee": 5000,
+      "shippingNote": "일반 택배 5,000원 · 수량 1대",
+      "priceNote": "기본 블랙 구성 1대 표시가입니다. 2대 이상 구매 할인은 제외했습니다. 판매 상세의 설치 공임과 정품 라이선스 포함 여부는 판매처에 확인하세요.",
+      "officialUrl": null,
+      "checkedAt": "2026-12-01T23:23:00+09:00",
+      "updatedAt": "2026-12-01T23:23:00+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-01T23:23:00+09:00",
+      "goCode": "YwB9jY1oVSReC7op"
     }
   ]
 }
