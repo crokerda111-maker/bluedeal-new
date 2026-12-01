@@ -1103,5 +1103,187 @@
       }
     ],
     "referenceCode": "BD-A7E3CF8A9A"
+  },
+  {
+    "id": "reviewed-fullpc-gmarket-4593702819",
+    "name": "아싸컴 라이젠 5 5600 · RX 7600 8GB · 16GB · 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "아싸컴",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "Ryzen 5 5600 · SAPPHIRE PULSE RX 7600 8GB",
+      "DDR4-3200 8GB × 2 · 부품표 기준 NVMe 512GB",
+      "NZXT C650 Gold · Windows 미포함"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 5600 (국내 정품)"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "SAPPHIRE PULSE Radeon RX 7600 OC D6 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "ASUS PRIME A520M-K"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "타무즈 DDR4-3200 CL22 16GB (8GB × 2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "타무즈 M740Q M.2 NVMe 512GB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "NZXT C650 Gold"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "AMD Wraith Stealth"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "3RSYS R370 RGB 블랙"
+      },
+      {
+        "label": "판매처 안내 · 운영체제",
+        "value": "Windows 미포함"
+      }
+    ],
+    "description": "아싸컴의 Ryzen 5 5600과 SAPPHIRE PULSE RX 7600 8GB 조합입니다. RAM은 8GB 두 장이며 상세 부품표에 타무즈 M740Q 512GB가 표시됩니다.",
+    "notes": [
+      "판매 제목에는 500GB, 부품표에는 타무즈 M740Q 512GB로 표시됩니다. 구매 전 출고 SSD를 확인하세요.",
+      "8GB RAM 두 장이 슬롯 두 개를 채워 32GB로 늘리려면 기존 모듈을 교체해야 합니다. 게임과 방송·편집을 함께 할 때는 메모리 여유를 고려하세요.",
+      "동일 모델 SSD의 국내 판매 사양에는 QLC와 DRAM 미탑재가 표시됩니다. 큰 파일을 자주 옮기거나 장시간 쓰기 작업을 한다면 TLC SSD도 비교하세요.",
+      "RX 7600 PULSE는 PCIe 4.0 ×8 카드이며 이 A520 보드에서는 PCIe 3.0으로 연결됩니다. 게임에 따라 영향이 다를 수 있습니다.",
+      "기본 쿨러는 AMD Wraith Stealth 공랭입니다. 장시간 렌더링 때의 소음을 중시한다면 타워형 쿨러 추가 비용도 비교하세요.",
+      "Windows 미설치이며 판매처 표기 본체 1년 무상 A/S입니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "EV_A56-A76-B5G",
+    "sources": [
+      {
+        "label": "G마켓 · 아싸컴 판매 페이지",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4593702819",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-01T09:34:05+09:00"
+      },
+      {
+        "label": "아싸컴 기본 부품표",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A56-A76-B5G_10231720.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-01T09:34:05+09:00"
+      },
+      {
+        "label": "아싸컴 운영체제 안내",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Notice/FreeDos_Option.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-01T09:34:05+09:00"
+      },
+      {
+        "label": "ASUS PRIME A520M-K 공식 사양",
+        "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-k/techspec/",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T09:34:05+09:00"
+      },
+      {
+        "label": "SAPPHIRE PULSE RX 7600 공식 사양",
+        "url": "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7600-8g-gddr6",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T09:34:05+09:00"
+      },
+      {
+        "label": "컴퓨존 · 동일 M740Q 512GB 판매 사양",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1327300",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-01T09:34:05+09:00"
+      },
+      {
+        "label": "3RSYS R370 RGB 공식 사양",
+        "url": "https://3rsys.com/shop/item.php?it_id=1758587790",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T09:34:05+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-01T09:34:05+09:00",
+    "strengths": [
+      {
+        "title": "메모리 두 장과 650W Gold 파워",
+        "detail": "16GB 메모리를 8GB 두 장으로 구성했습니다. 650W 파워는 SAPPHIRE가 권장하는 550W를 충족합니다.",
+        "conditions": "판매처 기본 구성과 SAPPHIRE PULSE 공식 사양",
+        "sources": [
+          {
+            "label": "아싸컴 기본 부품표",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A56-A76-B5G_10231720.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T09:34:05+09:00"
+          },
+          {
+            "label": "SAPPHIRE PULSE RX 7600 공식 사양",
+            "url": "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7600-8g-gddr6",
+            "kind": "manufacturer-support",
+            "observedAt": "2026-12-01T09:34:05+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "SSD 용량 표기 차이",
+        "detail": "판매 제목에는 500GB, 부품표에는 타무즈 M740Q 512GB로 표시됩니다. 구매 전 출고 SSD를 확인하세요.",
+        "conditions": "G마켓 제목과 판매처 기본 부품표 기준",
+        "action": "출고 SSD 모델과 용량을 확인하세요.",
+        "sources": [
+          {
+            "label": "G마켓 · 아싸컴 판매 페이지",
+            "url": "https://item.gmarket.co.kr/Item?goodscode=4593702819",
+            "kind": "retailer-listing",
+            "observedAt": "2026-12-01T09:34:05+09:00"
+          },
+          {
+            "label": "아싸컴 기본 부품표",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A56-A76-B5G_10231720.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T09:34:05+09:00"
+          }
+        ]
+      },
+      {
+        "title": "메모리 증설은 모듈 교체 필요",
+        "detail": "8GB RAM 두 장이 슬롯 두 개를 채워 32GB로 늘리려면 기존 모듈을 교체해야 합니다. 게임과 방송·편집을 함께 할 때는 메모리 여유를 고려하세요.",
+        "conditions": "ASUS PRIME A520M-K 기본 구성",
+        "action": "32GB 옵션 추가금을 비교하세요.",
+        "sources": [
+          {
+            "label": "아싸컴 기본 부품표",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A56-A76-B5G_10231720.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T09:34:05+09:00"
+          },
+          {
+            "label": "ASUS PRIME A520M-K 공식 사양",
+            "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-k/techspec/",
+            "kind": "manufacturer-support",
+            "observedAt": "2026-12-01T09:34:05+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-4593702819-offer",
+        "merchant": "G마켓",
+        "seller": "전체판매1위_아싸컴",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4593702819-offer"
+      }
+    ],
+    "referenceCode": "BD-0359411FAD"
   }
 ]

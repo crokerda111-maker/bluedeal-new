@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-01T07:20:00+09:00",
-  "generatedAt": "2026-12-01T03:22:00+09:00",
+  "updatedAt": "2026-12-01T09:34:05+09:00",
+  "generatedAt": "2026-12-01T09:34:05+09:00",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4379169920-offer",
@@ -1382,6 +1382,30 @@
       "updatedAt": "2026-12-01T07:20:00+09:00",
       "availability": "in-stock",
       "availabilityCheckedAt": "2026-12-01T07:20:00+09:00"
+    },
+    {
+      "id": "reviewed-fullpc-gmarket-4593702819-offer",
+      "name": "아싸컴 라이젠 5 5600 · RX 7600 8GB · 16GB · 완본체",
+      "spec": "기본 구성 1대 · 타무즈 DDR4-3200 8GB × 2 · SAPPHIRE PULSE RX 7600 8GB · 부품표 기준 M740Q 512GB · Windows 미포함",
+      "price": 1158550,
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "goCode": "eOolCSrXTcF07Iq6",
+      "source": "G마켓",
+      "seller": "전체판매1위_아싸컴",
+      "shippingFee": 0,
+      "shippingNote": "일반 택배 기본 무료배송 · 지역별 추가 배송 조건은 판매처에서 확인",
+      "priceNote": "기본 부품 변경 없이 1대를 선택한 판매가입니다. 판매 제목과 부품표의 SSD 용량이 다릅니다.",
+      "couponPrice": 1060870,
+      "couponNote": "판매처 표시가입니다. [월첫세일] PC 8% 쿠폰(-92,680원)과 5% 중복쿠폰(-5,000원)이 모두 적용돼야 합니다. 발급과 적용 여부는 결제 전에 확인하세요.",
+      "couponStartsOn": "2026-12-01",
+      "couponEndsOn": "2026-12-04",
+      "officialUrl": null,
+      "checkedAt": "2026-12-01T09:34:05+09:00",
+      "updatedAt": "2026-12-01T09:34:05+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-01T09:34:05+09:00"
     }
   ]
 }

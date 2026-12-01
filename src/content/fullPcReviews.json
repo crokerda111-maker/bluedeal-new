@@ -4076,5 +4076,96 @@
     "priceOption": "0544 기본 구성 · 지티엠코리아 DDR5-4800 16GB · GAINWARD RTX 5060 Ti Ghost D7 8GB · KINGDOM New PM 1TB · DecaMax 600W · FreeDOS",
     "comparisonStatus": "출고 RAM 장수, 동일 보증 조건과 배송 포함 부품·조립 비용을 확인하면 절약률을 계산합니다.",
     "verdict": "그래픽카드와 1TB SSD 모델을 확인할 수 있고 케이스에 기본 팬 6개가 들어갑니다. RAM 16GB와 램 슬롯 2개, NVMe 슬롯 1개는 구매 후 증설 계획이 있을 때 확인할 부분입니다."
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-4593702819",
+    "condition": "아싸컴 EV_A56-A76-B5G · 기본 부품 유지 · 일반 택배",
+    "checkedOn": "2026-12-01",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4593702819",
+    "partsUrl": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A56-A76-B5G_10231720.jpg",
+    "gpuSource": "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7600-8g-gddr6",
+    "parts": {
+      "cpu": "AMD Ryzen 5 5600 (국내 정품)",
+      "gpu": "SAPPHIRE PULSE Radeon RX 7600 OC D6 8GB",
+      "board": "ASUS PRIME A520M-K",
+      "ram": "타무즈 DDR4-3200 CL22 16GB (8GB × 2)",
+      "storage": "타무즈 M740Q M.2 NVMe 512GB",
+      "psu": "NZXT C650 Gold",
+      "cooler": "AMD Wraith Stealth",
+      "case": "3RSYS R370 RGB 블랙"
+    },
+    "quantities": {
+      "ram": 2
+    },
+    "tested": {
+      "board": {
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "fact": "DDR4 슬롯 2개 · PCIe 3.0 M.2 슬롯 1개 · 1GbE",
+        "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-k/techspec/"
+      },
+      "ram": {
+        "results": [
+          false,
+          true,
+          false
+        ],
+        "fact": "DDR4-3200 CL22 8GB × 2 · 총 16GB",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A56-A76-B5G_10231720.jpg"
+      },
+      "storage": {
+        "results": [
+          false,
+          false
+        ],
+        "fact": "동일 모델 국내 판매 사양 기준 QLC · DRAM 미탑재 · PCIe 3.0 NVMe · 순차 읽기 3,000MB/s, 쓰기 1,800MB/s",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1327300"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          true
+        ],
+        "fact": "650W 80 PLUS Gold · SAPPHIRE RX 7600 PULSE 권장 550W 충족 · 판매처 구성표에는 C650 Gold의 세부 제품번호가 없습니다.",
+        "url": "https://support.nzxt.com/hc/en-us/articles/23511925676059-NZXT-PSU-Cable-Compatibility"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "Ryzen 5 5600에 대응하는 AMD 기본 Wraith Stealth 공랭",
+        "url": "https://www.amd.com/en/products/processors/ecosystem/cpu-cooler-solutions.html"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "전면 메시 · 기본 RGB 팬 3개 · 그래픽카드 장착 길이 최대 275mm",
+        "url": "https://3rsys.com/shop/item.php?it_id=1758587790"
+      }
+    },
+    "notes": [
+      "판매 제목에는 500GB, 부품표에는 타무즈 M740Q 512GB로 표시됩니다. 구매 전 출고 SSD를 확인하세요.",
+      "8GB RAM 두 장이 슬롯 두 개를 채워 32GB로 늘리려면 기존 모듈을 교체해야 합니다. 게임과 방송·편집을 함께 할 때는 메모리 여유를 고려하세요.",
+      "동일 모델 SSD의 국내 판매 사양에는 QLC와 DRAM 미탑재가 표시됩니다. 큰 파일을 자주 옮기거나 장시간 쓰기 작업을 한다면 TLC SSD도 비교하세요.",
+      "RX 7600 PULSE는 PCIe 4.0 ×8 카드이며 이 A520 보드에서는 PCIe 3.0으로 연결됩니다. 게임에 따라 영향이 다를 수 있습니다.",
+      "기본 쿨러는 AMD Wraith Stealth 공랭입니다. 장시간 렌더링 때의 소음을 중시한다면 타워형 쿨러 추가 비용도 비교하세요.",
+      "Windows 미설치이며 판매처 표기 본체 1년 무상 A/S입니다."
+    ],
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "판매처 기준 본체 1년 무상 A/S",
+      "source": "https://item.gmarket.co.kr/Item?goodscode=4593702819"
+    },
+    "priceOption": "기본 구성 1대 · 타무즈 DDR4-3200 8GB × 2 · SAPPHIRE PULSE RX 7600 8GB · 부품표 기준 M740Q 512GB · Windows 미포함",
+    "configurationConflict": "판매 제목에는 500GB, 부품표에는 타무즈 M740Q 512GB로 표시됩니다. 구매 전 출고 SSD를 확인하세요.",
+    "comparisonStatus": "판매 제목과 부품표의 SSD 용량이 달라 출고 옵션을 확인한 뒤 절약률을 비교할 수 있습니다.",
+    "verdict": "FHD 게임 위주로 볼 구성입니다. 높은 해상도의 텍스처에서는 8GB 그래픽 메모리, 대형 게임 여러 개를 설치할 때는 512GB 저장 공간이 제한이 될 수 있습니다."
   }
 ]
