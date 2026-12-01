@@ -5657,6 +5657,68 @@
         ]
       },
       "attention": "152mm 싱글 타워입니다. CPU를 장시간 높은 부하로 쓰거나 업그레이드할 때 온도와 팬 소음을 확인하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "잘만 ALPHA3 SE A36 (블랙)"
+      ],
+      "facts": {
+        "구조·호환성": [
+          "360mm 일체형 수랭, 29mm 라디에이터, AM5·AM4 지원",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1831"
+        ],
+        "팬·소음": [
+          "제조사 팬 사양 최대 32.9dB(A) ±10%입니다. 완본체와 동일한 조건에서 측정한 소음은 별도입니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1831"
+        ],
+        "장착": [
+          "라디에이터 실제 길이 394mm입니다. 케이스의 라디에이터 장착 공간과 설치 위치를 확인하세요.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1831"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1831"
+        ],
+        "1": [
+          true,
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1831"
+        ]
+      },
+      "attention": "360mm 라디에이터와 PWM 팬 구성입니다. 본체 소음이 중요하면 동일 환경의 측정값과 펌프·팬 설정을 확인하세요."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "Cooler Master MWE Gold 750 V3 (블랙)"
+      ],
+      "facts": {
+        "출고 표기": [
+          "판매처 기본 부품표는 MWE GOLD 750 V3 블랙입니다. 상세 품번은 표기하지 않습니다.",
+          "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N57T-C1T_L_2611251730.jpg"
+        ],
+        "모듈러": [
+          "제조사에 케이블 고정형과 완전 모듈러형이 있습니다. 케이블 분리 여부가 중요하면 출고 모델번호를 확인하세요.",
+          "https://www.coolermaster.com/en-global/products/mwe-gold-v3-atx-3-1-non-modular-series.html"
+        ],
+        "캐패시터·소음": [
+          "제조사는 완전 모듈러형의 일본산 대용량 캐패시터와 제로 RPM 팬 모드를 안내합니다. 이 특징의 출고 적용 여부는 모델번호로 확인하세요.",
+          "https://www.coolermaster.com/en-global/products/mwe-gold-750-v3-atx-3-1.html"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N57T-C1T_L_2611251730.jpg"
+        ],
+        "1": [
+          true,
+          "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N57T-C1T_L_2611251730.jpg"
+        ]
+      },
+      "attention": "판매표의 정격 750W와 Gold 표기는 확인됩니다. 모듈러 여부와 단품 A/S는 실제 출고 품번에 따라 확인하세요."
     }
   ]
 }

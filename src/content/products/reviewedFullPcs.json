@@ -1993,6 +1993,18 @@
         "url": "https://download.gigabyte.com/FileList/Manual/mb_manual_a520m-k-series_e.pdf",
         "kind": "manufacturer-specification",
         "observedAt": "2026-12-01T20:20:00+09:00"
+      },
+      {
+        "label": "11번가 퍼플랩 AVR5-R76 기본 판매가·배송",
+        "url": "https://www.11st.co.kr/products/8076884361",
+        "observedAt": "2026-12-02T03:17:00+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "11번가 퍼플랩 AVR5-R76 부품표의 5600T 표기",
+        "url": "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/AVR5-R76/AVR5-R76_01.jpg",
+        "observedAt": "2026-12-02T03:17:00+09:00",
+        "kind": "retailer-component-table"
       }
     ],
     "listObservedAt": "2026-12-01T20:20:00+09:00",
@@ -2067,6 +2079,12 @@
         "merchant": "G마켓",
         "seller": "퍼플랩",
         "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4685921699-offer"
+      },
+      {
+        "id": "reviewed-fullpc-11st-8076884361-offer",
+        "merchant": "11번가",
+        "seller": "PERFLAB",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8076884361-offer"
       }
     ],
     "referenceCode": "BD-AVR5R7601"
@@ -2224,6 +2242,161 @@
         "merchant": "G마켓",
         "seller": "성남컴마트",
         "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4436095345-offer"
+      }
+    ]
+  },
+  {
+    "id": "reviewed-fullpc-gmarket-4577318097",
+    "name": "아싸컴 EV_A78D-N57T-C1T · 7800X3D · RTX 5070 Ti · 32GB · 1TB 블랙 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "아싸컴",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "7800X3D · Palit RTX 5070 Ti 16GB",
+      "DDR5-5600 32GB(16GB × 2) · NV3 1TB",
+      "잘만 360mm 수랭 · NZXT S5 RGB Deluxe 블랙"
+    ],
+    "specifications": [
+      {
+        "label": "CPU",
+        "value": "AMD Ryzen 7 7800X3D (국내 정품 표기)"
+      },
+      {
+        "label": "그래픽카드",
+        "value": "PALIT GeForce RTX 5070 Ti GamingPro-S D7 16GB"
+      },
+      {
+        "label": "메인보드",
+        "value": "GIGABYTE B650M K"
+      },
+      {
+        "label": "메모리",
+        "value": "CORSAIR VENGEANCE DDR5-5600 CL40 32GB (16GB × 2)"
+      },
+      {
+        "label": "SSD",
+        "value": "Kingston NV3 PCIe 4.0 NVMe 1TB"
+      },
+      {
+        "label": "파워",
+        "value": "Cooler Master MWE Gold 750 V3 (블랙)"
+      },
+      {
+        "label": "쿨러",
+        "value": "잘만 ALPHA3 SE A36 (블랙)"
+      },
+      {
+        "label": "케이스",
+        "value": "NZXT S5 RGB DELUXE (블랙)"
+      }
+    ],
+    "description": "7800X3D와 PALIT RTX 5070 Ti GamingPro-S 16GB, DDR5 32GB를 조합한 아싸컴 블랙 완본체입니다. 360mm 수랭과 기본 팬 5개가 들어가는 NZXT 케이스가 판매표에 명시됩니다.",
+    "notes": [
+      "판매처 기본 구성은 CORSAIR 16GB 두 장입니다. 램 다이나 리비전이 중요하면 출고 모듈 라벨을 확인하세요.",
+      "Kingston NV3 1TB 제조사 순차 속도는 읽기 6,000MB/s·쓰기 4,000MB/s이며, 낸드 유형은 제품 데이터시트에서 3D NAND로 표기합니다. 구체적인 낸드 종류와 지속 쓰기 성능이 중요하면 출고 SSD 리비전을 확인하세요.",
+      "판매표에는 정격 750W Gold 파워가 표시됩니다. 모듈러 여부와 파워의 정확한 품번은 판매처에 확인하세요. 그래픽카드는 Palit 권장 시스템 전력 750W 제품입니다.",
+      "조립비 40,000원이 표시 판매가에 포함되고 본체 1년 무상 A/S가 표기됩니다. Windows는 별도 추가 옵션입니다. 화면은 연출 이미지이며 출고 사양은 주문서의 부품표를 기준으로 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "EV_A78D-N57T-C1T",
+    "listObservedAt": null,
+    "sources": [
+      {
+        "label": "G마켓 아싸컴 판매가·쿠폰·배송",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4577318097",
+        "observedAt": "2026-12-02T03:17:00+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "아싸컴 기본 부품표·조립비·본체 보증",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N57T-C1T_L_2611251730.jpg",
+        "observedAt": "2026-12-02T03:17:00+09:00",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "Palit RTX 5070 Ti GamingPro-S 공식 사양",
+        "url": "https://www.palit.com/palit/vgapro.php?id=5605&lang=en&pn=NE7507T019T2-GB2031U&tab=sp",
+        "observedAt": "2026-12-02T03:17:00+09:00",
+        "kind": "manufacturer-support"
+      },
+      {
+        "label": "Kingston NV3 1TB 공식 데이터시트",
+        "url": "https://www.kingston.com/datasheets/snv3s_en.pdf",
+        "observedAt": "2026-12-02T03:17:00+09:00",
+        "kind": "manufacturer-support"
+      },
+      {
+        "label": "잘만 ALPHA3 SE A36 공식 사양",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1831",
+        "observedAt": "2026-12-02T03:17:00+09:00",
+        "kind": "manufacturer-support"
+      },
+      {
+        "label": "NZXT S5 RGB Deluxe 공식 사양",
+        "url": "https://support.nzxt.com/hc/en-us/articles/56156463383067-S5-RGB-2026-Specs",
+        "observedAt": "2026-12-02T03:17:00+09:00",
+        "kind": "manufacturer-support"
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "strengths": [
+      {
+        "title": "기본 32GB 2장과 360mm 수랭",
+        "detail": "메모리 슬롯에 16GB 두 장을 구성하고, AM5를 지원하는 360mm 수랭과 팬 5개가 기본인 케이스를 조합합니다.",
+        "conditions": "판매처 블랙 기본 구성과 제조사 케이스·쿨러 사양",
+        "sources": [
+          {
+            "label": "아싸컴 기본 부품표·조립비·본체 보증",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N57T-C1T_L_2611251730.jpg",
+            "observedAt": "2026-12-02T03:17:00+09:00",
+            "kind": "retailer-component-table"
+          },
+          {
+            "label": "잘만 ALPHA3 SE A36 공식 사양",
+            "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1831",
+            "observedAt": "2026-12-02T03:17:00+09:00",
+            "kind": "manufacturer-support"
+          },
+          {
+            "label": "NZXT S5 RGB Deluxe 공식 사양",
+            "url": "https://support.nzxt.com/hc/en-us/articles/56156463383067-S5-RGB-2026-Specs",
+            "observedAt": "2026-12-02T03:17:00+09:00",
+            "kind": "manufacturer-support"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "SSD 리비전과 파워 품번",
+        "summary": "NV3는 저장장치 용량이 1TB입니다. 낸드 종류와 지속 쓰기 성능에 따라 대용량 영상 작업에서 체감이 달라질 수 있습니다.",
+        "conditions": "기본 SSD·파워 출고 조건",
+        "action": "대용량 파일을 자주 쓰면 SSD 리비전과 교체 비용을 함께 보세요. 케이블 분리형 파워가 필요하면 출고 파워의 모델번호를 확인하세요.",
+        "sources": [
+          {
+            "label": "아싸컴 기본 부품표·조립비·본체 보증",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N57T-C1T_L_2611251730.jpg",
+            "observedAt": "2026-12-02T03:17:00+09:00",
+            "kind": "retailer-component-table"
+          },
+          {
+            "label": "Kingston NV3 1TB 공식 데이터시트",
+            "url": "https://www.kingston.com/datasheets/snv3s_en.pdf",
+            "observedAt": "2026-12-02T03:17:00+09:00",
+            "kind": "manufacturer-support"
+          }
+        ]
+      }
+    ],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-4577318097-offer",
+        "merchant": "G마켓",
+        "seller": "아싸컴",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4577318097-offer"
       }
     ]
   }

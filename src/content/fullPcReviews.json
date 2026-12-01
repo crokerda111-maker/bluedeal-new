@@ -4758,5 +4758,88 @@
     "priceOption": "PALIT RTX 5060 Ti Dual D7 8GB · GeIL DDR5-5600 CL46 16GB · Lexar NM790 1TB · DS500 RGB 블랙",
     "comparisonStatus": "동일 부품 8종의 당일 배송 포함 가격과 같은 보증·설치 조건의 조립비 확인 후 합계를 계산합니다.",
     "verdict": "FHD 중심 게임에 맞춘 구성입니다. 8GB 그래픽 메모리와 시스템 RAM 16GB를 기준으로 필요한 업그레이드 비용을 함께 보세요."
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-4577318097",
+    "condition": "G마켓 아싸컴 · 블랙 기본 구성 · 본체 1년 무상 A/S",
+    "checkedOn": "2026-12-02",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4577318097",
+    "partsUrl": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N57T-C1T_L_2611251730.jpg",
+    "gpuSource": "https://www.palit.com/palit/vgapro.php?id=5605&lang=en&pn=NE7507T019T2-GB2031U&tab=sp",
+    "parts": {
+      "cpu": "AMD Ryzen 7 7800X3D (국내 정품 표기)",
+      "gpu": "PALIT GeForce RTX 5070 Ti GamingPro-S D7 16GB",
+      "board": "GIGABYTE B650M K",
+      "ram": "CORSAIR VENGEANCE DDR5-5600 CL40 32GB (16GB × 2)",
+      "storage": "Kingston NV3 PCIe 4.0 NVMe 1TB",
+      "psu": "Cooler Master MWE Gold 750 V3 (블랙)",
+      "cooler": "잘만 ALPHA3 SE A36 (블랙)",
+      "case": "NZXT S5 RGB DELUXE"
+    },
+    "quantities": {
+      "ram": 2
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개, PCIe 4.0 M.2 두 개, 2.5GbE 유선랜",
+        "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-10/sp"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "DDR5-5600 CL40 16GB 두 장",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N57T-C1T_L_2611251730.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "NV3 1TB, PCIe 4.0 x4 NVMe, 읽기 6,000MB/s·쓰기 4,000MB/s",
+        "url": "https://www.kingston.com/datasheets/snv3s_en.pdf"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          true
+        ],
+        "fact": "750W Gold 표기이며 Palit의 권장 시스템 전력은 750W입니다.",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-N57T-C1T_L_2611251730.jpg"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 360mm 일체형 수랭 · 29mm 알루미늄 라디에이터",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1831"
+      },
+      "case": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "측면·하단·후면 포함 기본 팬 5개, 전면 강화유리",
+        "url": "https://support.nzxt.com/hc/en-us/articles/56156463383067-S5-RGB-2026-Specs"
+      }
+    },
+    "notes": [
+      "판매처 기본 구성은 CORSAIR 16GB 두 장입니다. 램 다이나 리비전이 중요하면 출고 모듈 라벨을 확인하세요.",
+      "Kingston NV3 1TB 제조사 순차 속도는 읽기 6,000MB/s·쓰기 4,000MB/s이며, 낸드 유형은 제품 데이터시트에서 3D NAND로 표기합니다. 구체적인 낸드 종류와 지속 쓰기 성능이 중요하면 출고 SSD 리비전을 확인하세요.",
+      "판매표에는 정격 750W Gold 파워가 표시됩니다. 모듈러 여부와 파워의 정확한 품번은 판매처에 확인하세요. 그래픽카드는 Palit 권장 시스템 전력 750W 제품입니다.",
+      "조립비 40,000원이 표시 판매가에 포함되고 본체 1년 무상 A/S가 표기됩니다. Windows는 별도 추가 옵션입니다. 화면은 연출 이미지이며 출고 사양은 주문서의 부품표를 기준으로 확인하세요."
+    ],
+    "priceOption": "블랙 · 7800X3D · RTX 5070 Ti 16GB · 32GB(16GB × 2) · NV3 1TB · Windows 미포함",
+    "comparisonStatus": "당일 동일 부품 8종의 배송 포함 단품 총액과 동일 A/S의 조립비를 대조한 뒤 가격 점수를 산출합니다.",
+    "verdict": "32GB 듀얼채널과 360mm 수랭을 갖춘 게임용 구성입니다. 가격을 비교할 때 NV3 1TB의 출고 리비전과 파워 품번, 그래픽카드 장착 발송 여부를 함께 확인하세요."
   }
 ]
