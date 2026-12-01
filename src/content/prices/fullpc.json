@@ -1,6 +1,6 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-02T03:17:00+09:00",
+  "updatedAt": "2026-12-02T07:16:00+09:00",
   "generatedAt": "2026-12-01T23:23:00+09:00",
   "items": [
     {
@@ -31,6 +31,28 @@
       "cardRequiresCoupon": true,
       "cardStartsOn": "2026-12-01",
       "cardEndsOn": "2026-12-04"
+    },
+    {
+      "id": "reviewed-fullpc-11st-8793210245-offer",
+      "name": "아싸컴 EV_A78D-N57T-C1T · 7800X3D · RTX 5070 Ti · 32GB · 1TB 블랙 완본체",
+      "spec": "기본 블랙 · DDR5-5600 CL40 32GB(16GB × 2) · NV3 1TB · MWE Gold 750 V3",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "officialUrl": null,
+      "price": 4181700,
+      "goCode": "8hRMQ_-mK5yBe4Hj",
+      "source": "11번가",
+      "seller": "아싸컴",
+      "shippingFee": 0,
+      "shippingNote": "CJ대한통운 기본 무료배송 · 지역별 추가비는 주문 화면 참고",
+      "priceNote": "블랙 기본 구성 1대의 표시 판매가입니다. G마켓과 동일한 판매자 부품표와 1년 무상 A/S를 확인했습니다.",
+      "checkedAt": "2026-12-02T07:16:00+09:00",
+      "updatedAt": "2026-12-02T07:16:00+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-02T07:16:00+09:00",
+      "couponPrice": 4014440,
+      "couponNote": "기본 구성 1대 선택 시 구매 화면에 167,260원 쿠폰이 자동 적용된 가격입니다. 실제 적용 여부는 주문 화면에서 확인하세요."
     },
     {
       "id": "reviewed-fullpc-gmarket-4379169920-offer",
