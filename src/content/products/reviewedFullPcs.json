@@ -862,7 +862,8 @@
     "notes": [
       "판매처 부품표 기준 DDR5 16GB 두 장이며 Windows는 판매 페이지의 추가 옵션입니다.",
       "그래픽카드는 파손 방지를 위해 본체에 장착하지 않은 상태로 별도 발송될 수 있습니다. 수령 후 장착 지원 여부를 확인하세요.",
-      "파워의 표기 정격은 850W로 Palit의 권장 750W를 충족합니다. 정확한 파워 품번과 모듈러 여부는 출고 구성을 확인하세요."
+      "파워의 표기 정격은 850W로 Palit의 권장 750W를 충족합니다. 정확한 파워 품번과 모듈러 여부는 출고 구성을 확인하세요.",
+      "11번가 판매 페이지에서도 같은 모델의 기본 부품표를 확인했어요. 마켓별 판매가와 지역 배송비를 비교하세요."
     ],
     "lifecycle": "unknown",
     "domesticState": "listing-observed",
@@ -903,6 +904,12 @@
         "url": "https://perflab.co.kr/article/as-%EB%AC%B8%EC%9D%98/5/60/",
         "kind": "retailer-listing",
         "observedAt": "2026-12-01T00:17:00+09:00"
+      },
+      {
+        "label": "11번가 · 퍼플랩 기본 구성 판매 페이지",
+        "url": "https://www.11st.co.kr/products/8174591054",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-01T19:21:00+09:00"
       }
     ],
     "listObservedAt": "2026-12-01T00:17:00+09:00",
@@ -945,6 +952,12 @@
         "merchant": "G마켓",
         "seller": "퍼플랩",
         "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4379169920-offer"
+      },
+      {
+        "id": "reviewed-fullpc-11st-8174591054-offer",
+        "merchant": "11번가",
+        "seller": "퍼플랩",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8174591054-offer"
       }
     ],
     "referenceCode": "BD-4D5C535837"
@@ -1161,7 +1174,8 @@
       "동일 모델 SSD의 국내 판매 사양에는 QLC와 DRAM 미탑재가 표시됩니다. 큰 파일을 자주 옮기거나 장시간 쓰기 작업을 한다면 TLC SSD도 비교하세요.",
       "RX 7600 PULSE는 PCIe 4.0 ×8 카드이며 이 A520 보드에서는 PCIe 3.0으로 연결됩니다. 게임에 따라 영향이 다를 수 있습니다.",
       "기본 쿨러는 AMD Wraith Stealth 공랭입니다. 장시간 렌더링 때의 소음을 중시한다면 타워형 쿨러 추가 비용도 비교하세요.",
-      "Windows 미설치이며 판매처 표기 본체 1년 무상 A/S입니다."
+      "Windows 미설치이며 판매처 표기 본체 1년 무상 A/S입니다.",
+      "11번가 판매 페이지에서도 같은 모델의 기본 부품표를 확인했어요. 마켓별 판매가와 지역 배송비를 비교하세요."
     ],
     "lifecycle": "unknown",
     "domesticState": "listing-observed",
@@ -1208,6 +1222,12 @@
         "url": "https://3rsys.com/shop/item.php?it_id=1758587790",
         "kind": "manufacturer-support",
         "observedAt": "2026-12-01T09:34:05+09:00"
+      },
+      {
+        "label": "11번가 · 아싸컴 · (주)공이일공 기본 구성 판매 페이지",
+        "url": "https://www.11st.co.kr/products/8847599353",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-01T19:21:00+09:00"
       }
     ],
     "listObservedAt": "2026-12-01T09:34:05+09:00",
@@ -1282,6 +1302,12 @@
         "merchant": "G마켓",
         "seller": "전체판매1위_아싸컴",
         "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4593702819-offer"
+      },
+      {
+        "id": "reviewed-fullpc-11st-8847599353-offer",
+        "merchant": "11번가",
+        "seller": "아싸컴 · (주)공이일공",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8847599353-offer"
       }
     ],
     "referenceCode": "BD-0359411FAD"
@@ -1469,5 +1495,413 @@
       }
     ],
     "referenceCode": "BD-4D9BAF0667"
+  },
+  {
+    "id": "reviewed-fullpc-gmarket-4638002480",
+    "name": "아싸컴 9800X3D · RX 9070 16GB · 32GB · 1TB 블랙 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "아싸컴",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "RX 9070 Challenger 16GB · RX 9070 XT·GRE와 다른 GPU",
+      "DDR5-5600 16GB × 2 · 2.5GbE 유선 LAN",
+      "B650M K · Kingston NV3 1TB"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 7 9800X3D (국내 정품 표기)"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "ASRock Radeon RX 9070 Challenger 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "GIGABYTE B650M K"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "CORSAIR VENGEANCE DDR5-5600 CL40 32GB (16GB × 2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "Kingston NV3 PCIe 4.0 M.2 NVMe 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "Cooler Master MWE Gold 750 V3"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "ZALMAN CNPS12X BP 히트제로 ARGB"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "darkFlash DRX90 MESH RGB 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미포함 (FreeDOS 안내)"
+      },
+      {
+        "label": "판매처 부품표 · 본체 보증",
+        "value": "판매처 부품표 기준 본체 1년 무상 A/S"
+      }
+    ],
+    "description": "9800X3D에 ASRock RX 9070 Challenger 16GB와 16GB 메모리 두 장을 조합한 블랙 게이밍 PC예요.",
+    "notes": [
+      "9800X3D에 ASRock RX 9070 Challenger 16GB와 16GB 메모리 두 장을 조합한 블랙 게이밍 PC예요.",
+      "B650M K는 M.2 슬롯 두 개, DDR5 슬롯 네 개, 2.5GbE 유선랜을 지원해요. 기본 SSD를 쓰면 M.2 슬롯 하나가 남아요.",
+      "ASRock의 권장 출력은 700W예요. 판매처가 표시한 파워는 750W Gold이고, 정확한 제조사 품번과 모듈러 방식은 주문 전 확인하세요.",
+      "판매처 부품표에 조립비 40,000원 포함과 본체 1년 무상 A/S가 표시돼요. 기본 출고 부품을 주문서에서 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "EV_A98D-A97-C1T",
+    "sources": [
+      {
+        "label": "아싸컴 · G마켓 판매 페이지",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4638002480",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "아싸컴 기본 부품표",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97-C1T_11171040.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "ASRock RX 9070 Challenger 공식 사양",
+        "url": "https://asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20Challenger%2016GB/index.asp#Specification",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "GIGABYTE B650M K 공식 사양",
+        "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-10/sp",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "Kingston NV3 공식 사양",
+        "url": "https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "아싸컴 Windows 옵션 안내",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Notice/FreeDos_Option.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-01T19:21:00+09:00",
+    "strengths": [
+      {
+        "title": "32GB 두 장과 RX 9070 16GB",
+        "detail": "메모리 16GB 두 장과 RX 9070 16GB가 기본 사양이에요.",
+        "conditions": "표시된 기본 출고 사양 기준",
+        "sources": [
+          {
+            "label": "아싸컴 기본 부품표",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97-C1T_11171040.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T19:21:00+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "보드 확장",
+        "conditions": "기본 구매 선택 및 판매처 사양표",
+        "action": "기본 SSD 외에 NVMe가 두 개 더 필요하면 확장 방법을 확인하세요.",
+        "sources": [
+          {
+            "label": "아싸컴 기본 부품표",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97-C1T_11171040.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T19:21:00+09:00"
+          }
+        ],
+        "summary": "M.2 슬롯은 두 개예요."
+      },
+      {
+        "title": "출고 부품 확인",
+        "conditions": "기본 구매 선택 및 판매처 사양표",
+        "action": "파워의 세부 품번과 케이블 방식을 주문 전에 확인하세요.",
+        "sources": [
+          {
+            "label": "아싸컴 기본 부품표",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97-C1T_11171040.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T19:21:00+09:00"
+          }
+        ],
+        "summary": "제품표는 MWE Gold 750 V3까지만 표기해요."
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-4638002480-offer",
+        "merchant": "G마켓",
+        "seller": "전체판매1위_아싸컴",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4638002480-offer"
+      }
+    ],
+    "referenceCode": "BD-B5ADFCDF0B"
+  },
+  {
+    "id": "reviewed-fullpc-11st-9102914827",
+    "name": "파이온PC AXIS DF750-NX56TM · 7500F · RTX 5060 Ti 8GB · 16GB · 512GB",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "파이온PC",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "Ryzen 5 7500F · RTX 5060 Ti 8GB · Windows 미포함",
+      "LEXAR DDR5-5600 16GB × 1 · PCIe 3.0 NVMe 512GB",
+      "ASUS PRIME A620AM-A · 잘만 N6 백사십 블랙"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 7500F"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GeForce RTX 5060 Ti OC 8GB (제조사 가변)"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "ASUS PRIME A620AM-A"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "LEXAR DDR5-5600 16GB (16GB × 1)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "LEXAR PCIe 3.0 NVMe 512GB (세부 품번 미표기)"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "에디 REACTOR 700W 80 PLUS Bronze ATX 3.1"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "JIUSHARK JF100RS Crystal 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "ZALMAN N6 백사십 (블랙)"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "운영체제 미탑재 (FreeDOS)"
+      }
+    ],
+    "description": "RTX 5060 Ti 8GB와 16GB 메모리가 들어가는 블랙 완본체예요. 16GB 한 장 구성이라 게임과 브라우저, 방송 프로그램을 같이 쓰면 메모리가 부족할 수 있어요.",
+    "notes": [
+      "RTX 5060 Ti 8GB와 16GB 메모리가 들어가는 블랙 완본체예요. 16GB 한 장 구성이라 게임과 브라우저, 방송 프로그램을 같이 쓰면 메모리가 부족할 수 있어요.",
+      "PRIME A620AM-A는 DDR5 슬롯 네 개와 M.2 슬롯 두 개, 1GbE 유선랜을 지원해요. 판매처 부품표는 SSD 세부 품번과 그래픽카드 제조사가 바뀔 수 있다고 안내해요.",
+      "정격 700W의 Bronze 파워가 표시돼요. 파워 실측 소음과 케이블 방식은 판매처 사양표에서 확인할 수 없어요.",
+      "Windows는 별도 설치가 필요해요. 주문 전 그래픽카드와 SSD의 정확한 출고 모델과 본체 보증 기간을 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "AXIS DF750-NX56TM",
+    "sources": [
+      {
+        "label": "파이온PC · 11번가 판매 페이지",
+        "url": "https://www.11st.co.kr/products/9102914827",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "파이온PC 기본 부품표",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/AXIS_DF750-NX56TM_spec.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "ASUS PRIME A620AM-A 공식 사양",
+        "url": "https://www.asus.com/uk/motherboards-components/motherboards/prime/prime-a620am-a/techspec/",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-01T19:21:00+09:00",
+    "strengths": [
+      {
+        "title": "M.2 슬롯이 두 개인 A620 보드",
+        "detail": "기본 SSD를 쓰고 나면 공식 보드 사양상 M.2 슬롯 하나를 더 쓸 수 있어요.",
+        "conditions": "표시된 기본 출고 사양 기준",
+        "sources": [
+          {
+            "label": "파이온PC 기본 부품표",
+            "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/AXIS_DF750-NX56TM_spec.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T19:21:00+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "메모리 16GB 한 장",
+        "conditions": "기본 구매 선택 및 판매처 사양표",
+        "action": "장착되는 그래픽카드 제조사와 SSD 세부 품번을 주문 전에 확인하세요.",
+        "sources": [
+          {
+            "label": "파이온PC 기본 부품표",
+            "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/AXIS_DF750-NX56TM_spec.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T19:21:00+09:00"
+          }
+        ],
+        "summary": "판매처 기본표에서 RAM 장수와 SSD 용량을 확인했어요."
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-9102914827-offer",
+        "merchant": "11번가",
+        "seller": "파이온PC · (주)아인스시스템선인",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-9102914827-offer"
+      }
+    ],
+    "referenceCode": "BD-CD18828B89"
+  },
+  {
+    "id": "reviewed-fullpc-11st-9102917138",
+    "name": "파이온PC AXIS DF750-NX56TH · 7500F · RTX 5060 Ti 8GB · 32GB · 1TB",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "파이온PC",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "Ryzen 5 7500F · RTX 5060 Ti 8GB · Windows 미포함",
+      "LEXAR DDR5-5600 16GB × 2 · PCIe 4.0 NVMe 1TB",
+      "ASUS PRIME A620AM-A · 잘만 N6 백사십 블랙"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 7500F"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GeForce RTX 5060 Ti OC 8GB (제조사 가변)"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "ASUS PRIME A620AM-A"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "LEXAR DDR5-5600 32GB (16GB × 2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "LEXAR PCIe 4.0 NVMe 1TB (세부 품번 미표기)"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "에디 REACTOR 700W 80 PLUS Bronze ATX 3.1"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "JIUSHARK JF100RS Crystal 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "ZALMAN N6 백사십 (블랙)"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "운영체제 미탑재 (FreeDOS)"
+      }
+    ],
+    "description": "RTX 5060 Ti 8GB와 32GB 메모리가 들어가는 블랙 완본체예요. 16GB 두 장과 1TB SSD로 판매하며 같은 이름의 16GB·512GB 모델과 구성이 달라요.",
+    "notes": [
+      "RTX 5060 Ti 8GB와 32GB 메모리가 들어가는 블랙 완본체예요. 16GB 두 장과 1TB SSD로 판매하며 같은 이름의 16GB·512GB 모델과 구성이 달라요.",
+      "PRIME A620AM-A는 DDR5 슬롯 네 개와 M.2 슬롯 두 개, 1GbE 유선랜을 지원해요. 판매처 부품표는 SSD 세부 품번과 그래픽카드 제조사가 바뀔 수 있다고 안내해요.",
+      "정격 700W의 Bronze 파워가 표시돼요. 파워 실측 소음과 케이블 방식은 판매처 사양표에서 확인할 수 없어요.",
+      "Windows는 별도 설치가 필요해요. 주문 전 그래픽카드와 SSD의 정확한 출고 모델과 본체 보증 기간을 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "AXIS DF750-NX56TH",
+    "sources": [
+      {
+        "label": "파이온PC · 11번가 판매 페이지",
+        "url": "https://www.11st.co.kr/products/9102917138",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "파이온PC 기본 부품표",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/AXIS_DF750-NX56TH_spec.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "ASUS PRIME A620AM-A 공식 사양",
+        "url": "https://www.asus.com/uk/motherboards-components/motherboards/prime/prime-a620am-a/techspec/",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-01T19:21:00+09:00",
+    "strengths": [
+      {
+        "title": "M.2 슬롯이 두 개인 A620 보드",
+        "detail": "기본 SSD를 쓰고 나면 공식 보드 사양상 M.2 슬롯 하나를 더 쓸 수 있어요.",
+        "conditions": "표시된 기본 출고 사양 기준",
+        "sources": [
+          {
+            "label": "파이온PC 기본 부품표",
+            "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/AXIS_DF750-NX56TH_spec.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T19:21:00+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "그래픽카드와 SSD 세부 모델",
+        "conditions": "기본 구매 선택 및 판매처 사양표",
+        "action": "장착되는 그래픽카드 제조사와 SSD 세부 품번을 주문 전에 확인하세요.",
+        "sources": [
+          {
+            "label": "파이온PC 기본 부품표",
+            "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/AXIS_DF750-NX56TH_spec.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T19:21:00+09:00"
+          }
+        ],
+        "summary": "판매처 기본표에서 RAM 장수와 SSD 용량을 확인했어요."
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-9102917138-offer",
+        "merchant": "11번가",
+        "seller": "파이온PC · (주)아인스시스템선인",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-9102917138-offer"
+      }
+    ],
+    "referenceCode": "BD-4CED5411AC"
   }
 ]

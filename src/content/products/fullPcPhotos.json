@@ -278,5 +278,33 @@
     "source": "https://item.gmarket.co.kr/Item?goodscode=4839539723",
     "sourceLabel": "G마켓",
     "imageSource": "https://gdimg.gmarket.co.kr/4839539723/still/600?ver=1796093849"
+  },
+  "reviewed-fullpc-gmarket-4638002480": {
+    "src": "https://gdimg.gmarket.co.kr/4638002480/still/600?ver=1796086753",
+    "alt": "아싸컴 EV_A98D-A97-C1T 기본 구성 판매처 이미지",
+    "source": "https://item.gmarket.co.kr/Item?goodscode=4638002480",
+    "sourceLabel": "G마켓",
+    "imageSource": "https://gdimg.gmarket.co.kr/4638002480/still/600?ver=1796086753"
+  },
+  "reviewed-fullpc-11st-9102914827": {
+    "src": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/AXIS_DF750-NX56TM.jpg",
+    "alt": "파이온PC AXIS DF750-NX56TM 기본 구성 판매처 이미지",
+    "source": "https://www.11st.co.kr/products/9102914827",
+    "sourceLabel": "11번가",
+    "imageSource": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/AXIS_DF750-NX56TM.jpg"
+  },
+  "reviewed-fullpc-11st-9102917138": {
+    "src": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/AXIS_DF750-NX56TH.jpg",
+    "alt": "파이온PC AXIS DF750-NX56TH 기본 구성 판매처 이미지",
+    "source": "https://www.11st.co.kr/products/9102917138",
+    "sourceLabel": "11번가",
+    "imageSource": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/AXIS_DF750-NX56TH.jpg"
+  },
+  "reviewed-fullpc-gmarket-4638008638": {
+    "src": "https://gdimg.gmarket.co.kr/4638008638/still/600?ver=1796003320",
+    "alt": "아싸컴 RX 9070 GRE 12GB 화이트 기본 구성 판매처 이미지",
+    "source": "https://item.gmarket.co.kr/Item?goodscode=4638008638",
+    "sourceLabel": "G마켓",
+    "imageSource": "https://gdimg.gmarket.co.kr/4638008638/still/600?ver=1796003320"
   }
 }

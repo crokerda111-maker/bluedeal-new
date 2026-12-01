@@ -11,6 +11,7 @@ const { parseCompuzonePc, discoverCompuzonePcs, compuzonePcUrl } = await import(
 const { matchFullPcObservation, scoreFullPcParts, separatePcTotal } = await import("../../src/lib/fullPcReview.ts");
 const { fullPcBestCpu, fullPcGpuChip, fullPcGpuRasterBenchmark, fullPcTier, fullPcComparisonKey, fullPcPricePoints, rankComparableFullPcs } = await import("../../src/lib/fullPcTiers.ts");
 const { homeMarketPcs, marketPcsUnderBudget, parsePcBudget, pcMarketGroup } = await import("../../src/lib/pcMarketGroups.ts");
+const { cpuModel, gpuModel } = await import("../../src/lib/pcModelNames.ts");
 const { default: fullPcReviews } = await import("../../src/content/fullPcReviews.json", { with: { type: "json" } });
 const { default: fullPcSnapshot } = await import("../../src/content/fullPcVerifiedSnapshot.json", { with: { type: "json" } });
 
@@ -64,6 +65,10 @@ test("급수 분류는 RTX·RX 모델을 식별하고 복수 선택형 제목은
   assert.equal(fullPcTier(fullPcGpuChip("GeForce RTX 5080 D7 16GB")), "high");
   assert.equal(fullPcTier(fullPcGpuChip("내장 그래픽 사용")), "office");
   assert.equal(fullPcTier(fullPcGpuChip("RTX 5060 / RTX 5080 선택")), "unknown");
+  assert.equal(gpuModel("AMD 9800X3D RX9070 GRE 12GB +32GB +1TB 화이트", "fullpc"), "RX 9070 GRE");
+  assert.equal(gpuModel("AMD RX9070_GRE 12GB", "fullpc"), "RX 9070 GRE 12GB");
+  assert.equal(gpuModel("AMD RX9070 16GB", "fullpc"), "RX 9070 16GB");
+  assert.equal(cpuModel("AMD Ryzen 5 5600T · RX 7600 8GB"), "Ryzen 5600T");
 });
 
 test("GPU 실측은 정확한 칩과 VRAM을 구분하고 복수 옵션 표기에는 적용하지 않는다", () => {

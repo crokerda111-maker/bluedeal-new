@@ -1,10 +1,10 @@
 import type { PcKind } from "./dailyPc";
 
-const gpuTokens = /(?:^|[^A-Z0-9])(RTX|GTX|RX|ARC)\s*([AB]?\d{3,4})\s*(TI\s*SUPER|TI|SUPER|XT|XTX)?(?![A-Z0-9])/g;
+const gpuTokens = /(?:^|[^A-Z0-9])(RTX|GTX|RX|ARC)[ _-]*([AB]?\d{3,4})[ _-]*(TI[ _-]*SUPER|TI|SUPER|XTX|XT|GRE)?(?![A-Z0-9])/g;
 
 export function cpuModel(title: string) {
   const upper = title.toUpperCase().replace(gpuTokens, " ");
-  const matches = [...upper.matchAll(/(?<![A-Z0-9])([3579]\d{3}(?:X3D2|X3D|X|G|F|GE|XT|GT)?|1[234]\d{3}(?:KS|KF|K|F|T)?|2[2456789]\d(?:K|KF|T|F)?(?:\s+PLUS)?)(?![A-Z0-9])/g)]
+  const matches = [...upper.matchAll(/(?<![A-Z0-9])([3579]\d{3}(?:X3D2|X3D|XT|GT|GE|X|G|F|T)?|1[234]\d{3}(?:KS|KF|K|F|T)?|2[2456789]\d(?:K|KF|T|F)?(?:\s+PLUS)?)(?![A-Z0-9])/g)]
     .map(match => match[1]).filter(model => {
       if (/^1[234]/.test(model)) return /INTEL|인텔|CORE|[Ii][3579]|\d[KF]$/.test(upper + " " + model);
       if (/^2/.test(model)) return /ULTRA|울트라/.test(upper);
@@ -26,7 +26,7 @@ export function gpuModel(title: string, kind: PcKind) {
   }
   if (matches.length !== 1 || kind === "halfpc") return null;
   const [, brand, model, rawSuffix] = matches[0];
-  const suffix = (rawSuffix ?? "").replace(/\s+/g, " ");
+  const suffix = (rawSuffix ?? "").replace(/[ _-]+/g, " ");
   const modelName = `${brand} ${model}${suffix ? " " + suffix : ""}`;
   const capacity = [...upper.slice(matches[0].index! + matches[0][0].length).matchAll(/\b(\d{1,2})\s*GB\b/g)];
   const memory = capacity.length === 1 ? capacity[0][1] : undefined;

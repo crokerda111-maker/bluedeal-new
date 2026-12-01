@@ -1247,48 +1247,105 @@
   },
   {
     "id": "reviewed-fullpc-gmarket-4638008638",
-    "name": "AMD 9800X3D RX9070 GRE 12GB +32GB +1TB 화이트 조립PC 게이밍컴퓨터 조립 본체 배그 데스크탑",
+    "name": "아싸컴 9800X3D · RX 9070 GRE 12GB · 32GB · 1TB 화이트 완본체",
     "category": "fullpc",
     "subtype": "assembled-pc",
     "brand": "아싸컴",
     "kind": "retailer-reviewed-model",
     "features": [
-      "완본체 판매 구성",
-      "기본 선택·수량1 합계 확인"
+      "RX 9070 GRE 12GB · 화이트",
+      "32GB (16GB × 2) · EXCERIA PRO G2 1TB",
+      "B850M AORUS ELITE WIFI6E ICE · 본체 1년 무상 A/S"
     ],
     "specifications": [
       {
-        "label": "판매 제목 기준 구성",
-        "value": "AMD 9800X3D RX9070 GRE 12GB +32GB +1TB 화이트 조립PC 게이밍컴퓨터 조립 본체 배그 데스크탑"
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 7 9800X3D (국내 정품 표기)"
       },
       {
-        "label": "정확한 전체 부품 목록(BOM)",
-        "value": "추가 확인 필요"
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "XFX Radeon RX 9070 GRE SWIFT WHITE 12GB"
       },
       {
-        "label": "확인한 기본 선택 · RAM",
-        "value": "변경없음"
+        "label": "판매처 부품표 · 메인보드",
+        "value": "GIGABYTE B850M AORUS ELITE WIFI6E ICE"
       },
       {
-        "label": "확인한 기본 선택 · 메인보드",
-        "value": "변경없음"
+        "label": "판매처 부품표 · 메모리",
+        "value": "OSCOO DDR5-5600 CL46 32GB (16GB × 2)"
       },
       {
-        "label": "확인한 기본 선택 · 파워",
-        "value": "변경없음"
+        "label": "판매처 부품표 · SSD",
+        "value": "KIOXIA EXCERIA PRO G2 PCIe 5.0 NVMe 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "Cooler Master MWE Gold 750 V3 (화이트)"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "3RSYS RC1500 ARGB 쌍철봉 LITE WHITE"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "ZALMAN i8 백사십 터보 화이트"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미포함 (FreeDOS 안내)"
+      },
+      {
+        "label": "판매처 부품표 · 본체 보증",
+        "value": "판매처 부품표 기준 본체 1년 무상 A/S"
       }
     ],
-    "description": "실제 판매 페이지에서 현재 제목·기본 선택 조합·수량1 상품가와 합계를 대조한 PC입니다. 선택 메뉴에 나온 부품명과 독립 사양 검증을 구분하며 전체BOM·개별 구매가·품질 점수는 추가 확인이 필요합니다.",
+    "description": "이 화이트 모델의 기본 그래픽카드는 XFX RX 9070 GRE 12GB예요. 같은 판매자가 파는 블랙 RX 9070 16GB 모델과 GPU, 보드, SSD가 달라요.",
     "notes": [
-      "판매 제목과 판매번호 기준 구성입니다. 정확한 CPU·GPU 품번·메모리 모듈 수·메인보드·SSD·파워·쿨러·케이스·OS 라이선스·국내 보증을 모두 대조한 것은 아닙니다. 과거 글의 모델·용량·색상·행사 가격을 현재 조건으로 승계하지 않습니다.",
-      "전체 부품 목록과 같은 조건의 개별 구매가가 확인되지 않아 부품 등급·조립 대비 절약률·성능·품질 점수를 산정하지 않았습니다.",
-      "과거글 RX9070XT16GB와 현재판매제목 RX9070GRE12GB가 다름. 과거GPU사양/가격 승계 안 함. RAM/보드/파워 필수옵션선택 전 수량1합계·BOM·혜택조건 미확인.",
-      "RAM·메인보드·파워를 각각 변경없음으로 선택한 조합과 수량1 상품가·총 금액을 대조했습니다. 변경없음은 정확한 부품 품번을 뜻하지 않습니다. 전체BOM·OS·국내 보증과 카드 대상/한도/기간/중복조건은 추가 확인 필요."
+      "이 화이트 모델의 기본 그래픽카드는 XFX RX 9070 GRE 12GB예요. 같은 판매자가 파는 블랙 RX 9070 16GB 모델과 GPU, 보드, SSD가 달라요.",
+      "OSCOO 16GB 메모리 두 장과 키오시아 EXCERIA PRO G2 1TB를 써요. 기본 SSD를 설치하면 M.2 슬롯 하나가 남아요.",
+      "XFX 공식 그래픽카드 사양에는 최소 권장 파워 650W와 PCIe 보조전원 8핀 두 개가 표시돼요. 판매처 표기 파워는 750W Gold 화이트예요.",
+      "판매처 부품표에 조립비 40,000원 포함과 본체 1년 무상 A/S가 표시돼요."
     ],
     "lifecycle": "unknown",
     "domesticState": "listing-observed",
-    "manufacturerPartNumber": null,
+    "manufacturerPartNumber": "EV_A98D-A97-C1T_W",
     "sources": [
+      {
+        "label": "아싸컴 · G마켓 판매 페이지",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=4638008638",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "아싸컴 기본 부품표",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97-C1T_W_11230930.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "XFX SWIFT RX 9070 GRE 화이트 공식 사양",
+        "url": "https://www.xfxforce.com/shop/xfx-swift-amd-radeon-rx-9070gre-white-triple-fan-gaming-edition",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "GIGABYTE B850M AORUS ELITE WIFI6E ICE 공식 사양",
+        "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "KIOXIA EXCERIA PRO G2 공식 사양",
+        "url": "https://europe.kioxia.com/en-europe/personal/ssd/exceria-pro-g2.html",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "아싸컴 Windows 옵션 안내",
+        "url": "https://ai.esmplus.com/assacom1/ASC/Notice/FreeDos_Option.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-01T19:21:00+09:00"
+      },
       {
         "label": "실제 완본체 판매 제목·기본 구성·상태 확인",
         "url": "https://item.gmarket.co.kr/Item?goodsCode=4638008638",
@@ -1302,9 +1359,38 @@
         "kind": "retailer-listing"
       }
     ],
-    "listObservedAt": null,
-    "strengths": [],
-    "issues": [],
+    "listObservedAt": "2026-12-01T19:21:00+09:00",
+    "strengths": [
+      {
+        "title": "화이트 케이스와 Gen5 SSD",
+        "detail": "화이트 구성에 TLC 기반 EXCERIA PRO G2 1TB가 장착돼요.",
+        "conditions": "표시된 기본 출고 사양 기준",
+        "sources": [
+          {
+            "label": "아싸컴 기본 부품표",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97-C1T_W_11230930.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T19:21:00+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "12GB GRE 모델",
+        "conditions": "기본 구매 선택 및 판매처 사양표",
+        "action": "사용할 게임의 해상도와 VRAM 요구량을 기준으로 비교하세요.",
+        "sources": [
+          {
+            "label": "아싸컴 기본 부품표",
+            "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97-C1T_W_11230930.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-01T19:21:00+09:00"
+          }
+        ],
+        "summary": "같은 9800X3D에 RX 9070 16GB를 장착한 블랙 제품과 그래픽카드가 달라요."
+      }
+    ],
     "reviewSummary": null,
     "reviewSources": [],
     "listings": [
@@ -1314,7 +1400,8 @@
         "seller": "전체판매1위_아싸컴",
         "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4638008638-offer"
       }
-    ]
+    ],
+    "referenceCode": "BD-95AEB179BA"
   },
   {
     "id": "reviewed-fullpc-gmarket-4366263439",
