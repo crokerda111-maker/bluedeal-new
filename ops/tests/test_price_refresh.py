@@ -60,6 +60,10 @@ class PriceRefreshTests(unittest.TestCase):
         self.assertEqual(client.calls, 0)
         self.assertEqual(refresh.classify(rows[1], state(), NOW), 'manual-review')
 
+    def test_recheck_starts_before_24h_deadline_to_cover_overnight_schedule_gap(self):
+        self.assertEqual(refresh.classify(target(previousCheckedAt=(NOW-timedelta(hours=13)).isoformat()),state(),NOW),'due')
+        self.assertEqual(refresh.classify(target(previousCheckedAt=(NOW-timedelta(hours=11)).isoformat()),state(),NOW),'fresh')
+
     def test_confirmed_is_pending_until_published_and_not_fetched_again(self):
         row, data, client = target(), state(), Client()
         report = self.run_collect([row], data, client)

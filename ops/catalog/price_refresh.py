@@ -24,6 +24,9 @@ DEFAULT_STATE = ROOT.parent / 'outputs/bluedeal-price-operations'
 KST = timezone(timedelta(hours=9))
 ORIGIN = 'https://www.seorinexpress.com'
 INTERVAL = timedelta(hours=24)
+# Scheduled editorial slots have a 12-hour overnight gap. Start rechecks before
+# the 24-hour freshness deadline, rather than waiting until it has expired.
+REFRESH_AFTER = timedelta(hours=12)
 ADAPTER = 'seorin-single-option-v1'
 
 
@@ -184,7 +187,7 @@ def classify(row, state, now):
     if observed and (comparison is None or observed > comparison) and observed + INTERVAL > now:
         return 'pending-publication'
     stock = instant(row.get('previousAvailabilityAt')) if row['availability'] == 'out-of-stock' else None
-    if max(t for t in (checked, stock, observed) if t is not None) + INTERVAL > now:
+    if max(t for t in (checked, stock, observed) if t is not None) + REFRESH_AFTER > now:
         return 'fresh'
     return 'due'
 
