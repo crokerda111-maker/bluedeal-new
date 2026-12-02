@@ -4,6 +4,9 @@ import type { MarketplacePartProfile } from "./marketplacePcQuality";
 import { asrockRyzen9000Advisory, getBoardPartExpansion, hasAsrockRyzen9000Advisory } from "./motherboardExpansion";
 
 type Sourced<T> = readonly [value: T, url: string];
+export type RatingConfiguration = Pick<FullPcReview, "parts" | "partsUrl" | "integratedOffice" | "configurationConflict"> & {
+  tested: Partial<FullPcReview["tested"]>;
+};
 export type PartRatingEvidence = {
   rearUsb40?: Sourced<true>;
   ramDie?: Sourced<"hynix-single-sided" | "micron" | "samsung">;
@@ -33,7 +36,7 @@ export const partRatingRules = {
 } satisfies Record<PcSlot, string>;
 
 type Line = { label: string; amount: number; source: string };
-export function ratePrebuiltPart(review: FullPcReview, slot: PcSlot, profile: MarketplacePartProfile | undefined) {
+export function ratePrebuiltPart(review: RatingConfiguration, slot: PcSlot, profile: MarketplacePartProfile | undefined) {
   const basis: Line[] = [];
   const adjustments: Line[] = [];
   let reason = "";

@@ -957,6 +957,13 @@ try {
     assert.match(ram.find('[data-ram-warranty]').text(), /램 단품 A\/S.*기간 미확인.*본체 보증.*하드웨어 1년 무상 A\/S/);
     assert.equal(foryou('[data-part-quality="gpu"] strong.tabular-nums').text(), '2.5/5점');
     assert.equal(foryou('[data-part-quality="storage"] strong.tabular-nums').text(), '4.8/5점');
+    const partialResponse = await fetch(`${app.base}/products/reviewed-fullpc-gmarket-4532495414`);
+    assert.equal(partialResponse.status, 200);
+    const partial = load(await partialResponse.text());
+    assert.equal(partial('[data-part-quality]').length, 8);
+    assert.equal(partial('[data-part-quality="cpu"] strong.tabular-nums').length, 0);
+    assert.equal(partial('[data-part-quality="ram"] strong.tabular-nums').text(), '2.0/5점');
+    assert.match(partial('[data-ram-warranty]').text(), /램 단품 A\/S.*기간 미확인/);
   });
 
   await check('price snapshot status identifies its own release without URLs or private configuration', async () => {

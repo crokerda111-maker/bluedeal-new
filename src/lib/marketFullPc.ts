@@ -8,7 +8,7 @@ import { dailyPartsBasket, dailySeparatePcTotal } from "./dailyPartsBasket";
 import type { FullPcReview } from "./fullPcReview";
 import { FULL_PC_TIERS, fullPcComparisonKey, fullPcGpuChip, fullPcPricePoints, fullPcTier } from "./fullPcTiers";
 import { type PriceItem } from "./mockPrices";
-import { assessMarketplaceFullPc } from "./marketplacePcQuality";
+import { assessMarketplaceFullPc, assessPartialFullPc } from "./marketplacePcQuality";
 import { OUTBOUND_LINKS } from "./outbound";
 import { pcCatalogConfiguration } from "./pcCatalogConfiguration";
 import { priceBenefits } from "./priceBenefits";
@@ -133,7 +133,10 @@ export function buildFullPcBoard(items: readonly PriceItem[], now: number) {
     const tier = fullPcTier(fullPcGpuChip(gpu ?? product.name, !review));
     const offer = verifiedOffer?.offer ?? product.listings.map(listing => prices.get(listing.id))
       .filter(row => row !== undefined).sort((a, b) => (Date.parse(b.checkedAt ?? "") || 0) - (Date.parse(a.checkedAt ?? "") || 0))[0];
-    const quality = review ? assessMarketplaceFullPc(review) : undefined;
+    const quality = review ? assessMarketplaceFullPc(review) : assessPartialFullPc(
+      Object.fromEntries(specs.filter(field => field.values.length === 1).map(field => [field.key, field.values[0]])),
+      product.sources.find(source => source.kind === "retailer-component-table")?.url ?? product.sources[0]?.url ?? `/products/${product.id}`,
+    );
     const note = marketplaceNotes[product.id as keyof typeof marketplaceNotes];
     const notForSale = (note && "saleStatus" in note && note.saleStatus === "not-for-sale") || review?.notForSale;
     const unavailable = !!notForSale || offer?.availability === "out-of-stock";

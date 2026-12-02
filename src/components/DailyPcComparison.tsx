@@ -5,7 +5,7 @@ import buildReviews from "../content/pcBuildReviews.json";
 import fullPcReviews from "../content/fullPcReviews.json";
 import verifiedFullPcSnapshot from "../content/fullPcVerifiedSnapshot.json";
 import { matchFullPcObservation } from "../lib/fullPcReview";
-import { assessMarketplaceFullPc } from "../lib/marketplacePcQuality";
+import { assessMarketplaceFullPc, assessPartialFullPc } from "../lib/marketplacePcQuality";
 import { getPartEditorial } from "../lib/productEditorial";
 import FullPcConfiguration from "./FullPcConfiguration";
 import ProductPhoto from "./ProductPhoto";
@@ -16,7 +16,9 @@ const qualityReviews = buildReviews.parts as QualityReview[];
 function Observation({ row, priceBadge, bestQuality, rank, score }: { row: PcObservation; priceBadge?: string; bestQuality?: boolean; rank?: number; score?: number }) {
   const total = row.price !== null && row.shipping !== null ? row.price + row.shipping : null;
   const configurationReview = matchFullPcObservation(row, fullPcReviews);
-  const assessment = configurationReview ? assessMarketplaceFullPc(configurationReview) : undefined;
+  const assessment = configurationReview ? assessMarketplaceFullPc(configurationReview)
+    : row.kind === "fullpc" && row.state === "observed" ? assessPartialFullPc({ ...row.parts,
+      gpu: row.parts.gpu ?? row.gpu ?? "", cpu: row.parts.cpu ?? row.cpu ?? "" }, row.merchantUrl ?? `/products/${row.productId}`) : undefined;
   const casePhoto = configurationReview ? getPartEditorial(configurationReview.parts.case)?.photo : undefined;
   const budgetNotes = [
     row.quantities?.ram === 1 && /\[\s*\d+GB\s*\]/i.test(row.parts.ram ?? "") ? "RAM 모듈 1개. 추가 장착 비용 확인" : null,
@@ -51,12 +53,16 @@ function Observation({ row, priceBadge, bestQuality, rank, score }: { row: PcObs
           const rating = row.kind === "halfpc" ? pcPartReview(slot, part) : null;
           const quality = row.kind === "halfpc" ? qualityReviews.find(entry => entry.slot === slot && entry.name === part) : undefined;
           const name = part ?? (slot === "cpu" ? row.cpu : slot === "gpu" ? row.gpu : null);
+          const assessed = assessment?.slots.find(item => item.slot === slot);
           return <div key={slot} className="grid grid-cols-[5rem_minmax(0,1fr)] gap-2">
             <dt className="text-white/65">{label}</dt>
             <dd className="break-words">{name ?? (row.excluded?.includes(slot) ? "기본 구성 미포함" : "모델 확인 필요")}
               {(row.quantities?.[slot] ?? 0) > 1 ? <span className="text-white/70"> × {row.quantities?.[slot]}</span> : null}
               {!part && name && !(slot === "gpu" && row.kind === "halfpc") ? <span className="text-white/60"> · 판매명 표기</span> : null}
-              {quality ? <div className="mt-2 text-xs leading-6 text-white/75">
+              {assessed && slot !== "cpu" ? <div className="mt-1 text-xs text-white/80"><strong className="tabular-nums">{assessed.points === null ? assessed.reason : `${assessed.points.toFixed(1)}/5점`}</strong>
+                {assessed.points !== null && <> · {assessed.lines.map(line => line.label).join(" · ")}</>}
+                {slot === "ram" && <p data-ram-warranty>램 단품 A/S · {assessed.facts.find(fact => fact.label === "A/S")?.evidence?.[0] ?? "기간 미확인"} · 본체 보증 {row.warranty ?? "기간 미확인"}</p>}
+              </div> : quality ? <div className="mt-2 text-xs leading-6 text-white/75">
                 <p className="font-semibold text-cyan-100">부품 품질 {quality.criteria.filter(criterion => criterion.met).length}/5점</p>
                 <ul className="list-disc pl-4">{quality.criteria.map(criterion => <li key={criterion.label}>{criterion.label} · {criterion.met ? "충족" : "미충족"}</li>)}</ul>
                 {quality.sources.map(source => <a key={source.url} href={source.url} className="mr-3 text-cyan-200 underline" target="_blank" rel="noopener noreferrer">{source.kind === "official" ? "공식 사양" : "독립 측정"} ({source.checkedOn}) <span className="sr-only">새 창</span></a>)}
@@ -126,7 +132,7 @@ export default async function DailyPcComparison({ kind, now }: { kind: PcKind; n
       <summary className="min-h-11 cursor-pointer py-2 text-cyan-200">가격과 부품의 평가 기준</summary>
       <p>CPU 모델과 GPU 모델·VRAM으로 급을 정합니다. 부품 구성 점수는 상세 카드에서 사양별 충족 근거와 함께 볼 수 있습니다. OS와 본체 보증이 같고 실측 근거가 갖춰진 구성의 종합 순위에는 배송 포함 일반가 60%, 부품 평가 40%를 적용합니다.</p>
       {kind === "halfpc" && <ul className="mt-2 list-disc space-y-1 pl-5">{Object.entries(PC_SCORE_RULES).map(([part, rule]) => <li key={part}>{PC_PARTS[part as keyof typeof PC_PARTS]} {rule.weight}% · {rule.checks}</li>)}</ul>}
-      <p className="mt-2">정확한 모델이나 실측 근거가 빠지면 점수는 평가 대기입니다. 카드·쿠폰은 적용 조건을 별도 확인해야 합니다. 동일 부품을 직접 모으는 비용은 조립·OS·보증까지 맞춰 비교하세요.</p>
+      <p className="mt-2">{kind === "fullpc" ? "CPU는 부품 평균에서 제외합니다. 기본점을 정할 사양이 확인되지 않은 부품은 2점을 적용합니다." : "반본체는 정확한 모델과 실측 근거를 확인한 뒤 점수를 표시합니다."} 카드·쿠폰 조건과 조립·OS·보증을 함께 비교하세요.</p>
       <Link href="/evaluate#calculator" className="inline-flex min-h-11 items-center text-cyan-200 underline">동일 구성 직접 구매 비용 계산</Link>
     </details>
   </section>;

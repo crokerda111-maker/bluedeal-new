@@ -1,8 +1,7 @@
 import data from "../content/products/fullPcPartEvidence.json";
 import { PC_PARTS, type PcSlot } from "./dailyPc";
-import type { FullPcReview } from "./fullPcReview";
 import { fullPcGpuChip, fullPcGpuRasterBenchmark } from "./fullPcTiers";
-import { ratePrebuiltPart, type PartRatingEvidence } from "./prebuiltPartRating";
+import { ratePrebuiltPart, type PartRatingEvidence, type RatingConfiguration } from "./prebuiltPartRating";
 
 const factLabels: Record<PcSlot, readonly string[]> = {
   cpu: ["게이밍 등급", "코어·캐시", "이슈·구매 확인"],
@@ -27,17 +26,33 @@ export type MarketplacePartProfile = {
 };
 export const marketplacePartProfiles = data.parts as unknown as readonly MarketplacePartProfile[];
 const evidence = new Map<PcSlot, Map<string, MarketplacePartProfile>>();
+const aliases = new Map<string, MarketplacePartProfile | null>();
+function modelKey(slot: PcSlot, name: string) {
+  return slot + "/" + name.trim().toLowerCase().replace(/\s*×\s*/g, "×").replace(/\s+/g, " ");
+}
 for (const profile of marketplacePartProfiles) {
   let models = evidence.get(profile.slot);
   if (!models) { models = new Map(); evidence.set(profile.slot, models); }
-  for (const model of profile.names) models.set(model, profile);
+  for (const model of profile.names) {
+    models.set(model, profile);
+    const key = modelKey(profile.slot, model);
+    aliases.set(key, aliases.has(key) && aliases.get(key) !== profile ? null : profile);
+  }
 }
 
-export function assessMarketplaceFullPc(review: FullPcReview) {
+export function assessPartialFullPc(parts: Partial<Record<PcSlot, string>>, partsUrl: string) {
+  const names = Object.fromEntries(Object.keys(PC_PARTS).map(key => [key, parts[key as PcSlot] ?? ""])) as Record<PcSlot, string>;
+  const assessment = assessMarketplaceFullPc({ parts: names, partsUrl, tested: {},
+    integratedOffice: fullPcGpuChip(names.gpu) === "내장그래픽" });
+  return { ...assessment, score: null };
+}
+
+export function assessMarketplaceFullPc(review: RatingConfiguration) {
   const chip = fullPcGpuChip(review.parts.gpu);
   const raster = review.configurationConflict ? null : fullPcGpuRasterBenchmark(review.parts.gpu);
   const slots = (Object.keys(PC_PARTS) as PcSlot[]).map(slot => {
-    const profile = evidence.get(slot)?.get(review.parts[slot]);
+    const name = review.parts[slot];
+    const profile = evidence.get(slot)?.get(name) ?? aliases.get(modelKey(slot, name)) ?? undefined;
     const rating = ratePrebuiltPart(review, slot, profile);
     const noise = slot === "psu" && !review.configurationConflict ? profile?.psuNoise : undefined;
     const facts = factLabels[slot].map(label => ({ label, evidence: profile?.facts[label] }));

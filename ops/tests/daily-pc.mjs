@@ -225,7 +225,7 @@ test("한국 자정과 VRAM·OS 차이가 랭킹을 분리하고, 근거를 갖�
   assert.equal(rankDailyPcs([a, { ...b, detailDigest: "changed" }], now, refs, ratings)[0].ranked.length, 0);
 });
 
-const { assessMarketplaceFullPc } = await import("../../src/lib/marketplacePcQuality.ts");
+const { assessMarketplaceFullPc, assessPartialFullPc } = await import("../../src/lib/marketplacePcQuality.ts");
 const { ratePrebuiltPart } = await import("../../src/lib/prebuiltPartRating.ts");
 
 test("완본체 부품은 출고 모델로 채점하고 CPU를 제외하고 미확인 부품에는 하한을 적용한다", () => {
@@ -269,4 +269,24 @@ test("RAM 다이·보증과 GPU 이슈 가감 및 중복 제거·하한", () => 
   assert.equal(gpu("상급",[]),5);
   assert.equal(gpu("중급",[issue("팬"),issue("팬"),issue("초기 생산분","batch-unconfirmed")]),3.5);
   assert.equal(gpu("하급",[issue("팬"),issue("방열판")]),2);
+});
+
+test("판매처 부품표만 있는 완본체도 동일 모델을 채점하고 미확인 항목은 2점이다", () => {
+  const result = assessPartialFullPc({
+    psu: "Cooler Master MWE GOLD 850 V3 ATX 3.1",
+    ram: "LEXAR DDR5-5600 32GB (16GB×2)",
+    gpu: "ASRock Radeon RX 9070 Challenger 16GB",
+  }, "https://example.test/parts");
+  const slots = Object.fromEntries(result.slots.map(slot => [slot.slot, slot]));
+  assert.equal(result.score, null);
+  assert.equal(result.rated, 7);
+  assert.equal(slots.cpu.points, null);
+  assert.equal(slots.case.points, 2);
+  assert.equal(slots.gpu.points, 2.5);
+  assert.equal(slots.psu.points, 4.3);
+  assert.equal(slots.ram.points, 2);
+  assert.match(slots.ram.facts.find(fact => fact.label === "A/S").evidence[0], /제한적 평생 보증/);
+  const office = assessPartialFullPc({gpu:"내장 그래픽", psu:"CORSAIR CX750 80 PLUS Bronze"}, "https://example.test/parts");
+  assert.equal(office.rated, 6);
+  assert.equal(office.slots.find(slot => slot.slot === "psu").points, 3.4);
 });

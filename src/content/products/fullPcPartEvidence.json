@@ -865,9 +865,19 @@
         "메모리 프로필": [
           "판매처 부품표는 DDR5-5600 16GB로 표기합니다. 출고 모듈 수는 명시하지 않습니다.",
           "https://cynex.hgodo.com/cynexpc/db/event/mos/CY146KF5616G1000G_261102.jpg"
+        ],
+        "A/S": [
+          "Lexar DDR5 UDIMM 단품은 제조사 제한적 평생 보증입니다. 조립PC에 포함된 모듈의 국내 접수처는 판매처에서 확인하세요.",
+          "https://resources.lexar.com/download/1446/documents/14770/lexar-productsheet-ddr5-udimm-en-202508.pdf"
         ]
       },
-      "attention": "총 16GB라 게임과 방송·편집을 같이 켜면 메모리 여유가 줄 수 있습니다. 증설 전에 출고 모듈 수를 확인하세요."
+      "attention": "총 16GB라 게임과 방송·편집을 같이 켜면 메모리 여유가 줄 수 있습니다. 증설 전에 출고 모듈 수를 확인하세요.",
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://resources.lexar.com/download/1446/documents/14770/lexar-productsheet-ddr5-udimm-en-202508.pdf"
+        ]
+      }
     },
     {
       "slot": "ram",
@@ -882,6 +892,16 @@
         "메모리 프로필": [
           "16GB 두 장, DDR5-5600. 타이밍·프로필과 국내 A/S 접수처 확인 필요.",
           "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/9800X3D/AXIS_DX98D-NX580H_spec.jpg"
+        ],
+        "A/S": [
+          "Lexar DDR5 UDIMM 단품은 제조사 제한적 평생 보증입니다. 조립PC에 포함된 모듈의 국내 접수처는 판매처에서 확인하세요.",
+          "https://resources.lexar.com/download/1446/documents/14770/lexar-productsheet-ddr5-udimm-en-202508.pdf"
+        ]
+      },
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://resources.lexar.com/download/1446/documents/14770/lexar-productsheet-ddr5-udimm-en-202508.pdf"
         ]
       }
     },
@@ -3159,6 +3179,10 @@
         "warranty": [
           5,
           "https://www.corsair.com/us/en/p/psu/cp-9020279-na/cx-series-cx750-750-watt-80-plus-bronze-atx-power-supply-cp-9020279-na"
+        ],
+        "efficiency": [
+          "Bronze",
+          "https://www.corsair.com/us/en/p/psu/cp-9020279-na/cx-series-cx750-750-watt-80-plus-bronze-atx-power-supply-cp-9020279-na"
         ]
       }
     },
@@ -3173,7 +3197,7 @@
           "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"
         ],
         "제조사 라인업": [
-          "ASUS PRIME OC 모델입니다. 2.5슬롯 두께에 팬 3개와 성능·정숙 모드 듀얼 BIOS를 갖췄습니다.",
+          "블루딜 기준 ASUS의 기본형 PRIME 라인입니다. RX 9070 EVO OC는 2.5슬롯, 팬 3개, 성능·정숙 모드 듀얼 BIOS를 갖췄습니다.",
           "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/"
         ],
         "냉각·전원": [
@@ -3191,7 +3215,8 @@
           "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"
         ]
       },
-      "attention": "RX 9070 16GB의 ASUS PRIME EVO OC 모델입니다. 304mm 카드이므로 다른 케이스로 옮길 때 장착 길이와 8핀 전원 두 개를 확인하세요."
+      "attention": "RX 9070 16GB의 ASUS PRIME EVO OC 모델입니다. 304mm 카드이므로 다른 케이스로 옮길 때 장착 길이와 8핀 전원 두 개를 확인하세요.",
+      "gpuCardGrade": "하급"
     },
     {
       "slot": "storage",
@@ -3578,6 +3603,10 @@
       "rating": {
         "warranty": [
           6,
+          "https://www.asus.com/motherboards-components/power-supply-units/prime/prime-750b-black/techspec/"
+        ],
+        "efficiency": [
+          "Bronze",
           "https://www.asus.com/motherboards-components/power-supply-units/prime/prime-750b-black/techspec/"
         ]
       }
@@ -5511,7 +5540,8 @@
     {
       "slot": "gpu",
       "names": [
-        "ASRock Radeon RX 9070 Challenger D6 16GB"
+        "ASRock Radeon RX 9070 Challenger D6 16GB",
+        "ASRock Radeon RX 9070 Challenger 16GB"
       ],
       "facts": {
         "칩 성능급": [
@@ -6356,6 +6386,50 @@
         "A/S": [
           "컴퓨존 단품 규정상 삼성전자 메모리는 생산 주차부터 1년 6개월입니다. 완본체 보증은 별도입니다.",
           "https://m.compuzone.co.kr/mypage/as_regulation.htm"
+        ]
+      }
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "SAPPHIRE PULSE Radeon RX 7600 OC D6 8GB"
+      ],
+      "facts": {
+        "제조사 라인업": [
+          "SAPPHIRE PULSE RX 7600 8GB입니다. 블루딜은 PULSE를 제조사의 기본형 라인으로 평가합니다.",
+          "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7600-8g-gddr6"
+        ]
+      },
+      "gpuCardGrade": "하급"
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "XFX Radeon RX 9070 GRE SWIFT WHITE 12GB"
+      ],
+      "facts": {
+        "제조사 라인업": [
+          "XFX가 RX 9070 GRE에 제공하는 Swift 화이트 3팬 모델입니다. 블루딜은 Swift를 제조사의 기본형 라인으로 평가합니다.",
+          "https://www.xfxforce.com/shop/xfx-swift-amd-radeon-rx-9070gre-white-triple-fan-gaming-edition"
+        ]
+      },
+      "gpuCardGrade": "하급"
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "LEXAR DDR5-5600 16GB (16GB × 1)"
+      ],
+      "facts": {
+        "A/S": [
+          "Lexar DDR5 UDIMM 단품은 제조사 제한적 평생 보증입니다. 조립PC에 포함된 모듈의 국내 접수처는 판매처에서 확인하세요.",
+          "https://resources.lexar.com/download/1446/documents/14770/lexar-productsheet-ddr5-udimm-en-202508.pdf"
+        ]
+      },
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://resources.lexar.com/download/1446/documents/14770/lexar-productsheet-ddr5-udimm-en-202508.pdf"
         ]
       }
     }
