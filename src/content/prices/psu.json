@@ -1,7 +1,7 @@
 {
   "category": "psu",
-  "updatedAt": "2026-12-02T06:57:20.785658+00:00",
-  "generatedAt": "2026-12-02T07:06:36.050Z",
+  "updatedAt": "2026-12-02T17:21:18.503+09:00",
+  "generatedAt": "2026-12-02T12:13:25.191Z",
   "items": [
     {
       "id": "reviewed-nzxt-c650-bulk-retailer-gmarket-4717840102",
@@ -88,12 +88,13 @@
       "source": "다크플래쉬 공식몰",
       "seller": "(주)투웨이(다크플래쉬 공식몰)",
       "shippingFee": 3000,
-      "shippingNote": "기본3000원, 150만원 이상 구매 시 무료 표시. 제주·도서산간 추가비 판매처 확인.",
-      "priceNote": "공식몰 상품785 판매가. 과거 반값수다 상품1034는404이며 과거 행사금액·재고와 동일시하지 않음. 쿠폰·카드·적립은 차감하지 않음.",
+      "shippingNote": "국내 기본 택배비 3,000원 · 주문 150만 원 이상 무료 · 제주·도서산간 추가 가능",
+      "priceNote": "화이트 단품 1개의 일반 판매가입니다. 추가 옵션과 별도 적립은 포함하지 않았습니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-21T05:47:18.782000Z",
-      "updatedAt": "2026-11-21T05:47:18.782000Z",
-      "availability": "unknown"
+      "checkedAt": "2026-12-02T17:20:38.633+09:00",
+      "updatedAt": "2026-12-02T17:20:38.633+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-02T17:20:38.633+09:00"
     },
     {
       "id": "retail-seorin-1000009110",
@@ -251,12 +252,13 @@
       "source": "다크플래쉬 공식몰",
       "seller": "(주)투웨이(다크플래쉬 공식몰)",
       "shippingFee": 3000,
-      "shippingNote": "기본3000원, 150만원 이상 구매 시 무료 표시. 제주·도서산간 추가비 판매처 확인.",
-      "priceNote": "공식몰 일반 상품591 판매가. 반값수다 별도 상품1093의 품절 및 과거 행사금액을 현재 상품가로 사용하지 않음. 쿠폰·카드·적립 차감 없음.",
+      "shippingNote": "국내 기본 택배비 3,000원 · 주문 150만 원 이상 무료 · 제주·도서산간 추가 가능",
+      "priceNote": "화이트 단품 1개의 일반 판매가입니다. 추가 옵션과 별도 적립은 포함하지 않았습니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-21T05:47:46.183000Z",
-      "updatedAt": "2026-11-21T05:47:46.183000Z",
-      "availability": "unknown"
+      "checkedAt": "2026-12-02T17:21:18.503+09:00",
+      "updatedAt": "2026-12-02T17:21:18.503+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-02T17:21:18.503+09:00"
     },
     {
       "id": "retail-seorin-1000007942",

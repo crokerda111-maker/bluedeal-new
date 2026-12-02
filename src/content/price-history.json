@@ -176,6 +176,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "asus-tuf-x870e-plus-wifi7-cz1292012",
+      "checkedAt": "2026-12-02T17:22:17.257+09:00",
+      "price": 385000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "asus-tuf-x870e-plus-wifi7-gm4816037105",
       "checkedAt": "2026-11-21T02:56:35.673000Z",
       "price": 419580,
@@ -2330,6 +2336,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-amd-5800x3d-anniversary-retailer-compuzone-1359462",
+      "checkedAt": "2026-12-02T17:22:16.456+09:00",
+      "price": 568840,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-amd-7500x3d-multipack-ssg-1000781303690",
       "checkedAt": "2026-11-21T05:18:05.337000Z",
       "price": 320420,
@@ -2480,8 +2492,20 @@
       "shippingFee": 3000
     },
     {
+      "offerId": "reviewed-darkflash-perfectmost-750-white-darkflash-785",
+      "checkedAt": "2026-12-02T17:20:38.633+09:00",
+      "price": 115000,
+      "shippingFee": 3000
+    },
+    {
       "offerId": "reviewed-darkflash-upmost-1250-white-darkflash-591",
       "checkedAt": "2026-11-21T05:47:46.183000Z",
+      "price": 205000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-darkflash-upmost-1250-white-darkflash-591",
+      "checkedAt": "2026-12-02T17:21:18.503+09:00",
       "price": 205000,
       "shippingFee": 3000
     },

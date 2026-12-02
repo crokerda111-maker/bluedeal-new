@@ -1,7 +1,7 @@
 {
   "category": "motherboard",
-  "updatedAt": "2026-11-29T08:27:00.000Z",
-  "generatedAt": "2026-12-02T05:49:28.900Z",
+  "updatedAt": "2026-12-02T17:22:17.257+09:00",
+  "generatedAt": "2026-12-02T12:13:25.191Z",
   "items": [
     {
       "id": "motherboard-ssg-1000884757174",
@@ -379,14 +379,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "화면상 1박스 배송비 2500원 · 배송지/무료배송 조건은 주문서 재확인",
-      "priceNote": "쿠폰 적용 전 판매가. 입고 지연 안내 있음. 리뷰·적립·묶음상품 쿠폰은 결제액에서 제외하지 않음.",
+      "shippingNote": "일반 택배 2,500원(1박스) · 주문지·택배무료 혜택 조건은 판매처 확인",
+      "priceNote": "대원씨티에스 유통 단품 1개 일반 판매가입니다. 별도 혜택가와 신규 회원 쿠폰은 결제 조건 확인이 필요합니다.",
       "officialUrl": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/TUF_GAMING_X870E-PLUS_WIFI7/E26142_TUF_GAMING_X870E-PLUS_WIFI7_EM_WEB.pdf",
-      "checkedAt": "2026-11-21T02:58:09.954000Z",
-      "updatedAt": "2026-11-21T02:58:09.954000Z",
-      "availability": "unknown",
-      "couponPrice": 325000,
-      "couponNote": "상품 전용 60000원 즉시할인 쿠폰 표시. 로그인 후 주문서 적용, 회원등급·결제방법별 차이 가능. 기간 미표시·최종 적용 확인 필요. 추가 30000원 쿠폰은 행사상품 동시 구매용이므로 단품가에 합산하지 않음."
+      "checkedAt": "2026-12-02T17:22:17.257+09:00",
+      "updatedAt": "2026-12-02T17:22:17.257+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-02T17:22:17.257+09:00"
     },
     {
       "id": "asus-tuf-x870e-plus-wifi7-gm4816037105",
@@ -503,7 +502,8 @@
       "officialUrl": null,
       "checkedAt": "2026-11-21T03:28:58.334000Z",
       "updatedAt": "2026-11-21T03:28:58.334000Z",
-      "availability": "unknown"
+      "availability": "out-of-stock",
+      "availabilityCheckedAt": "2026-12-02T17:21:53.444+09:00"
     },
     {
       "id": "asus-rog-crosshair-x870e-apex-gm4654032883",

@@ -28,14 +28,16 @@ test('missing, stale, invalid, and future observations cannot display fresh veri
   assert.equal(productVerificationStatus([{ ...quote, price: 0 }], now).price, '확인된 가격 기록 없음');
 });
 const products = catalogProducts();
-test('six exact-model overlays reach the catalog without promoting independent evidence', () => {
+test('exact-model overlays reach the catalog without promoting independent evidence', () => {
   const data = read('src/content/products/growth-reviewed.json');
   const entries = data.products.filter(entry => entry.expectedName);
   assert.ok(entries.length >= 6);
   for (const entry of entries) {
     const product = products.find(product => product.id === entry.id);
     assert.equal(product.name, entry.expectedName);
-    for (const fact of entry.facts) assert.ok(product.facts.some(value => value.key === fact.key && value.value === fact.value && value.source.url === fact.source));
+    for (const fact of entry.facts) {
+      assert.ok(product.facts.some(value => value.key === fact.key && value.value === fact.value && value.source.url === (fact.source ?? entry.source)));
+    }
   }
   const board = products.find(product => product.id === 'reviewed-gigabyte-b650m-k');
   assert.equal(board.facts.find(fact => fact.key === 'memorySlots').value, '4');

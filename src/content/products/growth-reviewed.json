@@ -1039,6 +1039,280 @@
           "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000007624",
+      "expectedName": "리안리 Vector V100 ARGB 화이트",
+      "checkedOn": "2026-12-02",
+      "headline": "화이트 ATX 케이스 · ARGB 팬 4개 기본 제공",
+      "advantage": "측면 120mm 리버스 팬 3개와 후면 120mm 팬 1개가 기본 제공됩니다. 측면 메시를 통해 공기를 들일 수 있습니다.",
+      "caution": "팬이 없는 Vector V100도 판매됩니다. 화이트 ARGB 모델 V100RW인지 확인하고, 그래픽카드와 상단 라디에이터가 보드나 케이블에 간섭하지 않는지 확인하세요.",
+      "source": "https://lian-li.com/product/vector-v100/",
+      "manufacturerPartNumber": "V100RW",
+      "facts": [
+        {
+          "key": "manufacturerSku",
+          "label": "제조사 품번",
+          "value": "V100RW"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "4개"
+        },
+        {
+          "key": "meshIntake",
+          "label": "측면 메시 흡기",
+          "value": "지원"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "제조사 표기 최대 CPU 쿨러 높이",
+          "value": "178 mm"
+        },
+        {
+          "key": "gpuLength",
+          "label": "제조사 표기 최대 GPU 길이",
+          "value": "420 mm"
+        },
+        {
+          "key": "topRadiator",
+          "label": "제조사 표기 상단 라디에이터",
+          "value": "최대 360 mm"
+        },
+        {
+          "key": "supportedBoards",
+          "label": "지원 메인보드",
+          "value": "ATX · Micro-ATX · Mini-ITX"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 케이스 보증",
+          "value": "1년"
+        },
+        {
+          "key": "fanWarranty",
+          "label": "제조사 표기 기본 팬 보증",
+          "value": "2년"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008029",
+      "expectedName": "리안리 RS1000 80PLUS골드 with hub 화이트",
+      "checkedOn": "2026-12-02",
+      "headline": "RS1000G 화이트 · 1,000W · 허브 동봉",
+      "advantage": "케이블을 모두 분리할 수 있고, 회전형 AC 전원 입력부를 케이스 방향에 맞춰 배치할 수 있습니다.",
+      "caution": "제조사 보증은 파워 본체 10년, 동봉 허브 2년으로 구분됩니다. 케이스에서 전원 커넥터와 케이블이 꺾일 여유를 확인하세요.",
+      "source": "https://lian-li.com/product/rs/",
+      "manufacturerPartNumber": "RS1000G.WH00",
+      "facts": [
+        {
+          "key": "manufacturerSku",
+          "label": "제조사 품번",
+          "value": "RS1000G.WH00"
+        },
+        {
+          "key": "wattage",
+          "label": "제조사 표기 정격 출력",
+          "value": "1000 W"
+        },
+        {
+          "key": "atx",
+          "label": "제조사 표기 ATX 규격",
+          "value": "3.1"
+        },
+        {
+          "key": "efficiency",
+          "label": "제조사 표기 효율 인증",
+          "value": "80 PLUS Gold · Cybenetics Platinum"
+        },
+        {
+          "key": "modular",
+          "label": "제조사 표기 케이블 방식",
+          "value": "풀모듈러"
+        },
+        {
+          "key": "depth",
+          "label": "제조사 표기 전원 본체 깊이",
+          "value": "150 mm"
+        },
+        {
+          "key": "internalFan",
+          "label": "제조사 표기 내장 팬",
+          "value": "135 mm FDB · 팬 정지 모드"
+        },
+        {
+          "key": "hub",
+          "label": "허브",
+          "value": "포함"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "10년"
+        },
+        {
+          "key": "hubWarranty",
+          "label": "제조사 표기 허브 보증",
+          "value": "2년"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008030",
+      "expectedName": "리안리 RS1000 80PLUS골드 with hub 블랙",
+      "checkedOn": "2026-12-02",
+      "headline": "RS1000G 블랙 · 1,000W · 허브 동봉",
+      "advantage": "케이블을 모두 분리할 수 있고, 회전형 AC 전원 입력부를 케이스 방향에 맞춰 배치할 수 있습니다.",
+      "caution": "제조사 보증은 파워 본체 10년, 동봉 허브 2년으로 구분됩니다. 케이스에서 전원 커넥터와 케이블이 꺾일 여유를 확인하세요.",
+      "source": "https://lian-li.com/product/rs/",
+      "manufacturerPartNumber": "RS1000G.BH00",
+      "facts": [
+        {
+          "key": "manufacturerSku",
+          "label": "제조사 품번",
+          "value": "RS1000G.BH00"
+        },
+        {
+          "key": "wattage",
+          "label": "제조사 표기 정격 출력",
+          "value": "1000 W"
+        },
+        {
+          "key": "atx",
+          "label": "제조사 표기 ATX 규격",
+          "value": "3.1"
+        },
+        {
+          "key": "efficiency",
+          "label": "제조사 표기 효율 인증",
+          "value": "80 PLUS Gold · Cybenetics Platinum"
+        },
+        {
+          "key": "modular",
+          "label": "제조사 표기 케이블 방식",
+          "value": "풀모듈러"
+        },
+        {
+          "key": "depth",
+          "label": "제조사 표기 전원 본체 깊이",
+          "value": "150 mm"
+        },
+        {
+          "key": "internalFan",
+          "label": "제조사 표기 내장 팬",
+          "value": "135 mm FDB · 팬 정지 모드"
+        },
+        {
+          "key": "hub",
+          "label": "허브",
+          "value": "포함"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "10년"
+        },
+        {
+          "key": "hubWarranty",
+          "label": "제조사 표기 허브 보증",
+          "value": "2년"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-dc57c1fc055e30ee",
+      "expectedName": "Peerless Assassin 120 SE",
+      "checkedOn": "2026-12-02",
+      "headline": "155mm 듀얼 타워 공랭 · 120mm PWM 팬 2개",
+      "advantage": "듀얼 타워 방열판, 지름 6mm 히트파이프 6개와 TL-C12C 팬 2개 구성입니다. AM5와 인텔 LGA1851을 지원합니다.",
+      "caution": "높은 방열판을 단 RAM은 앞팬과 간섭할 수 있습니다. 팬을 위로 올리면 기본 높이 155mm보다 더 여유가 필요합니다. 국내 보증은 판매 옵션의 유통사에 확인하세요.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-120-se/",
+      "facts": [
+        {
+          "key": "towerType",
+          "label": "제조사 표기 방열판 구조",
+          "value": "듀얼 타워"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "제조사 표기 방열판 높이",
+          "value": "155 mm"
+        },
+        {
+          "key": "heatpipes",
+          "label": "제조사 표기 히트파이프 수",
+          "value": "6개"
+        },
+        {
+          "key": "heatpipeDiameter",
+          "label": "제조사 표기 히트파이프 지름",
+          "value": "6 mm"
+        },
+        {
+          "key": "fans",
+          "label": "제조사 표기 기본 팬",
+          "value": "TL-C12C 120 mm PWM × 2개"
+        },
+        {
+          "key": "sockets",
+          "label": "제조사 표기 지원 소켓",
+          "value": "AM4 · AM5 · LGA115x · LGA1200 · LGA1700 · LGA1851"
+        },
+        {
+          "key": "manufacturerWarrantyRange",
+          "label": "제조사 제품군 제한 보증",
+          "value": "3~6년",
+          "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007932",
+      "expectedName": "Apacer AS2280P4X M.2 NVMe (1TB)",
+      "checkedOn": "2026-12-02",
+      "headline": "PCIe 3.0 NVMe SSD · 1TB 기준 350 TBW",
+      "advantage": "M.2 2280 슬롯용이며, 제조사 데이터시트의 1TB 최대 순차 속도는 읽기 2,100MB/s와 쓰기 1,700MB/s입니다.",
+      "caution": "제조사 보증은 3년 또는 TBW 한도 도달 중 먼저 충족하는 조건까지입니다. 포장에 따라 공식 품번이 다르므로 구매 전 옵션을 확인하세요.",
+      "source": "https://www.apacer.com/en/product/personal-product/detail/personal_ssd/as2280p4x_m2_pcie_gen3x4",
+      "facts": [
+        {
+          "key": "storageBus",
+          "label": "제조사 표기 연결 규격",
+          "value": "PCIe 3.0 ×4 · NVMe 1.3",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Spec%20sheet/Apacer_Consumer_PCIe_Gen3_M.2%202280_SSD_AS2280P4X_3D%20NAND_Spec_v1.2.pdf#page=3"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "제조사 표기 순차 읽기",
+          "value": "2100 MB/s",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Spec%20sheet/Apacer_Consumer_PCIe_Gen3_M.2%202280_SSD_AS2280P4X_3D%20NAND_Spec_v1.2.pdf#page=3"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "제조사 표기 순차 쓰기",
+          "value": "1700 MB/s",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Spec%20sheet/Apacer_Consumer_PCIe_Gen3_M.2%202280_SSD_AS2280P4X_3D%20NAND_Spec_v1.2.pdf#page=3"
+        },
+        {
+          "key": "endurance",
+          "label": "제조사 표기 쓰기 내구성",
+          "value": "350 TBW",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Spec%20sheet/Apacer_Consumer_PCIe_Gen3_M.2%202280_SSD_AS2280P4X_3D%20NAND_Spec_v1.2.pdf#page=3"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "3년"
+        },
+        {
+          "key": "officialPartNumbers",
+          "label": "1TB 공식 품번",
+          "value": "AP1TBAS2280P4X (벌크) · AP1TBAS2280P4X-1 (리테일)",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Spec%20sheet/Apacer_Consumer_PCIe_Gen3_M.2%202280_SSD_AS2280P4X_3D%20NAND_Spec_v1.2.pdf#page=3"
+        }
+      ]
     }
   ]
 }

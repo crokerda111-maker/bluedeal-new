@@ -96956,6 +96956,30 @@
         {
           "label": "전용 DRAM",
           "value": "서린 공식몰 공개 사양에서 확인되지 않음"
+        },
+        {
+          "label": "서린 유통사 표기 연결 규격",
+          "value": "PCIe 4.0 ×4 · NVMe 1.4"
+        },
+        {
+          "label": "서린 유통사 표기 장착 규격",
+          "value": "M.2 2280 · 방열판 포함 80 × 22 × 9 mm"
+        },
+        {
+          "label": "서린 유통사 표기 최대 순차 속도",
+          "value": "읽기 7,200 MB/s · 쓰기 4,700 MB/s"
+        },
+        {
+          "label": "서린 유통사 표기 쓰기 내구성",
+          "value": "750 TBW"
+        },
+        {
+          "label": "서린 국내 제한 보증",
+          "value": "5년"
+        },
+        {
+          "label": "서린 유통사 표기 플래시·캐시",
+          "value": "3D NAND · SLC 캐시"
         }
       ],
       "facts": [
@@ -96988,6 +97012,66 @@
             "observedAt": "2026-11-22T03:07:35.059921+00:00",
             "kind": "retailer-listing"
           }
+        },
+        {
+          "key": "storageBus",
+          "value": "PCIe 4.0 ×4 · NVMe 1.4",
+          "source": {
+            "label": "서린씨앤아이 · AGI AI828G4L 1TB 공식 유통 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2219373",
+            "observedAt": "2026-12-02T21:15:00+09:00",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "sequentialRead",
+          "value": "7200 MB/s",
+          "source": {
+            "label": "서린씨앤아이 · AGI AI828G4L 1TB 공식 유통 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2219373",
+            "observedAt": "2026-12-02T21:15:00+09:00",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "sequentialWrite",
+          "value": "4700 MB/s",
+          "source": {
+            "label": "서린씨앤아이 · AGI AI828G4L 1TB 공식 유통 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2219373",
+            "observedAt": "2026-12-02T21:15:00+09:00",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "endurance",
+          "value": "750 TBW",
+          "source": {
+            "label": "서린씨앤아이 · AGI AI828G4L 1TB 공식 유통 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2219373",
+            "observedAt": "2026-12-02T21:15:00+09:00",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "domesticWarranty",
+          "value": "5년",
+          "source": {
+            "label": "서린씨앤아이 · AGI AI828G4L 1TB 공식 유통 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2219373",
+            "observedAt": "2026-12-02T21:15:00+09:00",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "flashType",
+          "value": "3D NAND",
+          "source": {
+            "label": "서린씨앤아이 · AGI AI828G4L 1TB 공식 유통 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2219373",
+            "observedAt": "2026-12-02T21:15:00+09:00",
+            "kind": "retailer-listing"
+          }
         }
       ],
       "sources": [
@@ -96996,11 +97080,18 @@
           "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000009113",
           "observedAt": "2026-11-22T00:00:00+09:00",
           "kind": "retailer-listing"
+        },
+        {
+          "label": "서린씨앤아이 · AGI AI828G4L 1TB 공식 유통 사양",
+          "url": "https://quasarzone.com/bbs/qn_partner/views/2219373",
+          "observedAt": "2026-12-02T21:15:00+09:00",
+          "kind": "retailer-listing"
         }
       ],
       "notes": [
-        "정확한 제조사 품번·상세 사양·국내 보증은 판매명과 별도로 대조해야 합니다. 제휴 여부와 품질 평가를 연결하지 않습니다.",
-        "M.2는 크기 계열 표기입니다. PCIe 세대·길이·DRAM·NAND·성능 수치는 판매명으로 추정하지 않았습니다."
+        "유통사 공식 안내에서 1TB 모델의 연결 규격과 속도, 국내 제한 보증을 확인했습니다.",
+        "SLC 캐시를 지원합니다. 유통사 공개 자료에서는 전용 DRAM과 NAND 셀 유형(TLC·QLC)을 확인할 수 없습니다.",
+        "서린 유통 1TB 구성에 방열판이 포함됩니다. 메인보드의 M.2 방열판과 겹칠 수 있으니 설치 전에 높이와 장착 방식을 확인하세요."
       ],
       "name": "AGI AI828G4L M.2 NVMe (1TB)",
       "category": "ssd",
