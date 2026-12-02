@@ -41,9 +41,9 @@ function PcCard({ row, now, affiliate, home, movement }: { row: FullPcBoardRow; 
       {row.boardPurchaseHold ? <p className="mt-2 text-xs leading-5 text-amber-100">{asrockRyzen9000Advisory.title}</p> : null}
       {!half ? <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
         <div className="min-w-0 rounded-lg border border-white/10 bg-white/5 px-2 py-2 sm:px-3">
-          <dt className="text-xs text-white/75">부품 점수</dt>
+          <dt className="text-xs text-white/75">부품 평균</dt>
           <dd data-fullpc-parts-score className="mt-1 font-semibold tabular-nums text-cyan-100">
-            {quality?.displayScore != null ? `${quality.displayScore}/40점` : review?.configurationConflict ? "출고 구성 확인 필요" : "판매처 부품표 확인 필요"}
+            {quality?.displayScore != null ? `${quality.displayScore}/5점 · ${quality.rated}/${quality.eligible}종 평가` : review?.configurationConflict ? "출고 구성 확인 필요" : "판매처 부품표 확인 필요"}
           </dd>
         </div>
         <div className="min-w-0 rounded-lg border border-white/10 bg-white/5 px-2 py-2 sm:px-3">

@@ -1,87 +1,198 @@
 {
-  "checkedOn": "2026-12-02",
+  "checkedOn": "2026-12-03",
   "parts": [
     {
       "slot": "storage",
-      "names": ["ESSENCORE KLEVV CRAS C930 M.2 NVMe 1TB"],
+      "names": [
+        "ESSENCORE KLEVV CRAS C930 M.2 NVMe 1TB"
+      ],
       "facts": {
-        "낸드 유형": ["1TB 제조사 사양은 3D TLC입니다.", "https://klevv.com/ken/products_details/ssd/Klevv_Cras_C930"],
-        "DRAM": ["전용 DRAM 캐시가 탑재됩니다.", "https://klevv.com/ken/products_details/ssd/Klevv_Cras_C930"],
-        "순차 읽기·쓰기": ["1TB의 최대 순차 읽기 7,400MB/s, 쓰기 6,400MB/s입니다.", "https://www.klevv.com/ken/support/spec?product=cras_c930"],
-        "내구성·보증": ["1TB는 750TBW와 5년 제한 보증이 표기됩니다.", "https://www.klevv.com/HyAdmin/upload/goodFile/KLEVV_Product%20Sheet_SSD_CRAS%20C930_v2_EN.pdf"]
+        "낸드 유형": [
+          "1TB 제조사 사양은 3D TLC입니다.",
+          "https://klevv.com/ken/products_details/ssd/Klevv_Cras_C930"
+        ],
+        "DRAM": [
+          "전용 DRAM 캐시가 탑재됩니다.",
+          "https://klevv.com/ken/products_details/ssd/Klevv_Cras_C930"
+        ],
+        "순차 읽기·쓰기": [
+          "1TB의 최대 순차 읽기 7,400MB/s, 쓰기 6,400MB/s입니다.",
+          "https://www.klevv.com/ken/support/spec?product=cras_c930"
+        ],
+        "내구성·보증": [
+          "1TB는 750TBW와 5년 제한 보증이 표기됩니다.",
+          "https://www.klevv.com/HyAdmin/upload/goodFile/KLEVV_Product%20Sheet_SSD_CRAS%20C930_v2_EN.pdf"
+        ]
       },
       "verified": {
-        "0": [true, "https://www.klevv.com/ken/support/spec?product=cras_c930"],
-        "1": [true, "https://klevv.com/ken/products_details/ssd/Klevv_Cras_C930"],
-        "2": [true, "https://klevv.com/ken/products_details/ssd/Klevv_Cras_C930"],
-        "3": [true, "https://www.klevv.com/ken/support/spec?product=cras_c930"],
-        "4": [true, "https://www.klevv.com/HyAdmin/upload/goodFile/KLEVV_Product%20Sheet_SSD_CRAS%20C930_v2_EN.pdf"]
+        "0": [
+          true,
+          "https://www.klevv.com/ken/support/spec?product=cras_c930"
+        ],
+        "1": [
+          true,
+          "https://klevv.com/ken/products_details/ssd/Klevv_Cras_C930"
+        ],
+        "2": [
+          true,
+          "https://klevv.com/ken/products_details/ssd/Klevv_Cras_C930"
+        ],
+        "3": [
+          true,
+          "https://www.klevv.com/ken/support/spec?product=cras_c930"
+        ],
+        "4": [
+          true,
+          "https://www.klevv.com/HyAdmin/upload/goodFile/KLEVV_Product%20Sheet_SSD_CRAS%20C930_v2_EN.pdf"
+        ]
       },
       "attention": "1TB TLC와 전용 DRAM을 갖춘 PCIe 4.0 SSD입니다. 1TB 저장 공간이 부족할 용도라면 보드의 여분 M.2 슬롯을 활용할 수 있습니다."
     },
     {
       "slot": "gpu",
-      "names": ["ASUS PRIME GeForce RTX 5070 Ti OC D7 16GB 대원씨티에스"],
+      "names": [
+        "ASUS PRIME GeForce RTX 5070 Ti OC D7 16GB 대원씨티에스"
+      ],
       "facts": {
-        "제조사 라인업": ["ASUS PRIME OC는 PRIME-RTX5070TI-O16G 모델이며 16GB GDDR7을 사용합니다.", "https://www.asus.com/ie/motherboards-components/graphics-cards/prime/prime-rtx5070ti-o16g/techspec/"],
-        "냉각·전원": ["공식 길이 304mm, 두께 50mm. 16핀 보조전원 1개와 750W 파워를 권장합니다.", "https://www.asus.com/ie/motherboards-components/graphics-cards/prime/prime-rtx5070ti-o16g/techspec/"]
+        "제조사 라인업": [
+          "ASUS PRIME OC는 PRIME-RTX5070TI-O16G 모델이며 16GB GDDR7을 사용합니다.",
+          "https://www.asus.com/ie/motherboards-components/graphics-cards/prime/prime-rtx5070ti-o16g/techspec/"
+        ],
+        "냉각·전원": [
+          "공식 길이 304mm, 두께 50mm. 16핀 보조전원 1개와 750W 파워를 권장합니다.",
+          "https://www.asus.com/ie/motherboards-components/graphics-cards/prime/prime-rtx5070ti-o16g/techspec/"
+        ]
       },
       "verified": {
-        "0": [true, "https://www.asus.com/ie/motherboards-components/graphics-cards/prime/prime-rtx5070ti-o16g/techspec/"],
-        "1": [true, "https://www.asus.com/ie/motherboards-components/graphics-cards/prime/prime-rtx5070ti-o16g/techspec/"]
+        "0": [
+          true,
+          "https://www.asus.com/ie/motherboards-components/graphics-cards/prime/prime-rtx5070ti-o16g/techspec/"
+        ],
+        "1": [
+          true,
+          "https://www.asus.com/ie/motherboards-components/graphics-cards/prime/prime-rtx5070ti-o16g/techspec/"
+        ]
       },
-      "gpuCardGrade": "중급",
+      "gpuCardGrade": "하급",
       "attention": "길이 304mm인 PRIME OC입니다. 16GB VRAM으로 고해상도 텍스처에 여유가 있고 16핀 케이블의 측면 여유를 확인하세요."
     },
     {
       "slot": "ram",
-      "names": ["GeIL PRISTINE V DDR5-5600 CL46 32GB (16GB × 2)"],
+      "names": [
+        "GeIL PRISTINE V DDR5-5600 CL46 32GB (16GB × 2)"
+      ],
       "facts": {
-        "메모리 프로필": ["방열판 없는 DDR5-5600 CL46-46-46-90·1.10V 16GB 모듈 두 개 구성입니다.", "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000005228"],
-        "A/S": ["서린 정식 유통 단품에는 제한적 평생 보증이 적용됩니다. 접수 시 구매 증빙과 유통 라벨을 확인하세요.", "https://quasarzone.com/bbs/qn_partner/views/2216582"]
+        "메모리 프로필": [
+          "방열판 없는 DDR5-5600 CL46-46-46-90·1.10V 16GB 모듈 두 개 구성입니다.",
+          "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000005228"
+        ],
+        "A/S": [
+          "서린 정식 유통 단품에는 제한적 평생 보증이 적용됩니다. 접수 시 구매 증빙과 유통 라벨을 확인하세요.",
+          "https://quasarzone.com/bbs/qn_partner/views/2216582"
+        ]
       },
       "verified": {
-        "4": [true, "https://quasarzone.com/bbs/qn_partner/views/2216582"]
+        "4": [
+          true,
+          "https://quasarzone.com/bbs/qn_partner/views/2216582"
+        ]
       },
-      "attention": "16GB 두 장으로 게임과 일반 작업을 함께 하기 좋습니다. 5600 CL46 기본 모듈이라 저지연 램과의 차이는 게임에 따라 달라집니다."
+      "attention": "16GB 두 장으로 게임과 일반 작업을 함께 하기 좋습니다. 5600 CL46 기본 모듈이라 저지연 램과의 차이는 게임에 따라 달라집니다.",
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://quasarzone.com/bbs/qn_partner/views/2216582"
+        ]
+      }
     },
     {
       "slot": "psu",
-      "names": ["ZALMAN GigaMax III 850W (ZM850-GV3)"],
+      "names": [
+        "ZALMAN GigaMax III 850W (ZM850-GV3)"
+      ],
       "facts": {
-        "모듈러": ["공식 사양은 850W ATX 3.1과 12V-2x6 케이블 1개를 표기합니다.", "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"],
-        "보증·이슈": ["80 PLUS Bronze 230V EU 및 Cybenetics ETA Silver가 표기됩니다.", "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"]
+        "모듈러": [
+          "공식 사양은 850W ATX 3.1과 12V-2x6 케이블 1개를 표기합니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"
+        ],
+        "보증·이슈": [
+          "80 PLUS Bronze 230V EU 및 Cybenetics ETA Silver가 표기됩니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"
+        ]
       },
       "verified": {
-        "1": [true, "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"],
-        "2": [false, "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"]
+        "1": [
+          true,
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"
+        ],
+        "2": [
+          false,
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"
+        ]
       },
-      "attention": "850W로 구성 그래픽카드 권장 출력을 넘깁니다. Bronze 등급이므로 전력 효율을 중시하면 Gold급과 가격을 비교하세요."
+      "attention": "850W로 구성 그래픽카드 권장 출력을 넘깁니다. Bronze 등급이므로 전력 효율을 중시하면 Gold급과 가격을 비교하세요.",
+      "rating": {
+        "efficiency": [
+          "Silver",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"
+        ]
+      }
     },
     {
       "slot": "cooler",
-      "names": ["ZALMAN CNPS15X BP ARGB (블랙)"],
+      "names": [
+        "ZALMAN CNPS15X BP ARGB (블랙)"
+      ],
       "facts": {
-        "방열·팬": ["AM5 지원 듀얼 타워, 120mm PWM 팬 두 개와 히트파이프 6개입니다.", "https://www.zalman.com/EN/Product/ProductDetail.do?pageIndex=1&pageSize=10&pageUnit=12&productSeq=1814&searchCategory1=4&searchCategory2=48&searchCategory3=-99&searchKey=&searchWord="],
-        "장착·간섭": ["기본 높이 159mm이며 기본 팬 위치에서 메모리 높이 44mm를 안내합니다. 높은 램으로 바꾸면 팬을 올린 뒤 케이스 높이를 확인하세요.", "https://www.zalman.com/EN/Product/ProductDetail.do?pageIndex=1&pageSize=10&pageUnit=12&productSeq=1814&searchCategory1=4&searchCategory2=48&searchCategory3=-99&searchKey=&searchWord="],
-        "보증·이슈": ["국내 제조사 단품 무상 보증은 3년입니다.", "https://www.zalman.com/KO/AsService/AsServiceInfo.do"]
+        "방열·팬": [
+          "AM5 지원 듀얼 타워, 120mm PWM 팬 두 개와 히트파이프 6개입니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?pageIndex=1&pageSize=10&pageUnit=12&productSeq=1814&searchCategory1=4&searchCategory2=48&searchCategory3=-99&searchKey=&searchWord="
+        ],
+        "장착·간섭": [
+          "기본 높이 159mm이며 기본 팬 위치에서 메모리 높이 44mm를 안내합니다. 높은 램으로 바꾸면 팬을 올린 뒤 케이스 높이를 확인하세요.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?pageIndex=1&pageSize=10&pageUnit=12&productSeq=1814&searchCategory1=4&searchCategory2=48&searchCategory3=-99&searchKey=&searchWord="
+        ],
+        "보증·이슈": [
+          "국내 제조사 단품 무상 보증은 3년입니다.",
+          "https://www.zalman.com/KO/AsService/AsServiceInfo.do"
+        ]
       },
       "verified": {
-        "2": [true, "https://www.zalman.com/KO/AsService/AsServiceInfo.do"]
+        "2": [
+          true,
+          "https://www.zalman.com/KO/AsService/AsServiceInfo.do"
+        ]
       },
       "attention": "159mm 듀얼 타워 공랭입니다. 방열판이 높은 램으로 바꾸면 팬을 올리는 만큼 쿨러 높이도 늘어납니다."
     },
     {
       "slot": "case",
-      "names": ["darkFlash DS500 RGB (블랙)"],
+      "names": [
+        "darkFlash DS500 RGB (블랙)"
+      ],
       "facts": {
-        "흡기·팬": ["전면·좌측이 강화유리인 어항형이고, 측면·후면에 120mm 기본 팬 3개를 제공합니다.", "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"],
-        "장착 한도": ["그래픽카드 길이 405mm, 공랭 높이 165mm까지 지원합니다.", "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"]
+        "흡기·팬": [
+          "전면·좌측이 강화유리인 어항형이고, 측면·후면에 120mm 기본 팬 3개를 제공합니다.",
+          "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"
+        ],
+        "장착 한도": [
+          "그래픽카드 길이 405mm, 공랭 높이 165mm까지 지원합니다.",
+          "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"
+        ]
       },
       "verified": {
-        "0": [true, "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"],
-        "2": [true, "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"],
-        "3": [true, "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"]
+        "0": [
+          true,
+          "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"
+        ],
+        "2": [
+          true,
+          "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"
+        ],
+        "3": [
+          true,
+          "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/35637/"
+        ]
       },
       "attention": "기본 팬 3개와 그래픽카드 지지대가 제공됩니다. 큰 공랭 쿨러를 고를 땐 165mm 한도를 확인하세요."
     },
@@ -615,6 +726,10 @@
         "메모리 프로필": [
           "제조사 데스크톱 표준 제품은 JEDEC DDR5-5600 CL46-46-46, 1.1V 사양입니다.",
           "https://www.klevv.com/HyAdmin/upload/goodFile/KLEVV_Product%20Sheet_DRAM_Standard%20Memory_DDR5_U-DIMM_v4_EN.pdf"
+        ],
+        "IC·다이": [
+          "국내 유통사 파인인포는 DDR5-5600 CL46 혼용 다이 출고를 공지했습니다. 실제 모듈의 IC와 단면 여부를 확인해야 합니다.",
+          "https://pineinfo.co.kr/contact/?board_page=22&order_by=fn_title&order_type=asc&vid=2063"
         ]
       },
       "verified": {
@@ -623,7 +738,13 @@
           "https://www.klevv.com/ken/products_details/memory/D5_UDIMM"
         ]
       },
-      "attention": "32GB 두 장이라 게임과 다른 앱을 같이 쓰기 편합니다. 메모리에 민감한 게임에선 DDR5-5600 CL46 기본 규격보다 빠른 구성과 차이가 날 수 있습니다."
+      "attention": "32GB 두 장이라 게임과 다른 앱을 같이 쓰기 편합니다. 메모리에 민감한 게임에선 DDR5-5600 CL46 기본 규격보다 빠른 구성과 차이가 날 수 있습니다.",
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://www.klevv.com/ken/products_details/memory/D5_UDIMM"
+        ]
+      }
     },
     {
       "slot": "ram",
@@ -646,7 +767,13 @@
           "https://www.teamgroupinc.com/en/product-detail/memory/TEAMGROUP/elite-u-dimm-ddr5/elite-u-dimm-ddr5-TED516G4800C4001/"
         ]
       },
-      "attention": "32GB로 작업을 병행할 때 용량 여유가 있습니다. DDR5-4800 기본 사양이라 메모리에 민감한 게임에서는 더 빠른 램과 차이가 날 수 있습니다."
+      "attention": "32GB로 작업을 병행할 때 용량 여유가 있습니다. DDR5-4800 기본 사양이라 메모리에 민감한 게임에서는 더 빠른 램과 차이가 날 수 있습니다.",
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://www.teamgroupinc.com/en/product-detail/memory/TEAMGROUP/elite-u-dimm-ddr5/elite-u-dimm-ddr5-TED516G4800C4001/"
+        ]
+      }
     },
     {
       "slot": "ram",
@@ -688,6 +815,12 @@
           true,
           "https://help.corsair.com/hc/en-us/articles/360033067832-Warranty-Corsair-Limited-Warranty"
         ]
+      },
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://help.corsair.com/hc/en-us/articles/360033067832-Warranty-Corsair-Limited-Warranty"
+        ]
       }
     },
     {
@@ -711,7 +844,13 @@
           "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1050615"
         ]
       },
-      "attention": "16GB 두 장으로 총 32GB입니다. 게임과 다른 작업을 병행하기에 16GB 한 장보다 여유가 있고, 속도에 민감한 게임은 DDR5-6000 조합과 차이가 날 수 있습니다."
+      "attention": "16GB 두 장으로 총 32GB입니다. 게임과 다른 작업을 병행하기에 16GB 한 장보다 여유가 있고, 속도에 민감한 게임은 DDR5-6000 조합과 차이가 날 수 있습니다.",
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1050615"
+        ]
+      }
     },
     {
       "slot": "ram",
@@ -1140,7 +1279,17 @@
         "measuredOn": "2025-05-23",
         "source": "https://www.cybenetics.com/ISO17025/psus/2825/"
       },
-      "attention": "850W Gold에 12V-2x6를 지원합니다. 케이블은 일체형이며, 파워에 정격 부하가 지속되면 평균보다 팬 소음이 커집니다."
+      "attention": "850W Gold에 12V-2x6를 지원합니다. 케이블은 일체형이며, 파워에 정격 부하가 지속되면 평균보다 팬 소음이 커집니다.",
+      "rating": {
+        "capacitor": [
+          "105°C·1차와 2차 부품 확인",
+          "https://www.cybenetics.com/ISO17025/psus/2825/"
+        ],
+        "warranty": [
+          5,
+          "https://www.coolermaster.com/en-global/products/mwe-gold-v3-atx-3-1-non-modular-series.html"
+        ]
+      }
     },
     {
       "slot": "psu",
@@ -1177,6 +1326,16 @@
       "verified": {
         "3": [
           false,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1215615"
+        ]
+      },
+      "rating": {
+        "warranty": [
+          6,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1215615"
+        ],
+        "efficiency": [
+          "Bronze",
           "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1215615"
         ]
       }
@@ -1836,9 +1995,19 @@
         "A/S": [
           "표준 UDIMM의 제조사 정책은 제한적 평생 보증입니다. 출고 부품의 유통·단품 접수 조건은 완본체 판매처에 확인하세요.",
           "https://klevv.com/kko/products_details/memory/D5_UDIMM"
+        ],
+        "IC·다이": [
+          "국내 유통사 파인인포는 DDR5-5600 CL46 혼용 다이 출고를 공지했습니다. 실제 모듈의 IC와 단면 여부를 확인해야 합니다.",
+          "https://pineinfo.co.kr/contact/?board_page=22&order_by=fn_title&order_type=asc&vid=2063"
         ]
       },
-      "attention": "총 16GB라 게임과 방송·영상 편집을 병행하면 램이 부족할 수 있습니다. 증설 예정이면 출고 모듈이 몇 장인지 먼저 확인하세요."
+      "attention": "총 16GB라 게임과 방송·영상 편집을 병행하면 램이 부족할 수 있습니다. 증설 예정이면 출고 모듈이 몇 장인지 먼저 확인하세요.",
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://klevv.com/kko/products_details/memory/D5_UDIMM"
+        ]
+      }
     },
     {
       "slot": "cooler",
@@ -1897,7 +2066,17 @@
           "https://cynexpc.com/shop/product_detail.html?pd_no=202613"
         ]
       },
-      "attention": "650W Bronze에 케이블이 고정돼 선정리가 번거로울 수 있습니다. 더 전력을 많이 쓰는 GPU로 바꿀 때 출력과 보조전원을 확인하세요."
+      "attention": "650W Bronze에 케이블이 고정돼 선정리가 번거로울 수 있습니다. 더 전력을 많이 쓰는 GPU로 바꿀 때 출력과 보조전원을 확인하세요.",
+      "rating": {
+        "warranty": [
+          5,
+          "https://cynexpc.com/shop/product_detail.html?pd_no=202613"
+        ],
+        "efficiency": [
+          "Bronze",
+          "https://cynexpc.com/shop/product_detail.html?pd_no=202613"
+        ]
+      }
     },
     {
       "slot": "case",
@@ -1989,6 +2168,16 @@
           false,
           "https://www.hwcooling.net/en/radeon-rx-9070-xt-gaming-oc-gigabytes-affordable-choice/9/"
         ]
+      },
+      "rating": {
+        "gpuIssues": [
+          {
+            "id": "load-fan-noise",
+            "text": "HWCooling의 동일 카드 게임 부하 시험에서 정숙 BIOS도 35dBA를 넘었습니다.",
+            "source": "https://www.hwcooling.net/en/radeon-rx-9070-xt-gaming-oc-gigabytes-affordable-choice/9/",
+            "applies": "model"
+          }
+        ]
       }
     },
     {
@@ -2021,8 +2210,14 @@
         ]
       },
       "verified": {
-        "0": [true, "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-OC-V1/Specification"],
-        "1": [false, "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-OC-V1/Specification"]
+        "0": [
+          true,
+          "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-OC-V1/Specification"
+        ],
+        "1": [
+          false,
+          "https://www.msi.com/Graphics-Card/GeForce-RTX-5060-8G-VENTUS-2X-OC-V1/Specification"
+        ]
       },
       "gpuCardGrade": "하급",
       "attention": "길이 197mm인 2팬 기본형입니다. FHD 위주로 쓰기 좋고, QHD 이상에서 고해상도 텍스처를 켜면 8GB 메모리의 여유가 줄어듭니다."
@@ -2142,7 +2337,17 @@
           "https://www.gigabyte.com/us/Graphics-Card/GV-N507TWF3OC-16GD/sp"
         ]
       },
-      "attention": "304mm 기본형이라 작은 케이스도 검토할 수 있습니다. 구매 전 실제 장착 공간, 리비전과 16핀 케이블 여유를 확인하세요."
+      "attention": "304mm 기본형이라 작은 케이스도 검토할 수 있습니다. 구매 전 실제 장착 공간, 리비전과 16핀 케이블 여유를 확인하세요.",
+      "rating": {
+        "gpuIssues": [
+          {
+            "id": "early-thermal-gel",
+            "text": "기가바이트는 일부 초기 RTX 50 생산분의 열전도 젤 과다 도포를 확인했고 후속 생산에서 양을 조정했습니다. 출고 리비전·시리얼은 판매처에서 확인하세요.",
+            "source": "https://www.gigabyte.com/press/news/2272",
+            "applies": "batch-unconfirmed"
+          }
+        ]
+      }
     },
     {
       "slot": "gpu",
@@ -2254,7 +2459,21 @@
         "measuredOn": "2025-10-13",
         "source": "https://www.cybenetics.com/evaluations/psus/2979/cert/"
       },
-      "attention": "850W 풀모듈러에 16핀 케이블을 제공합니다. 일본 업체 Toshin Kogyo 메인 캐패시터가 시험품에 쓰였습니다."
+      "attention": "850W 풀모듈러에 16핀 케이블을 제공합니다. 일본 업체 Toshin Kogyo 메인 캐패시터가 시험품에 쓰였습니다.",
+      "rating": {
+        "capacitor": [
+          "105°C·1차와 2차 부품 확인",
+          "https://www.cybenetics.com/evaluations/psus/2979/cert/"
+        ],
+        "warranty": [
+          10,
+          "https://brand.danawa.com/brand.php?id=darkflash&listSeq=5940555&menu_seq=60176&method=boardView"
+        ],
+        "efficiency": [
+          "Platinum",
+          "https://brand.danawa.com/brand.php?id=darkflash&listSeq=5940555&menu_seq=60176&method=boardView"
+        ]
+      }
     },
     {
       "slot": "cooler",
@@ -2906,7 +3125,13 @@
           "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
         ]
       },
-      "attention": "16GB 두 장과 33.2mm 낮은 방열판이 장점입니다. DDR5-6000 CL28 사용에는 BIOS 프로필 설정이 필요하고, 구매 전 해당 보드의 호환 목록을 확인하세요."
+      "attention": "16GB 두 장과 33.2mm 낮은 방열판이 장점입니다. DDR5-6000 CL28 사용에는 BIOS 프로필 설정이 필요하고, 구매 전 해당 보드의 호환 목록을 확인하세요.",
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
+        ]
+      }
     },
     {
       "slot": "psu",
@@ -2929,19 +3154,42 @@
           "https://www.corsair.com/us/en/p/psu/cp-9020279-na/cx-series-cx750-750-watt-80-plus-bronze-atx-power-supply-cp-9020279-na"
         ]
       },
-      "attention": "브론즈 750W CX750입니다. 같은 모델명으로 다른 생산분이 있을 수 있으니 세부 규격과 GPU 전원 커넥터는 출고품 라벨을 확인하세요."
+      "attention": "브론즈 750W CX750입니다. 같은 모델명으로 다른 생산분이 있을 수 있으니 세부 규격과 GPU 전원 커넥터는 출고품 라벨을 확인하세요.",
+      "rating": {
+        "warranty": [
+          5,
+          "https://www.corsair.com/us/en/p/psu/cp-9020279-na/cx-series-cx750-750-watt-80-plus-bronze-atx-power-supply-cp-9020279-na"
+        ]
+      }
     },
     {
       "slot": "gpu",
-      "names": ["ASUS PRIME Radeon RX 9070 EVO OC 16GB"],
+      "names": [
+        "ASUS PRIME Radeon RX 9070 EVO OC 16GB"
+      ],
       "facts": {
-        "칩 성능급": ["RX 9070 · GDDR6 16GB. 기본 모드 최대 부스트 2,590MHz.", "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"],
-        "제조사 라인업": ["ASUS PRIME OC 모델입니다. 2.5슬롯 두께에 팬 3개와 성능·정숙 모드 듀얼 BIOS를 갖췄습니다.", "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/"],
-        "냉각·전원": ["카드 길이 304mm, 8핀 보조전원 2개, ASUS 권장 파워 650W입니다.", "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"]
+        "칩 성능급": [
+          "RX 9070 · GDDR6 16GB. 기본 모드 최대 부스트 2,590MHz.",
+          "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"
+        ],
+        "제조사 라인업": [
+          "ASUS PRIME OC 모델입니다. 2.5슬롯 두께에 팬 3개와 성능·정숙 모드 듀얼 BIOS를 갖췄습니다.",
+          "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/"
+        ],
+        "냉각·전원": [
+          "카드 길이 304mm, 8핀 보조전원 2개, ASUS 권장 파워 650W입니다.",
+          "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"
+        ]
       },
       "verified": {
-        "0": [true, "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"],
-        "1": [true, "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"]
+        "0": [
+          true,
+          "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"
+        ],
+        "1": [
+          true,
+          "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"
+        ]
       },
       "attention": "RX 9070 16GB의 ASUS PRIME EVO OC 모델입니다. 304mm 카드이므로 다른 케이스로 옮길 때 장착 길이와 8핀 전원 두 개를 확인하세요."
     },
@@ -3326,7 +3574,13 @@
           "https://www.asus.com/motherboards-components/power-supply-units/prime/prime-750b-black/techspec/"
         ]
       },
-      "attention": "750W Bronze 모델입니다. 그래픽카드 제조사 권장 출력과 보조전원 연결을 대조하세요. ASUS는 0dB 팬 정지 기능이 없다고 명시합니다."
+      "attention": "750W Bronze 모델입니다. 그래픽카드 제조사 권장 출력과 보조전원 연결을 대조하세요. ASUS는 0dB 팬 정지 기능이 없다고 명시합니다.",
+      "rating": {
+        "warranty": [
+          6,
+          "https://www.asus.com/motherboards-components/power-supply-units/prime/prime-750b-black/techspec/"
+        ]
+      }
     },
     {
       "slot": "psu",
@@ -3345,7 +3599,13 @@
           "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
         ]
       },
-      "attention": "600W 80 PLUS Standard 구성입니다. 고출력 그래픽카드로 바꾸려면 파워의 권장 출력과 커넥터부터 대조하세요."
+      "attention": "600W 80 PLUS Standard 구성입니다. 고출력 그래픽카드로 바꾸려면 파워의 권장 출력과 커넥터부터 대조하세요.",
+      "rating": {
+        "efficiency": [
+          "Standard",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
+        ]
+      }
     },
     {
       "slot": "psu",
@@ -3609,7 +3869,13 @@
           "https://europe.kioxia.com/en-europe/personal/ssd/exceria-basic.html"
         ]
       },
-      "attention": "QLC로, 설치·읽기 위주의 용도에 어울립니다. 대용량 파일을 자주 쓰면 같은 용량의 TLC 모델과 내구성을 비교하세요."
+      "attention": "QLC로, 설치·읽기 위주의 용도에 어울립니다. 대용량 파일을 자주 쓰면 같은 용량의 TLC 모델과 내구성을 비교하세요.",
+      "rating": {
+        "nand": [
+          "QLC",
+          "https://europe.kioxia.com/en-europe/personal/ssd/exceria-basic.html"
+        ]
+      }
     },
     {
       "slot": "storage",
@@ -3724,7 +3990,13 @@
           "https://brand.danawa.com/brand.php?id=micronics&listSeq=11846544&menu_seq=51778&method=boardView"
         ]
       },
-      "attention": "ATX 3.1과 12V-2x6을 지원합니다. 제조사가 단품 무상 보증 7년을 안내합니다."
+      "attention": "ATX 3.1과 12V-2x6을 지원합니다. 제조사가 단품 무상 보증 7년을 안내합니다.",
+      "rating": {
+        "warranty": [
+          7,
+          "https://brand.danawa.com/brand.php?id=micronics&listSeq=11846544&menu_seq=51778&method=boardView"
+        ]
+      }
     },
     {
       "slot": "psu",
@@ -3756,7 +4028,13 @@
           "https://www.11st.co.kr/products/7104265352"
         ]
       },
-      "attention": "풀모듈러라 필요한 케이블만 연결할 수 있습니다. 파워를 교체할 때는 새 파워에 들어 있는 케이블을 사용하세요."
+      "attention": "풀모듈러라 필요한 케이블만 연결할 수 있습니다. 파워를 교체할 때는 새 파워에 들어 있는 케이블을 사용하세요.",
+      "rating": {
+        "capacitor": [
+          "105°C",
+          "https://dpg.danawa.com/news/view?boardSeq=62&listSeq=5625890"
+        ]
+      }
     },
     {
       "slot": "psu",
@@ -3787,7 +4065,13 @@
           "https://quasarzone.com/bbs/qn_partner/views/2122387"
         ]
       },
-      "attention": "850W 풀모듈러이며 저부하 팬리스 모드를 지원합니다. 같은 GM850W 이름의 ATX 3.0 제품도 있어 규격을 확인하세요."
+      "attention": "850W 풀모듈러이며 저부하 팬리스 모드를 지원합니다. 같은 GM850W 이름의 ATX 3.0 제품도 있어 규격을 확인하세요.",
+      "rating": {
+        "warranty": [
+          10,
+          "https://quasarzone.com/bbs/qn_partner/views/2122387"
+        ]
+      }
     },
     {
       "slot": "case",
@@ -3920,8 +4204,8 @@
       ],
       "facts": {
         "PCIe·레인 공유": [
-          "DDR5 4슬롯과 M.2 4개, 5GbE. M2_2 장착 시 후면 40Gbps USB-C와 대역폭을 공유합니다. BIOS에서 M2_2를 x4로 고정하면 해당 USB-C 포트가 꺼집니다.",
-          "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+          "후면 USB4 40Gbps 두 개가 있습니다. M2_2에 SSD를 꽂으면 대역폭을 공유하고, BIOS에서 M2_2를 ×4로 지정하면 후면 40Gbps 포트가 꺼집니다.",
+          "https://us.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
         ]
       },
       "verified": {
@@ -3942,7 +4226,13 @@
           "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
         ]
       },
-      "attention": "SSD와 40Gbps USB-C를 함께 쓸 경우 M2_2 대역폭 공유를 확인하세요."
+      "attention": "SSD와 40Gbps USB-C를 함께 쓸 경우 M2_2 대역폭 공유를 확인하세요.",
+      "rating": {
+        "rearUsb40": [
+          true,
+          "https://us.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        ]
+      }
     },
     {
       "slot": "ram",
@@ -3973,7 +4263,13 @@
           "https://seorincni.hgodo.com/Shop/ShopCOM/SRCSPEC/SRC0043_261120_components_m.jpg"
         ]
       },
-      "attention": "16GB 두 장이라 32GB를 두 채널로 사용할 수 있습니다. 메모리에 민감한 게임에서는 DDR5-6000 저지연 구성과 차이가 날 수 있습니다."
+      "attention": "16GB 두 장이라 32GB를 두 채널로 사용할 수 있습니다. 메모리에 민감한 게임에서는 DDR5-6000 저지연 구성과 차이가 날 수 있습니다.",
+      "rating": {
+        "warranty": [
+          3,
+          "https://www.apacer.com/en/warranty/personal-warranty"
+        ]
+      }
     },
     {
       "slot": "cpu",
@@ -4514,6 +4810,14 @@
         "메모리 프로필": [
           "DDR5-4800 데스크톱용 PC5-38400",
           "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F637663729"
+        ],
+        "A/S": [
+          "기간 미확인. GTM DDR5-4800 16GB 단품 판매 고시에는 보증 연수가 기재되지 않았습니다.",
+          "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F637663729"
+        ],
+        "IC·다이": [
+          "판매 사양에 출고 IC 제조사와 단면 여부가 기재되지 않았습니다.",
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/9521.jpg"
         ]
       },
       "verified": {
@@ -4541,6 +4845,14 @@
         "메모리 프로필": [
           "DDR5-4800 데스크톱용 PC5-38400",
           "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F637663729"
+        ],
+        "A/S": [
+          "기간 미확인. GTM DDR5-4800 16GB 단품 판매 고시에는 보증 연수가 기재되지 않았습니다.",
+          "https://itempage3.auction.co.kr/DetailView.aspx?ItemNo=F637663729"
+        ],
+        "IC·다이": [
+          "판매 사양에 출고 IC 제조사와 단면 여부가 기재되지 않았습니다.",
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/5859.jpg"
         ]
       },
       "verified": {
@@ -4710,7 +5022,21 @@
           "https://brand.danawa.com/brand.php?id=newzen&menu_seq=51485&page=174"
         ]
       },
-      "attention": "650W Bronze, 케이블 일체형입니다. 국내 단품 보증은 6년이며 그래픽카드 업그레이드 시 정격과 보조전원 단자를 확인하세요."
+      "attention": "650W Bronze, 케이블 일체형입니다. 국내 단품 보증은 6년이며 그래픽카드 업그레이드 시 정격과 보조전원 단자를 확인하세요.",
+      "rating": {
+        "capacitor": [
+          "105°C",
+          "https://brand.danawa.com/brand.php?id=newzen&menu_seq=51485&page=174"
+        ],
+        "warranty": [
+          6,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1215616"
+        ],
+        "efficiency": [
+          "Bronze",
+          "https://brand.danawa.com/brand.php?id=newzen&menu_seq=51485&page=174"
+        ]
+      }
     },
     {
       "slot": "gpu",
@@ -4770,7 +5096,8 @@
       "slot": "case",
       "names": [
         "ZALMAN N6 BLACK",
-        "ZALMAN N6 백사십 (블랙)"
+        "ZALMAN N6 백사십 (블랙)",
+        "잘만 N6 백사십 블랙"
       ],
       "facts": {
         "흡기·팬": [
@@ -4940,7 +5267,13 @@
           "https://quasarzone.com/bbs/qn_partner/views/2218462"
         ]
       },
-      "attention": "850W로 이 카드의 권장 용량을 충족합니다. 케이블이 고정형이고 효율은 Bronze급이라 선정리와 전력 효율을 중요하게 보면 아쉽습니다."
+      "attention": "850W로 이 카드의 권장 용량을 충족합니다. 케이블이 고정형이고 효율은 Bronze급이라 선정리와 전력 효율을 중요하게 보면 아쉽습니다.",
+      "rating": {
+        "efficiency": [
+          "Bronze",
+          "https://quasarzone.com/bbs/qn_partner/views/2218462"
+        ]
+      }
     },
     {
       "slot": "cpu",
@@ -5132,7 +5465,21 @@
           "https://darkflash.co.kr/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/8/40796/"
         ]
       },
-      "attention": "풀모듈러 골드 파워이며 이 GPU 제조사의 권장 출력 750W를 넘습니다. 그래픽카드 장착에 이 파워 전용 케이블을 사용하세요."
+      "attention": "풀모듈러 골드 파워이며 이 GPU 제조사의 권장 출력 750W를 넘습니다. 그래픽카드 장착에 이 파워 전용 케이블을 사용하세요.",
+      "rating": {
+        "warranty": [
+          10,
+          "https://darkflash.co.kr/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/8/40796/"
+        ],
+        "noiseGrade": [
+          "A-",
+          "https://darkflash.co.kr/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/8/40796/"
+        ],
+        "efficiency": [
+          "Platinum",
+          "https://darkflash.co.kr/article/%EC%9D%B4%EB%B2%A4%ED%8A%B8/8/40796/"
+        ]
+      }
     },
     {
       "slot": "cooler",
@@ -5214,7 +5561,13 @@
           "https://www.zalman.com/KO/Product/ProductDetail.do?productSeq=1611"
         ]
       },
-      "attention": "정격 800W로 기본 그래픽카드의 권장 출력을 충족합니다. 효율을 중시한다면 Gold 인증 대안과 비교하세요."
+      "attention": "정격 800W로 기본 그래픽카드의 권장 출력을 충족합니다. 효율을 중시한다면 Gold 인증 대안과 비교하세요.",
+      "rating": {
+        "efficiency": [
+          "Bronze",
+          "https://www.zalman.com/KO/Product/ProductDetail.do?productSeq=1611"
+        ]
+      }
     },
     {
       "slot": "ram",
@@ -5322,7 +5675,13 @@
           "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1050615"
         ]
       },
-      "attention": "RAM 16GB 한 장이라 게임과 방송·편집을 함께 켜면 용량과 대역폭이 빠듯할 수 있습니다."
+      "attention": "RAM 16GB 한 장이라 게임과 방송·편집을 함께 켜면 용량과 대역폭이 빠듯할 수 있습니다.",
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1050615"
+        ]
+      }
     },
     {
       "slot": "psu",
@@ -5551,7 +5910,17 @@
           "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
         ]
       },
-      "attention": "RX 7600의 권장 550W는 넘지만, 고출력 GPU로 바꿀 계획이라면 보조전원과 출력 여유를 같이 보세요."
+      "attention": "RX 7600의 권장 550W는 넘지만, 고출력 GPU로 바꿀 계획이라면 보조전원과 출력 여유를 같이 보세요.",
+      "rating": {
+        "capacitor": [
+          "105°C",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
+        ],
+        "efficiency": [
+          "Standard",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566"
+        ]
+      }
     },
     {
       "slot": "cooler",
@@ -5628,7 +5997,8 @@
           "https://www.palit.com/palit/vgapro.php?id=5545&lang=en&pn=NE7506T019P1-GB2062D&tab=sp"
         ]
       },
-      "attention": "8GB GDDR7 모델입니다. 고해상도 텍스처를 많이 쓰는 게임은 VRAM 사용량을 보고 설정을 조절하세요."
+      "attention": "8GB GDDR7 모델입니다. 고해상도 텍스처를 많이 쓰는 게임은 VRAM 사용량을 보고 설정을 조절하세요.",
+      "gpuCardGrade": "하급"
     },
     {
       "slot": "storage",
@@ -5757,8 +6127,8 @@
           "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/"
         ],
         "제조사 라인업": [
-          "판매처 부품표의 GAINWARD Ghost 8GB입니다. 세부 OC 품번은 기본 부품표에 따로 표기되지 않았어요.",
-          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/1150.jpg"
+          "같은 RTX 5060 Ti 8GB에는 Ghost와 Python III가 있습니다. 블루딜은 듀얼팬 기본형 Ghost를 하급기로 평가합니다.",
+          "https://www.gainward.com/main/vgapc.php?chip=GeForce+RTX+5060+Ti&lang=en&vgapc_id=85"
         ]
       },
       "verified": {
@@ -5766,7 +6136,8 @@
           false,
           "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/1150.jpg"
         ]
-      }
+      },
+      "gpuCardGrade": "하급"
     },
     {
       "slot": "storage",
@@ -5774,19 +6145,39 @@
         "FASTRO MS200 M.2 NVMe 1TB"
       ],
       "facts": {
-        "DRAM·낸드": [
-          "국내 단품 판매 사양에는 1TB TLC와 전용 DRAM이 표기돼요. 완본체 판매자의 부품표에는 출고 SSD 세부 리비전이 따로 표기되지 않았어요.",
-          "https://oversystem.co.kr/stuff/stuff_view/17772?BigCateId=1&CateId=7&page=1"
-        ],
         "순차 읽기·쓰기": [
-          "국내 1TB 단품 판매 사양 기준 최대 읽기 3,000MB/s·쓰기 2,400MB/s입니다.",
-          "https://oversystem.co.kr/stuff/stuff_view/17772?BigCateId=1&CateId=7&page=1"
+          "제조사 1TB 사양은 순차 읽기 최대 3,400MB/s, 쓰기 2,900MB/s입니다. 단품 판매처와 수치 차이가 있어 출고 리비전은 확인이 필요합니다.",
+          "https://www.mdevice.co.kr/27"
+        ],
+        "낸드 유형": [
+          "제조사 MS200 1TB 사양은 3D TLC입니다.",
+          "https://www.mdevice.co.kr/27"
+        ],
+        "DRAM": [
+          "DDR4 전용 DRAM 캐시를 탑재합니다.",
+          "https://www.mdevice.co.kr/27"
+        ],
+        "내구성·보증": [
+          "1TB 모델은 600TBW, 5년 제한 보증입니다.",
+          "https://www.mdevice.co.kr/27"
         ]
       },
       "verified": {
         "3": [
           false,
           "https://oversystem.co.kr/stuff/stuff_view/17772?BigCateId=1&CateId=7&page=1"
+        ],
+        "1": [
+          true,
+          "https://www.mdevice.co.kr/27"
+        ],
+        "2": [
+          true,
+          "https://www.mdevice.co.kr/27"
+        ],
+        "4": [
+          true,
+          "https://www.mdevice.co.kr/27"
         ]
       }
     },
@@ -5797,14 +6188,40 @@
       ],
       "facts": {
         "모듈러": [
-          "제품 사양은 ATX 2.31, 고정형 플랫 케이블. 상위 GPU 교체 때 보조전원 규격을 확인하세요.",
+          "케이블 일체형입니다.",
           "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1567"
+        ],
+        "캐패시터": [
+          "ZM700-LX3 공식 사양은 105°C 캐패시터입니다. 공급사와 2차측 구성은 공개 사양에서 확인되지 않습니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1567"
+        ],
+        "보증·이슈": [
+          "국내 단품 판매 조건은 무상 6년이며 A/S 책임자는 잘만테크입니다. 본체 보증은 판매처 조건을 따릅니다.",
+          "https://www.compuzone.co.kr/product/product_detail.htm?BigDivNo=&DivNo=2754&MediumDivNo=1148&ProductNo=1138245"
         ]
       },
       "verified": {
         "3": [
           false,
           "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1567"
+        ]
+      },
+      "rating": {
+        "capacitor": [
+          "105°C",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1567"
+        ],
+        "warranty": [
+          6,
+          "https://www.compuzone.co.kr/product/product_detail.htm?BigDivNo=&DivNo=2754&MediumDivNo=1148&ProductNo=1138245"
+        ],
+        "service": [
+          "잘만테크",
+          "https://www.compuzone.co.kr/product/product_detail.htm?BigDivNo=&DivNo=2754&MediumDivNo=1148&ProductNo=1138245"
+        ],
+        "efficiency": [
+          "Standard",
+          "https://www.compuzone.co.kr/product/product_detail.htm?BigDivNo=&DivNo=2754&MediumDivNo=1148&ProductNo=1138245"
         ]
       }
     },
@@ -5826,7 +6243,8 @@
           "제조사 사양은 길이 282mm, 8핀 1개, 권장 파워 550W입니다.",
           "https://www.gigabyte.com/Graphics-Card/GV-R76GAMING-OC-8GD-rev-10-11/sp"
         ]
-      }
+      },
+      "gpuCardGrade": "중급"
     },
     {
       "slot": "board",
@@ -5859,6 +6277,85 @@
         "장착·간섭": [
           "AM4·AM5를 지원해요. 높이 154mm로 케이스 제조사 표기 최대 173mm에 들어옵니다.",
           "https://www.jonsbo.com/en/products/CR1000EVOStandard.html"
+        ]
+      }
+    },
+    {
+      "slot": "board",
+      "names": [
+        "ASUS TUF GAMING B850M-PLUS II",
+        "ASUS TUF GAMING B850M-PLUS II 대원씨티에스"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "DDR5 4슬롯, M.2 3슬롯, 2.5GbE 유선랜 구성입니다. M.2 대역폭은 CPU에 따라 달라집니다.",
+          "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-ii/techspec/"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-ii/techspec/"
+        ],
+        "1": [
+          true,
+          "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-ii/techspec/"
+        ],
+        "2": [
+          true,
+          "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850m-plus-ii/techspec/"
+        ]
+      }
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "[삼성전자] 삼성 DDR5 PC5-44800 [16GB] (5600) ▶ PC용◀ 1개"
+      ],
+      "rating": {
+        "ramDie": [
+          "samsung",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=990235"
+        ],
+        "warranty": [
+          1.5,
+          "https://m.compuzone.co.kr/mypage/as_regulation.htm"
+        ]
+      },
+      "facts": {
+        "IC·다이": [
+          "삼성전자 정품 DDR5 모듈입니다. 세부 다이 리비전은 판매 사양에 기재되지 않았습니다.",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=990235"
+        ],
+        "A/S": [
+          "컴퓨존 단품 규정상 삼성전자 메모리는 생산 주차부터 1년 6개월입니다. 완본체 보증은 별도입니다.",
+          "https://m.compuzone.co.kr/mypage/as_regulation.htm"
+        ]
+      }
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "[삼성전자] 삼성 DDR5 PC5-44800 [32GB] (5600) ▶ PC용◀ 1개"
+      ],
+      "rating": {
+        "ramDie": [
+          "samsung",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1038507"
+        ],
+        "warranty": [
+          1.5,
+          "https://m.compuzone.co.kr/mypage/as_regulation.htm"
+        ]
+      },
+      "facts": {
+        "IC·다이": [
+          "삼성전자 정품 DDR5 모듈입니다. 세부 다이 리비전은 판매 사양에 기재되지 않았습니다.",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1038507"
+        ],
+        "A/S": [
+          "컴퓨존 단품 규정상 삼성전자 메모리는 생산 주차부터 1년 6개월입니다. 완본체 보증은 별도입니다.",
+          "https://m.compuzone.co.kr/mypage/as_regulation.htm"
         ]
       }
     }

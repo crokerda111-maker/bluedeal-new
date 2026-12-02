@@ -33,8 +33,8 @@ export default async function FullPcPriceAssessment({ row }: { row: FullPcBoardR
     <h3 id="fullpc-price-title" className="font-semibold text-white">완본체 점수와 비교 근거</h3>
     <dl className="grid gap-2 text-sm sm:grid-cols-3">
       <div className="rounded-lg bg-white/5 p-3">
-        <dt className="text-xs text-white/75">부품 점수</dt>
-        <dd className="mt-1 font-semibold tabular-nums text-cyan-100">{quality?.displayScore != null ? `${quality.displayScore}/40점` : row.review?.configurationConflict ? "출고 구성 확인 필요" : "판매처 부품표 확인 필요"}</dd>
+        <dt className="text-xs text-white/75">부품 평균</dt>
+        <dd className="mt-1 font-semibold tabular-nums text-cyan-100">{quality?.displayScore != null ? `${quality.displayScore}/5점 · ${quality.rated}/${quality.eligible}종 평가` : row.review?.configurationConflict ? "출고 구성 확인 필요" : "판매처 부품표 확인 필요"}</dd>
       </div>
       <div className="rounded-lg bg-white/5 p-3">
         <dt className="text-xs text-white/75">가격 점수</dt>

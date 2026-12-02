@@ -29,7 +29,7 @@ function Observation({ row, priceBadge, bestQuality, rank, score }: { row: PcObs
       {rank ? <span>종합 {rank}위 · {score}점</span> : null}
       {priceBadge ? <span>{priceBadge}</span> : null}
       {bestQuality ? <span>비교군 부품 평가 최고</span> : null}
-      {assessment ? <span>부품 확인 {assessment.confirmed}/40점 · {assessment.checked}/40개 기준 확인</span> : null}
+      {assessment?.displayScore != null ? <span>부품 평균 {assessment.displayScore}/5점 · {assessment.rated}/{assessment.eligible}종 평가</span> : null}
     </div>
     <h4 className="break-words font-semibold text-white">{row.merchantUrl ? <a className="hover:underline focus-visible:underline" href={row.merchantUrl} target="_blank" rel="noopener noreferrer">{row.title || "판매처에서 보기"} <span className="sr-only">새 창</span></a>
       : <Link className="hover:underline focus-visible:underline" href={`/products/${row.productId}`}>{row.title || "기존 상품 정보"}</Link>}</h4>
@@ -48,8 +48,8 @@ function Observation({ row, priceBadge, bestQuality, rank, score }: { row: PcObs
         {Object.entries(PC_PARTS).map(([key, label]) => {
           const slot = key as PcSlot;
           const part = row.parts[slot];
-          const rating = pcPartReview(slot, part);
-          const quality = qualityReviews.find(entry => entry.slot === slot && entry.name === part);
+          const rating = row.kind === "halfpc" ? pcPartReview(slot, part) : null;
+          const quality = row.kind === "halfpc" ? qualityReviews.find(entry => entry.slot === slot && entry.name === part) : undefined;
           const name = part ?? (slot === "cpu" ? row.cpu : slot === "gpu" ? row.gpu : null);
           return <div key={slot} className="grid grid-cols-[5rem_minmax(0,1fr)] gap-2">
             <dt className="text-white/65">{label}</dt>
@@ -86,7 +86,10 @@ export default async function DailyPcComparison({ kind, now }: { kind: PcKind; n
     ? verifiedFullPcSnapshot : null;
   const rows = snapshot ? snapshot.rows as PcObservation[] : liveRows;
   const comparisonTime = snapshot ? Date.parse(snapshot.completedAt) : now;
-  const groups = rankDailyPcs(rows, comparisonTime, snapshot ? [] : buildReviews.builds as BuildReview[], qualityReviews);
+  const groups = rankDailyPcs(rows, comparisonTime, snapshot ? [] : buildReviews.builds as BuildReview[], qualityReviews, row => {
+    const review = matchFullPcObservation(row, fullPcReviews);
+    return review ? assessMarketplaceFullPc(review).score : null;
+  });
   const grouped = new Set(groups.flatMap(group => group.candidates.map(row => row.productId)));
   const pending = rows.filter(row => !grouped.has(row.productId));
   const hasRankings = groups.some(group => group.ranked.length);
@@ -122,7 +125,7 @@ export default async function DailyPcComparison({ kind, now }: { kind: PcKind; n
     <details className="border-t border-white/10 pt-3 text-sm leading-7 text-white/75">
       <summary className="min-h-11 cursor-pointer py-2 text-cyan-200">가격과 부품의 평가 기준</summary>
       <p>CPU 모델과 GPU 모델·VRAM으로 급을 정합니다. 부품 구성 점수는 상세 카드에서 사양별 충족 근거와 함께 볼 수 있습니다. OS와 본체 보증이 같고 실측 근거가 갖춰진 구성의 종합 순위에는 배송 포함 일반가 60%, 부품 평가 40%를 적용합니다.</p>
-      <ul className="mt-2 list-disc space-y-1 pl-5">{Object.entries(PC_SCORE_RULES).map(([part, rule]) => <li key={part}>{PC_PARTS[part as keyof typeof PC_PARTS]} {rule.weight}% · {rule.checks}</li>)}</ul>
+      {kind === "halfpc" && <ul className="mt-2 list-disc space-y-1 pl-5">{Object.entries(PC_SCORE_RULES).map(([part, rule]) => <li key={part}>{PC_PARTS[part as keyof typeof PC_PARTS]} {rule.weight}% · {rule.checks}</li>)}</ul>}
       <p className="mt-2">정확한 모델이나 실측 근거가 빠지면 점수는 평가 대기입니다. 카드·쿠폰은 적용 조건을 별도 확인해야 합니다. 동일 부품을 직접 모으는 비용은 조립·OS·보증까지 맞춰 비교하세요.</p>
       <Link href="/evaluate#calculator" className="inline-flex min-h-11 items-center text-cyan-200 underline">동일 구성 직접 구매 비용 계산</Link>
     </details>

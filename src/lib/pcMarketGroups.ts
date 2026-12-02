@@ -53,7 +53,7 @@ export function homeMarketPcs(ordered: readonly FullPcBoardRow[], now: number) {
         row.offer?.source === "컴퓨존" || fullPcBestCpu(row.cpu, row.product.name).excluded) continue;
     const { key, gpu } = pcMarketGroup(row);
     if (!gpu || gpu === "내장그래픽") continue;
-    const points = row.quality.score * 1.5 + row.priceComparison.points;
+    const points = row.quality.score * 12 + row.priceComparison.points;
     const previous = distinct.get(key);
     if (!previous || points > previous.points) distinct.set(key, { row, points });
   }

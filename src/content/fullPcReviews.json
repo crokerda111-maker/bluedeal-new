@@ -4974,8 +4974,8 @@
           true,
           false
         ],
-        "fact": "M.2 NVMe 1TB · 국내 단품 판매 사양 PCIe 3.0·TLC·전용 DRAM 표기",
-        "url": "https://oversystem.co.kr/stuff/stuff_view/17772?BigCateId=1&CateId=7&page=1"
+        "fact": "엠디바이스 MS200 1TB · TLC · DDR4 DRAM · 600TBW",
+        "url": "https://www.mdevice.co.kr/27"
       },
       "psu": {
         "results": [
@@ -5006,8 +5006,8 @@
     "notes": [
       "DDR5 16GB 두 장으로 게임과 브라우저를 같이 쓰기 편한 구성이에요. 보드의 램 슬롯 두 개를 모두 쓰고, 기본 1TB를 장착하면 M.2 슬롯도 남지 않아요.",
       "RTX 5060 Ti는 VRAM 8GB 구성입니다. 최신 게임에서 고해상도 텍스처를 많이 쓰면 옵션을 조정하거나 16GB 모델과 비교해 보세요.",
-      "700W 파워는 NVIDIA의 5060 Ti 기준 600W보다 높지만 기본 등급의 ATX 2.31 모델이에요. 상위 그래픽카드로 바꿀 계획이라면 전원 규격과 케이블도 확인하세요.",
-      "UX400은 싱글 타워 공랭이라 램 공간 확보에 유리해요. 장시간 CPU 부하와 실제 소음은 판매 구성의 실측 자료를 확인할 수 없어요."
+      "잘만 DecaMax 700W는 80 PLUS Standard 인증을 받았고, 국내 단품 판매 조건은 무상 6년입니다. 이 완본체의 하드웨어 보증은 판매처 기준 1년입니다.",
+      "UX400은 120mm 팬 한 개를 쓰는 싱글타워입니다. 이 완본체를 조립한 상태의 장시간 CPU 온도와 소음 실측은 확인되지 않았습니다."
     ],
     "purchaseTerms": {
       "os": "Windows 미포함 (FreeDOS)",

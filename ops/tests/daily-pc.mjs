@@ -4,7 +4,8 @@ import test from "node:test";
 import { kstDay, PC_PARTS, PC_SCORE_RULES, rankDailyPcs, pcPartReview } from "../../src/lib/dailyPc.ts";
 
 registerHooks({ resolve(specifier, context, next) {
-  if (["./pcModelNames", "./dailyPc", "./fullPcTiers"].includes(specifier)) return next(`${specifier}.ts`, context);
+  if (["./pcModelNames", "./dailyPc", "./fullPcTiers", "./prebuiltPartRating", "./motherboardExpansion"].includes(specifier)) return next(`${specifier}.ts`, context);
+  if (specifier.endsWith(".json")) return { ...next(specifier, context), importAttributes: { type: "json" } };
   return next(specifier, context);
 } });
 const { parseCompuzonePc, discoverCompuzonePcs, compuzonePcUrl } = await import("../../src/lib/pcCompuzone.ts");
@@ -24,18 +25,18 @@ test("메인 베스트는 검증된 추천만 서로 다른 모델 조합으로 
     offer: { source: "G마켓", availability: "in-stock", availabilityCheckedAt: at },
     recommendation: { amount: 200_000, percent: 9 },
     priceComparison: { points: 40 },
-    quality: { score: 28 },
+    quality: { score: 4 },
     priceHold: null,
   });
   const a = candidate("a", "Ryzen 9600X", "GeForce RTX 5070 Ti 16GB");
   assert.deepEqual(pcMarketGroup(a), { key: "ryzen-9600x-rtx-5070-ti", label: "Ryzen 9600X + RTX 5070 Ti", gpu: "RTX 5070 TI" });
   assert.match(pcMarketGroup({ ...a, product: { ...a.product, category: "halfpc" } }).label, /외장 GPU 미포함/);
-  const list = homeMarketPcs([{ ...a, product: { ...a.product, id: "lower-score" }, quality: { score: 27 } }, a,
+  const list = homeMarketPcs([{ ...a, product: { ...a.product, id: "lower-score" }, quality: { score: 3.8 } }, a,
     candidate("b", "Ryzen 9800X3D", "RTX 5080"), candidate("c", "Ryzen 7500F", "RTX 5060"),
     candidate("d", "Intel Core i5-14600KF", "GeForce RTX 5060"),
     { ...candidate("missing-components", "Ryzen 9700X", "RTX 5070 Ti"), recommendation: undefined },
     { ...candidate("missing-price", "Ryzen 7800X3D", "RX 9070 XT"), priceComparison: undefined },
-    { ...candidate("partial-score", "Ryzen 9700X", "RTX 5080"), quality: { score: null, displayScore: 7 } },
+    { ...candidate("partial-score", "Ryzen 9700X", "RTX 5080"), quality: { score: null, displayScore: 4 } },
     { ...candidate("stale", "Ryzen 7900X", "RTX 5080"), checkedToday: false },
     { ...candidate("power-unverified", "Ryzen 7600", "RTX 5070"), priceHold: "기본 파워 확인 필요" }], now);
   assert.deepEqual(list.map(row => row.product.id).sort(), ["a", "b", "c"]);
@@ -222,4 +223,50 @@ test("한국 자정과 VRAM·OS 차이가 랭킹을 분리하고, 근거를 갖�
   assert.deepEqual(group?.ranked.map(item => item.row.sourceId), [a.sourceId, b.sourceId]);
   assert.deepEqual(group?.ranked.map(item => item.score), [100, 95]);
   assert.equal(rankDailyPcs([a, { ...b, detailDigest: "changed" }], now, refs, ratings)[0].ranked.length, 0);
+});
+
+const { assessMarketplaceFullPc } = await import("../../src/lib/marketplacePcQuality.ts");
+const { ratePrebuiltPart } = await import("../../src/lib/prebuiltPartRating.ts");
+
+test("완본체 부품은 출고 모델로 채점하고 CPU를 제외하고 미확인 부품에는 하한을 적용한다", () => {
+  const review = fullPcReviews.find(row => row.parts.storage === "FASTRO MS200 M.2 NVMe 1TB");
+  const result = assessMarketplaceFullPc(review);
+  const points = Object.fromEntries(result.slots.map(s => [s.slot, s.points]));
+  assert.deepEqual(points, {cpu:null, gpu:2.5, board:3.6, ram:2, storage:4.8, psu:3.6, cooler:3.5, case:4.2});
+  assert.equal(result.rated, 7);
+  assert.equal(result.eligible, 7);
+  assert.equal(result.displayScore, 3.5);
+  assert.ok(Math.abs(result.score - 24.2/7) < 0.001);
+  for (const board of ["ASUS TUF GAMING B850M-PLUS II", "[MSI] MAG B850M 박격포 맥스 WIFI7 (AMD B850/M-ATX)"]) {
+    const actual = assessMarketplaceFullPc({...review, parts:{...review.parts, board}});
+    assert.equal(actual.slots.find(s => s.slot === "board").points, 4.2);
+  }
+  const issueGpu = "GIGABYTE Radeon RX 9070 XT GAMING OC D6 16GB";
+  const gpu = assessMarketplaceFullPc({...review, parts:{...review.parts, gpu:issueGpu}}).slots.find(s => s.slot === "gpu");
+  assert.equal(gpu.points, 3.5);
+  assert.equal(gpu.lines.filter(line => line.amount < 0).length, 1);
+  assert.equal(assessMarketplaceFullPc(fullPcReviews.find(row => row.integratedOffice)).eligible, 6);
+  for (const r of fullPcReviews) {
+    const assessment = assessMarketplaceFullPc(r);
+    assert.equal(assessment.slots.find(s => s.slot === "cpu").points, null);
+    if (r.configurationConflict) assert.equal(assessment.score, null);
+    assessment.slots.forEach(s => assert.ok(s.points === null || s.points >= 2 && s.points <= 5));
+  }
+});
+
+test("RAM 다이·보증과 GPU 이슈 가감 및 중복 제거·하한", () => {
+  const review = fullPcReviews[0], url = review.partsUrl;
+  const ram = (die, warranty) => ratePrebuiltPart(review, "ram", { facts:{}, rating:{
+    ramDie:die && [die,url], warranty:warranty && [warranty,url] } }).points;
+  assert.equal(ram("hynix-single-sided","lifetime"), 4.8);
+  assert.equal(ram("micron","lifetime"), 4.1);
+  assert.equal(ram("samsung",5), 3);
+  assert.equal(ram("samsung",3), 2.8);
+  assert.equal(ram("samsung",1.5), 2.6);
+  assert.equal(ram(null,"lifetime"), 2);
+  const issue = (id, applies = "model") => ({id, applies, text:id, source:url});
+  const gpu = (grade, issues) => ratePrebuiltPart(review,"gpu",{facts:{}, gpuCardGrade:grade, rating:{gpuIssues:issues}}).points;
+  assert.equal(gpu("상급",[]),5);
+  assert.equal(gpu("중급",[issue("팬"),issue("팬"),issue("초기 생산분","batch-unconfirmed")]),3.5);
+  assert.equal(gpu("하급",[issue("팬"),issue("방열판")]),2);
 });

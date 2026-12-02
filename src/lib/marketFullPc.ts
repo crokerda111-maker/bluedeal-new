@@ -178,7 +178,7 @@ export function buildFullPcBoard(items: readonly PriceItem[], now: number) {
 
     const ranked = priced.flatMap(({ row, total }) =>
       row.boardPurchaseHold || row.quality?.score == null || !row.priceComparison ? [] :
-        [{ row, total, points: row.quality.score * 1.5 + row.priceComparison.points }],
+        [{ row, total, points: row.quality.score * 12 + row.priceComparison.points }],
     ).sort((a, b) => b.points - a.points || a.total - b.total || a.row.product.id.localeCompare(b.row.product.id));
     if (ranked.length >= 2) {
       ranked.forEach(({ row, points }, index) => { row.placement = { rank: index + 1, mode: "score", points }; });
@@ -197,7 +197,7 @@ export function orderFullPcBoard(a: FullPcBoardRow, b: FullPcBoardRow) {
     Number(b.checkedToday) - Number(a.checkedToday) ||
     Number(Boolean(b.review)) - Number(Boolean(a.review)) ||
     Number(Boolean(b.offer)) - Number(Boolean(a.offer)) ||
-    (b.quality?.confirmed ?? -1) - (a.quality?.confirmed ?? -1) || a.product.name.localeCompare(b.product.name, "ko");
+    (b.quality?.score ?? -1) - (a.quality?.score ?? -1) || a.product.name.localeCompare(b.product.name, "ko");
 }
 
 export function buildHalfPcBoard(items: readonly PriceItem[], now: number) {

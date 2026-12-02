@@ -156,7 +156,7 @@ function delivered(row: PcObservation) {
   return row.price === null || row.shipping === null ? null : row.price + row.shipping;
 }
 
-export function rankDailyPcs(rows: PcObservation[], now: number, reviews: BuildReview[] = [], qualityReviews: QualityReview[] = []) {
+export function rankDailyPcs(rows: PcObservation[], now: number, reviews: BuildReview[] = [], qualityReviews: QualityReview[] = [], fullPcGrade?: (row: PcObservation) => number | null) {
   const groups = new Map<string, { label: string; os: string | null; warranty: string | null; candidates: PcObservation[] }>();
   for (const row of rows) {
     if (row.state !== "observed" || !isPcToday(row.checkedAt, now) || delivered(row) === null || !row.cpu || !row.gpu || !row.configuration) continue;
@@ -173,6 +173,10 @@ export function rankDailyPcs(rows: PcObservation[], now: number, reviews: BuildR
       const included = qualitySlots.filter(slot => !row.excluded?.includes(slot));
       if (!row.os || !row.warranty || !review?.compatible || !review.issuesCleared || !row.detailDigest ||
           !included.every(slot => row.parts[slot] && row.parts[slot] === review.slots[slot])) return [];
+      if (row.kind === "fullpc" && fullPcGrade) {
+        const grade = fullPcGrade(row);
+        return grade === null ? [] : [{ row, quality: grade * 20 }];
+      }
       const scores = included.map(slot => qualityReviews.find(entry => entry.slot === slot && entry.name === row.parts[slot] &&
         entry.criteria.length === 5 && entry.sources.some(source => source.kind === "independent" && source.checkedOn <= kstDay(now))));
       const weight = included.reduce((total, slot) => total + PC_SCORE_RULES[slot].weight, 0);
