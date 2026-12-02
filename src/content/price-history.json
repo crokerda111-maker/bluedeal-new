@@ -2516,6 +2516,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-fullpc-11st-6685069886-offer",
+      "checkedAt": "2026-12-02T19:21:34.997+09:00",
+      "price": 2344300,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-fullpc-11st-6748498698-offer",
       "checkedAt": "2026-11-28T06:20:00.535Z",
       "price": 3430800,
@@ -2537,6 +2543,12 @@
       "offerId": "reviewed-fullpc-11st-8097951804-offer",
       "checkedAt": "2026-12-01T19:21:00+09:00",
       "price": 2833660,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8097951804-offer",
+      "checkedAt": "2026-12-02T19:22:12.195+09:00",
+      "price": 3253660,
       "shippingFee": 0
     },
     {
@@ -2696,6 +2708,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-fullpc-gmarket-3450029424-offer",
+      "checkedAt": "2026-12-02T19:27:00+09:00",
+      "price": 2137000,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-fullpc-gmarket-3450068866-offer",
       "checkedAt": "2026-11-28T14:24:47.000Z",
       "price": 3228200,
@@ -2716,6 +2734,12 @@
     {
       "offerId": "reviewed-fullpc-gmarket-4338417409-offer",
       "checkedAt": "2026-12-01T03:20:00+09:00",
+      "price": 2721730,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4338417409-offer",
+      "checkedAt": "2026-12-02T19:24:00+09:00",
       "price": 2721730,
       "shippingFee": 0
     },

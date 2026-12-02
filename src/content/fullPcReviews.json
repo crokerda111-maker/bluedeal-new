@@ -4929,5 +4929,93 @@
     "priceOption": "2137 기본 블랙 · PRIME RX 9070 EVO OC 16GB · DDR5-4800 16GB × 2 · KINGDOM New PM 1TB · Windows 미포함",
     "comparisonStatus": "같은 출고 부품 8종의 당일 배송 포함 단품가와 동일 보증 조립 비용을 확인한 뒤 절약률을 계산합니다.",
     "verdict": "CPU와 RX 9070 16GB 조합을 원하면서 M.2 확장을 고려하는 사람에게 맞아요. 메모리 속도와 기본 SSD, 유선랜 조건까지 다른 판매 상품과 비교하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-11st-6685069886",
+    "condition": "포유컴 1150 기본 블랙 · 32GB 2장 · 추가 옵션 없이 1대",
+    "checkedOn": "2026-12-02",
+    "sellerUrl": "https://www.11st.co.kr/products/6685069886",
+    "partsUrl": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/1150.jpg",
+    "gpuSource": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500F",
+      "gpu": "GAINWARD GeForce RTX 5060 Ti Ghost D7 8GB",
+      "board": "MSI PRO B650M-B",
+      "ram": "지티엠코리아 DDR5-4800 32GB (16GB × 2)",
+      "storage": "FASTRO MS200 M.2 NVMe 1TB",
+      "psu": "잘만 DecaMax 700W 80 PLUS Standard",
+      "cooler": "써멀테이크 UX400",
+      "case": "잘만 N6 백사십 블랙"
+    },
+    "quantities": {
+      "ram": 2
+    },
+    "tested": {
+      "board": {
+        "results": [
+          false,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 2개, NVMe M.2 슬롯 1개, 2.5GbE 유선랜",
+        "url": "https://www.msi.com/Motherboard/PRO-B650M-B/Specification"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "DDR5-4800 16GB 두 장",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/1150.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "M.2 NVMe 1TB · 국내 단품 판매 사양 PCIe 3.0·TLC·전용 DRAM 표기",
+        "url": "https://oversystem.co.kr/stuff/stuff_view/17772?BigCateId=1&CateId=7&page=1"
+      },
+      "psu": {
+        "results": [
+          true,
+          false,
+          false
+        ],
+        "fact": "700W 80 PLUS Standard · ATX 2.31 · NVIDIA GPU 권장 600W",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1567"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "AM5 지원 싱글 타워·120mm 팬 · 램 간섭을 줄인 설계",
+        "url": "https://thermaltake.com/products/ux400-cpu-cooler"
+      },
+      "case": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "N6 백사십 블랙 미들타워 · 375×220×460mm",
+        "url": "https://www.zalman.com/KO/Product/ProductDetail.do?productSeq=1736"
+      }
+    },
+    "notes": [
+      "DDR5 16GB 두 장으로 게임과 브라우저를 같이 쓰기 편한 구성이에요. 보드의 램 슬롯 두 개를 모두 쓰고, 기본 1TB를 장착하면 M.2 슬롯도 남지 않아요.",
+      "RTX 5060 Ti는 VRAM 8GB 구성입니다. 최신 게임에서 고해상도 텍스처를 많이 쓰면 옵션을 조정하거나 16GB 모델과 비교해 보세요.",
+      "700W 파워는 NVIDIA의 5060 Ti 기준 600W보다 높지만 기본 등급의 ATX 2.31 모델이에요. 상위 그래픽카드로 바꿀 계획이라면 전원 규격과 케이블도 확인하세요.",
+      "UX400은 싱글 타워 공랭이라 램 공간 확보에 유리해요. 장시간 CPU 부하와 실제 소음은 판매 구성의 실측 자료를 확인할 수 없어요."
+    ],
+    "purchaseTerms": {
+      "os": "Windows 미포함 (FreeDOS)",
+      "warranty": "구매일로부터 하드웨어 1년 무상 A/S · 구매 후 30일간 왕복 택배비 지원",
+      "source": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/BANNER/Visuals_banner/END.jpg"
+    },
+    "priceOption": "1150 기본 블랙 · DDR5-4800 16GB × 2 · FASTRO MS200 1TB · Windows 미포함",
+    "comparisonStatus": "같은 출고 부품 8종의 당일 배송 포함 개별 구매가와 동일 보증 조립비를 확인한 뒤 절약률을 계산합니다.",
+    "verdict": "게임과 일상 작업을 함께 하려는 분이 볼 구성입니다. VRAM 8GB와 SSD 추가 장착 제한, 기본 파워 등급을 가격과 함께 비교하세요."
   }
 ]

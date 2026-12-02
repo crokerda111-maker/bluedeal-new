@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-01",
+  "checkedOn": "2026-12-02",
   "parts": [
     {
       "slot": "storage",
@@ -5745,6 +5745,68 @@
         ]
       },
       "attention": "판매표의 정격 750W와 Gold 표기는 확인됩니다. 모듈러 여부와 단품 A/S는 실제 출고 품번에 따라 확인하세요."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "GAINWARD GeForce RTX 5060 Ti Ghost D7 8GB"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "RTX 5060 Ti 8GB GDDR7. 16GB 버전도 있으므로 구매할 카드 용량을 구분하세요.",
+          "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/"
+        ],
+        "제조사 라인업": [
+          "판매처 부품표의 GAINWARD Ghost 8GB입니다. 세부 OC 품번은 기본 부품표에 따로 표기되지 않았어요.",
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/1150.jpg"
+        ]
+      },
+      "verified": {
+        "1": [
+          false,
+          "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/1150.jpg"
+        ]
+      }
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "FASTRO MS200 M.2 NVMe 1TB"
+      ],
+      "facts": {
+        "DRAM·낸드": [
+          "국내 단품 판매 사양에는 1TB TLC와 전용 DRAM이 표기돼요. 완본체 판매자의 부품표에는 출고 SSD 세부 리비전이 따로 표기되지 않았어요.",
+          "https://oversystem.co.kr/stuff/stuff_view/17772?BigCateId=1&CateId=7&page=1"
+        ],
+        "순차 읽기·쓰기": [
+          "국내 1TB 단품 판매 사양 기준 최대 읽기 3,000MB/s·쓰기 2,400MB/s입니다.",
+          "https://oversystem.co.kr/stuff/stuff_view/17772?BigCateId=1&CateId=7&page=1"
+        ]
+      },
+      "verified": {
+        "3": [
+          false,
+          "https://oversystem.co.kr/stuff/stuff_view/17772?BigCateId=1&CateId=7&page=1"
+        ]
+      }
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "잘만 DecaMax 700W 80 PLUS Standard"
+      ],
+      "facts": {
+        "모듈러": [
+          "제품 사양은 ATX 2.31, 고정형 플랫 케이블. 상위 GPU 교체 때 보조전원 규격을 확인하세요.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1567"
+        ]
+      },
+      "verified": {
+        "3": [
+          false,
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1567"
+        ]
+      }
     }
   ]
 }
