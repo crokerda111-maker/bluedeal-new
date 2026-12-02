@@ -4261,7 +4261,7 @@
   {
     "productId": "reviewed-fullpc-gmarket-4638002480",
     "condition": "아싸컴 EV_A98D-A97-C1T 기본 블랙 구성 · RAM·메인보드·파워 기본값 · 수량 1대",
-    "checkedOn": "2026-12-01",
+    "checkedOn": "2026-12-02",
     "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=4638002480",
     "partsUrl": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A98D-A97-C1T_11171040.jpg",
     "gpuSource": "https://asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20Challenger%2016GB/index.asp#Specification",
@@ -4841,5 +4841,93 @@
     "priceOption": "블랙 · 7800X3D · RTX 5070 Ti 16GB · 32GB(16GB × 2) · NV3 1TB · Windows 미포함",
     "comparisonStatus": "당일 동일 부품 8종의 배송 포함 단품 총액과 동일 A/S의 조립비를 대조한 뒤 가격 점수를 산출합니다.",
     "verdict": "32GB 듀얼채널과 360mm 수랭을 갖춘 게임용 구성입니다. 가격을 비교할 때 NV3 1TB의 출고 리비전과 파워 품번, 그래픽카드 장착 발송 여부를 함께 확인하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-11st-467238877",
+    "condition": "포유컴 2137 기본 블랙 · 보드·SSD·램·파워 기본값 · 수량 1대",
+    "checkedOn": "2026-12-02",
+    "sellerUrl": "https://www.11st.co.kr/products/467238877",
+    "partsUrl": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/2137.jpg",
+    "gpuSource": "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "gpu": "ASUS PRIME Radeon RX 9070 EVO OC 16GB",
+      "board": "ASUS B850M MAX GAMING WIFI",
+      "ram": "지티엠코리아 DDR5-4800 32GB (16GB × 2)",
+      "storage": "컴이지 KINGDOM New PM M.2 NVMe 1TB",
+      "psu": "CORSAIR CX750 80 PLUS Bronze",
+      "cooler": "3RSYS Socoool RC1400 Quiet 쌍철봉",
+      "case": "잘만 i8 백사십 터보 블랙"
+    },
+    "quantities": {
+      "ram": 2
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "DDR5 슬롯 4개, M.2 슬롯 3개, 1GbE 유선랜",
+        "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "기본 DDR5-4800 16GB 두 장",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/2137.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "1TB · 단품 판매 사양 PCIe 3.0·TLC·전용 DRAM 미탑재",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1320969"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          false
+        ],
+        "fact": "750W 80 PLUS Bronze. GPU 제조사 권장 650W. 파워 출고 품번은 판매처 확인.",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/2137.jpg"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 장착을 지원하는 RC1400 Quiet 듀얼타워 공랭",
+        "url": "https://www.3rsys.com/shop/item.php?ca_id=102010&it_id=1742184774&page=1"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "전면 메시와 140mm 기본 팬 4개",
+        "url": "https://brand.danawa.com/brand.php?id=zalman&listSeq=5921444&menu_seq=52105&method=boardView"
+      }
+    },
+    "notes": [
+      "RX 9070 EVO OC 16GB와 메모리 16GB 두 장이 기본이에요. 게임을 하면서 브라우저나 음성 채팅을 함께 띄우기 좋은 용량이에요.",
+      "DDR5-4800이라 높은 프레임을 노리는 메모리 민감 게임에서는 고속 DDR5 구성도 비교해 보세요. 유선랜은 1GbE이고, M.2 세 개 중 마지막 슬롯은 PCIe 4.0 ×2예요.",
+      "SSD는 국내 단품 판매 사양 기준 PCIe 3.0·TLC·전용 DRAM 미탑재예요. 대용량 파일을 자주 옮기면 지속 쓰기 성능과 추가 SSD 비용을 살펴보세요.",
+      "750W 브론즈 파워는 이 그래픽카드의 제조사 권장 650W를 충족해요. 향후 그래픽카드를 교체할 계획이라면 현재 파워의 세부 품번과 케이블 규격을 확인하세요."
+    ],
+    "purchaseTerms": {
+      "os": "Windows 미포함 (FreeDOS 안내)",
+      "warranty": "판매자 고시 기준 무상 1년·유상 4년",
+      "source": "https://www.11st.co.kr/products/467238877"
+    },
+    "priceOption": "2137 기본 블랙 · PRIME RX 9070 EVO OC 16GB · DDR5-4800 16GB × 2 · KINGDOM New PM 1TB · Windows 미포함",
+    "comparisonStatus": "같은 출고 부품 8종의 당일 배송 포함 단품가와 동일 보증 조립 비용을 확인한 뒤 절약률을 계산합니다.",
+    "verdict": "CPU와 RX 9070 16GB 조합을 원하면서 M.2 확장을 고려하는 사람에게 맞아요. 메모리 속도와 기본 SSD, 유선랜 조건까지 다른 판매 상품과 비교하세요."
   }
 ]

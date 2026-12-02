@@ -1596,9 +1596,15 @@
         "url": "https://ai.esmplus.com/assacom1/ASC/Notice/FreeDos_Option.jpg",
         "kind": "retailer-component-table",
         "observedAt": "2026-12-01T19:21:00+09:00"
+      },
+      {
+        "label": "아싸컴 · 11번가 판매 페이지",
+        "url": "https://www.11st.co.kr/products/8993708096",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-02T15:16:00+09:00"
       }
     ],
-    "listObservedAt": "2026-12-01T19:21:00+09:00",
+    "listObservedAt": "2026-12-02T15:16:00+09:00",
     "strengths": [
       {
         "title": "32GB 두 장과 RX 9070 16GB",
@@ -1652,6 +1658,12 @@
         "merchant": "G마켓",
         "seller": "전체판매1위_아싸컴",
         "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4638002480-offer"
+      },
+      {
+        "id": "reviewed-fullpc-11st-8993708096-offer",
+        "merchant": "11번가",
+        "seller": "아싸컴",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8993708096-offer"
       }
     ],
     "referenceCode": "BD-B5ADFCDF0B"
@@ -2411,5 +2423,169 @@
         "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8793210245-offer"
       }
     ]
+  },
+  {
+    "id": "reviewed-fullpc-11st-467238877",
+    "name": "포유컴 2137 · 9800X3D · RX 9070 16GB · 32GB · 1TB 블랙 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "포유컴",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "라이젠 9800X3D · PRIME RX 9070 EVO OC 16GB",
+      "DDR5-4800 16GB × 2 · Wi-Fi 6",
+      "RC1400 Quiet 듀얼타워 공랭 · 전면 메시 케이스"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 7 9800X3D"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "ASUS PRIME Radeon RX 9070 EVO OC 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "ASUS B850M MAX GAMING WIFI"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "지티엠코리아 DDR5-4800 32GB (16GB × 2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "컴이지 KINGDOM New PM M.2 NVMe 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "CORSAIR CX750 80 PLUS Bronze"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "3RSYS Socoool RC1400 Quiet 쌍철봉"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "잘만 i8 백사십 터보 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미포함 (FreeDOS 안내)"
+      },
+      {
+        "label": "판매처 부품표 · 본체 보증",
+        "value": "판매자 고시 기준 무상 1년·유상 4년"
+      }
+    ],
+    "description": "RX 9070 EVO OC 16GB와 메모리 16GB 두 장이 기본이에요. 게임을 하면서 브라우저나 음성 채팅을 함께 띄우기 좋은 용량이에요.",
+    "notes": [
+      "RX 9070 EVO OC 16GB와 메모리 16GB 두 장이 기본이에요. 게임을 하면서 브라우저나 음성 채팅을 함께 띄우기 좋은 용량이에요.",
+      "DDR5-4800이라 높은 프레임을 노리는 메모리 민감 게임에서는 고속 DDR5 구성도 비교해 보세요. 유선랜은 1GbE이고, M.2 세 개 중 마지막 슬롯은 PCIe 4.0 ×2예요.",
+      "SSD는 국내 단품 판매 사양 기준 PCIe 3.0·TLC·전용 DRAM 미탑재예요. 대용량 파일을 자주 옮기면 지속 쓰기 성능과 추가 SSD 비용을 살펴보세요.",
+      "750W 브론즈 파워는 이 그래픽카드의 제조사 권장 650W를 충족해요. 향후 그래픽카드를 교체할 계획이라면 현재 파워의 세부 품번과 케이블 규격을 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "2137",
+    "sources": [
+      {
+        "label": "포유컴퓨터 · 11번가 판매 페이지·본체 보증",
+        "url": "https://www.11st.co.kr/products/467238877",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-02T15:16:00+09:00"
+      },
+      {
+        "label": "포유컴 · G마켓 판매 페이지·본체 보증",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=1383657005",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-02T15:16:00+09:00"
+      },
+      {
+        "label": "포유컴 2137 기본 부품표",
+        "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/2137.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-02T15:16:00+09:00"
+      },
+      {
+        "label": "ASUS B850M MAX GAMING WIFI 공식 사양",
+        "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-02T15:16:00+09:00"
+      },
+      {
+        "label": "ASUS PRIME RX 9070 EVO OC 공식 사양",
+        "url": "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/",
+        "kind": "manufacturer-support",
+        "observedAt": "2026-12-02T15:16:00+09:00"
+      },
+      {
+        "label": "KINGDOM New PM 1TB 국내 단품 판매 사양",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1320969",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-02T15:16:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-02T15:16:00+09:00",
+    "strengths": [
+      {
+        "title": "DDR5 두 장과 M.2 슬롯 세 개",
+        "detail": "기본 메모리는 16GB 두 장이고, 보드는 M.2 NVMe SSD를 세 개 장착할 수 있어요.",
+        "conditions": "판매처 기본 옵션과 ASUS 9800X3D 장착 기준",
+        "sources": [
+          {
+            "label": "포유컴 2137 기본 부품표",
+            "url": "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/2137.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-02T15:16:00+09:00"
+          },
+          {
+            "label": "ASUS B850M MAX GAMING WIFI 공식 사양",
+            "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/",
+            "kind": "manufacturer-support",
+            "observedAt": "2026-12-02T15:16:00+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "유선랜과 저장 장치",
+        "summary": "기본 유선랜은 1GbE이고, 기본 SSD는 국내 단품 판매 사양에 PCIe 3.0과 전용 DRAM 미탑재로 표시돼요.",
+        "conditions": "기본 구성과 국내 단품 1TB 판매 사양 기준",
+        "action": "고속 NAS와 대용량 작업을 자주 쓰면 별도 랜과 SSD 추가 비용을 비교하세요.",
+        "sources": [
+          {
+            "label": "ASUS B850M MAX GAMING WIFI 공식 사양",
+            "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/",
+            "kind": "manufacturer-support",
+            "observedAt": "2026-12-02T15:16:00+09:00"
+          },
+          {
+            "label": "KINGDOM New PM 1TB 국내 단품 판매 사양",
+            "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1320969",
+            "kind": "retailer-listing",
+            "observedAt": "2026-12-02T15:16:00+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-1383657005-offer",
+        "merchant": "G마켓",
+        "seller": "포유컴",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-1383657005-offer"
+      },
+      {
+        "id": "reviewed-fullpc-11st-467238877-offer",
+        "merchant": "11번가",
+        "seller": "포유컴퓨터",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-467238877-offer"
+      }
+    ],
+    "referenceCode": "BD-D614CDA071"
   }
 ]
