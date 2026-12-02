@@ -532,6 +532,513 @@
           "label": "본체 깊이"
         }
       ]
+    },
+    {
+      "id": "reviewed-gigabyte-b650m-k",
+      "expectedName": "GIGABYTE B650M K",
+      "checkedOn": "2026-12-02",
+      "headline": "DDR5 슬롯 4개와 2.5GbE를 갖춘 AM5 microATX 보드",
+      "advantage": "메모리 슬롯 4개, M.2 SSD 슬롯 2개와 SATA 단자 4개로 메모리·저장장치 구성을 계획할 수 있습니다.",
+      "caution": "공식 근거는 rev.1.0 기준이므로 구매할 제품의 리비전을 확인하세요. Ryzen 8000 Phoenix 2에서는 M2B_CPU가 PCIe 4.0 x2로 제한됩니다.",
+      "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp",
+      "facts": [
+        {
+          "key": "platform",
+          "value": "AMD",
+          "label": "CPU 플랫폼",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "socket",
+          "value": "AM5",
+          "label": "CPU 소켓",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "chipset",
+          "value": "AMD B650",
+          "label": "칩셋",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "memorySlots",
+          "value": "4",
+          "label": "메모리 슬롯",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "maxMemoryGb",
+          "value": "256",
+          "label": "최대 메모리 (GB)",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "nvmeSlots",
+          "value": "2",
+          "label": "M.2 SSD 슬롯 수",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "ethernetGbps",
+          "value": "2.5",
+          "label": "유선 LAN 최대 속도 (Gbps)",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "formFactor",
+          "value": "microATX",
+          "label": "규격",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "sataPorts",
+          "value": "4",
+          "label": "SATA 6Gb/s 단자 수",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "rearUsbC",
+          "value": "1개 · USB 3.2 Gen 2",
+          "label": "후면 USB-C",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "m2LaneConditions",
+          "value": "M2A_CPU: PCIe 4.0 x4 / M2B_CPU: PCIe 4.0 x4, Ryzen 8000 Phoenix 2에서는 x2",
+          "label": "M.2 연결 조건",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        },
+        {
+          "key": "boardRevision",
+          "value": "rev.1.0",
+          "label": "사양 확인 리비전",
+          "source": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-gigabyte-b850m-force-v2",
+      "expectedName": "GIGABYTE B850M FORCE V2",
+      "checkedOn": "2026-12-02",
+      "headline": "M.2 SSD 3개와 2.5GbE를 지원하는 AM5 microATX 보드",
+      "advantage": "SATA 단자 4개와 M.2 슬롯 3개를 갖춰 여러 저장장치를 구성할 수 있습니다. Ryzen 9000/7000에서는 M2A_CPU가 PCIe 5.0 x4를 지원합니다.",
+      "caution": "메모리 슬롯은 2개입니다. M2C_SB는 PCIe 4.0 x2이며, Ryzen 8000 Phoenix 2에서는 M2B_CPU도 x2로 제한됩니다. FORCE와 FORCE V2를 구분하세요.",
+      "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp",
+      "facts": [
+        {
+          "key": "platform",
+          "value": "AMD",
+          "label": "CPU 플랫폼",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "socket",
+          "value": "AM5",
+          "label": "CPU 소켓",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "chipset",
+          "value": "AMD B850",
+          "label": "칩셋",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "memorySlots",
+          "value": "2",
+          "label": "메모리 슬롯",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "maxMemoryGb",
+          "value": "128",
+          "label": "최대 메모리 (GB)",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "nvmeSlots",
+          "value": "3",
+          "label": "M.2 SSD 슬롯 수",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "ethernetGbps",
+          "value": "2.5",
+          "label": "유선 LAN 최대 속도 (Gbps)",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "formFactor",
+          "value": "microATX",
+          "label": "규격",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "sataPorts",
+          "value": "4",
+          "label": "SATA 6Gb/s 단자 수",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "rearUsbC",
+          "value": "1개 · USB 3.2 Gen 1",
+          "label": "후면 USB-C",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        },
+        {
+          "key": "m2LaneConditions",
+          "value": "M2A_CPU: 9000/7000에서 PCIe 5.0 x4, 8000에서 4.0 x4 / M2B_CPU: 4.0 x4, Phoenix 2에서 x2 / M2C_SB: 4.0 x2",
+          "label": "M.2 연결 조건",
+          "source": "https://www.gigabyte.com/latam/Motherboard/B850M-FORCE-V2/sp"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-msi-mag-x870e-tomahawk-max-wifi",
+      "expectedName": "MSI MAG X870E TOMAHAWK MAX WIFI",
+      "checkedOn": "2026-12-02",
+      "headline": "5GbE·Wi-Fi 7과 M.2 슬롯 4개를 갖춘 AM5 ATX 보드",
+      "advantage": "DDR5 슬롯 4개, M.2 슬롯 4개, SATA 단자 4개와 후면 USB4 Type-C 2개를 갖춰 저장장치와 주변기기 확장 선택지가 많습니다.",
+      "caution": "M2_2와 후면 USB4가 대역폭을 공유합니다. M2_2를 BIOS에서 x4로 설정하면 USB4가 비활성화되며, Ryzen 8500/8300에서는 M2_2를 사용할 수 없습니다.",
+      "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification",
+      "facts": [
+        {
+          "key": "platform",
+          "value": "AMD",
+          "label": "CPU 플랫폼",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "socket",
+          "value": "AM5",
+          "label": "CPU 소켓",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "chipset",
+          "value": "AMD X870E",
+          "label": "칩셋",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "memorySlots",
+          "value": "4",
+          "label": "메모리 슬롯",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "maxMemoryGb",
+          "value": "256",
+          "label": "최대 메모리 (GB)",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "nvmeSlots",
+          "value": "4",
+          "label": "M.2 SSD 슬롯 수",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "ethernetGbps",
+          "value": "5",
+          "label": "유선 LAN 최대 속도 (Gbps)",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "formFactor",
+          "value": "ATX",
+          "label": "규격",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "wireless",
+          "value": "present",
+          "label": "무선랜 탑재 여부",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "wirelessStandard",
+          "value": "Wi-Fi 7",
+          "label": "무선랜",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "sataPorts",
+          "value": "4",
+          "label": "SATA 6Gb/s 단자 수",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "rearUsb4Ports",
+          "value": "2",
+          "label": "후면 USB4 Type-C 단자 수",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        },
+        {
+          "key": "m2LaneConditions",
+          "value": "M2_2와 USB4 공유: M2_2 장착 시 각각 x2, BIOS에서 M2_2 x4 설정 시 USB4 비활성. Ryzen 8500/8300은 M2_2 사용 불가",
+          "label": "M.2 연결 조건",
+          "source": "https://www.msi.com/Motherboard/MAG-X870E-TOMAHAWK-MAX-WIFI/Specification"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-apacer-nox-black-6000-cl38-32gb",
+      "expectedName": "Apacer NOX BLACK DDR5-6000 CL38 32GB(16GB×2)",
+      "checkedOn": "2026-12-02",
+      "headline": "16GB 모듈 두 개로 구성한 DDR5-6000 CL38 블랙 메모리 키트입니다.",
+      "advantage": "총 32GB이며 공식 주문표의 타이밍은 CL38-48-48-96, 전압은 1.35V입니다. RGB가 없는 높이 32mm 방열판과 Intel XMP 3.0 지원을 확인했습니다.",
+      "caution": "6000MT/s 프로필 동작은 CPU·메인보드·BIOS와 장착 구성에 따라 확인이 필요합니다. 제조사 문서는 3년 보증으로 표기하므로 국내 유통사의 별도 보증 조건을 판매처에서 확인하세요. 실제 구매 옵션의 전체 품번도 대조하세요.",
+      "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf",
+      "manufacturerPartNumber": "AH5U32G60C622MBAA-2",
+      "facts": [
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        },
+        {
+          "key": "capacity",
+          "value": "32",
+          "label": "키트 총용량(GB)",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        },
+        {
+          "key": "modules",
+          "value": "2",
+          "label": "모듈 수",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        },
+        {
+          "key": "speed",
+          "value": "6000",
+          "label": "프로필 전송률(MT/s)",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        },
+        {
+          "key": "latency",
+          "value": "38",
+          "label": "프로필 CAS 지연(CL)",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        },
+        {
+          "key": "timing",
+          "value": "CL38-48-48-96",
+          "label": "프로필 타이밍",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        },
+        {
+          "key": "profileVoltage",
+          "value": "1.35 V",
+          "label": "6000MT/s 프로필 전압",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        },
+        {
+          "key": "moduleHeight",
+          "value": "32 mm",
+          "label": "방열판 포함 모듈 높이",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        },
+        {
+          "key": "memoryProfile",
+          "value": "Intel XMP 3.0",
+          "label": "공식 사양서 확인 프로필",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        },
+        {
+          "key": "rgb",
+          "value": "없음",
+          "label": "RGB 조명",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        },
+        {
+          "key": "color",
+          "value": "블랙",
+          "label": "방열판 색상",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Gaming/Data%20Sheet_NOX%20DDR5.pdf"
+        }
+      ]
+    },
+    {
+      "id": "curated-biwin-dw100-rgb-black-6000-cl28-48gb",
+      "expectedName": "BIWIN DW100 RGB 블랙 DDR5-6000 CL28 48GB(24GB×2)",
+      "checkedOn": "2026-12-02",
+      "headline": "24GB 두 개로 구성한 DDR5-6000 CL28 블랙 RGB 메모리 키트입니다.",
+      "advantage": "공식 주문표에서 총 48GB, 1Rx8, CL28-36-36-72, 1.4V를 확인했습니다. 해당 구성은 Intel XMP 3.0과 AMD EXPO 프로필을 지원합니다.",
+      "caution": "높이 50.24mm이므로 CPU 쿨러 간섭을 확인하세요. 6000MT/s는 프로필 활성화와 CPU·보드·BIOS 지원 조건을 확인해야 합니다. 제조사는 칩 구성이 달라질 수 있다고 안내하므로 특정 다이를 보장하지 않습니다. 국내 유통사와 보증 조건도 확인하세요.",
+      "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf",
+      "manufacturerPartNumber": "BXL54860DW1-D28FB",
+      "facts": [
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "capacity",
+          "value": "48",
+          "label": "키트 총용량(GB)",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "modules",
+          "value": "2",
+          "label": "모듈 수",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "speed",
+          "value": "6000",
+          "label": "프로필 전송률(MT/s)",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "latency",
+          "value": "28",
+          "label": "프로필 CAS 지연(CL)",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "timing",
+          "value": "CL28-36-36-72",
+          "label": "프로필 타이밍",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "profileVoltage",
+          "value": "1.4 V",
+          "label": "6000MT/s 프로필 전압",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "memoryRank",
+          "value": "1Rx8",
+          "label": "모듈 랭크",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "moduleHeight",
+          "value": "50.24 mm",
+          "label": "방열판 포함 모듈 높이",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "color",
+          "value": "블랙",
+          "label": "방열판 색상",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "rgb",
+          "value": "지원",
+          "label": "RGB 조명",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf"
+        },
+        {
+          "key": "memoryProfile",
+          "value": "Intel XMP 3.0 / AMD EXPO",
+          "label": "공식 사양서 확인 프로필",
+          "source": "https://cn.biwintech.com/wp-content/uploads/2025/02/BLACK-OPAL%E9%BB%91%E8%80%80%E7%B3%BB%E5%88%97-DW100%E5%86%85%E5%AD%98%E8%A7%84%E6%A0%BC%E4%B9%A6-RGB%E7%89%88%E6%9C%AC.pdf"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-ssd-kioxia-exceria-heatsink-2tb",
+      "expectedName": "키오시아 EXCERIA with Heatsink 2TB",
+      "checkedOn": "2026-12-02",
+      "headline": "방열판을 기본 장착한 2,048GB PCIe 4.0 x4 M.2 SSD입니다.",
+      "advantage": "BiCS FLASH TLC를 사용하며 제조사 최대 순차 읽기 6,200MB/s, 쓰기 4,900MB/s입니다. 해당 용량의 내구성 표기는 1,200TBW이며 데스크톱 PC와 PS5를 대상으로 안내됩니다.",
+      "caution": "방열판 포함 크기는 80.65×24.70×11.20mm이므로 장착 공간을 확인하세요. 최대 속도는 제조사 시험값으로 실제 작업 속도와 다를 수 있습니다. 보증은 5년과 SSD Utility 제품 잔여수명 0 중 먼저 도달한 시점까지입니다.",
+      "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html",
+      "manufacturerPartNumber": "LSC11K2T04G8",
+      "facts": [
+        {
+          "key": "capacity",
+          "value": "2048",
+          "label": "제조사 표기 용량(GB)",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        },
+        {
+          "key": "interface",
+          "value": "PCIe 4.0",
+          "label": "연결 규격",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        },
+        {
+          "key": "storageBus",
+          "value": "PCIe 4.0 x4 · NVMe 1.4",
+          "label": "인터페이스",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        },
+        {
+          "key": "formFactor",
+          "value": "M.2 2280",
+          "label": "제품 규격",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        },
+        {
+          "key": "nand",
+          "value": "BiCS FLASH TLC",
+          "label": "낸드",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        },
+        {
+          "key": "sequentialRead",
+          "value": "6200 MB/s",
+          "label": "제조사 최대 순차 읽기",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        },
+        {
+          "key": "sequentialWrite",
+          "value": "4900 MB/s",
+          "label": "제조사 최대 순차 쓰기",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        },
+        {
+          "key": "tbw",
+          "value": "1200 TBW",
+          "label": "제조사 표기 쓰기 내구성",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "5",
+          "label": "제조사 제한 보증(년)",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        },
+        {
+          "key": "heatsink",
+          "value": "기본 장착",
+          "label": "방열판",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        },
+        {
+          "key": "dimensions",
+          "value": "80.65 × 24.70 × 11.20 mm",
+          "label": "방열판 포함 최대 크기",
+          "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-heatsink.html"
+        }
+      ]
     }
   ]
 }

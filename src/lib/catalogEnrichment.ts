@@ -3,6 +3,8 @@ import type { CatalogProduct, ProductSource } from "./productCatalog";
 export type ReviewedProduct = {
   id: string; headline: string; advantage: string; caution: string; source: string;
   manufacturerPartNumber?: string;
+  checkedOn?: string;
+  expectedName?: string;
   facts: { key: string; value: string; label?: string; source?: string }[];
 };
 
@@ -11,9 +13,10 @@ export function enrichCatalogProducts(products: readonly CatalogProduct[], revie
   return products.map(product => {
     const entry = byId.get(product.id);
     if (!entry) return product;
+    if (entry.expectedName && entry.expectedName !== product.name) throw new Error(`REVIEWED_PRODUCT_NAME_MISMATCH: ${product.id}`);
     const source = (url: string): ProductSource => ({
       label: `${product.brand} ${product.name} 공식 자료`, url,
-      observedAt: `${review.checkedOn}T00:00:00+09:00`, kind: "manufacturer-specifications",
+      observedAt: `${entry.checkedOn ?? review.checkedOn}T00:00:00+09:00`, kind: "manufacturer-specifications",
     });
     const keys = new Set(entry.facts.map(fact => fact.key));
     const labels = new Set(entry.facts.map(fact => fact.label).filter(Boolean));

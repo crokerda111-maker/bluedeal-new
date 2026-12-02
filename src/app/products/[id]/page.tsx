@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { connection } from "next/server";
 import { CATALOG_PRODUCTS, getCatalogProduct } from "../../../lib/catalogData";
+import { productVerificationStatus } from "../../../lib/productVerificationStatus";
 import { catalogDate, PRODUCT_KIND_LABELS, productCategoryLabel } from "../../../lib/productCatalog";
 import type { ProductSource } from "../../../lib/productCatalog";
 import { pageMetadata } from "../../../lib/site";
@@ -81,7 +82,8 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
   const marketLinks = productMarketplaceLinks(product.id, offers);
   const affiliateCodes = await getOfferAffiliateCodes([...offers, ...marketLinks]);
   const sponsoredMarketLinks = marketLinks.filter(link => affiliateCodes.has(link.goCode));
-  const informationCheckedAt = [product.listObservedAt, ...product.sources.map(source => source.observedAt)].filter((value): value is string => Boolean(value)).sort((a, b) => Date.parse(b) - Date.parse(a))[0] ?? null;
+  const informationCheckedAt = product.sources.filter(source => /^manufacturer-(specifications|datasheet)$/.test(source.kind)).map(source => source.observedAt).filter((value): value is string => Boolean(value) && Number.isFinite(Date.parse(value!)) && Date.parse(value!) <= now).sort((a, b) => Date.parse(b) - Date.parse(a))[0] ?? null;
+  const verification = productVerificationStatus(offers, now);
   return <article className="space-y-6">
     <JsonLd data={{ "@context": "https://schema.org", "@type": "Product", name: product.name, description: product.description,
       url: `${SITE_URL}/products/${product.id}`, brand: { "@type": "Brand", name: product.brand },
@@ -229,7 +231,18 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
           <Link href="/evaluate" className="mt-3 inline-flex min-h-11 items-center text-sm text-cyan-200 underline">직접 확인한 구성 비용 계산하기</Link>
           <Link href={`/prices/${product.category}#${product.category === "fullpc" ? "fullpc-picks" : "today-pc"}`} className="block text-sm text-cyan-200 underline py-3">오늘의 가격·부품 구성 비교</Link>
         </section> : null}
-        <section className="bd-surface-md p-5 sm:p-6"><h2 className="text-lg font-semibold">확인 상태</h2><dl className="mt-4 space-y-4 text-sm"><div><dt className="text-white/60">항목 기준</dt><dd className="mt-1">{PRODUCT_KIND_LABELS[product.kind]}</dd></div><div><dt className="text-white/60">국내 판매·보증</dt><dd className="mt-1">{product.domesticState === "listing-observed" ? "판매 표기 확인 · 보증 조건 별도 확인" : "확인 필요"}</dd></div><div><dt className="text-white/60">정확한 제조사 품번</dt><dd className="mt-1">{product.manufacturerPartNumber ?? "확인 필요"}</dd></div><div><dt className="text-white/60">현재 가격·할인·재고</dt><dd className="mt-1">판매처 재확인 필요</dd></div><div><dt className="text-white/60">자료 확인일</dt><dd className="mt-1">{catalogDate(informationCheckedAt)}</dd></div></dl>{product.lifecycle === "listed-current" ? <p className="mt-5 text-xs leading-6 text-white/65">제조사 현행 목록에 포함된 항목입니다. 국내 판매 또는 재고 보유를 뜻하지 않습니다.</p> : null}</section>
+        <section className="bd-surface-md p-5 sm:p-6" data-product-verification><h2 className="text-lg font-semibold">확인 상태</h2>
+          <dl className="mt-4 space-y-4 text-sm">
+            <div><dt className="text-white/60">항목 기준</dt><dd className="mt-1">{PRODUCT_KIND_LABELS[product.kind]}</dd></div>
+            <div><dt className="text-white/60">국내 판매·보증</dt><dd className="mt-1">{product.domesticState === "listing-observed" ? "판매 표기 확인 · 보증 조건 별도 확인" : "확인 필요"}</dd></div>
+            <div><dt className="text-white/60">정확한 제조사 품번</dt><dd className="mt-1 break-words">{product.manufacturerPartNumber ?? (product.kind === "product-family" ? "제품군 기준 · 개별 모델 확인 필요" : "확인 필요")}</dd></div>
+            <div><dt className="text-white/60">판매처 가격 확인</dt><dd className="mt-1">{verification.price}{verification.priceCheckedAt ? <time className="mt-1 block text-xs text-white/65" dateTime={verification.priceCheckedAt}>최근 확인 {formatPriceTime(verification.priceCheckedAt)}</time> : null}</dd></div>
+            <div><dt className="text-white/60">판매처 재고 확인</dt><dd className="mt-1">{verification.stock}{verification.stockCheckedAt ? <time className="mt-1 block text-xs text-white/65" dateTime={verification.stockCheckedAt}>최근 확인 {formatPriceTime(verification.stockCheckedAt)}</time> : null}</dd></div>
+            <div><dt className="text-white/60">공식 사양 자료 최근 확인일</dt><dd className="mt-1">{catalogDate(informationCheckedAt)}</dd></div>
+          </dl>
+          <p className="mt-4 text-xs leading-6 text-white/65">가격·재고는 확인 시점의 기록으로 이후 달라질 수 있습니다. 쿠폰·카드 조건은 판매처별 표시를 확인하세요. 사양별 근거와 날짜는 아래 출처에서 확인할 수 있습니다.</p>
+          {product.lifecycle === "listed-current" ? <p className="mt-5 text-xs leading-6 text-white/65">제조사 현행 목록에 포함된 항목입니다. 국내 판매 또는 재고 보유를 뜻하지 않습니다.</p> : null}
+        </section>
         <section className="bd-surface-md p-5 sm:p-6"><h2 className="text-lg font-semibold">공식 자료·출처</h2><div className="mt-4"><Sources items={product.sources} /></div></section>
         {product.listings.length ? <section className="bd-surface-md p-5 sm:p-6"><h2 className="text-lg font-semibold">판매처 연결</h2><p className="mt-3 text-sm leading-7 text-white/70">가격 확인일과 옵션을 함께 확인해 주세요.</p><ul className="mt-4 space-y-3">{product.listings.map(listing => <li key={listing.id}><Link href={listingPriceHref(listing.pricePage)} className="inline-flex min-h-11 items-center text-sm text-cyan-200 underline">{listing.merchant} 등록 가격표 보기</Link><p className="break-words text-xs leading-6 text-white/60">{listing.seller}</p></li>)}</ul></section> : null}
       </aside>

@@ -42,7 +42,7 @@ export const productEditorialCheckedOn = data.checkedOn;
 export function getProductEditorial(id: string) {
   const previous = byCatalogId.get(id);
   const reviewed = growthReview.products.find(product => product.id === id);
-  return reviewed ? { ...previous, advantage: reviewed.advantage, caution: reviewed.caution, source: reviewed.source, checkedOn: growthReview.checkedOn } : previous;
+  return reviewed ? { ...previous, advantage: reviewed.advantage, caution: reviewed.caution, source: reviewed.source, checkedOn: (reviewed as { checkedOn?: string }).checkedOn ?? growthReview.checkedOn } : previous;
 }
 
 export function getProductPhoto(id: string) {
