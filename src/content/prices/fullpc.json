@@ -1,6 +1,6 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-02T07:16:00+09:00",
+  "updatedAt": "2026-12-02T09:00:51+09:00",
   "generatedAt": "2026-12-01T23:23:00+09:00",
   "items": [
     {
@@ -286,9 +286,9 @@
       "instantApplied": true,
       "officialUrl": null,
       "checkedAt": "2026-11-30T07:16:00+09:00",
-      "updatedAt": "2026-11-30T07:16:00+09:00",
-      "availability": "in-stock",
-      "availabilityCheckedAt": "2026-11-30T07:16:00+09:00"
+      "updatedAt": "2026-12-02T08:59:17+09:00",
+      "availability": "out-of-stock",
+      "availabilityCheckedAt": "2026-12-02T08:59:17+09:00"
     },
     {
       "id": "reviewed-fullpc-gmarket-4529465563-offer",
@@ -312,9 +312,9 @@
       "cardEndsOn": "2026-11-30",
       "officialUrl": null,
       "checkedAt": "2026-11-30T03:16:00+09:00",
-      "updatedAt": "2026-11-30T07:14:00+09:00",
+      "updatedAt": "2026-12-02T08:59:28+09:00",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-11-30T07:14:00+09:00"
+      "availabilityCheckedAt": "2026-12-02T08:59:28+09:00"
     },
     {
       "id": "reviewed-fullpc-11st-9000304399-offer",
@@ -501,22 +501,20 @@
       "seller": "(주)서린씨앤아이",
       "shippingFee": 0,
       "shippingNote": "기본 무료배송 · 배송지별 추가비는 주문 전 확인",
-      "priceNote": "수량 1 기본 구성의 할인 전 판매가입니다. 적립과 별도 이벤트 혜택은 차감하지 않았습니다.",
+      "priceNote": "수량 1 기본 구성의 판매가 3,599,900원에 G마켓 추가할인 287,990원이 적용됩니다. 배송 포함 일반 주문가는 3,311,910원입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-30T23:28:00+09:00",
-      "updatedAt": "2026-11-30T23:28:00+09:00",
+      "checkedAt": "2026-12-02T09:00:51+09:00",
+      "updatedAt": "2026-12-02T09:00:51+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-11-30T23:28:00+09:00",
-      "couponPrice": 3281910,
-      "couponNote": "G마켓 추가 할인 287,990원과 5% 중복 쿠폰 5,000원, 블랙프라이데이 50만원 이상 장바구니 쿠폰 25,000원을 적용한 표시가입니다.",
-      "cardPrice": 3131910,
-      "cardNote": "대상 5개 카드사 × 스마일페이 7%. 120만원 이상 결제 시 최대 15만원이며 11월 30일까지 일일 한도가 있습니다.",
+      "availabilityCheckedAt": "2026-12-02T09:00:51+09:00",
+      "couponPrice": 3306910,
+      "couponNote": "수량 1 일반 주문가 3,311,910원에 5% 중복 할인 쿠폰 5,000원이 추가 적용된 표시가입니다.",
+      "cardPrice": 3156910,
+      "cardNote": "중복 쿠폰 적용가에 대상 KB카드 × 스마일페이 7% 결제 할인(최대 15만원)이 적용된 표시가입니다. 쿠폰과 카드 적용 여부는 결제 전 확인하세요.",
       "cardRequiresCoupon": true,
-      "cardEndsOn": "2026-11-30",
       "instantPrice": 3311910,
       "instantNote": "수량 1 기준 G마켓 추가할인 287,990원 적용이 주문 요약에 표시됩니다.",
-      "instantApplied": true,
-      "couponEndsOn": "2026-11-30"
+      "instantApplied": true
     },
     {
       "id": "reviewed-fullpc-11st-9551096949-offer",

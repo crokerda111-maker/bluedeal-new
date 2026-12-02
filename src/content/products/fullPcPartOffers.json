@@ -731,5 +731,202 @@
     "source": "https://www.darkflash.co.kr/product/ellsworth-d31-pro-argb-%EB%B8%94%EB%9E%99/1012/",
     "checkedAt": "2026-11-30T06:32:11.781Z",
     "availabilityCheckedAt": "2026-11-30T06:32:11.781Z"
+  },
+  {
+    "slot": "cpu",
+    "model": "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)",
+    "quantity": 1,
+    "price": 450000,
+    "shipping": 3000,
+    "seller": "여운스토어G",
+    "source": "https://item.gmarket.co.kr/Item?goodscode=4568778642",
+    "availability": "in-stock",
+    "checkedAt": "2026-12-02T09:00:23+09:00",
+    "availabilityCheckedAt": "2026-12-02T09:00:23+09:00",
+    "goCode": "1pQp1Xfd4KYC3kvU",
+    "orderBenefits": {
+      "instantPrice": 405000,
+      "instantNote": "수량 1의 일반 주문 요약에 405,000원으로 표시됩니다.",
+      "instantApplied": true,
+      "cardPrice": 368550,
+      "cardNote": "지마켓 꼭 현대카드 × 스마일페이 결제 시 표시된 9% 추가 할인가입니다. 대상 결제수단과 적용 한도를 확인하세요."
+    }
+  },
+  {
+    "slot": "board",
+    "model": "GIGABYTE B650M K 피씨디렉트",
+    "quantity": 1,
+    "price": 134600,
+    "shipping": 2500,
+    "seller": "공식판매점o",
+    "source": "https://item.gmarket.co.kr/Item?goodscode=4090296224",
+    "availability": "in-stock",
+    "checkedAt": "2026-12-02T09:00:25+09:00",
+    "availabilityCheckedAt": "2026-12-02T09:00:25+09:00",
+    "orderBenefits": {
+      "instantPrice": 122490,
+      "instantNote": "G마켓 추가할인 12,110원이 수량 1 일반 주문 요약에 반영됩니다.",
+      "instantApplied": true,
+      "cardPrice": 111470,
+      "cardNote": "지마켓 꼭 현대카드 × 스마일페이 결제 시 표시된 9% 추가 할인가입니다. 대상 결제수단과 적용 한도를 확인하세요."
+    }
+  },
+  {
+    "slot": "ram",
+    "model": "Apacer DDR5-5600 CL46 32GB (16GB × 2)",
+    "quantity": 2,
+    "price": 358000,
+    "shipping": 2500,
+    "seller": "주식회사텐사",
+    "source": "https://www.11st.co.kr/products/9017493680",
+    "availability": "in-stock",
+    "checkedAt": "2026-12-02T08:59:00+09:00",
+    "availabilityCheckedAt": "2026-12-02T08:59:00+09:00",
+    "orderBenefits": {
+      "couponPrice": 680000,
+      "couponNote": "서린 유통 16GB 모듈 두 개 주문에서 쿠폰 36,000원 자동 적용 표시. 두 개 기본 배송비 2,500원. 회원별 적용 여부는 결제 전 확인하세요."
+    }
+  },
+  {
+    "slot": "storage",
+    "model": "AGI AI818 M.2 NVMe 서린 1TB",
+    "quantity": 1,
+    "price": 274000,
+    "shipping": 2500,
+    "seller": "(주)서린씨앤아이",
+    "source": "https://item.gmarket.co.kr/Item?goodsCode=4833975046",
+    "availability": "in-stock",
+    "checkedAt": "2026-12-02T09:00:27+09:00",
+    "availabilityCheckedAt": "2026-12-02T09:00:27+09:00",
+    "orderBenefits": {
+      "instantPrice": 249340,
+      "instantNote": "G마켓 추가할인 24,660원이 수량 1 일반 주문 요약에 반영됩니다.",
+      "instantApplied": true,
+      "cardPrice": 226900,
+      "cardNote": "지마켓 꼭 현대카드 × 스마일페이 결제 시 표시된 9% 추가 할인가입니다. 대상 결제수단과 적용 한도를 확인하세요."
+    }
+  },
+  {
+    "slot": "psu",
+    "model": "NEWZEN SKULL 850XM 풀모듈러 ATX 3.1 80 PLUS Gold 블랙",
+    "quantity": 1,
+    "price": 144000,
+    "shipping": 3000,
+    "seller": "인컴씨엔에스",
+    "source": "https://www.ssg.com/item/itemView.ssg?itemId=1000643298099",
+    "availability": "in-stock",
+    "checkedAt": "2026-12-02T09:00:56+09:00",
+    "availabilityCheckedAt": "2026-12-02T09:00:56+09:00",
+    "orderBenefits": {
+      "instantPrice": 138020,
+      "instantNote": "수량 1에 즉시할인 5,980원 표시. 일부 회원에게만 적용될 수 있어 일반 주문가 합계에서는 144,000원을 사용합니다.",
+      "instantEndsAt": "2026-12-07T04:00:00+09:00"
+    }
+  },
+  {
+    "slot": "cooler",
+    "model": "Thermalright Peerless Assassin 120 SE ARGB 서린",
+    "quantity": 1,
+    "price": 45900,
+    "shipping": 2500,
+    "seller": "(주)서린씨앤아이",
+    "source": "https://item.gmarket.co.kr/Item?goodsCode=3517231669",
+    "availability": "in-stock",
+    "checkedAt": "2026-12-02T09:00:39+09:00",
+    "availabilityCheckedAt": "2026-12-02T09:00:39+09:00",
+    "orderBenefits": {
+      "instantPrice": 41770,
+      "instantNote": "G마켓 추가할인 4,130원이 수량 1 일반 주문 요약에 반영됩니다. 이 상품 한 개는 카드 혜택 최소 주문금액 7만원 미만입니다.",
+      "instantApplied": true
+    }
+  },
+  {
+    "slot": "case",
+    "model": "LIAN LI LANCOOL 207 블랙",
+    "quantity": 1,
+    "price": 109000,
+    "shipping": 2500,
+    "seller": "(주)서린씨앤아이",
+    "source": "https://item.gmarket.co.kr/Item?goodsCode=4206767305",
+    "availability": "in-stock",
+    "checkedAt": "2026-12-02T08:58:05+09:00",
+    "availabilityCheckedAt": "2026-12-02T08:58:05+09:00",
+    "orderBenefits": {
+      "instantPrice": 99190,
+      "instantNote": "G마켓 추가할인 9,810원이 수량 1 일반 주문 요약에 반영됩니다.",
+      "instantApplied": true,
+      "cardPrice": 90270,
+      "cardNote": "지마켓 꼭 현대카드 × 스마일페이 결제 시 표시된 9% 추가 할인가입니다. 대상 결제수단과 적용 한도를 확인하세요."
+    }
+  },
+  {
+    "slot": "gpu",
+    "model": "GIGABYTE Radeon RX 9070 XT GAMING OC D6 16GB",
+    "quantity": 1,
+    "price": 1466000,
+    "shipping": 0,
+    "seller": "컴퓨존",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1219657",
+    "availability": "in-stock",
+    "checkedAt": "2026-12-02T08:58:29+09:00",
+    "availabilityCheckedAt": "2026-12-02T08:58:29+09:00",
+    "option": "블랙 · 피씨디렉트 · 수량 1"
+  },
+  {
+    "slot": "gpu",
+    "model": "Leadtek WinFast RTX 5060 Ti HURRICANE D7 16GB",
+    "source": "https://itempage3.auction.co.kr/detailview.aspx?ItemNo=F549264055",
+    "seller": "서린씨앤아이",
+    "availability": "in-stock",
+    "quantity": 1,
+    "price": 880000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-02T08:58:05+09:00",
+    "availabilityCheckedAt": "2026-12-02T08:58:05+09:00"
+  },
+  {
+    "slot": "ram",
+    "model": "GeIL PRISTINE V DDR5-5200 CL42 32GB (16GB × 2)",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1050615",
+    "seller": "컴퓨존",
+    "availability": "in-stock",
+    "quantity": 2,
+    "price": 332560,
+    "shipping": 2500,
+    "checkedAt": "2026-12-02T08:59:51+09:00",
+    "availabilityCheckedAt": "2026-12-02T08:59:51+09:00"
+  },
+  {
+    "slot": "psu",
+    "model": "NEWZEN SKULL 650EM 80PLUS Bronze ATX 3.1 블랙",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0059138354",
+    "seller": "페이코리아",
+    "availability": "in-stock",
+    "quantity": 1,
+    "price": 59600,
+    "shipping": 3000,
+    "checkedAt": "2026-12-02T08:57:26+09:00",
+    "availabilityCheckedAt": "2026-12-02T08:57:26+09:00",
+    "orderBenefits": {
+      "instantPrice": 59000,
+      "instantNote": "수량 1 일반 주문 요약에 59,000원이 표시됩니다.",
+      "instantApplied": true,
+      "cardPrice": 53100,
+      "cardStartsOn": "2026-12-01",
+      "cardEndsOn": "2026-12-31",
+      "cardNote": "롯데·삼성 대상 카드 10% 즉시할인 5,900원 표시. 주문/결제 단계에서 카드 혜택 선택이 필요합니다. 12월 31일까지 장바구니 기준 1회 할인·적립 최대 20만원입니다."
+    }
+  },
+  {
+    "slot": "psu",
+    "model": "Cooler Master MWE Gold 850 V3 (블랙)",
+    "source": "https://www.ssg.com/item/itemView.ssg?itemId=1000647032573",
+    "seller": "주식회사 브라보세컨즈",
+    "availability": "in-stock",
+    "quantity": 1,
+    "price": 99000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-02T09:00:06+09:00",
+    "availabilityCheckedAt": "2026-12-02T09:00:06+09:00"
   }
 ]
