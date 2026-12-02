@@ -11,6 +11,8 @@ import { priceBenefits } from "../lib/priceBenefits";
 import FullPcSpotlights from "./FullPcSpotlights";
 import { fmtWon, formatPriceTime } from "./PriceOffer";
 import ProductPhoto from "./ProductPhoto";
+import { pageQueryHref } from "../lib/pricePagination";
+import type { SearchQuery } from "../lib/productFilters";
 
 const fullBoard = "/prices/fullpc";
 
@@ -87,7 +89,7 @@ function PcCard({ row, now, affiliate, home, movement }: { row: FullPcBoardRow; 
 }
 
 export default async function MarketplaceFullPcPicks({
-  items, now, home = false, kind = "fullpc", selectedGroup, selectedTier, budgetInput = "",
+  items, now, home = false, kind = "fullpc", selectedGroup, selectedTier, budgetInput = "", query = {},
 }: {
   items: readonly PriceItem[];
   now: number;
@@ -96,6 +98,7 @@ export default async function MarketplaceFullPcPicks({
   selectedGroup?: string;
   selectedTier?: string;
   budgetInput?: string;
+  query?: SearchQuery;
 }) {
   const half = kind === "halfpc";
   const category = half ? "반본체" : "완본체";
@@ -108,8 +111,17 @@ export default async function MarketplaceFullPcPicks({
   const budget = parsePcBudget(budgetInput);
   const results = budget ? marketPcsUnderBudget(selection, budget, now) : null;
   const visibleGroups = results ? groupMarketPcs(results.priced) : groupMarketPcs(selection);
+  const leader = results?.gaming[0];
+  const orderedGroups = leader ? visibleGroups.sort((a, b) => Number(b.rows.includes(leader)) - Number(a.rows.includes(leader))) : visibleGroups;
+  const totalGroupPages = Math.max(1, Math.ceil(orderedGroups.length / 4));
+  const rawPage = typeof query.pcPage === "string" ? query.pcPage : "1";
+  const groupPage = Math.min(totalGroupPages, /^\d{1,6}$/.test(rawPage) ? Math.max(1, Number(rawPage)) : 1);
+  const groupsToShow = orderedGroups.slice((groupPage - 1) * 4, groupPage * 4);
   const spotlights = home ? homeMarketPcs(rows.filter(row => getFullPcPhoto(row.product.id)), now) : [];
-  const displayedRows = home ? spotlights : visibleGroups.flatMap(group => group.rows);
+  const recent = home && !spotlights.length ? rows.filter(row => !row.unavailable && row.offer && row.total !== null &&
+    Date.parse(row.offer.checkedAt ?? "") <= now && now - Date.parse(row.offer.checkedAt ?? "") <= 7 * 86_400_000)
+    .sort((a, b) => Date.parse(b.offer!.checkedAt!) - Date.parse(a.offer!.checkedAt!)).slice(0, 3) : [];
+  const displayedRows = home ? (spotlights.length ? spotlights : recent) : groupsToShow.flatMap(group => group.rows);
   const recommendable = displayedRows.flatMap(row => row.recommendation && row.offer ? [row.offer] : []);
   const hasRanks = !home && displayedRows.some(row => row.placement);
   if (recommendable.length || hasRanks) await connection();
@@ -117,30 +129,28 @@ export default async function MarketplaceFullPcPicks({
     recommendable.length ? getOfferAffiliateCodes(recommendable) : new Set<string>(),
     hasRanks ? previousFullPcRanks(now) : new Map(),
   ]);
-  const Heading = home ? "h1" : "h2";
+  const Heading = "h2";
   const card = (row: FullPcBoardRow) => {
     const old = previousRanks.get(row.product.id);
     const movement = old && row.placement && old.comparison === row.comparison && old.mode === row.placement.mode
       ? old.rank - row.placement.rank : undefined;
     return <PcCard key={row.product.id} row={row} now={now} affiliate={affiliateCodes.has(row.offer?.goCode ?? "")} home={home} movement={movement} />;
   };
-  const leader = results?.gaming[0];
-  const groupsToShow = leader ? visibleGroups.sort((a, b) => Number(b.rows.includes(leader)) - Number(a.rows.includes(leader))) : visibleGroups;
 
   return (
     <section id={section} aria-labelledby={section + "-title"} className="bd-surface scroll-mt-24 space-y-5 p-5 sm:p-7">
       <header className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <Heading id={section + "-title"} className="text-3xl font-semibold tracking-tight sm:text-4xl">{home ? "오늘의 완본체 베스트" : category + " 조합·예산 비교"}</Heading>
+          <Heading id={section + "-title"} className="text-2xl font-semibold tracking-tight sm:text-3xl">{home ? spotlights.length ? "오늘의 완본체 베스트" : "최근 확인한 완본체" : category + " 조합·예산 비교"}</Heading>
           <p className="mt-2 max-w-3xl text-sm leading-6 text-white/80">
-            {home ? "서로 다른 CPU·그래픽카드 조합을 한눈에 비교하세요." : half
+            {home ? spotlights.length ? "서로 다른 CPU·그래픽카드 조합을 한눈에 비교하세요." : "가격 확인일과 기본 구성을 먼저 살펴보세요. 구성·가격 검증이 끝나지 않은 상품은 추천 순위에 넣지 않습니다." : half
               ? "CPU 조합과 가격을 보고, 장착할 그래픽카드에 맞는 파워와 케이스를 확인하세요."
               : "CPU와 그래픽카드 조합을 선택하거나 예산으로 검색하세요. 배송비를 포함하고 쿠폰·카드 할인은 별도로 표시합니다."}
           </p>
         </div>
         {home ? <div className="flex flex-wrap items-center gap-x-3">
           <Link prefetch={false} href={fullBoard + "#fullpc-picks"} className="inline-flex min-h-11 shrink-0 items-center rounded-xl bg-cyan-200 px-4 text-sm font-semibold text-slate-950 hover:bg-cyan-100">
-            완본체 조합·예산 비교 →
+            완본체 조합·예산 비교
           </Link>
           <Link prefetch={false} href="/prices/halfpc#today-pc" className="inline-flex min-h-11 items-center text-sm text-cyan-100 underline underline-offset-4">반본체 비교</Link>
         </div> : null}
@@ -151,8 +161,8 @@ export default async function MarketplaceFullPcPicks({
       </p> : null}
 
       {home ? <>
-        {spotlights.length ? <FullPcSpotlights cards={spotlights.map(row => ({ key: pcMarketGroup(row).key, card: card(row) }))} /> :
-          <p className="text-sm text-white/75">오늘 부품 구성과 가격을 검증해 추천할 완본체가 아직 없습니다.</p>}
+        {spotlights.length ? <FullPcSpotlights cards={spotlights.map(row => ({ key: pcMarketGroup(row).key, card: card(row) }))} /> : recent.length ?
+          <ul className="divide-y divide-white/10">{recent.map(card)}</ul> : <div className="space-y-3 text-base leading-7 text-white/80"><p>현재 추천 기준을 충족한 완본체가 없습니다. 구매 조건을 먼저 살펴보고 예산에 맞는 구성을 비교해 보세요.</p><Link href="/guides/prebuilt-vs-diy-total-cost" className="inline-flex min-h-11 items-center text-cyan-200 underline">완본체와 직접 조립 비교 가이드</Link></div>}
       </> : <>
         <form action={route + "#" + section} method="get" className="grid gap-3 rounded-xl border border-white/15 bg-slate-950/30 p-4 sm:grid-cols-[minmax(10rem,1fr)_minmax(10rem,1.4fr)_auto] sm:items-end">
           <div className="min-w-0">
@@ -207,6 +217,11 @@ export default async function MarketplaceFullPcPicks({
             {rest.length ? <ul className="divide-y divide-white/10">{rest.map(card)}</ul> : null}
           </details>;
         })}
+        {totalGroupPages > 1 ? <nav aria-label="PC 조합 페이지" className="flex flex-wrap items-center justify-center gap-3 text-sm">
+          {groupPage > 1 ? <Link href={pageQueryHref(route, query, "pcPage", groupPage - 1, section)} className="inline-flex min-h-11 items-center rounded-xl border border-white/20 px-4">이전 조합</Link> : null}
+          <span className="text-white/75">조합 {groupPage}/{totalGroupPages} 페이지</span>
+          {groupPage < totalGroupPages ? <Link href={pageQueryHref(route, query, "pcPage", groupPage + 1, section)} className="inline-flex min-h-11 items-center rounded-xl border border-white/20 px-4">다음 조합</Link> : null}
+        </nav> : null}
         {!half ? <p className="text-xs leading-5 text-white/70">가격 점수는 동일 부품 8종의 당일 배송 포함 개별 구매가와 완본체의 배송 포함 기본가를 비교해 계산합니다.</p> : null}
       </>}
     </section>

@@ -11,6 +11,9 @@ import CpuReferenceGuide from "../../../components/CpuReferenceGuide";
 import GpuReferenceGuide from "../../../components/GpuReferenceGuide";
 import { filterPrices, readPriceFilters } from "../../../lib/priceFilters";
 import { pageMetadata } from "../../../lib/site";
+import { listingSearchMetadata } from "../../../lib/searchMetadata";
+import GuideCards from "../../../components/GuideCards";
+import { priceRecordPage, pageQueryHref } from "../../../lib/pricePagination";
 import { getOfferAffiliateCodes } from "../../../lib/affiliateStore";
 import { CATALOG_SUMMARY, CATALOG_PRODUCTS } from "../../../lib/catalogData";
 import PriceCatalogSection from "../../../components/PriceCatalogSection";
@@ -38,12 +41,12 @@ export async function generateMetadata({ params, searchParams }: PricePageProps)
   if (!category) return pageMetadata("상품·가격비교 | BLUEDEAL", "가격 카테고리를 찾을 수 없습니다.", undefined, true);
   const { data } = await getPriceView(category.key);
   const query = await searchParams;
-  const filtered = Object.values(query).some(value => Array.isArray(value) ? value.some(Boolean) : Boolean(value));
+  const search = listingSearchMetadata(`/prices/${category.key}`, query, Math.ceil(CATALOG_SUMMARY.categoryCounts[category.key] / 12));
   const title = category.key === "fullpc" ? "완본체 추천·판매처 가격비교" : category.title;
   const description = category.key === "fullpc"
     ? "오픈마켓 완본체의 CPU·그래픽카드와 메인보드·파워를 확인하고, 배송비 포함 가격과 구매 조건을 비교하세요."
     : `${category.description} 상품가·배송비·판매자·확인 시각을 함께 비교하세요.`;
-  return pageMetadata(`${title} | BLUEDEAL`, description, `/prices/${category.key}`, filtered || !data.items.length);
+  return pageMetadata(`${title} | BLUEDEAL`, description, search.canonical, search.filtered || !data.items.length, true);
 }
 
 function pct(value?: number | null) {
@@ -86,7 +89,9 @@ export default async function PricesCategoryPage({ params, searchParams }: Price
   const results = searchProducts(products, offersById, productFilters, items);
   const matchedOffers = indexProductOffers(products, items);
   const canonicalQuery = { ...query, q: productFilters.q, lifecycle: productFilters.lifecycle };
-  const affiliateCodes = await getOfferAffiliateCodes(items);
+  const records = priceRecordPage(items, query);
+  const hasHistory = records.items.some(item => item.low7d != null || item.low30d != null || item.change24hPct != null);
+  const affiliateCodes = await getOfferAffiliateCodes(records.items);
   const retailCount = (distributorReview.retailCategoryCounts as Record<string, number>)[category.key] ?? 0;
   const hasPurchaseLinks = items.some(item => Boolean(item.goCode));
   const reportHref = `/contact/write?from=prices&cat=${encodeURIComponent(category.shortTitle)}`;
@@ -112,7 +117,7 @@ export default async function PricesCategoryPage({ params, searchParams }: Price
         <MarketplaceFullPcPicks items={data.items} now={now} kind={category.key}
           selectedGroup={typeof query.pc === "string" ? query.pc.slice(0, 80) : undefined}
           selectedTier={category.key === "fullpc" && typeof query.pcTier === "string" ? query.pcTier : undefined}
-          budgetInput={typeof query.pcBudget === "string" ? query.pcBudget.slice(0, 24) : ""} /> : null}
+          budgetInput={typeof query.pcBudget === "string" ? query.pcBudget.slice(0, 24) : ""} query={query} /> : null}
       <div className="bd-surface-md p-4 text-sm leading-relaxed text-white/75">
         <p>등록 항목 <b className="text-cyan-200">{CATALOG_SUMMARY.categoryCounts[category.key]}개</b> · 판매처 가격 기록 <b className="text-cyan-200">{data.items.length}건</b></p>
         <nav aria-label="분류 내 바로가기" className="mt-2 flex flex-wrap gap-4 text-cyan-200"><a href="#registered-products" className="inline-flex min-h-11 items-center underline">등록 상품·특징</a><a href="#price-records" className="inline-flex min-h-11 items-center underline">판매처 가격 기록</a></nav>
@@ -155,7 +160,7 @@ export default async function PricesCategoryPage({ params, searchParams }: Price
       {category.key === "hdd" ? <p className="rounded-xl border border-cyan-200/20 bg-cyan-200/5 p-4 text-sm leading-relaxed text-white/75">{hddReviewSummary.reviewedOn} KST 기준, SSD 분류에서 분리한 HDD·NAS 후보 {hddReviewSummary.reviewedPosts}건을 검토했습니다. WD 공식 데이터시트의 품번별 표를 대조한 HDD {hddReviewSummary.manufacturerModels}개를 등록했으며 현재 구매가 기록은 {data.items.length}건입니다. NAS 본체·다개입 패키지·검색 대표 상품의 금액을 HDD 단품 가격으로 사용하지 않았습니다. 기존 접근 제한 {hddReviewSummary.restrictedPosts}건은 재시도하지 않았고 국내 판매·배송·할인·유통사 보증은 추가 확인이 필요합니다.</p> : null}
       {category.key === "fullpc" ? <p className="text-sm leading-relaxed text-white/70">선택형 판매번호 {pcOptionReviewSummary.reviewedMerchantPages}개를 후속 확인해 기본 선택·수량1 가격 {pcOptionReviewSummary.verifiedQuotes}건을 추가했습니다. 기본 RAM·SSD 옵션이 품절인 {pcOptionReviewSummary.defaultOptionUnavailable}건은 현재 구매가에 넣지 않았습니다. 선택한 부품명·OS 포함 범위는 각 상품에서 확인하세요. ‘변경없음’ 표기만으로 정확한 부품 품번을 확정하지 않습니다.</p> : null}
       {category.key === "fullpc" ? <p className="text-sm leading-relaxed text-white/70">{pcFollowupReviewSummary.reviewedOn} KST에 남은 수량 합계 미확인 판매처 {pcFollowupReviewSummary.reviewedMerchantPages}건을 추가 검토해 선택 색상·수량1 쿠폰 합계 {pcFollowupReviewSummary.verifiedQuotes}건을 연결했습니다. 판매처 부품표 {pcFollowupReviewSummary.sellerComponentRows}종을 확인한 {pcFollowupReviewSummary.pendingMerchantIdentity}건은 판매 주체·OS·보증 추가 확인이 남아 새 구매가를 등록하지 않았습니다. <Link href="/products/reviewed-mixed-fullpc-himart-0058108391" className="text-cyan-200 underline underline-offset-4">부품표와 남은 확인사항 보기 →</Link></p> : null}
-      <p className="text-sm text-white/70">전체 {data.items.length}개 중 <b className="text-white">{items.length}개</b> 표시 · 배송비 미확인 상품은 포함 금액 정렬에서 뒤에 표시하며, 품절 상품의 이전 기록은 모든 정렬에서 마지막에 표시합니다.</p>
+      <p className="text-sm text-white/70">검색된 가격 기록 {items.length}건 중 <b className="text-white">{records.items.length}건</b> 표시 · {records.page}/{records.totalPages} 페이지. 배송비 미확인과 품절 이전 기록은 뒤에 표시합니다.</p>
       <p className="text-xs leading-relaxed text-white/65">같은 모델도 판매처별로 별도 집계합니다. 색상·구성·유통사·보증 조건을 함께 확인해 비교하세요.</p>
 
       {items.length === 0 ? (
@@ -165,15 +170,15 @@ export default async function PricesCategoryPage({ params, searchParams }: Price
       ) : (
         <>
           <div className="space-y-4 md:hidden">
-            {items.map((item) => (
+            {records.items.map((item) => (
               <article key={item.id} aria-label={item.name} className="bd-surface-md space-y-4 p-5">
                 <ProductInfo item={item} officialLabel={category.key === "gpu" ? "GPU 공식 사양" : "공식 사양"} />
                 <PriceAmount item={item} now={now} />
-                <dl className="grid grid-cols-3 gap-2 border-t border-white/10 pt-4 text-xs">
+                {hasHistory ? <dl className="grid grid-cols-3 gap-2 border-t border-white/10 pt-4 text-xs">
                   <div><dt className="text-white/60">24시간 변동</dt><dd className="mt-1 text-white/80">{pct(item.change24hPct)}</dd></div>
                   <div><dt className="text-white/60">7일 관측 최저</dt><dd className="mt-1 text-white/80">{typeof item.low7d === "number" ? fmtWon(item.low7d) : "기록 대기"}</dd></div>
                   <div><dt className="text-white/60">30일 관측 최저</dt><dd className="mt-1 text-white/80">{typeof item.low30d === "number" ? fmtWon(item.low30d) : "기록 대기"}</dd></div>
-                </dl>
+                </dl> : null}
                 <PurchaseLink item={item} affiliate={affiliateCodes.has(item.goCode ?? "")} />
               </article>
             ))}
@@ -181,26 +186,26 @@ export default async function PricesCategoryPage({ params, searchParams }: Price
 
           <div className="bd-surface-md hidden md:block">
             <div className="overflow-x-auto rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300" tabIndex={0} role="region" aria-label={`${category.shortTitle} 가격 비교표, 가로 스크롤 가능`}>
-              <table className="w-full min-w-[1060px] text-sm">
-                <caption className="sr-only">확인한 {category.shortTitle} 판매 상품 {items.length}개. 가격과 배송비는 원화 기준입니다.</caption>
+              <table className={`w-full ${hasHistory ? "min-w-[1060px]" : "min-w-[640px]"} text-sm`}>
+                <caption className="sr-only">이 페이지의 {category.shortTitle} 판매 상품 {records.items.length}개. 가격과 배송비는 원화 기준입니다.</caption>
                 <thead className="bg-white/5 text-white/70">
                   <tr>
                     <th scope="col" className="w-72 px-4 py-3 text-left font-medium">제품 · 판매자</th>
                     <th scope="col" className="w-64 px-4 py-3 text-left font-medium">확인 시점 가격</th>
-                    <th scope="col" className="px-3 py-3 text-right font-medium">24시간 변동</th>
+                    {hasHistory ? <><th scope="col" className="px-3 py-3 text-right font-medium">24시간 변동</th>
                     <th scope="col" className="px-3 py-3 text-right font-medium">7일 관측 최저</th>
-                    <th scope="col" className="px-3 py-3 text-right font-medium">30일 관측 최저</th>
+                    <th scope="col" className="px-3 py-3 text-right font-medium">30일 관측 최저</th></> : null}
                     <th scope="col" className="px-4 py-3 text-right font-medium">판매처</th>
                   </tr>
                 </thead>
                 <tbody>
-                  {items.map((item) => (
+                  {records.items.map((item) => (
                     <tr key={item.id} id={item.id} className="scroll-mt-24 border-t border-white/10 align-top">
                       <th scope="row" className="px-4 py-5 text-left font-normal"><ProductInfo item={item} officialLabel={category.key === "gpu" ? "GPU 공식 사양" : "공식 사양"} /></th>
                       <td className="px-4 py-5"><PriceAmount item={item} now={now} /></td>
-                      <td className="whitespace-nowrap px-3 py-5 text-right text-white/70">{pct(item.change24hPct)}</td>
+                      {hasHistory ? <><td className="whitespace-nowrap px-3 py-5 text-right text-white/70">{pct(item.change24hPct)}</td>
                       <td className="whitespace-nowrap px-3 py-5 text-right text-white/70">{typeof item.low7d === "number" ? fmtWon(item.low7d) : "기록 대기"}</td>
-                      <td className="whitespace-nowrap px-3 py-5 text-right text-white/70">{typeof item.low30d === "number" ? fmtWon(item.low30d) : "기록 대기"}</td>
+                      <td className="whitespace-nowrap px-3 py-5 text-right text-white/70">{typeof item.low30d === "number" ? fmtWon(item.low30d) : "기록 대기"}</td></> : null}
                       <td className="px-4 py-5 text-right"><PurchaseLink item={item} affiliate={affiliateCodes.has(item.goCode ?? "")} /></td>
                     </tr>
                   ))}
@@ -208,7 +213,12 @@ export default async function PricesCategoryPage({ params, searchParams }: Price
               </table>
             </div>
           </div>
-          <p className="text-xs leading-relaxed text-white/60">상품가 관측 기록 기준입니다. 24시간 전후의 비교 기록이 없거나 7일·30일의 기록 기간을 채우지 못하면 ‘기록 대기’로 표시합니다. 기록 사이의 가격 변동은 반영되지 않을 수 있습니다.</p>
+          <p className="text-sm leading-6 text-white/70">실제 가격 관측을 누적하고 있습니다. 7일·30일 최저는 해당 기간의 날짜별 관측이 모인 뒤 표시합니다. 관측 사이의 변동은 반영되지 않을 수 있습니다.</p>
+          {records.totalPages > 1 ? <nav aria-label="판매처 가격 기록 페이지" className="flex flex-wrap items-center justify-center gap-3">
+            {records.page > 1 ? <Link href={pageQueryHref(`/prices/${category.key}`, query, "recordPage", records.page - 1, "price-records")} className="inline-flex min-h-11 items-center rounded-xl border border-white/20 px-4 text-sm">이전 가격 기록</Link> : null}
+            <span className="text-sm text-white/75">{records.page} / {records.totalPages}</span>
+            {records.page < records.totalPages ? <Link href={pageQueryHref(`/prices/${category.key}`, query, "recordPage", records.page + 1, "price-records")} className="inline-flex min-h-11 items-center rounded-xl border border-white/20 px-4 text-sm">다음 가격 기록</Link> : null}
+          </nav> : null}
         </>
       )}
 
@@ -218,6 +228,7 @@ export default async function PricesCategoryPage({ params, searchParams }: Price
         query.reference === "compuzone" ? <DailyPcComparison kind="fullpc" now={now} />
         : <Link prefetch={false} href="/prices/fullpc?reference=compuzone#today-pc" className="inline-flex min-h-11 items-center text-sm text-white/75 underline underline-offset-4 hover:text-white">컴퓨존 가격·구성 참고자료</Link>
       ) : null}
+      <section className="space-y-4"><h2 className="text-xl font-semibold">관련 구매 가이드</h2><GuideCards category={category.key} /></section>
       {category.key === "cpu" ? <CpuReferenceGuide /> : null}
       {category.key === "gpu" ? <GpuReferenceGuide /> : null}
 

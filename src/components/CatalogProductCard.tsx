@@ -33,7 +33,7 @@ export default function CatalogProductCard({ product, offers, marketLinks = [], 
       {options && options.length > 1 ? <span className="mt-2 block text-xs text-cyan-200">제조사 옵션 {options.length}개 · 사진 보기</span> : null}
     </Link> : null}
     <p className="mt-4 text-xs text-white/60">{product.brand}</p>
-    <h3 className="mt-2 break-words text-base font-semibold leading-7"><Link href={`/products/${product.id}`} className="hover:text-cyan-100">{product.name}</Link></h3>
+    <h3 className="mt-2 break-words text-base font-semibold leading-7"><Link href={`/products/${product.id}`} className="block min-h-11 hover:text-cyan-100">{product.name}</Link></h3>
     {highlights.length ? <dl className="mt-3 flex flex-wrap gap-2">{highlights.map(({ key, label, value }) => <div key={key} className="rounded-lg bg-white/5 px-2.5 py-1.5 text-xs">
       <dt className="text-white/65">{label}</dt><dd className="mt-0.5 font-medium text-cyan-100">{value}</dd>
     </div>)}</dl> : null}

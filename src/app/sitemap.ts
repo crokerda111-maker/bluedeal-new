@@ -9,6 +9,7 @@ import { getReviewedMarketplaceFullPcs } from "../lib/marketFullPc";
 import { GMARKET_BLACK_FRIDAY } from "../lib/gmarketBlackFriday";
 import { listOnlinePostsByBoard } from "../lib/onlinePosts";
 import { validPostPageId } from "../lib/postPage";
+import { GUIDE_POSTS } from "../content/guides";
 
 export const dynamic = "force-dynamic";
 
@@ -32,13 +33,15 @@ async function publicPostUrls(): Promise<MetadataRoute.Sitemap> {
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   if (process.env.VERCEL_ENV === "preview") return [];
-  const paths = ["/", "/about", "/community-policy", "/it", "/community", "/prices", "/evaluate", "/events", GMARKET_BLACK_FRIDAY.path, ...COMMUNITY_BOARDS.map(board => `/community/${board.slug}`)];
+  const paths = ["/", "/about", "/community-policy", "/it", "/community", "/prices", "/evaluate", "/events", "/guides", GMARKET_BLACK_FRIDAY.path, ...COMMUNITY_BOARDS.map(board => `/community/${board.slug}`)];
   return [
     ...paths.map(path => ({ url: `${SITE_URL}${path}` })),
+    ...GUIDE_POSTS.map(guide => ({ url: `${SITE_URL}/guides/${guide.slug}`, lastModified: guide.checkedOn })),
     ...PRICE_CATEGORIES.flatMap(category => {
       const data = getLocalPrices(category.key);
       if (!data.items.length) return [];
-      return [{ url: `${SITE_URL}/prices/${category.key}`, ...(data.updatedAt ? { lastModified: data.updatedAt } : {}) }];
+      const pages = Math.max(1, Math.ceil(CATALOG_PRODUCTS.filter(product => product.category === category.key).length / 12));
+      return Array.from({ length: pages }, (_, index) => ({ url: `${SITE_URL}/prices/${category.key}${index ? `?page=${index + 1}` : ""}`, ...(data.updatedAt ? { lastModified: data.updatedAt } : {}) }));
     }),
     ...getReviewedMarketplaceFullPcs().map(({ product, review }) => ({
       url: `${SITE_URL}/products/${product.id}`,

@@ -76,15 +76,15 @@ function DealCard({ post, now }: { post: Post; now: number }) {
   );
 }
 
-export default function HotdealBoard() {
+export default function HotdealBoard({ initialPosts, initialNextCursor = null, initialNow = 0, initialFailure = false }: { initialPosts?: Post[]; initialNextCursor?: string | null; initialNow?: number; initialFailure?: boolean } = {}) {
   const [tab, setTab] = useState<Tab>("all");
   const [query, setQuery] = useState("");
-  const [posts, setPosts] = useState<Post[]>([]);
-  const [nextCursor, setNextCursor] = useState<string | null>(null);
+  const [posts, setPosts] = useState<Post[]>(initialPosts ?? []);
+  const [nextCursor, setNextCursor] = useState<string | null>(initialNextCursor);
   const [historyState, setHistoryState] = useState<"idle" | "loading" | "error" | "stale">("idle");
-  const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
+  const [status, setStatus] = useState<"loading" | "ready" | "error">(initialFailure ? "error" : initialPosts ? "ready" : "loading");
   const [attempt, setAttempt] = useState(0);
-  const [now, setNow] = useState(0);
+  const [now, setNow] = useState(initialNow);
 
   useEffect(() => {
     if (window.location.hash !== "#coupang-low") return;
@@ -94,7 +94,7 @@ export default function HotdealBoard() {
 
   useEffect(() => {
     let cancelled = false;
-    apiListHotdealPage().then(({ posts, nextCursor }) => {
+    if (initialPosts === undefined || attempt > 0) apiListHotdealPage().then(({ posts, nextCursor }) => {
       if (cancelled) return;
       setPosts(posts.filter(post => !post.isPrivate));
       setNextCursor(nextCursor);
@@ -103,7 +103,7 @@ export default function HotdealBoard() {
     }).catch(() => { if (!cancelled) setStatus("error"); });
     const clock = window.setInterval(() => setNow(Date.now()), 30_000);
     return () => { cancelled = true; window.clearInterval(clock); };
-  }, [attempt]);
+  }, [attempt, initialPosts]);
 
   async function loadOlder() {
     if (!nextCursor || historyState === "loading") return;

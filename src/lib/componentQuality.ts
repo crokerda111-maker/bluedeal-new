@@ -202,3 +202,15 @@ export function assessComponentQuality(product: CatalogProduct) {
   return { criteria, exact, points, checked, max: points + criteria.length - checked,
     score: exact && checked === criteria.length ? points : null };
 }
+
+export function componentEvidenceLabel(value: string, criterion = "") {
+  if (value === "present") return "있음";
+  if (value === "absent") return "없음";
+  if (value === "unknown") return "확인 필요";
+  if (/^\d+(?:\.\d+)?$/.test(value)) {
+    if (/용량|그래픽 메모리/.test(criterion)) return `${value}GB`;
+    if (/보증/.test(criterion)) return `${value}년`;
+    if (/슬롯|모듈/.test(criterion)) return `${value}개`;
+  }
+  return value;
+}

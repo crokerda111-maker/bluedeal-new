@@ -23,7 +23,12 @@ import MarketplacePriceLinks from "../../../components/MarketplacePriceLinks";
 import MotherboardExpansion from "../../../components/MotherboardExpansion";
 import MotherboardMedia from "../../../components/MotherboardMedia";
 import { asrockRyzen9000Advisory, getMotherboardExpansion, getMotherboardMedia } from "../../../lib/motherboardExpansion";
-import { assessComponentQuality } from "../../../lib/componentQuality";
+import { assessComponentQuality, componentEvidenceLabel } from "../../../lib/componentQuality";
+import JsonLd from "../../../components/JsonLd";
+import GuideCards from "../../../components/GuideCards";
+import { SITE_URL } from "../../../lib/site";
+import { listingPriceHref } from "../../../lib/pricePagination";
+import SavedProductButton from "../../../components/SavedProductButton";
 import { isIndexableComponent } from "../../../lib/componentDiscovery";
 
 export function generateStaticParams() { return CATALOG_PRODUCTS.map(product => ({ id: product.id })); }
@@ -36,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 }
 
 function Sources({ items }: { items: ProductSource[] }) {
-  return <ul className="space-y-3">{items.map(source => <li key={source.url} className="min-w-0 text-sm leading-6"><a href={source.url} target="_blank" rel="noopener noreferrer" className="break-words text-cyan-200 underline underline-offset-4">{source.label}<span className="sr-only"> (새 창)</span></a>{source.observedAt ? <span className="mt-1 block text-xs text-white/60">확인 {catalogDate(source.observedAt)}</span> : <span className="mt-1 block text-xs text-white/60">기존 등록 출처 · 정확한 모델 상세 대조 필요</span>}</li>)}</ul>;
+  return <ul className="space-y-3">{items.map(source => <li key={source.url} className="min-w-0 text-sm leading-6"><a href={source.url} target="_blank" rel="noopener noreferrer" className="break-words text-cyan-200 underline underline-offset-4">{source.label.replace("条件確認", "조건 확인")}<span className="sr-only"> (새 창)</span></a>{source.observedAt ? <span className="mt-1 block text-xs text-white/60">확인 {catalogDate(source.observedAt)}</span> : <span className="mt-1 block text-xs text-white/60">기존 등록 출처 · 정확한 모델 상세 대조 필요</span>}</li>)}</ul>;
 }
 
 export default async function ProductPage({ params }: { params: Promise<{ id: string }> }) {
@@ -78,6 +83,15 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
   const sponsoredMarketLinks = marketLinks.filter(link => affiliateCodes.has(link.goCode));
   const informationCheckedAt = [product.listObservedAt, ...product.sources.map(source => source.observedAt)].filter((value): value is string => Boolean(value)).sort((a, b) => Date.parse(b) - Date.parse(a))[0] ?? null;
   return <article className="space-y-6">
+    <JsonLd data={{ "@context": "https://schema.org", "@type": "Product", name: product.name, description: product.description,
+      url: `${SITE_URL}/products/${product.id}`, brand: { "@type": "Brand", name: product.brand },
+      ...(product.manufacturerPartNumber ? { mpn: product.manufacturerPartNumber } : {}),
+      additionalProperty: (product.facts ?? []).filter(fact => /^manufacturer-(specifications|datasheet)$/.test(fact.source.kind)).map(fact => ({ "@type": "PropertyValue", name: fact.key, value: componentEvidenceLabel(fact.value, fact.key) })) }} />
+    <JsonLd data={{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+      { "@type": "ListItem", position: 1, name: "상품·가격비교", item: `${SITE_URL}/prices` },
+      { "@type": "ListItem", position: 2, name: productCategoryLabel(product.category), item: `${SITE_URL}/prices/${product.category}` },
+      { "@type": "ListItem", position: 3, name: product.name, item: `${SITE_URL}/products/${product.id}` },
+    ] }} />
     <nav aria-label="상품 경로" className="flex flex-wrap gap-2 text-sm text-white/65"><Link href="/prices" className="text-cyan-200 hover:underline">상품·가격비교</Link><span aria-hidden="true">/</span><Link href={`/prices/${product.category}`} className="hover:underline">{productCategoryLabel(product.category)}</Link></nav>
     <header className={`bd-surface p-5 sm:p-7 ${photo ? "grid items-center gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(17rem,0.7fr)]" : ""}`}>
       <div className="min-w-0">
@@ -95,6 +109,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
         {caseOptions?.length ? <CaseOptionGallery key={product.id} options={caseOptions.map(option => ({ label: option.label, photo: getCaseOptionPhoto(option) }))} /> : <ProductPhoto photo={photo} />}
       </div> : null}
     </header>
+    <div className="flex flex-wrap items-center gap-3"><SavedProductButton productId={product.id} /><Link href="/saved" className="inline-flex min-h-11 items-center text-sm text-cyan-200 underline">관심 상품 모아보기</Link></div>
 
     {boardMedia ? <MotherboardMedia media={boardMedia} brand={product.brand} /> : null}
     {isSystem ? <section id="fullpc-configuration" className="bd-surface-md scroll-mt-24 space-y-4 p-5 sm:p-6" aria-labelledby="fullpc-configuration-title">
@@ -153,14 +168,14 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
         </section> : null}
         {componentQuality ? <section aria-labelledby="component-quality-title" className="bd-surface-md p-5 sm:p-6">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <h2 id="component-quality-title" className="text-xl font-semibold">단품 평가</h2>
+            <h2 id="component-quality-title" className="text-xl font-semibold">단품 기준 확인</h2>
             <strong className="text-cyan-100 tabular-nums">
               {componentQuality.score !== null ? `${componentQuality.score}/5점` : componentQuality.checked
                 ? `충족 ${componentQuality.points}개 · 확인 ${componentQuality.checked}/5` : "평가 보류"}
             </strong>
           </div>
           <p className="mt-2 text-sm leading-6 text-white/75">
-            각 기준을 충족하면 1점입니다. {componentQuality.exact ? "근거가 확인된 항목에 점수를 매깁니다."
+            기능과 자료가 각 기준을 충족하는지 확인합니다. 종합 성능이나 모든 용도에 대한 추천 순위가 아닙니다. {componentQuality.exact ? "근거가 확인된 항목만 집계합니다."
               : "제품군의 사양입니다. 판매 모델이 확정되면 점수를 매깁니다."}
           </p>
           {componentQuality.exact && componentQuality.checked > 0 && componentQuality.score === null ?
@@ -173,7 +188,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
               {criterion.evidence?.length ? <ul className="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs">
                 {criterion.evidence.map(({ value, source }) => <li key={`${source.url}:${value}`}>
                   <a className="break-words text-cyan-200 underline underline-offset-4" href={source.url} target="_blank" rel="noopener noreferrer">
-                    {value}<span className="sr-only"> · 근거 (새 창)</span>
+                    {componentEvidenceLabel(value, criterion.label)}<span className="sr-only"> · 근거 (새 창)</span>
                   </a>
                 </li>)}
               </ul> : null}
@@ -181,7 +196,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
           </ul>
         </section> : null}
         <section className="bd-surface-md p-5 sm:p-6"><h2 className="text-xl font-semibold">특징·상세 정보</h2>{product.features.length ? <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-7 text-white/80">{product.features.map(feature => <li key={feature}>{feature}</li>)}</ul> : <p className="mt-4 text-sm leading-7 text-white/70">추가 사양 자료를 확인하고 있습니다.</p>}
-          {product.specifications.length ? <dl className="mt-5 divide-y divide-white/10 border-y border-white/10">{product.specifications.map(specification => <div key={`${specification.label}:${specification.value}`} className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] gap-4 py-3 text-sm"><dt className="text-white/60">{specification.label}</dt><dd className="break-words text-white/85">{specification.value}</dd></div>)}</dl> : null}
+          {product.specifications.length ? <dl className="mt-5 divide-y divide-white/10 border-y border-white/10">{product.specifications.map(specification => <div key={`${specification.label}:${specification.value}`} className="grid grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)] gap-4 py-3 text-sm"><dt className="text-white/60">{specification.label}</dt><dd className="break-words text-white/85">{componentEvidenceLabel(specification.value)}</dd></div>)}</dl> : null}
           {productNotes.length ? <div className="mt-5 rounded-xl border border-amber-200/25 bg-amber-200/5 p-4"><h3 className="text-sm font-semibold text-amber-100">옵션 확인사항</h3><ul className="mt-2 list-disc space-y-2 pl-4 text-sm leading-7 text-white/75">{productNotes.map(note => <li key={note}>{note}</li>)}</ul></div> : null}
         </section>
         <section className="bd-surface-md p-5 sm:p-6"><h2 className="text-xl font-semibold">장점·구매 전 확인</h2>
@@ -216,8 +231,9 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
         </section> : null}
         <section className="bd-surface-md p-5 sm:p-6"><h2 className="text-lg font-semibold">확인 상태</h2><dl className="mt-4 space-y-4 text-sm"><div><dt className="text-white/60">항목 기준</dt><dd className="mt-1">{PRODUCT_KIND_LABELS[product.kind]}</dd></div><div><dt className="text-white/60">국내 판매·보증</dt><dd className="mt-1">{product.domesticState === "listing-observed" ? "판매 표기 확인 · 보증 조건 별도 확인" : "확인 필요"}</dd></div><div><dt className="text-white/60">정확한 제조사 품번</dt><dd className="mt-1">{product.manufacturerPartNumber ?? "확인 필요"}</dd></div><div><dt className="text-white/60">현재 가격·할인·재고</dt><dd className="mt-1">판매처 재확인 필요</dd></div><div><dt className="text-white/60">자료 확인일</dt><dd className="mt-1">{catalogDate(informationCheckedAt)}</dd></div></dl>{product.lifecycle === "listed-current" ? <p className="mt-5 text-xs leading-6 text-white/65">제조사 현행 목록에 포함된 항목입니다. 국내 판매 또는 재고 보유를 뜻하지 않습니다.</p> : null}</section>
         <section className="bd-surface-md p-5 sm:p-6"><h2 className="text-lg font-semibold">공식 자료·출처</h2><div className="mt-4"><Sources items={product.sources} /></div></section>
-        {product.listings.length ? <section className="bd-surface-md p-5 sm:p-6"><h2 className="text-lg font-semibold">판매처 연결</h2><p className="mt-3 text-sm leading-7 text-white/70">가격 확인일과 옵션을 함께 확인해 주세요.</p><ul className="mt-4 space-y-3">{product.listings.map(listing => <li key={listing.id}><Link href={listing.pricePage} className="inline-flex min-h-11 items-center text-sm text-cyan-200 underline">{listing.merchant} 등록 가격표 보기</Link><p className="break-words text-xs leading-6 text-white/60">{listing.seller}</p></li>)}</ul></section> : null}
+        {product.listings.length ? <section className="bd-surface-md p-5 sm:p-6"><h2 className="text-lg font-semibold">판매처 연결</h2><p className="mt-3 text-sm leading-7 text-white/70">가격 확인일과 옵션을 함께 확인해 주세요.</p><ul className="mt-4 space-y-3">{product.listings.map(listing => <li key={listing.id}><Link href={listingPriceHref(listing.pricePage)} className="inline-flex min-h-11 items-center text-sm text-cyan-200 underline">{listing.merchant} 등록 가격표 보기</Link><p className="break-words text-xs leading-6 text-white/60">{listing.seller}</p></li>)}</ul></section> : null}
       </aside>
     </div>
+    <section className="space-y-4"><h2 className="text-xl font-semibold">함께 읽을 구매 가이드</h2><GuideCards category={product.category} /></section>
   </article>;
 }

@@ -2,138 +2,49 @@ import Link from "next/link";
 import HomeFeed from "./_components/HomeFeed";
 import MarketplaceFullPcPicks from "../components/MarketplaceFullPcPicks";
 import MonthlyEvents from "./_components/MonthlyEvents";
+import GuideCards from "../components/GuideCards";
 import { getPriceView } from "../lib/prices";
-import { pageMetadata, SITE_DESCRIPTION, SITE_URL } from "../lib/site";
+import { pageMetadata, SITE_URL } from "../lib/site";
+import JsonLd from "../components/JsonLd";
 
-export const metadata = pageMetadata("블루딜 | 오늘의 완본체 베스트·부품 구성 비교", SITE_DESCRIPTION, "/");
-export const revalidate = 300;
+export const metadata = pageMetadata("블루딜 | PC 구성·가격비교와 구매 가이드", "완본체와 PC 부품의 구성·배송 포함 확인가·구매 조건을 비교하세요. 예산별 탐색, 직접 조립 비용 계산과 공식 자료 기반 구매 가이드를 제공합니다.", "/");
+export const dynamic = "force-dynamic";
 
-const PRIMARY_ROUTES = [
-  {
-    eyebrow: "PRODUCTS",
-    title: "PC 상품·가격비교",
-    desc: "반본체와 개별 부품의 판매가, 배송비, 구성 차이를 확인합니다.",
-    href: "/prices",
-    action: "부품 가격 보기",
-  },
-  {
-    eyebrow: "NEWS",
-    title: "IT 소식",
-    desc: "새로운 하드웨어 뉴스와 업데이트, 곰선생 추천픽을 확인합니다.",
-    href: "/it",
-    action: "새 소식 보기",
-  },
-  {
-    eyebrow: "COMMUNITY",
-    title: "커뮤니티",
-    desc: "질문과 사용기, 하드웨어 정보와 문제 해결 경험을 함께 나눕니다.",
-    href: "/community",
-    action: "게시판 둘러보기",
-  },
-  {
-    eyebrow: "DEAL",
-    title: "핫딜",
-    desc: "할인 상품과 구매 링크를 모아 빠르게 판단할 수 있게 보여줍니다.",
-    href: "/community/hotdeal",
-    action: "핫딜 확인하기",
-  },
-] as const;
-
-const COMMUNITY_LINKS = [
-  { title: "IT 소식", desc: "뉴스·업데이트·루머", href: "/it" },
-  { title: "리뷰", desc: "사용기·후기", href: "/community/review" },
-  { title: "하드웨어", desc: "부품 질문·추천", href: "/community/hardware" },
-  { title: "오버클럭", desc: "PBO·언더볼팅·램 타이밍", href: "/community/overclock" },
-  { title: "이슈공유", desc: "드라이버·업데이트·불량", href: "/community/issue" },
-  { title: "자료실", desc: "드라이버·시스템·모니터링", href: "/community/resources" },
-] as const;
-
-function SectionTitle({
-  eyebrow,
-  title,
-  desc,
-  href,
-  action,
-}: {
-  eyebrow: string;
-  title: string;
-  desc: string;
-  href?: string;
-  action?: string;
-}) {
-  return (
-    <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
-      <div>
-        <div className="text-[11px] font-semibold tracking-[0.2em] text-cyan-200/80">{eyebrow}</div>
-        <h2 className="mt-2 text-xl font-semibold tracking-tight md:text-2xl">{title}</h2>
-        <p className="mt-2 text-sm text-white/55">{desc}</p>
-      </div>
-      {href && action ? (
-        <Link href={href} prefetch={false} className="text-sm text-cyan-200 hover:text-cyan-100 hover:underline">
-          {action} →
-        </Link>
-      ) : null}
-    </div>
-  );
+function SectionTitle({ title, description, href, action }: { title: string; description: string; href: string; action: string }) {
+  return <div className="flex flex-wrap items-end justify-between gap-3"><div><h2 className="text-xl font-semibold sm:text-2xl">{title}</h2><p className="mt-2 text-sm leading-6 text-white/75">{description}</p></div><Link href={href} prefetch={false} className="inline-flex min-h-11 items-center text-sm text-cyan-200 underline underline-offset-4">{action}</Link></div>;
 }
 
 export default async function HomePage() {
   const { data, now } = await getPriceView("fullpc");
-
-  return (
-    <div className="space-y-10 pb-6 sm:space-y-12">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "WebSite", name: "블루딜", alternateName: "BLUEDEAL", url: SITE_URL, inLanguage: "ko-KR" }).replace(/</g, "\\u003c") }} />
-      <section>
-        <SectionTitle eyebrow="EXPLORE" title="주제별로 둘러보기" desc="관심 있는 게시판으로 바로 이동합니다." />
-        <div className="mt-5 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
-          {COMMUNITY_LINKS.map((item) => (
-            <Link key={item.href} href={item.href} prefetch={false} className="group bd-surface-md p-4 hover:bg-white/10">
-              <div className="flex items-center justify-between">
-                <div className="text-sm font-semibold">{item.title}</div>
-                <div className="text-white/35 group-hover:text-white/70">→</div>
-              </div>
-              <div className="mt-2 text-xs text-white/55">{item.desc}</div>
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      <nav id="home-primary-links" aria-label="주요 메뉴" className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
-        {PRIMARY_ROUTES.map((item) => (
-          <Link
-            key={item.href}
-            href={item.href}
-            prefetch={false}
-            className="group bd-surface-md flex min-w-0 flex-col p-3 transition hover:-translate-y-0.5 hover:border-cyan-200/25 hover:bg-white/10 sm:p-6"
-          >
-            <span aria-hidden="true" className="text-[11px] font-semibold tracking-[0.2em] text-cyan-200/70">{item.eyebrow}</span>
-            <span className="mt-1 font-semibold tracking-tight group-hover:text-cyan-100 sm:mt-3 sm:text-xl">{item.title}</span>
-            <span className="mt-3 hidden text-sm leading-6 text-white/75 sm:block">{item.desc}</span>
-            <span aria-hidden="true" className="mt-auto pt-1 text-xs font-medium text-white/85 sm:pt-5 sm:text-sm">{item.action} →</span>
-          </Link>
-        ))}
-      </nav>
-
-      <MarketplaceFullPcPicks items={data.items} now={now} home />
-
-      <MonthlyEvents now={now} />
-
-      <HomeFeed
-        hotdealHeading={<SectionTitle
-          eyebrow="HOT DEAL"
-          title="실시간 핫딜"
-          desc="카테고리별 할인 상품과 구매처 정보를 모아봅니다."
-          href="/community/hotdeal"
-          action="핫딜 게시판"
-        />}
-        recentHeading={<SectionTitle
-          eyebrow="COMMUNITY"
-          title="최신 게시글"
-          desc="IT 소식과 사용자 경험을 빠르게 확인합니다."
-          href="/community"
-          action="커뮤니티 전체"
-        />}
-      />
-    </div>
-  );
+  return <div className="space-y-8 pb-6 sm:space-y-12">
+    <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: "블루딜", alternateName: "BLUEDEAL", url: SITE_URL, inLanguage: "ko-KR" }} />
+    <section className="bd-surface p-5 sm:p-8" aria-labelledby="home-title">
+      <p className="text-sm font-medium text-cyan-200">내 예산에 맞는 PC, 근거를 보고 고르세요</p>
+      <h1 id="home-title" className="mt-3 text-3xl font-semibold leading-tight tracking-tight sm:text-5xl">구성과 총비용을<br className="sm:hidden" /> 함께 비교하세요</h1>
+      <p className="mt-4 max-w-2xl text-base leading-7 text-white/80">완본체부터 부품까지, 사양과 판매 조건을 확인하고 구매 전 놓치기 쉬운 차이를 살펴봅니다.</p>
+      <form action="/prices#registered-products" method="get" role="search" className="mt-5 flex gap-2">
+        <label htmlFor="home-search" className="sr-only">모델·특징·판매자 검색</label>
+        <input id="home-search" name="q" type="search" maxLength={100} placeholder="예: 9800X3D, RTX 5070, SSD" className="min-h-12 min-w-0 flex-1 rounded-xl border border-white/25 bg-slate-950/60 px-3 text-base placeholder:text-white/55 focus-visible:outline-2 focus-visible:outline-cyan-200" />
+        <button className="min-h-12 rounded-xl bg-cyan-200 px-5 font-semibold text-slate-950 hover:bg-cyan-100">검색</button>
+      </form>
+      <div className="mt-4 flex flex-wrap gap-2 text-sm">{[
+        ["/prices/fullpc", "완본체 비교"], ["/evaluate", "직접 조립 비용 계산"], ["/guides", "구매 가이드"],
+      ].map(([href, title]) => <Link key={href} href={href} prefetch={false} className="inline-flex min-h-11 items-center rounded-xl border border-white/20 px-3 hover:bg-white/10">{title}</Link>)}</div>
+      <form action="/prices/fullpc#fullpc-picks" method="get" className="mt-5 flex flex-wrap items-end gap-2 border-t border-white/10 pt-4">
+        <label className="min-w-0 flex-1 text-sm text-white/80" htmlFor="home-budget">완본체 최대 예산
+          <input id="home-budget" name="pcBudget" placeholder="200만원 또는 2,000,000" maxLength={24} className="mt-2 block min-h-11 w-full rounded-xl border border-white/20 bg-slate-950/50 px-3 text-base focus-visible:outline-2 focus-visible:outline-cyan-200" />
+        </label><button className="min-h-11 rounded-xl border border-cyan-200/40 bg-cyan-200/10 px-4 text-sm font-semibold text-cyan-100 hover:bg-cyan-200/20">예산으로 찾기</button>
+      </form>
+    </section>
+    <MarketplaceFullPcPicks items={data.items} now={now} home />
+    <section className="space-y-4" aria-labelledby="home-guides-title"><h2 id="home-guides-title" className="text-xl font-semibold sm:text-2xl">구매 전에 읽어보세요</h2><GuideCards /></section>
+    <MonthlyEvents now={now} />
+    <HomeFeed
+      hotdealHeading={<SectionTitle title="지금 확인할 핫딜" description="확인된 옵션과 배송·할인 조건을 함께 살펴보세요." href="/community/hotdeal" action="핫딜 전체 보기" />}
+      recentHeading={<SectionTitle title="새로운 IT 소식과 이야기" description="하드웨어 소식과 사용자 경험을 확인하세요." href="/community" action="커뮤니티 보기" />} />
+    <nav aria-label="주제별 둘러보기" className="flex flex-wrap gap-2 text-sm">{[
+      ["/prices/cpu", "CPU"], ["/prices/gpu", "그래픽카드"], ["/prices/ssd", "SSD"], ["/prices/motherboard", "메인보드"], ["/prices/ram", "RAM"],
+      ["/community/hardware", "하드웨어 질문"], ["/community/review", "사용기"], ["/community/resources", "자료실"],
+    ].map(([href, title]) => <Link key={href} href={href} prefetch={false} className="inline-flex min-h-11 items-center rounded-full border border-white/15 px-4 text-white/80 hover:bg-white/10">{title}</Link>)}</nav>
+  </div>;
 }

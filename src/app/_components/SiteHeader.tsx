@@ -13,6 +13,8 @@ function cn(...v: Array<string | false | null | undefined>) {
 
 const mobileLinks = [
   { href: "/prices", label: "상품·가격비교" },
+  { href: "/guides", label: "구매 가이드" },
+  { href: "/saved", label: "관심 상품" },
   { href: "/it", label: "IT 소식" },
   { href: "/community/hotdeal", label: "핫딜" },
   { href: "/community", label: "커뮤니티" },
@@ -155,6 +157,8 @@ export default function SiteHeader() {
             <Link className="hover:text-white" href="/community/hotdeal" prefetch={false}>
               핫딜
             </Link>
+            <Link className="hover:text-white" href="/guides" prefetch={false}>구매 가이드</Link>
+            <Link className="hover:text-white" href="/saved" prefetch={false}>관심 상품</Link>
 
             <Dropdown label="커뮤니티" href="/community">
               <div className="px-4 py-2 text-xs text-white/70">바로가기</div>
@@ -186,10 +190,10 @@ export default function SiteHeader() {
           </nav>
         </div>
 
-        <nav aria-label="모바일 주요 메뉴" className="mt-3 grid grid-cols-3 gap-1.5 sm:grid-cols-5 lg:hidden">
+        <nav aria-label="모바일 주요 메뉴" className="mt-2 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:hidden">
           {mobileLinks.map(({ href, label }) => (
             <Link key={href} href={href} prefetch={false} aria-current={pathname === href ? "page" : undefined}
-              className={cn("inline-flex min-h-11 min-w-0 items-center justify-center whitespace-nowrap rounded-xl border px-1 text-[11px] min-[360px]:text-xs",
+              className={cn("inline-flex min-h-11 shrink-0 items-center justify-center whitespace-nowrap rounded-xl border px-3 text-sm",
                 sectionActive(pathname, href) ? "border-cyan-300/40 bg-cyan-300/15 font-semibold text-cyan-100" : "border-white/10 bg-white/5 text-white/80 hover:bg-white/10")}>
               {label}
             </Link>

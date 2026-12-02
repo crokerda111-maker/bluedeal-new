@@ -21,6 +21,8 @@ export default function SiteFooter() {
           <Link prefetch={false} className="hover:text-white" href="/prices">
             상품·가격비교
           </Link>
+          <Link prefetch={false} className="hover:text-white" href="/guides">구매 가이드</Link>
+          <Link prefetch={false} className="hover:text-white" href="/saved">관심 상품</Link>
           <Link prefetch={false} className="hover:text-white" href="/community/hotdeal">
             핫딜
           </Link>
@@ -31,7 +33,7 @@ export default function SiteFooter() {
       </div>
 
       <div className="mx-auto mt-4 max-w-6xl px-4 text-[12px] text-white/70">
-        일부 링크는 제휴 링크일 수 있으며, 구매가 발생하면 일정 수수료를 받을 수 있습니다. 
+        일부 링크는 제휴 링크일 수 있으며, 구매가 발생하면 일정 수수료를 받을 수 있습니다.
       </div>
     </footer>
   );

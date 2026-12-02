@@ -1,7 +1,7 @@
 {
   "category": "halfpc",
   "updatedAt": "2026-11-27T12:42:00.000Z",
-  "generatedAt": "2026-11-22T03:26:44.675313Z",
+  "generatedAt": "2026-12-02T05:49:28.900Z",
   "items": [
     {
       "id": "reviewed-halfpc-gmarket-4653763522-offer",
@@ -107,7 +107,10 @@
       "availabilityCheckedAt": "2026-11-27T12:42:00.000Z",
       "couponPrice": 1747600,
       "couponNote": "판매 상세 표시가. 블랙프라이데이 PC 8% 쿠폰과 5% 중복 쿠폰(이 상품 적용액 5,000원) 기준입니다. 선택 및 결제 화면의 실제 할인은 주문서에서 확인하세요.",
-      "priceNote": "판매 상세 가격 안내 기준입니다. 케이스 선택값과 정적 부품표가 서로 달라 출고 구성을 판매처에서 확인하세요."
+      "priceNote": "판매 상세 가격 안내 기준입니다. 케이스 선택값과 정적 부품표가 서로 달라 출고 구성을 판매처에서 확인하세요.",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null
     }
   ]
 }

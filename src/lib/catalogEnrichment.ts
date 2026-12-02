@@ -1,0 +1,31 @@
+import type { CatalogProduct, ProductSource } from "./productCatalog";
+
+export type ReviewedProduct = {
+  id: string; headline: string; advantage: string; caution: string; source: string;
+  manufacturerPartNumber?: string;
+  facts: { key: string; value: string; label?: string; source?: string }[];
+};
+
+export function enrichCatalogProducts(products: readonly CatalogProduct[], review: { checkedOn: string; products: ReviewedProduct[] }): CatalogProduct[] {
+  const byId = new Map(review.products.map(product => [product.id, product]));
+  return products.map(product => {
+    const entry = byId.get(product.id);
+    if (!entry) return product;
+    const source = (url: string): ProductSource => ({
+      label: `${product.brand} ${product.name} 공식 자료`, url,
+      observedAt: `${review.checkedOn}T00:00:00+09:00`, kind: "manufacturer-specifications",
+    });
+    const keys = new Set(entry.facts.map(fact => fact.key));
+    const labels = new Set(entry.facts.map(fact => fact.label).filter(Boolean));
+    const sources = [...product.sources, ...[...new Set([entry.source, ...entry.facts.map(fact => fact.source ?? entry.source)])].map(source)];
+    return { ...product,
+      description: entry.headline,
+      manufacturerPartNumber: entry.manufacturerPartNumber ?? product.manufacturerPartNumber,
+      notes: product.notes.map(note => entry.manufacturerPartNumber && note === "등록 사양의 정확한 제조사 품번·리비전은 추가 대조가 필요합니다."
+        ? `공식 자료에서 확인한 품번은 ${entry.manufacturerPartNumber}입니다. 실제 출고 리비전·포장·국내 보증은 판매처에서 확인하세요.` : note),
+      facts: [...(product.facts ?? []).filter(fact => !keys.has(fact.key)), ...entry.facts.map(fact => ({ key: fact.key, value: fact.value, source: source(fact.source ?? entry.source) }))],
+      specifications: [...product.specifications.filter(spec => !labels.has(spec.label)), ...entry.facts.flatMap(fact => fact.label ? [{ label: fact.label, value: fact.value }] : [])],
+      sources: [...new Map(sources.map(item => [item.url, item])).values()],
+    };
+  });
+}

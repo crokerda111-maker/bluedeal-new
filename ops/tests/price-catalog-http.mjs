@@ -1,9 +1,12 @@
 // Read-only checks for the actual prices entry point, including unpriced products.
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
+import { publicCatalogFixture } from './public-catalog.mjs';
+
+process.on('uncaughtException', error => { console.error(error.message.split('. Input:')[0].slice(0, 700)); process.exit(1); });
 
 const base = process.env.BLUEDEAL_CATALOG_TEST_URL ?? 'http://127.0.0.1:3100';
-const catalog = JSON.parse(await fs.readFile(new URL('../../src/content/products/catalog.json', import.meta.url), 'utf8'));
+const catalog = publicCatalogFixture();
 const categories = ['ram', 'cpu', 'ssd', 'motherboard', 'gpu', 'cooler', 'psu', 'case', 'hdd', 'halfpc', 'fullpc', 'bundle'];
 const outbound=JSON.parse(await fs.readFile(new URL('../../src/content/outbound.generated.json',import.meta.url),'utf8'));
 const ids = html => [...html.matchAll(/data-product-id="([a-z0-9-]+)"/g)].map(match => match[1]);
@@ -13,6 +16,18 @@ async function get(route, status = 200) {
   requests++;
   assert.equal(response.status, status, route);
   return response.text();
+}
+
+// The public table is paginated; every recorded offer must remain reachable.
+async function allRecordPages(category, query = '') {
+  const data = JSON.parse(await fs.readFile(new URL(`../../src/content/prices/${category}.json`, import.meta.url), 'utf8'));
+  let html = '';
+  for (let page = 1; page <= Math.max(1, Math.ceil(data.items.length / 12)); page++) {
+    const params = new URLSearchParams(query);
+    params.set('recordPage', String(page));
+    html += await get(`/prices/${category}?${params}`);
+  }
+  return html;
 }
 
 const hub = await get('/prices');
@@ -62,12 +77,13 @@ assert.ok(am5.includes('curated-amd-ryzen-7-9800x3d-multipack'));
 const i7 = await get('/products/intel-core-i7-14700k');
 assert.ok(i7.indexOf('data-spec-summary="memory"') < i7.indexOf('id="product-prices"'));
 assert.match(i7, /DDR4 · DDR5/);
-assert.match(i7, /블루딜에 기록된 판매가는 아직 없습니다/);
+assert.match(i7, /판매처별 가격·할인/);
+assert.match(i7, /판매처 가격 재확인/);
 assert.doesNotMatch(i7, /aria-label="판매처별 제휴 가격 링크"/);
 assert.match(i7, /Vmin Shift/);
 const global = await get('/prices?q=PEERLESS%20black');
 assert.ok(ids(global).length>0);
-assert.match(global, /<meta name="robots" content="noindex, nofollow"/);
+assert.match(global, /<meta name="robots" content="noindex, follow"/);
 const filtered = await get('/prices/cooler?catalogQ=PEERLESS%20black&catalogPage=2');
 assert.ok(ids(filtered).length > 0);
 for (const id of ids(filtered)) {
@@ -84,10 +100,10 @@ await get('/prices/no-such-category', 404);
 
 const prices = JSON.parse(await get('/api/prices/status'));
 const coolingItems=JSON.parse(await fs.readFile(new URL('../../src/content/prices/cooler.json',import.meta.url),'utf8')).items;
-const coolingHtml=await get('/prices/cooler');
+const coolingHtml=await allRecordPages('cooler');
 if(coolingItems.length){
-  const liquidHtml=await get('/prices/cooler?q=CPU%20%EC%88%98%EB%9E%AD');
-  const fanHtml=await get('/prices/cooler?q=%EC%8B%9C%EC%8A%A4%ED%85%9C%20%ED%8C%AC');
+  const liquidHtml=await allRecordPages('cooler','q=CPU%20%EC%88%98%EB%9E%AD');
+  const fanHtml=await allRecordPages('cooler','q=%EC%8B%9C%EC%8A%A4%ED%85%9C%20%ED%8C%AC');
   for(const item of coolingItems){
     assert.equal(liquidHtml.includes(`id="${item.id}"`),item.spec.startsWith('CPU 수랭'));
     assert.equal(fanHtml.includes(`id="${item.id}"`),item.spec.startsWith('시스템 팬'));
@@ -101,14 +117,14 @@ for(const item of coolingItems){
 }
 const gpuItems=JSON.parse(await fs.readFile(new URL('../../src/content/prices/gpu.json',import.meta.url),'utf8')).items;
 const systemItems=JSON.parse(await fs.readFile(new URL('../../src/content/prices/fullpc.json',import.meta.url),'utf8')).items;
-const systemHtml=await get('/prices/fullpc');
+const systemHtml=await allRecordPages('fullpc');
 for(const item of systemItems){
   assert.ok(systemHtml.includes(`id="${item.id}"`));
   const response=await fetch(`${base}/go/${item.goCode}`,{redirect:'manual',signal:AbortSignal.timeout(25000)});requests++;
   assert.equal(response.status,302);assert.ok(['www.lotteon.com','store.ohou.se','item.gmarket.co.kr','www.11st.co.kr'].includes(new URL(response.headers.get('location')).hostname));
 }
 const halfItems=JSON.parse(await fs.readFile(new URL('../../src/content/prices/halfpc.json',import.meta.url),'utf8')).items;
-const halfHtml=await get('/prices/halfpc');
+const halfHtml=await allRecordPages('halfpc');
 if(halfItems.length)assert.ok(!halfHtml.includes('가격표에 금액을 등록하지 않았습니다'));
 for(const item of halfItems){
   assert.ok(halfHtml.includes(`id="${item.id}"`));
@@ -117,16 +133,16 @@ for(const item of halfItems){
   assert.equal(response.status,302);assert.ok(['item.gmarket.co.kr','www.11st.co.kr'].includes(new URL(response.headers.get('location')).hostname));
 }
 const caseItems=JSON.parse(await fs.readFile(new URL('../../src/content/prices/case.json',import.meta.url),'utf8')).items;
-const caseHtml=await get('/prices/case');
+const caseHtml=await allRecordPages('case');
 for(const item of caseItems){
   assert.ok(caseHtml.includes(`id="${item.id}"`));
   assert.ok(caseHtml.includes('수량1'));
   const response=await fetch(`${base}/go/${item.goCode}`,{redirect:'manual',signal:AbortSignal.timeout(25000)});requests++;
   assert.equal(response.status,302);assert.equal(response.headers.get('location'),outbound[item.goCode].originalUrl);
 }
-const gpuStandard=await get('/prices/gpu');
-const gpuRefurbished=await get('/prices/gpu?condition=refurbished');
-const gpuAll=await get('/prices/gpu?condition=all');
+const gpuStandard=await allRecordPages('gpu');
+const gpuRefurbished=await allRecordPages('gpu','condition=refurbished');
+const gpuAll=await allRecordPages('gpu','condition=all');
 for(const item of gpuItems){
   assert.equal(gpuStandard.includes(`id="${item.id}"`),item.condition!=='refurbished');
   assert.equal(gpuRefurbished.includes(`id="${item.id}"`),item.condition==='refurbished');

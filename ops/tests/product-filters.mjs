@@ -1,9 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { mergeCatalogProducts } from '../../src/lib/catalogMerge.ts';
 import { CATEGORY_FACETS, readProductFilters, productFacetValues, productFacetOptions, matchesProduct, matchesProductSearch, productSearchHref, legacyProductsHref, indexProductOffers, searchProducts } from '../../src/lib/productFilters.ts';
 
-const products=JSON.parse(fs.readFileSync(new URL('../../src/content/products/catalog.json',import.meta.url),'utf8')).products;
+const products=mergeCatalogProducts(JSON.parse(fs.readFileSync(new URL('../../src/content/products/catalog.json',import.meta.url),'utf8')).products,
+  JSON.parse(fs.readFileSync(new URL('../../src/content/products/reviewedFullPcs.json',import.meta.url),'utf8')));
 const offers=fs.readdirSync(new URL('../../src/content/prices/',import.meta.url)).filter(n=>n.endsWith('.json')).flatMap(n=>JSON.parse(fs.readFileSync(new URL('../../src/content/prices/'+n,import.meta.url),'utf8')).items||[]);
 const index=indexProductOffers(products,offers);
 const base={id:'sample',name:'B850M AM5 DDR5 RTX5090 32GB',category:'motherboard',brand:'Example',kind:'model',features:[],specifications:[],listings:[],lifecycle:'unknown'};

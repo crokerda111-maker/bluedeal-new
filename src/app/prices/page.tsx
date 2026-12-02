@@ -3,6 +3,7 @@ import { PRICE_CATEGORIES } from "../../lib/priceCategories";
 import { getPrices, getPriceView } from "../../lib/prices";
 import { CATALOG_PRODUCTS, CATALOG_SUMMARY } from "../../lib/catalogData";
 import { pageMetadata } from "../../lib/site";
+import { listingSearchMetadata } from "../../lib/searchMetadata";
 import ProductSearchForm from "../../components/ProductSearchForm";
 import PriceCatalogSection from "../../components/PriceCatalogSection";
 import { indexProductOffers, matchesProductSearch, readProductFilters, searchProducts, type SearchQuery } from "../../lib/productFilters";
@@ -11,7 +12,8 @@ import distributorReview from "../../content/distributorReviewSummary.json";
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<SearchQuery> }) {
   const query = await searchParams;
-  return pageMetadata("PC 상품·가격비교 | BLUEDEAL", "부품별 조건으로 상품과 판매처 가격·배송·할인을 함께 비교하세요.", "/prices", Object.values(query).some(value => Boolean(typeof value === "string" && value)));
+  const search = listingSearchMetadata("/prices", query, Math.ceil(CATALOG_PRODUCTS.length / 24));
+  return pageMetadata("PC 상품·가격비교 | BLUEDEAL", "부품별 조건으로 상품과 판매처 가격·배송·할인을 함께 비교하세요.", search.canonical, search.filtered, true);
 }
 
 function fmtKorean(ts: string) {

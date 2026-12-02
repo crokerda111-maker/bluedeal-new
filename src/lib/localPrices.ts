@@ -13,6 +13,8 @@ import psu from "../content/prices/psu.json";
 import casePrices from "../content/prices/case.json";
 import hdd from "../content/prices/hdd.json";
 import bundle from "../content/prices/bundle.json";
+import { CATALOG_PRODUCTS } from "./catalogData";
+import { latestPriceCheck, normalizeOfferSpecifications } from "./priceFreshness";
 
 const LOCAL_PRICES: Record<PriceCategoryKey, unknown> = {
   ram,
@@ -30,10 +32,13 @@ const LOCAL_PRICES: Record<PriceCategoryKey, unknown> = {
 };
 
 export function getLocalMeta(): MetaPayload {
-  return meta as MetaPayload;
+  const items = Object.values(LOCAL_PRICES).flatMap(value => (value as PricesPayload).items);
+  return { ...meta, updatedAt: latestPriceCheck(items), note: `판매처 가격 기록 ${items.length}건 · 상품별 실제 확인 시각 기준입니다.` } as MetaPayload;
 }
 
 export function getLocalPrices(category: PriceCategoryKey): PricesPayload {
-  return LOCAL_PRICES[category] as PricesPayload;
+  const data = LOCAL_PRICES[category] as PricesPayload;
+  const items = normalizeOfferSpecifications(data.items, CATALOG_PRODUCTS);
+  return { ...data, items, updatedAt: latestPriceCheck(items) };
 }
 

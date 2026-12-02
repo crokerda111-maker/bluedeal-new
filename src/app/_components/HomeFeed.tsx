@@ -6,13 +6,14 @@ import type { HomeFeedData } from "../../lib/homeFeed";
 
 const failed: HomeFeedData = { deals: null, posts: [], failedCount: 1 };
 
-export default function HomeFeed({ hotdealHeading, recentHeading }: { hotdealHeading: ReactNode; recentHeading: ReactNode }) {
+export default function HomeFeed({ hotdealHeading, recentHeading, initialData }: { hotdealHeading: ReactNode; recentHeading: ReactNode; initialData?: HomeFeedData }) {
   const dealsArea = useRef<HTMLElement>(null);
   const recentArea = useRef<HTMLElement>(null);
-  const [data, setData] = useState<HomeFeedData | null>(null);
+  const [data, setData] = useState<HomeFeedData | null>(initialData ?? null);
   const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
+    if (initialData && attempt === 0) return;
     const dealsElement = dealsArea.current;
     const recentElement = recentArea.current;
     if (!dealsElement || !recentElement) return;
@@ -44,7 +45,7 @@ export default function HomeFeed({ hotdealHeading, recentHeading }: { hotdealHea
       observer.disconnect();
       request.abort();
     };
-  }, [attempt]);
+  }, [attempt, initialData]);
 
   function retry() {
     setData(null);
@@ -63,7 +64,7 @@ export default function HomeFeed({ hotdealHeading, recentHeading }: { hotdealHea
             <p role="status">핫딜을 불러오지 못했습니다. 잠시 후 다시 확인해 주세요.</p>
             {retryButton}
           </div>}
-          {data?.deals?.length === 0 && <p className="bd-surface-md p-5 text-sm text-white/70">현재 가격 기준을 충족한 핫딜이 없습니다.</p>}
+          {data?.deals?.length === 0 && <div className="bd-surface-md space-y-3 p-5 text-sm leading-6 text-white/80"><p>현재 검증 기준을 충족한 핫딜이 없습니다. 공식 행사 일정과 구매 가이드를 살펴보세요.</p><div className="flex flex-wrap gap-4"><Link href="/events" className="inline-flex min-h-11 items-center text-cyan-200 underline">이달의 행사</Link><Link href="/guides" className="inline-flex min-h-11 items-center text-cyan-200 underline">구매 가이드</Link></div></div>}
           {data?.deals?.map(deal => (
             <Link key={deal.href} href={deal.href} prefetch={false} className="group bd-surface-md min-w-0 p-4 hover:bg-white/10">
               <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">

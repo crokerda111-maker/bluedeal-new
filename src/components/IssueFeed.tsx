@@ -21,25 +21,26 @@ function IssueWriterIdentity() {
 
 const fieldClass = "min-w-0 rounded-xl border border-white/20 bg-white/5 px-3 py-2 text-base text-white placeholder:text-white/60 focus-visible:outline-2 focus-visible:outline-cyan-300";
 
-export default function IssueFeed({ title, description }: { title: string; description: string }) {
+export default function IssueFeed({ title, description, initialPosts, initialFailure = false }: { title: string; description: string; initialPosts?: Post[]; initialFailure?: boolean }) {
   const [draft, setDraft] = useState("");
   const [query, setQuery] = useState("");
-  const [posts, setPosts] = useState<Post[] | null>(null);
+  const [posts, setPosts] = useState<Post[] | null>(initialPosts ?? null);
   const [recentPosts, setRecentPosts] = useState<Post[]>([]);
   const [attempt, setAttempt] = useState(0);
-  const [loadError, setLoadError] = useState(false);
+  const [loadError, setLoadError] = useState(initialFailure);
   const [feedback, setFeedback] = useState<{ error?: string; status?: string }>({});
   const [saving, setSaving] = useState(false);
   const submitting = useRef(false);
   const input = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
+    if (initialPosts !== undefined && attempt === 0) return;
     let active = true;
     apiListPosts("issue")
       .then(rows => { if (active) setPosts(rows); })
       .catch(() => { if (active) setLoadError(true); });
     return () => { active = false; };
-  }, [attempt]);
+  }, [attempt, initialPosts]);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();

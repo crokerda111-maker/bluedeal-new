@@ -1,6 +1,7 @@
 import data from "../content/products/editorial.json";
 import catalogCasePhotos from "../content/products/casePhotos.json";
 import manufacturerCaseOptions from "../content/products/caseOptions.json";
+import growthReview from "../content/products/growth-reviewed.json";
 
 export type ProductPhoto = {
   src: string;
@@ -39,7 +40,9 @@ for (const entry of data.entries as ProductEditorial[]) {
 export const productEditorialCheckedOn = data.checkedOn;
 
 export function getProductEditorial(id: string) {
-  return byCatalogId.get(id);
+  const previous = byCatalogId.get(id);
+  const reviewed = growthReview.products.find(product => product.id === id);
+  return reviewed ? { ...previous, advantage: reviewed.advantage, caution: reviewed.caution, source: reviewed.source, checkedOn: growthReview.checkedOn } : previous;
 }
 
 export function getProductPhoto(id: string) {

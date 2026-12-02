@@ -1,0 +1,2567 @@
+{
+  "schemaVersion": 1,
+  "observations": [
+    {
+      "offerId": "agi-turbojet-ud858-rgb-black-6000-cl30-32gb",
+      "checkedAt": "2026-11-21T06:02:53.648000Z",
+      "price": 762600,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "agi-turbojet-ud858-rgb-black-6000-cl30-48gb",
+      "checkedAt": "2026-11-21T06:04:12.463000Z",
+      "price": 1116000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "agi-turbojet-ud858-rgb-black-6000-cl30-48gb-11st",
+      "checkedAt": "2026-11-21T06:04:52.105000Z",
+      "price": 1150000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "agi-turbojet-ud858-rgb-white-6000-cl30-32gb",
+      "checkedAt": "2026-11-21T06:02:50.055000Z",
+      "price": 743070,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "amd-ryzen-5-9600x-multipack",
+      "checkedAt": "2026-11-24T09:02:46.704Z",
+      "price": 265090,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "amd-ryzen-5-9600x-multipack-gmarket-4610101588",
+      "checkedAt": "2026-11-24T09:02:47.094Z",
+      "price": 318000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "amd-ryzen-7-7700x3d-multipack",
+      "checkedAt": "2026-11-21T05:23:12.072000Z",
+      "price": 458850,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "amd-ryzen-7-7800x3d-multipack",
+      "checkedAt": "2026-11-26T04:22:00.000Z",
+      "price": 368830,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "amd-ryzen-7-7800x3d-multipack-gmarket-3272124970",
+      "checkedAt": "2026-11-25T04:21:20.000Z",
+      "price": 358050,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "amd-ryzen-7-7800x3d-multipack-gmarket-4771604104",
+      "checkedAt": "2026-11-21T05:12:01.379000Z",
+      "price": 437000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "amd-ryzen-7-7800x3d-multipack-ssg-1000700850462",
+      "checkedAt": "2026-11-26T04:22:00.000Z",
+      "price": 405380,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "amd-ryzen-7-9800x3d-multipack",
+      "checkedAt": "2026-12-01T13:17:00+09:00",
+      "price": 567900,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "amd-ryzen-7-9800x3d-multipack-gmarket-2580666849",
+      "checkedAt": "2026-11-21T05:11:44.315000Z",
+      "price": 673320,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "amd-ryzen-7-9800x3d-multipack-gmarket-4281373613",
+      "checkedAt": "2026-12-01T13:17:00+09:00",
+      "price": 553740,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "amd-ryzen-7-9800x3d-multipack-gmarket-4846619766",
+      "checkedAt": "2026-11-21T05:11:43.268000Z",
+      "price": 650000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "amd-ryzen-7-9800x3d-multipack-ssg-1000641961836",
+      "checkedAt": "2026-12-01T13:17:00+09:00",
+      "price": 575000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "amd-ryzen-7-9800x3d-multipack-ssg-1000743752113",
+      "checkedAt": "2026-11-21T05:16:23.903000Z",
+      "price": 658163,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "apacer-nox-white-6000-cl38-32gb",
+      "checkedAt": "2026-11-21T06:02:48.506000Z",
+      "price": 696570,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "asrock-b860m-livemixer-wifi-gm4763538101",
+      "checkedAt": "2026-11-21T03:03:02.733000Z",
+      "price": 205220,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "asrock-taichi-tc1650t-11st9548264512",
+      "checkedAt": "2026-11-21T03:34:42.580000Z",
+      "price": 720000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "asus-rog-crosshair-x870e-apex-gm4654032883",
+      "checkedAt": "2026-11-21T03:04:01.540000Z",
+      "price": 1130370,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "asus-rog-maximus-z890-apex-cz1344432",
+      "checkedAt": "2026-11-21T03:28:58.334000Z",
+      "price": 676800,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "asus-rog-strix-b860-g-wifi-gm4456654479",
+      "checkedAt": "2026-11-21T03:27:25.091000Z",
+      "price": 261330,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "asus-rog-strix-x870-i-gaming-wifi-gm4775501199",
+      "checkedAt": "2026-11-21T03:02:05.872000Z",
+      "price": 553980,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "asus-tuf-b850-plus-wifi-stcom-gm4278758978",
+      "checkedAt": "2026-11-21T02:53:19.120000Z",
+      "price": 339000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "asus-tuf-b850-pro-wifi7-w-neo-gm4845768897",
+      "checkedAt": "2026-11-21T05:05:19.209000Z",
+      "price": 320230,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "asus-tuf-b850m-plus-ii-gm4775621015",
+      "checkedAt": "2026-11-21T02:57:27.595000Z",
+      "price": 243090,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "asus-tuf-x870-plus-wifi-gm4372255591",
+      "checkedAt": "2026-11-21T03:03:37.509000Z",
+      "price": 383340,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "asus-tuf-x870e-plus-wifi7-cz1292012",
+      "checkedAt": "2026-11-21T02:58:09.954000Z",
+      "price": 385000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "asus-tuf-x870e-plus-wifi7-gm4816037105",
+      "checkedAt": "2026-11-21T02:56:35.673000Z",
+      "price": 419580,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "biwin-dw100-rgb-black-6000-cl28-48gb",
+      "checkedAt": "2026-11-25T08:19:40.819Z",
+      "price": 1261150,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "biwin-dw100-rgb-black-6000-cl28-48gb-11st",
+      "checkedAt": "2026-11-25T08:19:40.819Z",
+      "price": 1273680,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "biwin-dw100-rgb-white-6000-cl28-48gb",
+      "checkedAt": "2026-11-21T06:04:18.832000Z",
+      "price": 1186960,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "colorful-a520m-k-v14-gm4697504736",
+      "checkedAt": "2026-11-24T09:02:47.379Z",
+      "price": 51190,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "colorful-rtx-5060-ti-gaming-duo-16gb",
+      "checkedAt": "2026-11-21T06:56:13.994000Z",
+      "price": 1144940,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "cooler-gmarket-3759204020",
+      "checkedAt": "2026-11-27T13:59:39.099Z",
+      "price": 34500,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "cpu-gmarket-4021269208",
+      "checkedAt": "2026-11-27T13:49:53.732Z",
+      "price": 703880,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "curated-biwin-dw100-rgb-white-6000-cl28-48gb-compuzone-1270920",
+      "checkedAt": "2026-11-21T06:13:44.896000Z",
+      "price": 999000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "curated-klevv-fit-v-white-6000-cl30-32gb-11st-8323227821",
+      "checkedAt": "2026-11-21T06:22:09.547000Z",
+      "price": 799000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "curated-zotac-rtx-5070-solid-oc-12gb-gmarket-4326519362",
+      "checkedAt": "2026-11-21T06:56:25.030000Z",
+      "price": 1428480,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "galax-rtx-5060-ti-black-oc-v2-8gb",
+      "checkedAt": "2026-11-21T07:00:52.590000Z",
+      "price": 788410,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "galax-rtx-5080-black-oc-16gb-korea-edition",
+      "checkedAt": "2026-11-16T21:01:47.276000Z",
+      "price": 3090000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "gigabyte-b760m-aorus-d4-gen5-gm4671937228",
+      "checkedAt": "2026-11-21T03:04:22.011000Z",
+      "price": 169660,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "gigabyte-b760m-aorus-elite-d4-gm4638920540",
+      "checkedAt": "2026-11-21T05:03:45.680000Z",
+      "price": 205550,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "gigabyte-b850m-aorus-elite-wifi6e-gm4667029547",
+      "checkedAt": "2026-11-21T05:04:17.962000Z",
+      "price": 208490,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "gigabyte-b850m-aorus-elite-wifi6e-ice-gm4287093335",
+      "checkedAt": "2026-11-21T03:04:33.366000Z",
+      "price": 230350,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "gigabyte-b850m-force-gm4551356658",
+      "checkedAt": "2026-11-21T03:04:46.274000Z",
+      "price": 186000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "gigabyte-b850m-force-v2-gm4768647010",
+      "checkedAt": "2026-11-24T09:02:47.838Z",
+      "price": 144500,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "gigabyte-rtx-5070-ti-eagle-oc-sff-16gb",
+      "checkedAt": "2026-11-16T21:01:00.520000Z",
+      "price": 2013410,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "gigabyte-rtx-5090-windforce-oc-32gb",
+      "checkedAt": "2026-11-16T21:03:01.430000Z",
+      "price": 10932490,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "gigabyte-x870-aorus-elite-wifi7-ice-gm4667029990",
+      "checkedAt": "2026-11-21T03:03:50.637000Z",
+      "price": 322960,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "gpu-11st-9582251057",
+      "checkedAt": "2026-11-29T04:22:00Z",
+      "price": 1559980,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "gpu-gmarket-4764270433",
+      "checkedAt": "2026-11-29T04:22:00Z",
+      "price": 1486400,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "gskill-flare-x5-6000-cl36-32gb",
+      "checkedAt": "2026-11-21T06:02:54.771000Z",
+      "price": 826770,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "gskill-ripjaws-m5-rgb-black-6000-cl36-32gb",
+      "checkedAt": "2026-11-21T06:04:11.479000Z",
+      "price": 860250,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "hdd-gmarket-2293235238",
+      "checkedAt": "2026-11-27T13:49:53.732Z",
+      "price": 399000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "hdd-gmarket-4719836689",
+      "checkedAt": "2026-11-27T13:49:53.732Z",
+      "price": 315000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "klevv-cras-v-rgb-black-6000-cl30-32gb",
+      "checkedAt": "2026-11-21T06:06:42.448000Z",
+      "price": 854670,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "klevv-cras-v-rgb-white-6000-cl30-32gb",
+      "checkedAt": "2026-11-21T06:04:10.207000Z",
+      "price": 854670,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "klevv-cras-v-rgb-white-6000-cl30-48gb",
+      "checkedAt": "2026-11-21T06:04:13.554000Z",
+      "price": 1162500,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "klevv-cras-v-rgb-white-6000-cl30-48gb-11st",
+      "checkedAt": "2026-11-21T06:05:08.462000Z",
+      "price": 1250000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "klevv-cras-v-rgb-white-6400-cl32-48gb",
+      "checkedAt": "2026-11-21T06:04:14.583000Z",
+      "price": 1181100,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "klevv-fit-v-black-6000-cl30-32gb",
+      "checkedAt": "2026-11-30T17:28:00+09:00",
+      "price": 727090,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "klevv-fit-v-white-6000-cl30-32gb",
+      "checkedAt": "2026-11-21T06:06:41.347000Z",
+      "price": 743070,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "klevv-urbane-v-rgb-6000-cl30-32gb",
+      "checkedAt": "2026-11-21T06:02:56.046000Z",
+      "price": 826770,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "klevv-urbane-v-rgb-6000-cl30-48gb",
+      "checkedAt": "2026-11-21T06:04:15.818000Z",
+      "price": 1226670,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "klevv-urbane-v-rgb-6400-cl32-48gb",
+      "checkedAt": "2026-11-21T06:04:16.802000Z",
+      "price": 1226670,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "lianli-sp1000-white-se1000008591",
+      "checkedAt": "2026-11-21T03:38:50.598000Z",
+      "price": 288200,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "lianli-sx1200-white-se1000007999",
+      "checkedAt": "2026-11-22T03:11:39.480019Z",
+      "price": 289000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "motherboard-compuzone-1377854",
+      "checkedAt": "2026-11-29T08:27:00.000Z",
+      "price": 473380,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "motherboard-gmarket-3785146015",
+      "checkedAt": "2026-11-27T13:54:36.131Z",
+      "price": 149000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "motherboard-gmarket-4292987978",
+      "checkedAt": "2026-11-27T13:49:53.732Z",
+      "price": 196340,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "motherboard-gmarket-4596411618",
+      "checkedAt": "2026-11-27T13:54:36.131Z",
+      "price": 216000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "motherboard-ssg-1000884757174",
+      "checkedAt": "2026-11-29T08:27:00.000Z",
+      "price": 479000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "msi-rtx-5060-shadow-2x-oc-8gb",
+      "checkedAt": "2026-11-21T07:00:51.733000Z",
+      "price": 708000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "nzxt-n7-b850-black-gm4526681296",
+      "checkedAt": "2026-11-21T05:06:02.638000Z",
+      "price": 478000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "nzxt-n7-b850-white-gm4526657537",
+      "checkedAt": "2026-11-21T05:05:44.741000Z",
+      "price": 478000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "pny-rtx-5050-dual-fan-8gb",
+      "checkedAt": "2026-11-21T06:59:19.405000Z",
+      "price": 633130,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "retail-11st-7769997577",
+      "checkedAt": "2026-11-28T01:10:34.502Z",
+      "price": 589000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-11st-9387431846",
+      "checkedAt": "2026-11-28T12:20:18.000Z",
+      "price": 348980,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-11st-9613337419",
+      "checkedAt": "2026-11-28T04:18:06.912Z",
+      "price": 385000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-gmarket-4374455422",
+      "checkedAt": "2026-11-28T01:10:34.502Z",
+      "price": 557250,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-gmarket-4683818847",
+      "checkedAt": "2026-11-28T04:18:06.912Z",
+      "price": 320420,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "retail-seorin-1000000867",
+      "checkedAt": "2026-11-22T03:15:48.559652Z",
+      "price": 337000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000000877",
+      "checkedAt": "2026-11-22T03:15:45.531618Z",
+      "price": 186000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000000890",
+      "checkedAt": "2026-11-22T03:15:42.526831Z",
+      "price": 186000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000000893",
+      "checkedAt": "2026-11-22T03:15:39.586918Z",
+      "price": 257000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000001187",
+      "checkedAt": "2026-11-22T03:10:45.462948Z",
+      "price": 156000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000001188",
+      "checkedAt": "2026-11-22T03:10:42.470233Z",
+      "price": 114000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000001681",
+      "checkedAt": "2026-11-22T03:17:45.534032Z",
+      "price": 59000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000001682",
+      "checkedAt": "2026-11-22T03:17:42.540934Z",
+      "price": 48900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000001685",
+      "checkedAt": "2026-11-22T03:17:39.526287Z",
+      "price": 57900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002168",
+      "checkedAt": "2026-11-22T03:17:36.532615Z",
+      "price": 45900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002170",
+      "checkedAt": "2026-11-22T03:17:33.565045Z",
+      "price": 39900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002225",
+      "checkedAt": "2026-11-22T03:17:30.503400Z",
+      "price": 23900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002225",
+      "checkedAt": "2026-12-02T05:45:11.526807+00:00",
+      "price": 23900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002336",
+      "checkedAt": "2026-11-22T03:17:27.564866Z",
+      "price": 66000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002356",
+      "checkedAt": "2026-11-22T03:17:24.546425Z",
+      "price": 49900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002532",
+      "checkedAt": "2026-11-22T03:17:21.554158Z",
+      "price": 26900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002532",
+      "checkedAt": "2026-12-02T05:45:17.436123+00:00",
+      "price": 26900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002587",
+      "checkedAt": "2026-11-22T03:17:18.502302Z",
+      "price": 29900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002588",
+      "checkedAt": "2026-11-22T03:17:15.524376Z",
+      "price": 79000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002822",
+      "checkedAt": "2026-11-22T03:17:12.516810Z",
+      "price": 79000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000003726",
+      "checkedAt": "2026-11-22T03:15:36.611971Z",
+      "price": 249000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000003727",
+      "checkedAt": "2026-11-22T03:15:33.536806Z",
+      "price": 249000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000003728",
+      "checkedAt": "2026-11-22T03:15:30.509356Z",
+      "price": 249000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000004207",
+      "checkedAt": "2026-11-22T03:10:39.469047Z",
+      "price": 199000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000004207",
+      "checkedAt": "2026-12-02T05:44:32.529082+00:00",
+      "price": 199000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000004208",
+      "checkedAt": "2026-11-22T03:10:36.476602Z",
+      "price": 299000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000004208",
+      "checkedAt": "2026-12-02T05:44:35.462814+00:00",
+      "price": 299000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000004219",
+      "checkedAt": "2026-11-22T03:17:09.569395Z",
+      "price": 52900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000004226",
+      "checkedAt": "2026-11-22T03:17:06.545360Z",
+      "price": 67000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000004832",
+      "checkedAt": "2026-11-22T03:17:03.520672Z",
+      "price": 21900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000004890",
+      "checkedAt": "2026-11-22T03:17:00.530809Z",
+      "price": 29900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000005486",
+      "checkedAt": "2026-11-22T03:16:57.539896Z",
+      "price": 29900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000005486",
+      "checkedAt": "2026-12-02T05:45:20.486241+00:00",
+      "price": 29900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000005519",
+      "checkedAt": "2026-11-22T03:16:54.557565Z",
+      "price": 87900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000005522",
+      "checkedAt": "2026-11-22T03:15:27.545641Z",
+      "price": 279000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000005523",
+      "checkedAt": "2026-11-22T03:15:24.494979Z",
+      "price": 279000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000005801",
+      "checkedAt": "2026-11-22T03:15:21.471700Z",
+      "price": 329000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000005802",
+      "checkedAt": "2026-11-22T03:15:18.545123Z",
+      "price": 329000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006393",
+      "checkedAt": "2026-11-22T03:15:15.460532Z",
+      "price": 679000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006395",
+      "checkedAt": "2026-11-22T03:15:12.539947Z",
+      "price": 679000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006412",
+      "checkedAt": "2026-11-22T03:16:51.529151Z",
+      "price": 25900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006412",
+      "checkedAt": "2026-12-02T05:45:14.499292+00:00",
+      "price": 25900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006804",
+      "checkedAt": "2026-11-22T03:15:09.564622Z",
+      "price": 329000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006830",
+      "checkedAt": "2026-11-22T03:15:06.533912Z",
+      "price": 116000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006831",
+      "checkedAt": "2026-11-22T03:15:03.517571Z",
+      "price": 109000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006832",
+      "checkedAt": "2026-11-22T03:15:00.509197Z",
+      "price": 207000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006833",
+      "checkedAt": "2026-11-22T03:14:57.486440Z",
+      "price": 207000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006851",
+      "checkedAt": "2026-11-22T03:16:48.586665Z",
+      "price": 79000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006852",
+      "checkedAt": "2026-11-22T03:16:45.763243Z",
+      "price": 79000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007008",
+      "checkedAt": "2026-11-22T03:16:42.549861Z",
+      "price": 72000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007009",
+      "checkedAt": "2026-11-22T03:16:39.558678Z",
+      "price": 63000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007027",
+      "checkedAt": "2026-11-22T03:16:36.524988Z",
+      "price": 93000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007028",
+      "checkedAt": "2026-11-22T03:16:33.525982Z",
+      "price": 93000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007398",
+      "checkedAt": "2026-11-22T03:16:30.546529Z",
+      "price": 37900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007399",
+      "checkedAt": "2026-11-22T03:16:27.549268Z",
+      "price": 37900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007400",
+      "checkedAt": "2026-11-22T03:16:24.517935Z",
+      "price": 35900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007401",
+      "checkedAt": "2026-11-22T03:16:21.489920Z",
+      "price": 35900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007402",
+      "checkedAt": "2026-11-22T03:16:18.572600Z",
+      "price": 79000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007403",
+      "checkedAt": "2026-11-22T03:16:15.547781Z",
+      "price": 79000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007404",
+      "checkedAt": "2026-11-22T03:16:12.539736Z",
+      "price": 73000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007431",
+      "checkedAt": "2026-11-22T03:14:54.499512Z",
+      "price": 199000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007533",
+      "checkedAt": "2026-11-22T03:14:51.547292Z",
+      "price": 219000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007534",
+      "checkedAt": "2026-11-22T03:14:48.487817Z",
+      "price": 219000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007536",
+      "checkedAt": "2026-11-22T03:14:45.535220Z",
+      "price": 219000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007538",
+      "checkedAt": "2026-11-22T03:14:42.538413Z",
+      "price": 253000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007539",
+      "checkedAt": "2026-11-22T03:14:39.493421Z",
+      "price": 253000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007561",
+      "checkedAt": "2026-11-22T03:16:09.583647Z",
+      "price": 43500,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007624",
+      "checkedAt": "2026-11-22T03:14:36.523172Z",
+      "price": 99000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007705",
+      "checkedAt": "2026-11-22T03:14:33.537236Z",
+      "price": 189000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007706",
+      "checkedAt": "2026-11-22T03:14:30.526820Z",
+      "price": 189000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007708",
+      "checkedAt": "2026-11-22T03:14:27.489353Z",
+      "price": 219000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007709",
+      "checkedAt": "2026-11-22T03:14:24.514273Z",
+      "price": 219000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007753",
+      "checkedAt": "2026-11-22T03:14:21.498229Z",
+      "price": 163000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007754",
+      "checkedAt": "2026-11-22T03:14:18.484033Z",
+      "price": 163000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007755",
+      "checkedAt": "2026-11-22T03:14:15.487061Z",
+      "price": 143000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007787",
+      "checkedAt": "2026-11-22T03:16:06.460150Z",
+      "price": 89000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007788",
+      "checkedAt": "2026-11-22T03:16:03.507203Z",
+      "price": 89000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007795",
+      "checkedAt": "2026-11-22T03:14:12.514943Z",
+      "price": 139000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007797",
+      "checkedAt": "2026-11-22T03:14:09.526825Z",
+      "price": 89000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007798",
+      "checkedAt": "2026-11-22T03:14:06.500494Z",
+      "price": 89000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007858",
+      "checkedAt": "2026-11-22T03:14:03.504976Z",
+      "price": 159000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007859",
+      "checkedAt": "2026-11-22T03:14:00.526519Z",
+      "price": 159000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007860",
+      "checkedAt": "2026-11-22T03:13:57.530191Z",
+      "price": 194000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007864",
+      "checkedAt": "2026-11-22T03:13:54.502592Z",
+      "price": 194000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007931",
+      "checkedAt": "2026-11-22T03:10:33.410961Z",
+      "price": 165000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007931",
+      "checkedAt": "2026-12-02T05:46:15.472495+00:00",
+      "price": 165000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007932",
+      "checkedAt": "2026-11-22T03:10:30.423914Z",
+      "price": 242000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007932",
+      "checkedAt": "2026-12-02T05:46:09.452723+00:00",
+      "price": 242000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007933",
+      "checkedAt": "2026-11-22T03:10:27.410948Z",
+      "price": 156000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007933",
+      "checkedAt": "2026-12-02T05:46:12.459494+00:00",
+      "price": 156000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007934",
+      "checkedAt": "2026-11-22T03:10:24.399279Z",
+      "price": 127000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007942",
+      "checkedAt": "2026-11-22T03:11:57.480290Z",
+      "price": 209000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007942",
+      "checkedAt": "2026-12-02T05:46:18.545196+00:00",
+      "price": 209000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007957",
+      "checkedAt": "2026-11-22T03:11:54.516935Z",
+      "price": 339000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007990",
+      "checkedAt": "2026-11-22T03:13:51.475774Z",
+      "price": 269000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007991",
+      "checkedAt": "2026-11-22T03:13:48.498875Z",
+      "price": 269000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007994",
+      "checkedAt": "2026-11-22T03:13:45.504500Z",
+      "price": 229000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007995",
+      "checkedAt": "2026-11-22T03:11:42.505074Z",
+      "price": 299000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008001",
+      "checkedAt": "2026-11-22T03:11:33.500365Z",
+      "price": 249000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008003",
+      "checkedAt": "2026-11-22T03:11:30.455414Z",
+      "price": 189000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008019",
+      "checkedAt": "2026-11-22T03:16:00.705870Z",
+      "price": 139000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008027",
+      "checkedAt": "2026-11-22T03:11:27.437340Z",
+      "price": 229000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008027",
+      "checkedAt": "2026-12-02T05:46:27.466237+00:00",
+      "price": 229000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008028",
+      "checkedAt": "2026-11-22T03:11:24.419586Z",
+      "price": 229000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008028",
+      "checkedAt": "2026-12-02T05:46:24.462670+00:00",
+      "price": 229000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008029",
+      "checkedAt": "2026-11-22T03:11:21.407361Z",
+      "price": 199000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008029",
+      "checkedAt": "2026-12-02T05:45:02.445676+00:00",
+      "price": 199000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008030",
+      "checkedAt": "2026-11-22T03:11:18.410759Z",
+      "price": 199000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008030",
+      "checkedAt": "2026-12-02T05:44:59.375510+00:00",
+      "price": 199000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008031",
+      "checkedAt": "2026-11-22T03:11:15.429279Z",
+      "price": 193000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008050",
+      "checkedAt": "2026-11-22T03:11:51.488528Z",
+      "price": 239000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008051",
+      "checkedAt": "2026-11-22T03:11:48.489546Z",
+      "price": 239000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008052",
+      "checkedAt": "2026-11-22T03:11:45.473924Z",
+      "price": 209000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008052",
+      "checkedAt": "2026-12-02T05:46:21.521101+00:00",
+      "price": 209000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008056",
+      "checkedAt": "2026-11-22T03:13:42.444153Z",
+      "price": 207000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008057",
+      "checkedAt": "2026-11-22T03:13:39.415952Z",
+      "price": 207000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008061",
+      "checkedAt": "2026-11-22T03:10:21.468227Z",
+      "price": 259000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008062",
+      "checkedAt": "2026-11-22T03:10:18.493901Z",
+      "price": 160000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008066",
+      "checkedAt": "2026-11-22T03:13:36.521834Z",
+      "price": 179000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008131",
+      "checkedAt": "2026-11-22T03:13:33.512281Z",
+      "price": 169000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008132",
+      "checkedAt": "2026-11-22T03:13:30.510723Z",
+      "price": 169000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008140",
+      "checkedAt": "2026-11-22T03:15:57.490288Z",
+      "price": 139000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008141",
+      "checkedAt": "2026-11-22T03:15:54.508592Z",
+      "price": 49900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008151",
+      "checkedAt": "2026-11-22T03:13:27.527034Z",
+      "price": 319000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008201",
+      "checkedAt": "2026-11-22T03:13:24.508481Z",
+      "price": 169000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008202",
+      "checkedAt": "2026-11-22T03:13:21.526721Z",
+      "price": 189000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008203",
+      "checkedAt": "2026-11-22T03:13:18.537895Z",
+      "price": 189000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008249",
+      "checkedAt": "2026-11-22T03:13:15.492304Z",
+      "price": 679000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000008253",
+      "checkedAt": "2026-11-22T03:13:12.516253Z",
+      "price": 329000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000008256",
+      "checkedAt": "2026-11-22T03:13:09.492212Z",
+      "price": 136000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008257",
+      "checkedAt": "2026-11-22T03:13:06.506574Z",
+      "price": 136000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008275",
+      "checkedAt": "2026-11-22T03:10:15.497313Z",
+      "price": 339000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008275",
+      "checkedAt": "2026-12-02T05:44:47.444932+00:00",
+      "price": 339000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008276",
+      "checkedAt": "2026-11-22T03:10:12.523908Z",
+      "price": 235000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008276",
+      "checkedAt": "2026-12-02T05:44:38.431241+00:00",
+      "price": 235000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008277",
+      "checkedAt": "2026-11-22T03:10:09.491697Z",
+      "price": 140000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008277",
+      "checkedAt": "2026-12-02T05:44:41.465950+00:00",
+      "price": 140000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008523",
+      "checkedAt": "2026-11-22T03:13:03.540584Z",
+      "price": 194000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008542",
+      "checkedAt": "2026-11-22T03:10:06.470469Z",
+      "price": 379000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008542",
+      "checkedAt": "2026-12-02T05:46:06.564745+00:00",
+      "price": 379000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008563",
+      "checkedAt": "2026-11-22T03:13:00.515808Z",
+      "price": 219000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008564",
+      "checkedAt": "2026-11-22T03:12:57.517917Z",
+      "price": 219000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008770",
+      "checkedAt": "2026-11-22T03:10:03.485948Z",
+      "price": 175000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008770",
+      "checkedAt": "2026-12-02T05:46:00.541706+00:00",
+      "price": 175000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008771",
+      "checkedAt": "2026-11-22T03:07:38.028879Z",
+      "price": 259000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008771",
+      "checkedAt": "2026-12-02T05:44:44.463141+00:00",
+      "price": 259000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008773",
+      "checkedAt": "2026-11-22T03:12:54.501423Z",
+      "price": 239000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008774",
+      "checkedAt": "2026-11-22T03:12:51.457660Z",
+      "price": 239000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008932",
+      "checkedAt": "2026-11-22T03:12:48.516596Z",
+      "price": 149000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008933",
+      "checkedAt": "2026-11-22T03:12:45.481361Z",
+      "price": 149000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008935",
+      "checkedAt": "2026-11-22T03:12:42.520501Z",
+      "price": 149000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008944",
+      "checkedAt": "2026-11-22T03:15:51.545535Z",
+      "price": 13900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008944",
+      "checkedAt": "2026-12-02T05:45:05.552913+00:00",
+      "price": 13900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009043",
+      "checkedAt": "2026-11-22T03:11:12.495329Z",
+      "price": 289000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009044",
+      "checkedAt": "2026-11-22T03:11:09.507679Z",
+      "price": 289000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009045",
+      "checkedAt": "2026-11-22T03:11:06.528851Z",
+      "price": 269000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009046",
+      "checkedAt": "2026-11-22T03:11:03.540779Z",
+      "price": 269000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009053",
+      "checkedAt": "2026-11-22T03:11:00.507443Z",
+      "price": 239000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009054",
+      "checkedAt": "2026-11-22T03:10:57.500260Z",
+      "price": 239000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009059",
+      "checkedAt": "2026-11-22T03:12:39.439333Z",
+      "price": 102000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009060",
+      "checkedAt": "2026-11-22T03:12:36.503413Z",
+      "price": 99000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009061",
+      "checkedAt": "2026-11-22T03:12:33.441390Z",
+      "price": 78000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009061",
+      "checkedAt": "2026-12-02T05:45:32.415146+00:00",
+      "price": 78000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009062",
+      "checkedAt": "2026-11-22T03:12:30.452015Z",
+      "price": 78000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009062",
+      "checkedAt": "2026-12-02T05:45:29.426332+00:00",
+      "price": 78000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009063",
+      "checkedAt": "2026-11-22T03:12:27.460596Z",
+      "price": 89000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009063",
+      "checkedAt": "2026-12-02T05:45:38.362129+00:00",
+      "price": 89000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009064",
+      "checkedAt": "2026-11-22T03:12:24.486759Z",
+      "price": 89000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009064",
+      "checkedAt": "2026-12-02T05:45:35.526525+00:00",
+      "price": 89000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009065",
+      "checkedAt": "2026-11-22T03:12:21.498067Z",
+      "price": 129000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009066",
+      "checkedAt": "2026-11-22T03:12:18.437865Z",
+      "price": 129000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009067",
+      "checkedAt": "2026-11-22T03:12:15.497546Z",
+      "price": 129000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009068",
+      "checkedAt": "2026-11-22T03:12:12.449514Z",
+      "price": 123000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009069",
+      "checkedAt": "2026-11-22T03:12:09.445943Z",
+      "price": 123000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009070",
+      "checkedAt": "2026-11-22T03:12:06.441204Z",
+      "price": 129000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009071",
+      "checkedAt": "2026-11-22T03:12:03.487714Z",
+      "price": 63000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009071",
+      "checkedAt": "2026-12-02T05:45:26.389681+00:00",
+      "price": 63000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009072",
+      "checkedAt": "2026-11-22T03:12:00.439260Z",
+      "price": 63000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009072",
+      "checkedAt": "2026-12-02T05:45:23.451577+00:00",
+      "price": 63000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "retail-seorin-1000009110",
+      "checkedAt": "2026-11-22T03:10:54.498806Z",
+      "price": 167000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009110",
+      "checkedAt": "2026-12-02T05:44:50.468229+00:00",
+      "price": 167000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009111",
+      "checkedAt": "2026-11-22T03:10:51.460119Z",
+      "price": 429000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009112",
+      "checkedAt": "2026-11-22T03:10:48.514304Z",
+      "price": 429000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009113",
+      "checkedAt": "2026-11-22T03:07:35.059921Z",
+      "price": 245000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009113",
+      "checkedAt": "2026-12-02T05:46:03.523881+00:00",
+      "price": 245000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-1stplayer-wa7-k-rgb-black-retailer-compuzone-1377849",
+      "checkedAt": "2026-11-21T08:17:52.508000Z",
+      "price": 39000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-acer-predator-gm9000-2tb-retailer-gmarket-4691332268",
+      "checkedAt": "2026-11-21T06:36:02.312000Z",
+      "price": 721690,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-agi-ud238-5600-cl46-32gb-retailer-lotteon-LO2582468282",
+      "checkedAt": "2026-11-21T06:21:48.369000Z",
+      "price": 789000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-amd-5800x3d-anniversary-retailer-compuzone-1359462",
+      "checkedAt": "2026-11-21T05:14:26.206000Z",
+      "price": 568840,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-amd-7500x3d-multipack-ssg-1000781303690",
+      "checkedAt": "2026-11-21T05:18:05.337000Z",
+      "price": 320420,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-amd-9700x-multipack-gmarket-4075917868",
+      "checkedAt": "2026-11-21T05:11:47.512000Z",
+      "price": 460000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-amd-9850x3d-multipack-gmarket-4668591547",
+      "checkedAt": "2026-11-21T05:12:23.238000Z",
+      "price": 777370,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-amd-9950x3d-multipack-gmarket-4568773951",
+      "checkedAt": "2026-11-21T05:12:22.030000Z",
+      "price": 934860,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-amd-epyc-4585px-multipack-gmarket-4627803246",
+      "checkedAt": "2026-11-21T05:23:34.333000Z",
+      "price": 906350,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-antec-flux-pro-mesh-white-retailer-compuzone-1195122",
+      "checkedAt": "2026-11-21T08:18:30.278000Z",
+      "price": 269000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-antec-hcg-pro-1000-platinum-gmarket-4065627876",
+      "checkedAt": "2026-11-21T05:44:42.403000Z",
+      "price": 287890,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-antec-hcg-pro-850-platinum-gmarket-4065627821",
+      "checkedAt": "2026-11-21T05:44:39.666000Z",
+      "price": 247210,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-antec-neoeco-850-platinum-gmarket-4883662291",
+      "checkedAt": "2026-11-21T05:42:50.910000Z",
+      "price": 179000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-antec-nova-120-pwm-black-1pack-controller-retailer-compuzone-1252712",
+      "checkedAt": "2026-11-21T07:58:50.489000Z",
+      "price": 7900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-aone-signature-850-black-gmarket-4654061660",
+      "checkedAt": "2026-11-24T09:02:47.673Z",
+      "price": 95000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-apacer-nox-black-6000-cl38-32gb-gmarket-4598271556",
+      "checkedAt": "2026-11-24T09:02:47.031Z",
+      "price": 696570,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-apacer-nox-rgb-black-6000-cl38-32gb-11st-8814184577",
+      "checkedAt": "2026-11-21T06:22:38.904000Z",
+      "price": 789000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-apacer-nox-rgb-black-6000-cl38-32gb-gmarket-4584004500",
+      "checkedAt": "2026-11-21T06:22:40.005000Z",
+      "price": 733770,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-arctic-liquid-freezer-iii-pro-360-seorin-retailer-gmarket-4440739203",
+      "checkedAt": "2026-11-21T08:00:52.889000Z",
+      "price": 150660,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-asrock-rx9060xt-challenger-oc-16gb-daewon-gmarket-4668767932",
+      "checkedAt": "2026-11-21T06:58:18.231000Z",
+      "price": 781200,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-asrock-sl-1200g-gmarket-4707847370",
+      "checkedAt": "2026-11-21T05:41:15.208000Z",
+      "price": 229000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-asrock-sl-850gw-gmarket-4707847125",
+      "checkedAt": "2026-11-21T05:41:34.725000Z",
+      "price": 189000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-asus-prime-rx9070xt-oc-16gb-daewon-gmarket-4696584092",
+      "checkedAt": "2026-11-21T06:58:02.253000Z",
+      "price": 1610000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-asus-prime-rx9070xt-oc-16gb-daewon-gmarket-4839366018",
+      "checkedAt": "2026-11-21T06:56:38.891000Z",
+      "price": 1800000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-biwin-origin-code-vortex-rgb-6000-cl26-192gb-compuzone-1381972",
+      "checkedAt": "2026-11-21T06:11:05.484000Z",
+      "price": 5990000,
+      "shippingFee": 33000
+    },
+    {
+      "offerId": "reviewed-coolermaster-pl360-flux-black-retailer-compuzone-870947",
+      "checkedAt": "2026-11-21T07:58:45.320000Z",
+      "price": 76000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-corsair-rm850x-atx31-gmarket-4770081270",
+      "checkedAt": "2026-11-21T05:43:21.594000Z",
+      "price": 211110,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-darkflash-floatron-f1-argb-black-retailer-compuzone-1368746",
+      "checkedAt": "2026-11-21T08:18:48.096000Z",
+      "price": 125000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-darkflash-perfectmost-750-white-darkflash-785",
+      "checkedAt": "2026-11-21T05:47:18.782000Z",
+      "price": 115000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-darkflash-upmost-1250-white-darkflash-591",
+      "checkedAt": "2026-11-21T05:47:46.183000Z",
+      "price": 205000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-deepcool-lt360-vision-argb-black-retailer-compuzone-1332721",
+      "checkedAt": "2026-11-21T07:59:57.596000Z",
+      "price": 147810,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-evga-rtx3070-ftw3-ultra-3767-refurb-bulk-redbitmall",
+      "checkedAt": "2026-11-21T07:40:54.013000Z",
+      "price": 470000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
+      "checkedAt": "2026-11-21T07:40:58.195000Z",
+      "price": 440000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-3165988782-offer",
+      "checkedAt": "2026-11-21T09:16:25.916000Z",
+      "price": 6394800,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-6748498698-offer",
+      "checkedAt": "2026-11-28T06:20:00.535Z",
+      "price": 3430800,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-6763230378-offer",
+      "checkedAt": "2026-11-28T22:24:00.000Z",
+      "price": 1712910,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8076884361-offer",
+      "checkedAt": "2026-12-02T03:17:00+09:00",
+      "price": 1209790,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8097951804-offer",
+      "checkedAt": "2026-12-01T19:21:00+09:00",
+      "price": 2833660,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8148401882-offer",
+      "checkedAt": "2026-11-30T11:15:00+09:00",
+      "price": 3510000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8148462758-offer",
+      "checkedAt": "2026-11-29T13:46:00Z",
+      "price": 4500000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8148465652-offer",
+      "checkedAt": "2026-11-30T06:26:36.566Z",
+      "price": 2418710,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8151425518-offer",
+      "checkedAt": "2026-11-30T06:26:36.566Z",
+      "price": 4010000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8174591054-offer",
+      "checkedAt": "2026-12-01T19:21:00+09:00",
+      "price": 4120000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8675734498-offer",
+      "checkedAt": "2026-11-30T07:16:00+09:00",
+      "price": 2899000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8675735260-offer",
+      "checkedAt": "2026-11-24T09:07:53.892Z",
+      "price": 3799000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8793210245-offer",
+      "checkedAt": "2026-12-02T07:16:00+09:00",
+      "price": 4181700,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8813146141-offer",
+      "checkedAt": "2026-11-29T13:46:00Z",
+      "price": 4579430,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-8847599353-offer",
+      "checkedAt": "2026-12-01T19:21:00+09:00",
+      "price": 1219960,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9000304399-offer",
+      "checkedAt": "2026-11-29T06:26:00.000Z",
+      "price": 3939000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9102914827-offer",
+      "checkedAt": "2026-12-01T19:21:00+09:00",
+      "price": 1679000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9102917138-offer",
+      "checkedAt": "2026-12-01T19:21:00+09:00",
+      "price": 2199000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9214806420-offer",
+      "checkedAt": "2026-11-30T11:15:00+09:00",
+      "price": 3699000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9423305936-offer",
+      "checkedAt": "2026-11-28T02:20:52.454Z",
+      "price": 3348710,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9436092258-offer",
+      "checkedAt": "2026-12-01T07:20:00+09:00",
+      "price": 1990810,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9436482668-offer",
+      "checkedAt": "2026-11-30T23:37:00+09:00",
+      "price": 4464950,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9450696630-offer",
+      "checkedAt": "2026-11-23T15:19:32.574Z",
+      "price": 6099000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9480175624-offer",
+      "checkedAt": "2026-11-29T13:46:00Z",
+      "price": 4399000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9514848406-offer",
+      "checkedAt": "2026-11-28T14:24:47.000Z",
+      "price": 3170450,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9514856123-offer",
+      "checkedAt": "2026-11-28T00:55:07.090Z",
+      "price": 2829550,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9551096949-offer",
+      "checkedAt": "2026-11-28T06:20:00.535Z",
+      "price": 3599900,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-11st-9566586450-offer",
+      "checkedAt": "2026-11-22T00:53:02.517000Z",
+      "price": 3196510,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-3450068866-offer",
+      "checkedAt": "2026-11-28T14:24:47.000Z",
+      "price": 3228200,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-3450089354-offer",
+      "checkedAt": "2026-11-28T22:24:00.000Z",
+      "price": 1628900,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-3951478263-offer",
+      "checkedAt": "2026-11-24T09:08:21.518Z",
+      "price": 3723290,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4338417409-offer",
+      "checkedAt": "2026-12-01T03:20:00+09:00",
+      "price": 2721730,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4355054602-offer",
+      "checkedAt": "2026-11-27T12:42:00.000Z",
+      "price": 3149340,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4366263439-offer",
+      "checkedAt": "2026-11-27T13:13:01.622Z",
+      "price": 5380320,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4379169920-offer",
+      "checkedAt": "2026-12-01T03:22:00+09:00",
+      "price": 4000000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4388195874-offer",
+      "checkedAt": "2026-11-29T06:26:00.000Z",
+      "price": 3579000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4427748101-offer",
+      "checkedAt": "2026-11-21T10:15:59.104000Z",
+      "price": 2288000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4427752068-offer",
+      "checkedAt": "2026-11-21T10:12:39.945000Z",
+      "price": 3498930,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4428358112-offer",
+      "checkedAt": "2026-11-21T10:09:13.394000Z",
+      "price": 5744430,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4436095345-offer",
+      "checkedAt": "2026-12-01T23:23:00+09:00",
+      "price": 1624000,
+      "shippingFee": 5000
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4507947713-offer",
+      "checkedAt": "2026-11-30T23:28:00+09:00",
+      "price": 2529780,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4529465563-offer",
+      "checkedAt": "2026-11-30T03:16:00+09:00",
+      "price": 2699000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4577261087-offer",
+      "checkedAt": "2026-11-21T10:09:27.220000Z",
+      "price": 5637820,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4577318097-offer",
+      "checkedAt": "2026-12-02T03:17:00+09:00",
+      "price": 3967280,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4577329514-offer",
+      "checkedAt": "2026-11-30T07:21:00+09:00",
+      "price": 2771620,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4593702819-offer",
+      "checkedAt": "2026-12-01T09:34:05+09:00",
+      "price": 1158550,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4638002480-offer",
+      "checkedAt": "2026-12-01T19:21:00+09:00",
+      "price": 2989020,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4638008638-offer",
+      "checkedAt": "2026-12-01T19:21:00+09:00",
+      "price": 2989020,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4653892370-offer",
+      "checkedAt": "2026-11-21T09:02:54.226000Z",
+      "price": 2392600,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4653902503-offer",
+      "checkedAt": "2026-11-21T09:00:32.612000Z",
+      "price": 5956750,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4685921699-offer",
+      "checkedAt": "2026-12-01T20:20:00+09:00",
+      "price": 968550,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4805310267-offer",
+      "checkedAt": "2026-11-21T08:57:06.611000Z",
+      "price": 3765850,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4812019939-offer",
+      "checkedAt": "2026-11-28T06:20:00.535Z",
+      "price": 3000000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4827531814-offer",
+      "checkedAt": "2026-12-01T00:08:00+09:00",
+      "price": 1820680,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4827700467-offer",
+      "checkedAt": "2026-12-02T09:00:51+09:00",
+      "price": 3599900,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4839539723-offer",
+      "checkedAt": "2026-12-01T15:24:00+09:00",
+      "price": 3477410,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4864796475-offer",
+      "checkedAt": "2026-11-27T12:42:00.000Z",
+      "price": 1630000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4864804103-offer",
+      "checkedAt": "2026-11-28T18:24:26.252Z",
+      "price": 1665350,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4886060771-offer",
+      "checkedAt": "2026-11-29T14:22:00Z",
+      "price": 2917880,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4886060915-offer",
+      "checkedAt": "2026-11-28T02:20:52.454Z",
+      "price": 3206410,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4890427920-offer",
+      "checkedAt": "2026-11-21T10:19:40.673000Z",
+      "price": 5769120,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4895851667-offer",
+      "checkedAt": "2026-11-21T10:20:03.429000Z",
+      "price": 2835000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-lotteon-lo2782542885-offer",
+      "checkedAt": "2026-11-21T08:37:34.940000Z",
+      "price": 2040000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-lotteon-lo2785173873-offer",
+      "checkedAt": "2026-11-21T08:38:09.334000Z",
+      "price": 2269000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-ohou-4100098-offer",
+      "checkedAt": "2026-11-23T15:24:39.518Z",
+      "price": 2399000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-gigabyte-rx9070xt-gaming-oc-16gb-jchyun-gmarket-4435306461",
+      "checkedAt": "2026-11-21T06:58:16.250000Z",
+      "price": 2049000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-gigabyte-rx9070xt-gaming-oc-16gb-jchyun-gmarket-4446788728",
+      "checkedAt": "2026-11-21T06:59:00.679000Z",
+      "price": 2049000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-gigabyte-rx9070xt-gaming-oc-16gb-pcdirect-gmarket-4722957162",
+      "checkedAt": "2026-11-21T06:58:38.208000Z",
+      "price": 1499000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb-seorinexpress-1000002375",
+      "checkedAt": "2026-11-21T06:08:18.892000Z",
+      "price": 999000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-halfpc-11st-8847096814-offer",
+      "checkedAt": "2026-11-27T12:42:00.000Z",
+      "price": 2003780,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-halfpc-gmarket-4653763522-offer",
+      "checkedAt": "2026-11-27T12:42:00.000Z",
+      "price": 1928340,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-halfpc-gmarket-4653763736-offer",
+      "checkedAt": "2026-11-27T12:42:00.000Z",
+      "price": 2162090,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-halfpc-gmarket-4653764404-offer",
+      "checkedAt": "2026-11-27T12:42:00.000Z",
+      "price": 2220540,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-halfpc-gmarket-4707868341-offer",
+      "checkedAt": "2026-11-27T12:42:00.000Z",
+      "price": 1905000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-intel-core-i5-14600k-bulk-cynex-gmarket-4865090172",
+      "checkedAt": "2026-11-21T05:20:03.745000Z",
+      "price": 297840,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-intel-core-i5-14600kf-bulk-cynex-ssg-1000768699646",
+      "checkedAt": "2026-11-21T05:17:41.387000Z",
+      "price": 276600,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-intel-core-ultra-5-250k-plus-retail-gmarket-4865576952",
+      "checkedAt": "2026-11-21T05:19:52.363000Z",
+      "price": 323650,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-intel-core-ultra-7-270k-plus-retail-11st-9217346694",
+      "checkedAt": "2026-12-01T17:18:00+09:00",
+      "price": 469510,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-intel-core-ultra-7-270k-plus-retail-gmarket-4865575131",
+      "checkedAt": "2026-12-01T17:18:00+09:00",
+      "price": 437630,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb-compuzone-1275775",
+      "checkedAt": "2026-11-21T06:13:44.894000Z",
+      "price": 993790,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb-compuzone-1296171",
+      "checkedAt": "2026-11-21T06:13:44.892000Z",
+      "price": 953000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-kioxia-exceria-plus-g3-2tb-retailer-gmarket-4764168146",
+      "checkedAt": "2026-11-21T06:42:20.015000Z",
+      "price": 547890,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-kioxia-exceria-plus-g4-2tb-retailer-icoda-1601142",
+      "checkedAt": "2026-11-21T06:38:29.187000Z",
+      "price": 445000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-kioxia-exceria-pro-g2-2tb-retailer-gmarket-4653850525",
+      "checkedAt": "2026-11-21T06:37:40.821000Z",
+      "price": 989000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-klevv-bolt-v-white-amd-6400-cl32-32gb-11st-9541402660",
+      "checkedAt": "2026-11-21T06:17:47.455000Z",
+      "price": 819000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-klevv-cras-v-rgb-black-6000-cl30-48gb-gmarket-3517254393",
+      "checkedAt": "2026-11-21T06:06:40.099000Z",
+      "price": 1250000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-klevv-cras-v-rgb-black-6000-cl30-64gb-gmarket-3517254698",
+      "checkedAt": "2026-11-21T06:22:56.117000Z",
+      "price": 2046000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-klevv-cras-v-rgb-white-6000-cl30-64gb-gmarket-3582945481",
+      "checkedAt": "2026-11-21T06:06:39.017000Z",
+      "price": 2046000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-lianli-sx1200-black-seorinexpress-1000008000",
+      "checkedAt": "2026-11-22T03:11:36.484707Z",
+      "price": 289000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-manli-rtx5060-nebula-8gb-daewon-gmarket-4754484910",
+      "checkedAt": "2026-11-21T06:58:36.586000Z",
+      "price": 726990,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-micronics-classic-ii-ev-750-gold-gmarket-4886048782",
+      "checkedAt": "2026-11-21T05:43:48.632000Z",
+      "price": 109700,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-mixed-fullpc-11st-8221231651-offer",
+      "checkedAt": "2026-11-21T09:41:21.356000Z",
+      "price": 3522090,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-mixed-fullpc-11st-8271959297-offer",
+      "checkedAt": "2026-11-21T09:40:30.724000Z",
+      "price": 3303060,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-mixed-fullpc-11st-8564658171-offer",
+      "checkedAt": "2026-11-21T09:39:34.097000Z",
+      "price": 2146980,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-mixed-fullpc-gmarket-4432429738-offer",
+      "checkedAt": "2026-11-21T10:14:25.114000Z",
+      "price": 3375530,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-mixed-fullpc-gmarket-4463680822-offer",
+      "checkedAt": "2026-11-21T10:09:33.484000Z",
+      "price": 3616480,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-mixed-fullpc-gmarket-4685925482-offer",
+      "checkedAt": "2026-11-27T13:13:01.622Z",
+      "price": 2499890,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-mixed-fullpc-gmarket-4840266488-offer",
+      "checkedAt": "2026-11-21T09:39:33.841000Z",
+      "price": 19343620,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-mixed-ram-11st-8209876314-offer",
+      "checkedAt": "2026-11-21T09:41:27.640000Z",
+      "price": 886000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-msi-mpg-coreliquid-p22-360-black-retailer-compuzone-1384874",
+      "checkedAt": "2026-11-21T07:58:47.179000Z",
+      "price": 139000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-msi-rtx5080-vanguard-soc-cl-16gb-retailer-gmarket-4356738541",
+      "checkedAt": "2026-11-21T06:59:18.373000Z",
+      "price": 3689200,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-noctua-nl-lc1-36-retailer-ssg-1000848335149",
+      "checkedAt": "2026-11-21T08:03:06.816000Z",
+      "price": 457700,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-nzxt-c650-bulk-retailer-gmarket-4717840102",
+      "checkedAt": "2026-11-24T09:02:47.560Z",
+      "price": 56000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-palit-rtx5060ti-dual-8gb-emtek-gmarket-4412125443",
+      "checkedAt": "2026-11-21T06:55:51.660000Z",
+      "price": 799800,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-palit-rtx5070ti-gamingpro-s-16gb-emtek-gmarket-4434058000",
+      "checkedAt": "2026-11-21T06:55:27.226000Z",
+      "price": 2267340,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-phanteks-ex5-black-retailer-compuzone-1384367",
+      "checkedAt": "2026-11-21T08:18:11.238000Z",
+      "price": 176740,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-pny-rtx5080-oc-triple-fan-16gb-hansung-gmarket-4774903003",
+      "checkedAt": "2026-11-21T06:55:28.487000Z",
+      "price": 4508550,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-powercolor-rx9060xt-reaper-8gb-daewon-gmarket-4879077247",
+      "checkedAt": "2026-11-24T09:02:47.217Z",
+      "price": 604450,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-samsung-9100-pro-1tb-mz-vap1t0bw-11st-8125841945",
+      "checkedAt": "2026-11-25T12:26:11.806Z",
+      "price": 499000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-samsung-9100-pro-1tb-mz-vap1t0bw-gmarket-4392204970",
+      "checkedAt": "2026-11-25T12:26:12.779Z",
+      "price": 499000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-samsung-ddr5-5600-24gb-retailer-gmarket-4763093282",
+      "checkedAt": "2026-11-24T09:02:46.856Z",
+      "price": 478240,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-sapphire-rx9070xt-nitro-oc-16gb-emtek-gmarket-4815114293",
+      "checkedAt": "2026-11-21T06:58:32.480000Z",
+      "price": 1792390,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-sapphire-rx9070xt-nitro-oc-16gb-retailer-gmarket-4529330557",
+      "checkedAt": "2026-11-21T06:59:02.058000Z",
+      "price": 1773110,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-sapphire-rx9070xt-pure-oc-16gb-retailer-gmarket-4685720300",
+      "checkedAt": "2026-11-21T06:55:32.802000Z",
+      "price": 1728870,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-sapphire-rx9070xt-pure-oc-white-16gb-retailer-gmarket-4461498344",
+      "checkedAt": "2026-11-21T06:58:58.404000Z",
+      "price": 1665590,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-tcomas-neox-360-argb-white-retailer-compuzone-1384425",
+      "checkedAt": "2026-11-21T07:58:48.884000Z",
+      "price": 298980,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-teamgroup-delta-rgb-black-6000-cl30-32gb-lotteon-LO2251046520",
+      "checkedAt": "2026-11-21T06:21:28.549000Z",
+      "price": 910000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-teamgroup-tcreate-expert-white-6000-cl40-128gb-gmarket-4680689043",
+      "checkedAt": "2026-11-21T06:06:01.307000Z",
+      "price": 4500000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-xfx-rx9060xt-swift-dual-oc-16gb-gmarket-4829611596",
+      "checkedAt": "2026-11-21T06:58:00.348000Z",
+      "price": 1019000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-zotac-rtx5060ti-twin-edge-oc-8gb-retailer-gmarket-4393133739",
+      "checkedAt": "2026-11-21T06:57:59.134000Z",
+      "price": 783870,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-zotac-rtx5080-solid-oc-16gb-retailer-gmarket-4304537435",
+      "checkedAt": "2026-11-21T06:56:11.784000Z",
+      "price": 4500000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-zotac-rtx5090-solid-oc-32gb-retailer-gmarket-4653932035",
+      "checkedAt": "2026-11-21T06:55:09.813000Z",
+      "price": 10660000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "samsung-990-evo-plus-1tb",
+      "checkedAt": "2026-11-27T08:14:00.000Z",
+      "price": 381290,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "samsung-990-pro-2tb",
+      "checkedAt": "2026-11-21T06:35:54.246000Z",
+      "price": 941000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "ssd-gmarket-4764162825",
+      "checkedAt": "2026-11-27T13:44:09.787Z",
+      "price": 557490,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "zotac-rtx-5070-solid-oc-12gb",
+      "checkedAt": "2026-11-21T07:00:54.026000Z",
+      "price": 1370820,
+      "shippingFee": 0
+    }
+  ]
+}

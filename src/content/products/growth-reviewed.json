@@ -1,0 +1,537 @@
+{
+  "checkedOn": "2026-12-02",
+  "scope": "공식 모델 사양 확인. 판매가·재고·국내 유통 보증 확인과 구분합니다.",
+  "products": [
+    {
+      "id": "curated-samsung-990-evo-plus-1tb",
+      "manufacturerPartNumber": "MZ-V9S1T0BW",
+      "headline": "HMB를 사용하는 1TB M.2 SSD로, PCIe 4.0 x4 또는 5.0 x2 연결을 지원합니다.",
+      "advantage": "M.2 2280 규격이며 제조사 최대 순차 읽기 7,150MB/s, 쓰기 6,300MB/s입니다. 1TB 모델의 공식 사양을 기준으로 일반 저장 공간 확장 후보를 비교할 수 있습니다.",
+      "caution": "전용 DRAM 대신 HMB를 사용합니다. 최대 전송률은 제조사 시험 조건의 값이며 장시간 쓰기 실측과 다릅니다. 장착 슬롯의 연결 규격과 방열판 간섭을 확인하세요. 제한 보증은 5년 또는 600TBW 중 먼저 도달하는 조건입니다.",
+      "source": "https://download.semiconductor.samsung.com/resources/data-sheet/samsung_nvme_ssd_990_evo_plus_datasheet_rev.1.0.pdf",
+      "facts": [
+        {
+          "key": "capacity",
+          "value": "1000",
+          "label": "SSD 용량(GB)"
+        },
+        {
+          "key": "interface",
+          "value": "PCIe 4.0",
+          "label": "연결 규격"
+        },
+        {
+          "key": "interface",
+          "value": "PCIe 5.0",
+          "label": "연결 규격"
+        },
+        {
+          "key": "storageBus",
+          "value": "PCIe 4.0 x4 / PCIe 5.0 x2 · NVMe 2.0",
+          "label": "인터페이스"
+        },
+        {
+          "key": "formFactor",
+          "value": "M.2 2280",
+          "label": "제품 규격"
+        },
+        {
+          "key": "dram",
+          "value": "absent",
+          "label": "전용 DRAM"
+        },
+        {
+          "key": "cache",
+          "value": "HMB",
+          "label": "캐시 방식"
+        },
+        {
+          "key": "nand",
+          "value": "Samsung V-NAND TLC",
+          "label": "낸드"
+        },
+        {
+          "key": "sequentialRead",
+          "value": "7150 MB/s",
+          "label": "제조사 최대 순차 읽기"
+        },
+        {
+          "key": "sequentialWrite",
+          "value": "6300 MB/s",
+          "label": "제조사 최대 순차 쓰기"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "5",
+          "label": "제조사 제한 보증(년)"
+        },
+        {
+          "key": "tbw",
+          "value": "600 TBW",
+          "label": "기록량 보증 한도"
+        }
+      ]
+    },
+    {
+      "id": "curated-samsung-990-pro-2tb",
+      "manufacturerPartNumber": "MZ-V9P2T0BW",
+      "headline": "2GB 전용 DRAM을 갖춘 PCIe 4.0 x4 방식의 2TB M.2 SSD입니다.",
+      "advantage": "2TB 모델은 전용 LPDDR4 DRAM 2GB와 TLC 낸드를 사용하며 제조사 최대 순차 읽기 7,450MB/s, 쓰기 6,900MB/s입니다. 공식 2TB 사양과 기본 방열판 포함 여부를 구분해 비교할 수 있습니다.",
+      "caution": "MZ-V9P2T0BW는 기본 방열판 미포함 모델입니다. 장착 위치의 방열 대책을 확인하고 펌웨어는 Samsung Magician과 해당 모델 지원 페이지에서 확인하세요. 제한 보증은 5년 또는 1,200TBW 중 먼저 도달하는 조건입니다.",
+      "source": "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_990_PRO_Datasheet_Rev.1.0_10129514049640.pdf",
+      "facts": [
+        {
+          "key": "capacity",
+          "value": "2000",
+          "label": "SSD 용량(GB)"
+        },
+        {
+          "key": "interface",
+          "value": "PCIe 4.0",
+          "label": "연결 규격"
+        },
+        {
+          "key": "storageBus",
+          "value": "PCIe 4.0 x4 · NVMe 2.0",
+          "label": "인터페이스"
+        },
+        {
+          "key": "formFactor",
+          "value": "M.2 2280",
+          "label": "제품 규격"
+        },
+        {
+          "key": "dram",
+          "value": "present",
+          "label": "전용 DRAM"
+        },
+        {
+          "key": "cache",
+          "value": "2GB LPDDR4",
+          "label": "캐시 방식"
+        },
+        {
+          "key": "nand",
+          "value": "Samsung V-NAND TLC",
+          "label": "낸드"
+        },
+        {
+          "key": "sequentialRead",
+          "value": "7450 MB/s",
+          "label": "제조사 최대 순차 읽기"
+        },
+        {
+          "key": "sequentialWrite",
+          "value": "6900 MB/s",
+          "label": "제조사 최대 순차 쓰기"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "5",
+          "label": "제조사 제한 보증(년)"
+        },
+        {
+          "key": "tbw",
+          "value": "1200 TBW",
+          "label": "기록량 보증 한도"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000004207",
+      "manufacturerPartNumber": "TM8FPK500G0C101",
+      "headline": "전용 DRAM이 없는 PCIe 4.0 x4 방식의 MP44L 500GB 모델입니다.",
+      "advantage": "제조사 500GB 모델의 최대 순차 읽기 5,000MB/s, 쓰기 2,500MB/s를 확인했습니다. 같은 MP44L이라도 용량별 성능과 기록량 한도가 달라 이를 구분해 구매할 수 있습니다.",
+      "caution": "제조사 표기는 DRAM Cache NO입니다. 500GB 모델은 160TBW로 안내되며 1TB·2TB 모델의 쓰기 성능이나 내구 수치를 적용하면 안 됩니다. 5년 제한 보증의 구체적인 적용과 국내 유통 보증은 판매처에서 확인하세요. 제조사 제한 보증은 5년과 해당 TBW 중 먼저 도달하는 조건입니다.",
+      "source": "https://images.teamgroupinc.com/products/ssd/m2/mp44l/spec-sheet/mp44l-en.pdf",
+      "facts": [
+        {
+          "key": "capacity",
+          "value": "500",
+          "label": "SSD 용량(GB)"
+        },
+        {
+          "key": "interface",
+          "value": "PCIe 4.0",
+          "label": "연결 규격"
+        },
+        {
+          "key": "storageBus",
+          "value": "PCIe 4.0 x4 · NVMe",
+          "label": "인터페이스"
+        },
+        {
+          "key": "dram",
+          "value": "absent",
+          "label": "전용 DRAM"
+        },
+        {
+          "key": "sequentialRead",
+          "value": "5000 MB/s",
+          "label": "제조사 최대 순차 읽기"
+        },
+        {
+          "key": "sequentialWrite",
+          "value": "2500 MB/s",
+          "label": "제조사 최대 순차 쓰기"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "5",
+          "label": "제조사 제한 보증(년)"
+        },
+        {
+          "key": "tbw",
+          "value": "160 TBW",
+          "label": "기록량 보증 한도"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000004208",
+      "manufacturerPartNumber": "TM8FPK001T0C101",
+      "headline": "전용 DRAM이 없는 PCIe 4.0 x4 방식의 MP44L 1TB 모델입니다.",
+      "advantage": "제조사 1TB 모델의 최대 순차 읽기 5,000MB/s, 쓰기 4,500MB/s를 확인했습니다. 저장 공간과 제조사 용량별 사양을 함께 비교할 수 있습니다.",
+      "caution": "DRAM Cache NO로 안내됩니다. 1TB 모델의 기록량 한도는 320TBW입니다. 표기 최대 속도를 장시간 쓰기 성능으로 해석하지 말고, 국내 유통 보증은 구매 상품을 기준으로 확인하세요. 제조사 제한 보증은 5년과 해당 TBW 중 먼저 도달하는 조건입니다.",
+      "source": "https://images.teamgroupinc.com/products/ssd/m2/mp44l/spec-sheet/mp44l-en.pdf",
+      "facts": [
+        {
+          "key": "capacity",
+          "value": "1000",
+          "label": "SSD 용량(GB)"
+        },
+        {
+          "key": "interface",
+          "value": "PCIe 4.0",
+          "label": "연결 규격"
+        },
+        {
+          "key": "storageBus",
+          "value": "PCIe 4.0 x4 · NVMe",
+          "label": "인터페이스"
+        },
+        {
+          "key": "dram",
+          "value": "absent",
+          "label": "전용 DRAM"
+        },
+        {
+          "key": "sequentialRead",
+          "value": "5000 MB/s",
+          "label": "제조사 최대 순차 읽기"
+        },
+        {
+          "key": "sequentialWrite",
+          "value": "4500 MB/s",
+          "label": "제조사 최대 순차 쓰기"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "5",
+          "label": "제조사 제한 보증(년)"
+        },
+        {
+          "key": "tbw",
+          "value": "320 TBW",
+          "label": "기록량 보증 한도"
+        }
+      ]
+    },
+    {
+      "id": "curated-amd-ryzen-5-9600x-multipack",
+      "headline": "AM5·DDR5 플랫폼의 6코어 12스레드 CPU입니다.",
+      "advantage": "Zen 5 기반 6코어 12스레드이며 기본 TDP는 65W입니다. 화면 출력용 AMD Radeon Graphics가 있어 외장 그래픽카드 문제를 점검할 때도 보드의 출력 지원과 함께 확인할 수 있습니다.",
+      "caution": "DDR4 메모리와 호환되는 제품이 아닙니다. 공식 최대 메모리 속도는 장착 개수와 랭크에 따라 달라지며, DDR5-6000 같은 프로필 동작은 보드·메모리 조건을 별도로 확인해야 합니다. 쿨러·국내 보증·포장 구성은 멀티팩 판매 조건을 확인하세요.",
+      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9600x.html",
+      "facts": [
+        {
+          "key": "socket",
+          "value": "AM5",
+          "label": "CPU 소켓"
+        },
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "지원 메모리"
+        },
+        {
+          "key": "cores",
+          "value": "6",
+          "label": "코어 수"
+        },
+        {
+          "key": "threads",
+          "value": "12",
+          "label": "스레드 수"
+        },
+        {
+          "key": "graphics",
+          "value": "present",
+          "label": "내장그래픽"
+        },
+        {
+          "key": "tdp",
+          "value": "65 W",
+          "label": "기본 TDP"
+        },
+        {
+          "key": "boostClock",
+          "value": "최대 5.4 GHz",
+          "label": "최대 부스트 클럭"
+        },
+        {
+          "key": "l3Cache",
+          "value": "32 MB",
+          "label": "L3 캐시"
+        }
+      ]
+    },
+    {
+      "id": "curated-amd-ryzen-7-9800x3d-multipack",
+      "headline": "96MB L3 캐시를 갖춘 AM5·DDR5 기반 8코어 16스레드 CPU입니다.",
+      "advantage": "Zen 5 기반 8코어 16스레드에 96MB L3 캐시를 갖췄습니다. 게임별 CPU 성능을 비교할 때 함께 볼 사양이며, 실제 성능은 독립 벤치마크의 게임·설정 조건을 별도로 확인해야 합니다.",
+      "caution": "기본 TDP는 120W이며 공식 박스 제품에도 쿨러가 포함되지 않습니다. 메인보드의 정확한 CPU 지원 BIOS, 쿨러 높이·라디에이터 장착과 메모리 조건을 확인하세요. 멀티팩의 국내 보증은 판매 상품 기준입니다.",
+      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html",
+      "facts": [
+        {
+          "key": "socket",
+          "value": "AM5",
+          "label": "CPU 소켓"
+        },
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "지원 메모리"
+        },
+        {
+          "key": "cores",
+          "value": "8",
+          "label": "코어 수"
+        },
+        {
+          "key": "threads",
+          "value": "16",
+          "label": "스레드 수"
+        },
+        {
+          "key": "graphics",
+          "value": "present",
+          "label": "내장그래픽"
+        },
+        {
+          "key": "tdp",
+          "value": "120 W",
+          "label": "기본 TDP"
+        },
+        {
+          "key": "boostClock",
+          "value": "최대 5.2 GHz",
+          "label": "최대 부스트 클럭"
+        },
+        {
+          "key": "l3Cache",
+          "value": "96 MB",
+          "label": "L3 캐시"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-asrock-b850m-pro-a-wifi",
+      "headline": "DDR5 슬롯 4개와 NVMe M.2 슬롯 3개를 갖춘 AM5 메인보드입니다.",
+      "advantage": "AM5 CPU용 DDR5 보드로 메모리 슬롯 4개, 저장 장치용 M.2 슬롯 3개와 2.5GbE 유선랜·Wi-Fi 6E를 제공합니다. 저장 장치와 메모리 증설 계획을 구체적으로 비교할 수 있습니다.",
+      "caution": "M2_3을 사용하면 PCIE2 슬롯은 비활성화됩니다. M2_1과 주 그래픽 슬롯의 동작 폭은 장착 CPU 계열에 따라 달라집니다. Ryzen 8000과 7000·9000 계열의 연결 조건을 같다고 보지 말고 CPU 지원표·BIOS와 대역폭 표를 확인하세요.",
+      "source": "https://www.asrock.com/mb/AMD/B850M%20Pro-A%20WiFi/index.asp#Specification",
+      "facts": [
+        {
+          "key": "platform",
+          "value": "AMD",
+          "label": "CPU 플랫폼"
+        },
+        {
+          "key": "socket",
+          "value": "AM5",
+          "label": "CPU 소켓"
+        },
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "지원 메모리"
+        },
+        {
+          "key": "memorySlots",
+          "value": "4",
+          "label": "메모리 슬롯 수"
+        },
+        {
+          "key": "nvmeSlots",
+          "value": "3",
+          "label": "NVMe 슬롯 수"
+        },
+        {
+          "key": "ethernetGbps",
+          "value": "2.5",
+          "label": "유선랜 속도(Gbps)"
+        },
+        {
+          "key": "wireless",
+          "value": "present",
+          "label": "무선랜"
+        },
+        {
+          "key": "chipset",
+          "value": "B850",
+          "label": "칩셋"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-asrock-rx9060xt-challenger-oc-16gb-daewon",
+      "manufacturerPartNumber": "RX9060XT CL 16GO",
+      "headline": "16GB GDDR6 메모리와 8핀 보조전원 1개를 사용하는 RX 9060 XT OC 카드입니다.",
+      "advantage": "정확한 Challenger 16GB OC 모델은 16GB GDDR6 메모리와 HDMI 2.1b 1개·DisplayPort 2.1a 2개를 제공합니다. 제조사 크기는 249×132×41mm로 케이스와 주변 카드의 간섭을 비교할 수 있습니다.",
+      "caution": "제조사 권장 파워는 550W이나 전체 시스템 구성과 파워 커넥터를 함께 확인해야 합니다. 16GB 메모리만으로 모든 QHD 게임의 성능을 보장할 수 없습니다. OC·일반·Challenger Pro 및 8GB 모델과 국내 유통 보증을 구분하세요.",
+      "source": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%209060%20XT%20Challenger%2016GB%20OC/index.asp",
+      "facts": [
+        {
+          "key": "chip",
+          "value": "RX 9060 XT",
+          "label": "GPU 칩셋"
+        },
+        {
+          "key": "capacity",
+          "value": "16",
+          "label": "그래픽 메모리(GB)"
+        },
+        {
+          "key": "videoMemoryType",
+          "value": "GDDR6",
+          "label": "그래픽 메모리 규격"
+        },
+        {
+          "key": "recommendedPsuWattage",
+          "value": "550",
+          "label": "제조사 권장 파워(W)"
+        },
+        {
+          "key": "powerConnector",
+          "value": "PCIe 8핀 1개",
+          "label": "보조전원"
+        },
+        {
+          "key": "gpuLength",
+          "value": "249",
+          "label": "길이(mm)"
+        },
+        {
+          "key": "gpuWidth",
+          "value": "132",
+          "label": "폭(mm)"
+        },
+        {
+          "key": "gpuThickness",
+          "value": "41",
+          "label": "두께(mm)"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb",
+      "manufacturerPartNumber": "KF560C30BBEAK2-32",
+      "headline": "16GB 두 개로 구성된 DDR5-6000 CL30 EXPO·XMP 프로필 메모리 키트입니다.",
+      "advantage": "총 32GB(16GB×2)이며 AMD EXPO 1.1과 Intel XMP 3.0 프로필을 지원합니다. 이 품번의 프로필 값은 DDR5-6000 CL30-36-36, 1.4V로, 총용량과 모듈 수를 분리해 비교할 수 있습니다.",
+      "caution": "JEDEC 기본값은 DDR5-4800 CL40-39-39, 1.1V입니다. 6000MT/s는 프로필 설정값이므로 CPU·보드·BIOS·장착 개수에 따른 동작을 확인하세요. 높이 42.23mm와 CPU 쿨러 간섭도 점검하고 판매 옵션의 전체 품번을 대조하세요.",
+      "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf",
+      "facts": [
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격"
+        },
+        {
+          "key": "capacity",
+          "value": "32",
+          "label": "키트 총용량(GB)"
+        },
+        {
+          "key": "modules",
+          "value": "2",
+          "label": "모듈 수"
+        },
+        {
+          "key": "speed",
+          "value": "6000",
+          "label": "프로필 전송률(MT/s)"
+        },
+        {
+          "key": "latency",
+          "value": "30",
+          "label": "프로필 CAS 지연(CL)"
+        },
+        {
+          "key": "memoryRank",
+          "value": "1Rx8",
+          "label": "모듈 랭크"
+        },
+        {
+          "key": "jedecSpeed",
+          "value": "4800 MT/s",
+          "label": "JEDEC 기본 전송률"
+        },
+        {
+          "key": "profileVoltage",
+          "value": "1.4 V",
+          "label": "6000MT/s 프로필 전압"
+        },
+        {
+          "key": "moduleHeight",
+          "value": "42.23 mm",
+          "label": "방열판 포함 모듈 높이"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009054",
+      "headline": "ATX 3.1·풀모듈러 설계의 EDGE GOLD V2 1000W 블랙 모델입니다.",
+      "advantage": "제조사 1000W 모델은 ATX 3.1과 80 PLUS Gold를 명시하며 풀모듈러 케이블을 사용합니다. L자 배치로 커넥터가 바깥쪽에 있어 이중 챔버 케이스의 배선 동선과 함께 검토할 수 있습니다.",
+      "caution": "본체 깊이 182mm와 L자 커넥터 배치가 케이스에 맞는지 확인하세요. 제조사 글로벌 보증은 파워 10년, 허브 2년으로 서로 다르며 국내 유통 보증은 별도 확인이 필요합니다. 효율 인증을 실제 소음·전압 품질 실측으로 해석하지 않습니다.",
+      "source": "https://www.lian-li.com/pl/product/edge-gold-v2/",
+      "facts": [
+        {
+          "key": "wattage",
+          "value": "1000",
+          "label": "정격 출력(W)"
+        },
+        {
+          "key": "formFactor",
+          "value": "ATX",
+          "label": "제품 규격"
+        },
+        {
+          "key": "atx",
+          "value": "3.1",
+          "label": "ATX 전원 규격"
+        },
+        {
+          "key": "efficiency",
+          "value": "GOLD",
+          "label": "80 PLUS 효율 등급"
+        },
+        {
+          "key": "modular",
+          "value": "풀모듈러",
+          "label": "케이블 방식"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "10",
+          "label": "제조사 글로벌 보증(년)"
+        },
+        {
+          "key": "psuDepth",
+          "value": "182 mm",
+          "label": "본체 깊이"
+        }
+      ]
+    }
+  ]
+}

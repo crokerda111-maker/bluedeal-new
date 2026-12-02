@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-02",
+  "purpose": "수동 공개 판매가 재확인 대상. 로그인·쿠폰 발급·게시·배포 없음.",
+  "items": [
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000004207",
+      "offerId": "retail-seorin-1000004207",
+      "name": "팀그룹 MP44L M.2 NVMe 500GB",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000004207",
+      "sourceId": "1000004207"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000004208",
+      "offerId": "retail-seorin-1000004208",
+      "name": "팀그룹 MP44L M.2 NVMe 서린 (1TB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000004208",
+      "sourceId": "1000004208"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000008276",
+      "offerId": "retail-seorin-1000008276",
+      "name": "AGI AI298 M.2 NVMe 서린 (1TB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008276",
+      "sourceId": "1000008276"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000008277",
+      "offerId": "retail-seorin-1000008277",
+      "name": "AGI AI298 M.2 NVMe 서린 (512GB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008277",
+      "sourceId": "1000008277"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000008771",
+      "offerId": "retail-seorin-1000008771",
+      "name": "AGI AI818 M.2 NVMe 서린 (1TB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008771",
+      "sourceId": "1000008771"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000008275",
+      "offerId": "retail-seorin-1000008275",
+      "name": "AGI AI828 M.2 NVMe (1TB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008275",
+      "sourceId": "1000008275"
+    },
+    {
+      "category": "psu",
+      "productId": "distributor-seorin-1000009110",
+      "offerId": "retail-seorin-1000009110",
+      "name": "리안리 EDGE 850W 80PLUS골드 V2 블랙",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000009110",
+      "sourceId": "1000009110"
+    },
+    {
+      "category": "psu",
+      "productId": "distributor-seorin-1000008030",
+      "offerId": "retail-seorin-1000008030",
+      "name": "리안리 RS1000 80PLUS골드 with hub 블랙",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008030",
+      "sourceId": "1000008030"
+    },
+    {
+      "category": "psu",
+      "productId": "distributor-seorin-1000008029",
+      "offerId": "retail-seorin-1000008029",
+      "name": "리안리 RS1000 80PLUS골드 with hub 화이트",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008029",
+      "sourceId": "1000008029"
+    },
+    {
+      "category": "cooler",
+      "productId": "distributor-seorin-1000008944",
+      "offerId": "retail-seorin-1000008944",
+      "name": "ARCTIC Alpine 17 CO 서린",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008944",
+      "sourceId": "1000008944"
+    },
+    {
+      "category": "cooler",
+      "productId": "maker-thermalright-cooler-35548a435e631dc5",
+      "offerId": "retail-seorin-1000002225",
+      "name": "써멀라이트 Assassin X 120 Refined SE ARGB 서린",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000002225",
+      "sourceId": "1000002225"
+    },
+    {
+      "category": "cooler",
+      "productId": "maker-thermalright-cooler-39edd6529d30bf34",
+      "offerId": "retail-seorin-1000006412",
+      "name": "써멀라이트 Assassin X 90 SE V2 서린",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000006412",
+      "sourceId": "1000006412"
+    },
+    {
+      "category": "cooler",
+      "productId": "maker-thermalright-cooler-69898c7bb333c6ad",
+      "offerId": "retail-seorin-1000002532",
+      "name": "써멀라이트 Assassin X 120 Refined SE 화이트 ARGB 서린",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000002532",
+      "sourceId": "1000002532"
+    },
+    {
+      "category": "cooler",
+      "productId": "maker-thermalright-cooler-ee763a42d50fbbe9",
+      "offerId": "retail-seorin-1000005486",
+      "name": "Thermalright Assassin King 120 MINI V2 서린",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000005486",
+      "sourceId": "1000005486"
+    },
+    {
+      "category": "case",
+      "productId": "distributor-seorin-1000009072",
+      "offerId": "retail-seorin-1000009072",
+      "name": "포뮬라 브이라인 Air Power GX300 Plus (블랙)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000009072",
+      "sourceId": "1000009072"
+    },
+    {
+      "category": "case",
+      "productId": "distributor-seorin-1000009071",
+      "offerId": "retail-seorin-1000009071",
+      "name": "포뮬라 브이라인 Air Power GX300 Plus (화이트)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000009071",
+      "sourceId": "1000009071"
+    },
+    {
+      "category": "case",
+      "productId": "distributor-seorin-1000009062",
+      "offerId": "retail-seorin-1000009062",
+      "name": "포뮬라 브이라인 Crystal Z4M PLUS (블랙)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000009062",
+      "sourceId": "1000009062"
+    },
+    {
+      "category": "case",
+      "productId": "distributor-seorin-1000009061",
+      "offerId": "retail-seorin-1000009061",
+      "name": "포뮬라 브이라인 Crystal Z4M PLUS (화이트)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000009061",
+      "sourceId": "1000009061"
+    },
+    {
+      "category": "case",
+      "productId": "distributor-seorin-1000009064",
+      "offerId": "retail-seorin-1000009064",
+      "name": "포뮬라 브이라인 Crystal Z3 PLUS (블랙 로즈골드)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000009064",
+      "sourceId": "1000009064"
+    },
+    {
+      "category": "case",
+      "productId": "distributor-seorin-1000009063",
+      "offerId": "retail-seorin-1000009063",
+      "name": "포뮬라 브이라인 Crystal Z3 PLUS (화이트)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000009063",
+      "sourceId": "1000009063"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000008770",
+      "offerId": "retail-seorin-1000008770",
+      "name": "AGI AI828 M.2 NVMe (512GB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008770",
+      "sourceId": "1000008770"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000009113",
+      "offerId": "retail-seorin-1000009113",
+      "name": "AGI AI828G4L M.2 NVMe (1TB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000009113",
+      "sourceId": "1000009113"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000008542",
+      "offerId": "retail-seorin-1000008542",
+      "name": "Apacer AS2280F4L M.2 NVMe (1TB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008542",
+      "sourceId": "1000008542"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000007932",
+      "offerId": "retail-seorin-1000007932",
+      "name": "Apacer AS2280P4X M.2 NVMe (1TB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000007932",
+      "sourceId": "1000007932"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000007933",
+      "offerId": "retail-seorin-1000007933",
+      "name": "Apacer AS2280P4X M.2 NVMe (512GB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000007933",
+      "sourceId": "1000007933"
+    },
+    {
+      "category": "ssd",
+      "productId": "distributor-seorin-1000007931",
+      "offerId": "retail-seorin-1000007931",
+      "name": "Apacer AS2280Q4X M.2 NVMe (512GB)",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000007931",
+      "sourceId": "1000007931"
+    },
+    {
+      "category": "psu",
+      "productId": "distributor-seorin-1000007942",
+      "offerId": "retail-seorin-1000007942",
+      "name": "리안리 SP750 V2 80PLUS골드 블랙",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000007942",
+      "sourceId": "1000007942"
+    },
+    {
+      "category": "psu",
+      "productId": "distributor-seorin-1000008052",
+      "offerId": "retail-seorin-1000008052",
+      "name": "리안리 SP750 V2 80PLUS골드 화이트",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008052",
+      "sourceId": "1000008052"
+    },
+    {
+      "category": "psu",
+      "productId": "distributor-seorin-1000008028",
+      "offerId": "retail-seorin-1000008028",
+      "name": "리안리 RS1200 80PLUS골드 with hub 블랙",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008028",
+      "sourceId": "1000008028"
+    },
+    {
+      "category": "psu",
+      "productId": "distributor-seorin-1000008027",
+      "offerId": "retail-seorin-1000008027",
+      "name": "리안리 RS1200 80PLUS골드 with hub 화이트",
+      "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008027",
+      "sourceId": "1000008027"
+    }
+  ]
+}

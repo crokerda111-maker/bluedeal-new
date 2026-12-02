@@ -1,7 +1,7 @@
 {
   "category": "motherboard",
   "updatedAt": "2026-11-29T08:27:00.000Z",
-  "generatedAt": "2026-11-29T08:27:00.000Z",
+  "generatedAt": "2026-12-02T05:49:28.900Z",
   "items": [
     {
       "id": "motherboard-ssg-1000884757174",
@@ -547,7 +547,10 @@
       "checkedAt": "2026-11-27T13:49:53.732Z",
       "updatedAt": "2026-11-27T13:49:53.732Z",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-11-27T13:49:53.732Z"
+      "availabilityCheckedAt": "2026-11-27T13:49:53.732Z",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null
     },
     {
       "id": "motherboard-gmarket-4596411618",
@@ -565,7 +568,10 @@
       "availabilityCheckedAt": "2026-11-27T13:54:36.131Z",
       "goCode": "7Q6hn7Et9nTY6YtG",
       "updatedAt": "2026-11-27T13:54:36.131Z",
-      "checkedAt": "2026-11-27T13:54:36.131Z"
+      "checkedAt": "2026-11-27T13:54:36.131Z",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null
     },
     {
       "id": "motherboard-gmarket-3785146015",
@@ -584,7 +590,10 @@
       "availabilityCheckedAt": "2026-11-27T13:54:36.131Z",
       "goCode": "77MEKZCQ50UjPAGy",
       "updatedAt": "2026-11-27T13:54:36.131Z",
-      "checkedAt": "2026-11-27T13:54:36.131Z"
+      "checkedAt": "2026-11-27T13:54:36.131Z",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null
     }
   ]
 }

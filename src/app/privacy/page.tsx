@@ -19,8 +19,12 @@ export default function PrivacyPage() {
     </section>
     <section>
       <h2 className="font-semibold text-white">사이트 방문 통계</h2>
-      <p>블루딜은 사이트 개선을 위해 Vercel Web Analytics로 공개 페이지의 방문 수, 조회 수, 유입 경로와 기기 종류 등 집계 통계를 확인합니다. 이 웹 분석은 쿠키를 사용하지 않습니다. 계정, 로그인, 관리, 문의 및 글쓰기 화면은 집계에서 제외하고 방문 페이지 주소에서 검색어나 기타 주소 매개변수는 제거합니다.</p>
+      <p>블루딜은 사이트 개선을 위해 Vercel Web Analytics로 공개 페이지의 방문 수, 조회 수, 유입 경로와 기기 종류 등 집계 통계를 확인합니다. 이 웹 분석은 쿠키를 사용하지 않습니다. 관심 상품, 계정, 로그인, 관리, 문의 및 글쓰기 화면은 집계에서 제외하고 방문 페이지 주소에서 검색어나 기타 주소 매개변수는 제거합니다.</p>
       <p className="mt-2"><a href="https://vercel.com/docs/analytics/privacy-policy" className="text-cyan-200 underline underline-offset-4">Vercel 웹 분석의 데이터 처리 안내</a></p>
+    </section>
+    <section>
+      <h2 className="font-semibold text-white">관심 상품 저장</h2>
+      <p>관심 상품의 공개 상품 번호를 현재 브라우저의 로컬 저장소에 최대 30개 보관합니다. 계정과 연결하지 않으며 기기 간에 동기화하지 않습니다. 저장 목록을 열면 상품 설명을 표시하기 위해 해당 공개 상품 번호를 블루딜 서버에 요청합니다. 상품별 해제 버튼이나 브라우저 데이터 삭제로 목록을 지울 수 있습니다.</p>
     </section>
     <section>
       <h2 className="font-semibold text-white">문의와 개인정보 관련 요청</h2>

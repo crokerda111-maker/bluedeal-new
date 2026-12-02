@@ -1,7 +1,7 @@
 {
   "category": "hdd",
   "updatedAt": "2026-11-27T13:49:53.732Z",
-  "generatedAt": "2026-11-27T13:49:53.732Z",
+  "generatedAt": "2026-12-02T05:49:28.900Z",
   "items": [
     {
       "id": "hdd-gmarket-4719836689",
@@ -17,7 +17,10 @@
       "checkedAt": "2026-11-27T13:49:53.732Z",
       "updatedAt": "2026-11-27T13:49:53.732Z",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-11-27T13:49:53.732Z"
+      "availabilityCheckedAt": "2026-11-27T13:49:53.732Z",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null
     },
     {
       "id": "hdd-gmarket-2293235238",
@@ -33,7 +36,10 @@
       "checkedAt": "2026-11-27T13:49:53.732Z",
       "updatedAt": "2026-11-27T13:49:53.732Z",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-11-27T13:49:53.732Z"
+      "availabilityCheckedAt": "2026-11-27T13:49:53.732Z",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null
     }
   ]
 }

@@ -328,7 +328,7 @@ async function request(base, method, route, body, cookie) {
 
 async function check(name, run) {
   try { await run(); results.push({ name, passed: true }); console.log(`PASS ${name}`); }
-  catch (error) { results.push({ name, passed: false }); console.error(`FAIL ${name}: ${error.message}`); }
+  catch (error) { results.push({ name, passed: false }); console.error(`FAIL ${name}: ${String(error.message).split('\n')[0].slice(0,300)}`); }
 }
 
 try {
@@ -847,7 +847,8 @@ try {
       assert.equal(response.status, 200);
       const html = await response.text();
       assert.match(html, /핫딜을 불러오는 중입니다/);
-      assert.match(html, /<h1[^>]*>오늘의 완본체 베스트<\/h1>/);
+      assert.match(html, /id="home-title"/);
+      assert.match(html, /구성과 총비용을/);
       assert.match(html, /<a[^>]+href="\/prices\/fullpc"/);
       assert.match(html, /완본체 조합·예산 비교/);
       const boardReads = kv.requests.slice(before).flatMap(entry => entry.commands).filter(([command, key]) => command === 'ZREVRANGE' && String(key).startsWith('bd:board:'));
@@ -993,10 +994,11 @@ try {
     assert.match(await (await fetch(app.base + knownPart)).text(), /name="robots" content="index, follow"/);
     assert.match(await (await fetch(app.base + productFamily)).text(), /name="robots" content="noindex, nofollow"/);
     for (const excluded of ['/admin', '/contact', '/go/', '/api/']) assert.equal(sitemap.includes(excluded), false);
-    for (const route of ['/admin', '/contact', '/prices/ram?capacity=48', '/evaluate?pc=2299000']) {
+    for (const route of ['/admin', '/contact', '/evaluate?pc=2299000']) {
       const html = await (await fetch(app.base + route)).text();
       assert.match(html, /name="robots" content="noindex, nofollow"/);
     }
+    assert.match(await (await fetch(app.base + '/prices/ram?capacity=48')).text(), /name="robots" content="noindex, follow"/);
     const prices = await (await fetch(`${app.base}/prices/ram`)).text();
     assert.match(prices, /<title>RAM 상품·가격비교 \| BLUEDEAL<\/title>/);
     assert.match(prices, /rel="canonical" href="https:\/\/bluedeal\.co\.kr\/prices\/ram"/);
@@ -1031,6 +1033,10 @@ try {
         const html = (await (await fetch(app.base + post.path)).text()).replace(/<script[\s\S]*?<\/script>/g, '');
         assert.equal(html.includes(content), !post.isPrivate);
       }
+      const newsList = await (await fetch(app.base + '/it')).text();
+      assert.ok(newsList.replace(/<script[\s\S]*?<\/script>/g, '').includes('/it/sitemap-news-fixture'));
+      const dealList = await (await fetch(app.base + '/community/hotdeal')).text();
+      assert.ok(!dealList.includes('sitemap-private-fixture'));
       kv.values.delete('bd:post:' + fixtures[0].id);
       assert.ok(!(await readSitemap()).includes(fixtures[0].id));
     } finally {
@@ -1622,6 +1628,21 @@ try {
       assert.equal((await request(app.base, 'DELETE', postPath, undefined, admin)).status, 200);
       assert.equal(kv.values.has('bd:member:post:' + id), false);
     } finally { await stopChild(app.child); }
+  });
+  await check('growth guides, canonical pagination and saved-product API are reviewable without exposing private data', async () => {
+    const guides = ['/guides', '/guides/prebuilt-vs-diy-total-cost', '/guides/pc-budget-200', '/guides/ssd-dram-hmb', '/guides/b850m-m2-expansion'];
+    for (const pathname of guides) {
+      const response = await fetch(app.base + pathname);assert.equal(response.status,200);
+      const html=await response.text();assertPublicMetadata(html,pathname);
+      if(pathname!=='/guides')assert.match(html,/application\/ld\+json/);
+    }
+    const paged=await (await fetch(app.base+'/prices/ssd?page=2')).text();
+    assertPublicMetadata(paged,'/prices/ssd?page=2');
+    const filtered=await (await fetch(app.base+'/prices/ssd?q=990')).text();assert.match(filtered,/name="robots" content="noindex, follow"/);
+    const saved=await (await fetch(app.base+'/saved')).text();assertExcludedMetadata(saved);
+    const rows=await (await fetch(app.base+'/api/products/saved?ids=curated-samsung-990-pro-2tb,not-a-product')).json();
+    assert.equal(rows.products.length,1);assert.deepEqual(Object.keys(rows.products[0]).sort(),['category','description','id','name']);
+    const legacy=await fetch(app.base+'/blog/pc-parts-price-checklist',{redirect:'manual'});assert.equal(legacy.status,308);assert.equal(legacy.headers.get('location'),'/guides/prebuilt-vs-diy-total-cost');
   });
   const failures = results.filter(result => !result.passed).length;
   console.log(`\n${results.length - failures}/${results.length} checks passed.`);
