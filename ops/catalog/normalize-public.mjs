@@ -6,6 +6,7 @@ import { mergeCatalogProducts } from '../../src/lib/catalogMerge.ts';
 import { enrichCatalogProducts } from '../../src/lib/catalogEnrichment.ts';
 import { latestPriceCheck, normalizeOfferSpecifications } from '../../src/lib/priceFreshness.ts';
 import { observedPriceHistory } from '../../src/lib/priceHistory.ts';
+import { applyObservation } from './apply-observation.mjs';
 
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const read=async file=>JSON.parse(await readFile(path.join(root,file),'utf8'));
@@ -19,17 +20,21 @@ try{history=await read('src/content/price-history.json');}catch(e){if(e.code!=='
 const observed=new Map(history.observations.map(row=>[row.offerId+'|'+row.checkedAt,row]));
 function remember(items){for(const item of items)if(item.checkedAt&&Number.isSafeInteger(item.price)&&item.price>0)observed.set(item.id+'|'+item.checkedAt,{offerId:item.id,checkedAt:item.checkedAt,price:item.price,shippingFee:item.shippingFee??null});}
 files.forEach(({data})=>remember(data.items));
-const argument=process.argv.indexOf('--observations');let applied=0;
+const argument=process.argv.indexOf('--observations');let applied=0, stockChecks=0;
 if(argument>=0){
   const review=JSON.parse(await readFile(path.resolve(process.argv[argument+1]),'utf8'));
   const links=await read('src/content/outbound.generated.json');
-  for(const row of review.rows.filter(row=>row.state==='confirmed')){
+  const owners=new Map(products.flatMap(product=>product.listings.map(listing=>[listing.id,product.id])));
+  const seen=new Set();
+  for(const row of review.rows.filter(row=>['confirmed','sold-out'].includes(row.state))){
+    if(seen.has(row.offerId))throw new Error('Duplicate observed offer: '+row.offerId);
+    seen.add(row.offerId);
     const file=files.find(file=>file.data.category===row.category);const item=file?.data.items.find(item=>item.id===row.offerId);
-    if(!item||item.name!==row.name||links[item.goCode]?.originalUrl!==row.url||!row.quantityOneVerified||!Number.isSafeInteger(row.price)||row.price<=0||row.quantityOneTotal!==row.price||row.ordinaryDeliveredKRW!==row.price+row.shippingFee||row.availability!=='in-stock'||!Number.isSafeInteger(row.shippingFee)||row.shippingFee<0||!Number.isFinite(Date.parse(row.checkedAt))||Date.parse(row.checkedAt)>Date.now())throw new Error('Invalid reviewed offer: '+row.offerId);
-    if(Date.parse(item.checkedAt??'')>Date.parse(row.checkedAt))throw new Error('Refusing to replace newer observation: '+row.offerId);
-    for(const key of Object.keys(item))if(/^(instant|coupon|card)/.test(key))delete item[key];
-    Object.assign(item,{price:row.price,shippingFee:row.shippingFee,shippingNote:row.shippingNote,priceNote:row.priceNote,checkedAt:row.checkedAt,updatedAt:row.checkedAt,availability:row.availability,availabilityCheckedAt:row.checkedAt});
-    applied++;
+    const next=applyObservation(item,row,item?links[item.goCode]?.originalUrl:undefined,owners.get(row.offerId));
+    Object.assign(item,next);
+    // applyObservation removes unverified benefit fields from its returned copy.
+    for(const key of Object.keys(item))if(!(key in next))delete item[key];
+    if(row.state==='confirmed')applied++;else stockChecks++;
   }
 }
 files.forEach(({data})=>remember(data.items));
@@ -47,4 +52,4 @@ const nextMeta={...meta,updatedAt:latestPriceCheck(all),note:`판매처 가격 �
 if(JSON.stringify(nextMeta)!==JSON.stringify(meta)||applied)nextMeta.generatedAt=generatedAt;
 await write('src/content/prices/meta.json',nextMeta);
 await write('src/content/price-history.json',history);
-console.log(JSON.stringify({products:products.length,offers:all.length,appliedRealObservations:applied,retainedObservations:history.observations.length,latestCheckedAt:nextMeta.updatedAt}));
+console.log(JSON.stringify({products:products.length,offers:all.length,appliedRealObservations:applied,appliedStockChecks:stockChecks,retainedObservations:history.observations.length,latestCheckedAt:nextMeta.updatedAt}));

@@ -1,6 +1,6 @@
 {
   "name": "bluedeal-mvp",
-  "version": "0.3.67",
+  "version": "0.3.68",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -8,6 +8,9 @@
     "prebuild": "node --experimental-strip-types ops/catalog/normalize-public.mjs",
     "data:normalize": "node --experimental-strip-types ops/catalog/normalize-public.mjs",
     "report:growth": "node --experimental-strip-types ops/catalog/growth-status.mjs",
+    "prices:plan": "python -m ops.catalog.price_refresh plan",
+    "prices:collect": "python -m ops.catalog.price_refresh collect --limit 160",
+    "test:price-refresh": "python -m unittest ops.tests.test_price_refresh ops.tests.test_seorin_offer ops.tests.test_catalog_discovery && node --experimental-strip-types --test ops/tests/price-refresh-apply.mjs",
     "test:growth": "node --experimental-strip-types --test ops/tests/growth.mjs",
     "start": "next start",
     "lint": "eslint src",

@@ -138,6 +138,23 @@ class Opener:
 
 
 class ManufacturerTransportTests(unittest.TestCase):
+    def test_price_refresh_rejects_old_cached_response_and_records_real_server_date(self):
+        from datetime import datetime, timezone
+        from email.utils import format_datetime
+        fresh = Response(b'<html>Current price</html>')
+        now = datetime.now(timezone.utc).replace(microsecond=0)
+        fresh.headers['Date'] = format_datetime(now)
+        client = self.client([Response(b'User-agent: *\nAllow: /', 'text/plain'), fresh])
+        client.max_age_seconds = 900
+        client.robots(); client.get(client.origin + '/products')
+        self.assertEqual(client.observed_at, now)
+        old = Response(b'<html>Old price</html>'); old.headers['Age'] = '3600'
+        client = self.client([Response(b'User-agent: *\nAllow: /', 'text/plain'), old])
+        client.max_age_seconds = 900
+        client.robots()
+        with self.assertRaisesRegex(SourceStopped, 'cached-response-too-old'):
+            client.get(client.origin + '/products')
+
     def client(self, responses):
         self.opener = Opener(responses)
         self.delays = []

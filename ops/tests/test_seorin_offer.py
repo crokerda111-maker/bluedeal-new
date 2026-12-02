@@ -44,4 +44,12 @@ class SeorinOfferTests(unittest.TestCase):
         self.assertEqual(row['shippingFee'],2500);self.assertIn('여러 개 주문',row['shippingNote'])
         self.assertEqual(parse_offer(html.replace('name="goodsCnt[]" value="1"','name="goodsCnt[]" value="2"'),SOURCE)['state'],'review-required')
 
+    def test_real_zero_stock_template_without_order_inputs_requires_identity_and_stock(self):
+        html=fixture().replace('<input name="goodsNo[]" value="1000000001">','').replace("'setStockCnt':'12'", "'setStockCnt':'0'").replace('<button class="btn_add_order">바로구매</button>', '<span>구매 불가</span>')
+        row=parse_offer(html,SOURCE)
+        self.assertEqual(row['state'],'sold-out');self.assertNotIn('price',row)
+        self.assertEqual(parse_offer(html.replace("'setStockCnt':'0'", "'setStockCnt':'12'"),SOURCE)['state'],'review-required')
+        with self.assertRaises(ValueError):parse_offer(html.replace("'setGoodsNo':'1000000001'", "'setGoodsNo':'1000000002'"),SOURCE)
+        with self.assertRaises(ValueError):parse_offer(html.replace('서린씨앤아이','other seller'),SOURCE)
+
 if __name__=='__main__':unittest.main()

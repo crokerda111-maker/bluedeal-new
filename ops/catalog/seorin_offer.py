@@ -31,19 +31,26 @@ def parse_offer(html, source):
     block=re.search(r'var parameters\s*=\s*\{(.*?)\};',scripts,re.S)
     if not block:raise ValueError('MISSING_PUBLIC_CONFIGURATION')
     params=dict(re.findall(r"'(set\w+)'\s*:\s*'([^']*)'",block[1]))
-    if params.get('setGoodsNo')!=source['sourceId'] or single('goodsNo[]')!=source['sourceId']:raise ValueError('DETAIL_IDENTITY_MISMATCH')
+    if params.get('setGoodsNo')!=source['sourceId']:raise ValueError('DETAIL_IDENTITY_MISMATCH')
+    if fields.get('goodsNo[]') and fields['goodsNo[]']!=[source['sourceId']]:raise ValueError('DETAIL_IDENTITY_MISMATCH')
     title=form.select_one('.item_detail_tit h3')
     if not title:raise ValueError('MISSING_SELECTED_NAME')
     name=title.get_text(' ',strip=True)
     if normalized(name)!=normalized(source['listName']):raise ValueError('LIST_DETAIL_NAME_CHANGED')
+    if '서린씨앤아이' not in soup.get_text(' ',strip=True):raise ValueError('SELLER_IDENTITY_MISSING')
     result=dict(sourceId=source['sourceId'],name=name,url=source['url'],checkedAt=source['observedAt'],
                 discountReview='공개 일반 판매가 기준. 쿠폰 목록은 로그인 필요로 개인별 쿠폰·회원·카드 조건을 확인하지 못했으며 적용하지 않았습니다.',state='review-required')
     button=form.select_one('.btn_choice_box .btn_add_order')
     choice=form.select_one('.btn_choice_box')
     stock=params.get('setStockCnt','')
-    if not button and choice and re.search(r'품절|판매종료|판매중지',choice.get_text(' ',strip=True)):
+    choice_text=choice.get_text(' ',strip=True) if choice else ''
+    explicit_unavailable=bool(re.search(r'품절|판매종료|판매중지',choice_text)) or (params.get('setStockFl')=='y' and stock=='0' and bool(re.search(r'구매\s*불가',choice_text)))
+    # The real zero-stock template removes order inputs entirely. The printed
+    # product ID, exact title, seller, zero stock and unavailable control remain.
+    if not button and choice and explicit_unavailable:
         return {**result,'state':'sold-out','availability':'out-of-stock','reason':'판매 상세에 구매 불가·품절 표기'}
     if not button or button.has_attr('disabled'):return {**result,'reason':'구매 버튼 상태 추가 확인 필요'}
+    if single('goodsNo[]')!=source['sourceId']:raise ValueError('DETAIL_IDENTITY_MISMATCH')
     if params.get('setOptionFl')!='n' or single('optionFl')!='n' or params.get('setOptionTextFl')!='n':return {**result,'reason':'필수 선택 옵션 추가 확인 필요'}
     if params.get('setAddGoodsFl')!='n':return {**result,'reason':'추가상품 선택 상태 추가 확인 필요'}
     if single('goodsCnt[]')!='1' or params.get('setSalesUnit')!='1' or params.get('setMinOrderCnt')!='1':return {**result,'reason':'수량1 조건 추가 확인 필요'}

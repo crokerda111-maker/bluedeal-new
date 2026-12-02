@@ -6,6 +6,8 @@ import urllib.error
 import urllib.request
 from urllib.parse import urljoin, urlsplit, urlencode
 import re
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 
 from ops.hotdeals.robots import RobotsPolicy
 
@@ -22,7 +24,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 class PublicFetch:
-    def __init__(self, origin, *, opener=None, wait=time.sleep, clock=time.monotonic):
+    def __init__(self, origin, *, opener=None, wait=time.sleep, clock=time.monotonic, max_age_seconds=None):
         parsed = urlsplit(origin)
         if parsed.scheme != 'https' or parsed.username or parsed.password or parsed.port or parsed.path not in ('', '/') or parsed.query or parsed.fragment:
             raise ValueError('INVALID_PUBLIC_ORIGIN')
@@ -33,6 +35,8 @@ class PublicFetch:
         self.last_request = None
         self.policy = None
         self.delay = 3.0
+        self.max_age_seconds = max_age_seconds
+        self.observed_at = None
 
     def robots(self):
         raw, charset = self.get(self.origin + '/robots.txt', is_robots=True)
@@ -67,11 +71,31 @@ class PublicFetch:
                 self.wait(max(0, self.delay - (self.clock() - self.last_request)))
             self.last_request = self.clock()
             headers = {'User-Agent': USER_AGENT, 'Accept': 'text/html,text/plain,application/xml;q=0.9'}
+            if self.max_age_seconds is not None:
+                headers['Cache-Control'] = 'no-cache'
             if form_data is not None:
                 headers['X-Requested-With'] = 'XMLHttpRequest'
             request = urllib.request.Request(url, data=form_data, headers=headers)
             try:
                 with self.opener.open(request, timeout=25) as response:
+                    if self.max_age_seconds is not None and not is_robots:
+                        now = datetime.now(timezone.utc)
+                        age = response.headers.get('Age', '0')
+                        if not re.fullmatch(r'\d{1,8}', age):
+                            raise SourceStopped('cache-age-invalid')
+                        observed = now - timedelta(seconds=int(age))
+                        date = response.headers.get('Date')
+                        if date:
+                            try:
+                                server_date = parsedate_to_datetime(date)
+                                if server_date.tzinfo is None:
+                                    raise ValueError('date')
+                                observed = min(observed, server_date)
+                            except (TypeError, ValueError, OverflowError):
+                                raise SourceStopped('cache-date-invalid') from None
+                        if (now - observed).total_seconds() > self.max_age_seconds:
+                            raise SourceStopped('cached-response-too-old')
+                        self.observed_at = observed
                     body = response.read(8_000_001)
                     if len(body) > 8_000_000:
                         raise SourceStopped('response-too-large')
