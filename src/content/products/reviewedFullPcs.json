@@ -2763,5 +2763,169 @@
       }
     ],
     "referenceCode": "BD-1219F13935"
+  },
+  {
+    "id": "reviewed-fullpc-gmarket-2426334900",
+    "name": "프리플로우 R5 R6_L · 5600 · RX 7600 8GB · 16GB · 512GB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "프리플로우",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "라이젠 5 5600 · RX 7600 GDDR6 8GB",
+      "DDR4-3200 8GB × 2 · NVMe 512GB",
+      "Windows 미포함 · 하드웨어 1년 무상 출장 A/S"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 5600"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GIGABYTE Radeon RX 7600 GAMING OC D6 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "ASUS PRIME A520M-K"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "타무즈 DDR4-3200 CL22 16GB (8GB × 2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "COLORFUL CN600 M.2 NVMe 512GB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "MSI MAG A600DN 80 PLUS Standard"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "JONSBO CR-1000 EVO STANDARD"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "DAVEN D6 MESH 강화유리 블랙"
+      },
+      {
+        "label": "운영체제",
+        "value": "Windows 미포함"
+      },
+      {
+        "label": "판매자 A/S",
+        "value": "하드웨어 이상 기준 1년 무상 출장 A/S"
+      }
+    ],
+    "description": "라이젠 5 5600과 RX 7600 8GB가 들어간 프리플로우 기본 블랙 완본체예요. 16GB 램은 8GB 두 장이고, 하드웨어 이상에는 1년 무상 출장 A/S가 적용돼요.",
+    "notes": [
+      "라이젠 5 5600과 RX 7600 8GB 조합은 FHD 게임에 맞춰 비교할 만해요. 고해상도 텍스처나 게임과 방송·편집을 함께 쓰는 용도라면 그래픽 메모리와 시스템 램이 빠듯할 수 있어요.",
+      "8GB 램 두 장이 보드의 메모리 슬롯을 모두 씁니다. NVMe 슬롯도 512GB 기본 SSD가 사용하므로 같은 방식으로 용량을 늘리려면 기존 부품 교체를 고려하세요. SATA 저장장치는 별도로 추가할 수 있어요.",
+      "정격 600W 파워는 이 그래픽카드의 권장 550W를 넘습니다. 80 PLUS Standard 고정형 케이블 모델이어서 상위 그래픽카드로 바꿀 때는 파워 출력과 보조전원을 다시 확인하세요.",
+      "존스보 쿨러는 120mm 팬 한 개와 히트파이프 네 개를 쓰는 154mm 공랭입니다. 장시간 CPU 부하의 소음과 온도는 같은 출고 구성의 실측을 확인한 뒤 비교하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "RDNA GAMING R5 R6_L",
+    "sources": [
+      {
+        "label": "G마켓 · 프리플로우 R5 R6_L 기본 블랙",
+        "url": "https://item.gmarket.co.kr/Item?goodscode=2426334900",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-02T23:23:10.696+09:00"
+      },
+      {
+        "label": "프리플로우 R5 R6_L 기본 부품표와 하드웨어 출장 보증",
+        "url": "https://ai.esmplus.com/wnpreflow/homepc/body/RDNA3/RDNA_GAMING_R5_R6_L.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-02T23:23:10.696+09:00"
+      },
+      {
+        "label": "ASUS PRIME A520M-K 공식 사양",
+        "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-k/techspec/",
+        "kind": "manufacturer-specifications",
+        "observedAt": "2026-12-02T23:23:10.696+09:00"
+      },
+      {
+        "label": "GIGABYTE RX 7600 GAMING OC 공식 사양",
+        "url": "https://www.gigabyte.com/Graphics-Card/GV-R76GAMING-OC-8GD-rev-10-11/sp",
+        "kind": "manufacturer-specifications",
+        "observedAt": "2026-12-02T23:23:10.696+09:00"
+      },
+      {
+        "label": "MSI MAG A600DN 공식 사양",
+        "url": "https://www.msi.com/Power-Supply/MAG-A600DN/Specification",
+        "kind": "manufacturer-specifications",
+        "observedAt": "2026-12-02T23:23:10.696+09:00"
+      },
+      {
+        "label": "JONSBO CR-1000 EVO Standard 공식 사양",
+        "url": "https://www.jonsbo.com/en/products/CR1000EVOStandard.html",
+        "kind": "manufacturer-specifications",
+        "observedAt": "2026-12-02T23:23:10.696+09:00"
+      },
+      {
+        "label": "AMD Ryzen 5 5600 공식 자료",
+        "url": "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html",
+        "kind": "manufacturer-specifications",
+        "observedAt": "2026-12-02T23:23:10.696+09:00"
+      },
+      {
+        "label": "DAVEN D6 MESH 공식 크기·흡기 안내",
+        "url": "https://daven.co.kr/board/notice/198",
+        "kind": "manufacturer-specifications",
+        "observedAt": "2026-12-02T23:23:10.696+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-02T23:23:10.696+09:00",
+    "strengths": [
+      {
+        "title": "8GB 램 두 장과 출장 A/S",
+        "detail": "기본가에서 DDR4 8GB 두 장을 선택할 수 있어요. 하드웨어 이상에는 판매자가 1년 무상 출장 A/S를 제공합니다.",
+        "conditions": "Windows 미포함·D6 MESH 블랙 기본 옵션",
+        "sources": [
+          {
+            "label": "프리플로우 R5 R6_L 기본 부품표와 하드웨어 출장 보증",
+            "url": "https://ai.esmplus.com/wnpreflow/homepc/body/RDNA3/RDNA_GAMING_R5_R6_L.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-02T23:23:10.696+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "램·NVMe 증설은 기존 부품 교체가 필요할 수 있어요",
+        "summary": "램 슬롯 두 개와 M.2 슬롯 하나를 기본 구성에서 사용합니다.",
+        "conditions": "8GB 모듈 두 장과 CN600 512GB 기준",
+        "action": "32GB가 필요하면 16GB 두 장 옵션과 비교하고, 파일 저장 위주라면 SATA SSD 추가 비용도 확인하세요.",
+        "sources": [
+          {
+            "label": "프리플로우 R5 R6_L 기본 부품표와 하드웨어 출장 보증",
+            "url": "https://ai.esmplus.com/wnpreflow/homepc/body/RDNA3/RDNA_GAMING_R5_R6_L.jpg",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-02T23:23:10.696+09:00"
+          },
+          {
+            "label": "ASUS PRIME A520M-K 공식 사양",
+            "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-k/techspec/",
+            "kind": "manufacturer-specifications",
+            "observedAt": "2026-12-02T23:23:10.696+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-gmarket-2426334900-offer",
+        "merchant": "G마켓",
+        "seller": "(주)프리플로우",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-2426334900-offer"
+      }
+    ],
+    "referenceCode": "BD-593B940785"
   }
 ]

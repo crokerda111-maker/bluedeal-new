@@ -5807,6 +5807,60 @@
           "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1567"
         ]
       }
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "GIGABYTE Radeon RX 7600 GAMING OC D6 8GB"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "Radeon RX 7600은 FHD용 보급형 GPU이고, 이 카드의 VRAM은 GDDR6 8GB예요.",
+          "https://www.gigabyte.com/Graphics-Card/GV-R76GAMING-OC-8GD-rev-10-11/sp"
+        ],
+        "제조사 라인업": [
+          "GIGABYTE GAMING OC는 제조사 팩토리 OC 3팬 모델이에요. 출고 카드 리비전은 판매 옵션에서 확인하세요.",
+          "https://www.gigabyte.com/Graphics-Card/GV-R76GAMING-OC-8GD-rev-10-11/sp"
+        ],
+        "냉각·전원": [
+          "제조사 사양은 길이 282mm, 8핀 1개, 권장 파워 550W입니다.",
+          "https://www.gigabyte.com/Graphics-Card/GV-R76GAMING-OC-8GD-rev-10-11/sp"
+        ]
+      }
+    },
+    {
+      "slot": "board",
+      "names": [
+        "ASUS PRIME A520M-K"
+      ],
+      "facts": {
+        "PCIe·레인 공유": [
+          "DDR4 슬롯 2개, PCIe 3.0 ×4 M.2 1개, 1GbE입니다. NVMe를 추가하려면 기존 드라이브 교체나 SATA 연결을 고려하세요.",
+          "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-k/techspec/"
+        ]
+      },
+      "verified": {
+        "3": [
+          false,
+          "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-k/techspec/"
+        ]
+      }
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "JONSBO CR-1000 EVO STANDARD"
+      ],
+      "facts": {
+        "방열·팬": [
+          "싱글 타워, 120mm PWM 팬 한 개, 6mm 히트파이프 네 개예요.",
+          "https://www.jonsbo.com/en/products/CR1000EVOStandard.html"
+        ],
+        "장착·간섭": [
+          "AM4·AM5를 지원해요. 높이 154mm로 케이스 제조사 표기 최대 173mm에 들어옵니다.",
+          "https://www.jonsbo.com/en/products/CR1000EVOStandard.html"
+        ]
+      }
     }
   ]
 }

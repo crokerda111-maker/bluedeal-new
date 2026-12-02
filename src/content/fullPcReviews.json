@@ -5017,5 +5017,93 @@
     "priceOption": "1150 기본 블랙 · DDR5-4800 16GB × 2 · FASTRO MS200 1TB · Windows 미포함",
     "comparisonStatus": "같은 출고 부품 8종의 당일 배송 포함 개별 구매가와 동일 보증 조립비를 확인한 뒤 절약률을 계산합니다.",
     "verdict": "게임과 일상 작업을 함께 하려는 분이 볼 구성입니다. VRAM 8GB와 SSD 추가 장착 제한, 기본 파워 등급을 가격과 함께 비교하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-gmarket-2426334900",
+    "condition": "R5 R6_L · D6 MESH 블랙 · 램 8GB 두 장 · Windows 미포함 · 1대",
+    "checkedOn": "2026-12-02",
+    "sellerUrl": "https://item.gmarket.co.kr/Item?goodscode=2426334900",
+    "partsUrl": "https://ai.esmplus.com/wnpreflow/homepc/body/RDNA3/RDNA_GAMING_R5_R6_L.jpg",
+    "gpuSource": "https://www.gigabyte.com/Graphics-Card/GV-R76GAMING-OC-8GD-rev-10-11/sp",
+    "parts": {
+      "cpu": "AMD Ryzen 5 5600",
+      "gpu": "GIGABYTE Radeon RX 7600 GAMING OC D6 8GB",
+      "board": "ASUS PRIME A520M-K",
+      "ram": "타무즈 DDR4-3200 CL22 16GB (8GB × 2)",
+      "storage": "COLORFUL CN600 M.2 NVMe 512GB",
+      "psu": "MSI MAG A600DN 80 PLUS Standard",
+      "cooler": "JONSBO CR-1000 EVO STANDARD",
+      "case": "DAVEN D6 MESH 강화유리 블랙"
+    },
+    "quantities": {
+      "ram": 2
+    },
+    "tested": {
+      "board": {
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "fact": "DDR4 DIMM 2개, M.2 PCIe 3.0 ×4 1개, 1GbE 유선랜",
+        "url": "https://www.asus.com/motherboards-components/motherboards/prime/prime-a520m-k/techspec/"
+      },
+      "ram": {
+        "results": [
+          false,
+          true,
+          false
+        ],
+        "fact": "타무즈 DDR4-3200 CL22, 8GB 두 장",
+        "url": "https://ai.esmplus.com/wnpreflow/homepc/body/RDNA3/RDNA_GAMING_R5_R6_L.jpg"
+      },
+      "storage": {
+        "results": [
+          false,
+          null
+        ],
+        "fact": "COLORFUL CN600 M.2 NVMe 512GB. 본체 판매표에는 세부 리비전과 낸드 유형이 따로 표기되지 않아요.",
+        "url": "https://ai.esmplus.com/wnpreflow/homepc/body/RDNA3/RDNA_GAMING_R5_R6_L.jpg"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          false
+        ],
+        "fact": "600W 80 PLUS Standard 고정형 파워, RX 7600 GAMING OC 권장 550W",
+        "url": "https://www.msi.com/Power-Supply/MAG-A600DN/Specification"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "AM4 지원 싱글 타워·120mm PWM 팬·154mm 높이",
+        "url": "https://www.jonsbo.com/en/products/CR1000EVOStandard.html"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "DAVEN D6 MESH 블랙 전면 메시, 그래픽카드 330mm·CPU 쿨러 173mm까지",
+        "url": "https://daven.co.kr/board/notice/198"
+      }
+    },
+    "notes": [
+      "라이젠 5 5600과 RX 7600 8GB 조합은 FHD 게임에 맞춰 비교할 만해요. 고해상도 텍스처나 게임과 방송·편집을 함께 쓰는 용도라면 그래픽 메모리와 시스템 램이 빠듯할 수 있어요.",
+      "8GB 램 두 장이 보드의 메모리 슬롯을 모두 씁니다. NVMe 슬롯도 512GB 기본 SSD가 사용하므로 같은 방식으로 용량을 늘리려면 기존 부품 교체를 고려하세요. SATA 저장장치는 별도로 추가할 수 있어요.",
+      "정격 600W 파워는 이 그래픽카드의 권장 550W를 넘습니다. 80 PLUS Standard 고정형 케이블 모델이어서 상위 그래픽카드로 바꿀 때는 파워 출력과 보조전원을 다시 확인하세요.",
+      "존스보 쿨러는 120mm 팬 한 개와 히트파이프 네 개를 쓰는 154mm 공랭입니다. 장시간 CPU 부하의 소음과 온도는 같은 출고 구성의 실측을 확인한 뒤 비교하세요."
+    ],
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "하드웨어 이상 기준 1년 무상 출장 A/S",
+      "source": "https://ai.esmplus.com/wnpreflow/homepc/body/RDNA3/RDNA_GAMING_R5_R6_L.jpg"
+    },
+    "priceOption": "R5 R6_L · D6 MESH 블랙 · DDR4-3200 8GB × 2 · CN600 512GB · Windows 미포함",
+    "comparisonStatus": "같은 출고 부품 8종과 1년 출장 보증의 조립 비용까지 당일 가격으로 확인해야 절약률을 계산할 수 있어요.",
+    "verdict": "백만 원 안팎에서 FHD 게임용을 고를 때 비교할 만해요. 게임을 여러 개 설치하거나 방송·편집을 함께 한다면 32GB 램과 1TB SSD 구성의 실제 추가 비용을 보세요."
   }
 ]

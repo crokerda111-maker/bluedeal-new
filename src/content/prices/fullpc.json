@@ -1,6 +1,6 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-02T19:27:00+09:00",
+  "updatedAt": "2026-12-02T23:23:10.696+09:00",
   "generatedAt": "2026-12-02T10:30:30.712Z",
   "items": [
     {
@@ -1797,6 +1797,33 @@
       "updatedAt": "2026-12-02T19:21:34.997+09:00",
       "availability": "in-stock",
       "availabilityCheckedAt": "2026-12-02T19:21:34.997+09:00"
+    },
+    {
+      "id": "reviewed-fullpc-gmarket-2426334900-offer",
+      "name": "프리플로우 R5 R6_L · 5600 · RX 7600 8GB · 16GB · 512GB 완본체",
+      "spec": "R5 R6_L · D6 MESH 블랙 · DDR4-3200 8GB × 2 · CN600 512GB · Windows 미포함",
+      "source": "G마켓",
+      "seller": "(주)프리플로우",
+      "goCode": "u7sBr0-CsOXfugqP",
+      "price": 1098000,
+      "shippingFee": 0,
+      "checkedAt": "2026-12-02T23:23:10.696+09:00",
+      "updatedAt": "2026-12-02T23:23:10.696+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-02T23:23:10.696+09:00",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "officialUrl": null,
+      "shippingNote": "로젠택배 기본 무료배송 · 주문 제작 · 제주·도서산간은 판매처 조건 확인",
+      "priceNote": "할인 전 1,098,000원입니다. Windows 미포함·D6 MESH 블랙·8GB 램 두 장 선택 시 수량 1대 주문 합계는 1,043,100원으로 표시됐어요.",
+      "couponPrice": 1005160,
+      "couponNote": "월첫세일 PC 8% 쿠폰 87,840원과 5% 중복 쿠폰 표시 할인 5,000원을 적용한 금액이에요. 쿠폰 발급 가능 여부와 중복 적용은 주문 화면을 확인하세요.",
+      "couponEndsOn": "2026-12-04",
+      "cardPrice": 914700,
+      "cardNote": "쿠폰가에 G마켓 삼성카드×스마일페이 또는 IBK 나라사랑카드×스마일페이 9% 적용 표시가예요. 7만 원 이상 결제 시 최대 20만 원, 12월 4일까지입니다. 실제 대상 카드와 잔여 한도를 확인하세요.",
+      "cardRequiresCoupon": true,
+      "cardEndsOn": "2026-12-04"
     }
   ]
 }
