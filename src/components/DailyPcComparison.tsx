@@ -8,6 +8,7 @@ import { matchFullPcObservation } from "../lib/fullPcReview";
 import { assessMarketplaceFullPc, assessPartialFullPc } from "../lib/marketplacePcQuality";
 import { getPartEditorial } from "../lib/productEditorial";
 import FullPcConfiguration from "./FullPcConfiguration";
+import RamDieEstimateNote from "./RamDieEstimateNote";
 import ProductPhoto from "./ProductPhoto";
 import { fmtWon, formatPriceTime } from "./PriceOffer";
 
@@ -61,6 +62,7 @@ function Observation({ row, priceBadge, bestQuality, rank, score }: { row: PcObs
               {!part && name && !(slot === "gpu" && row.kind === "halfpc") ? <span className="text-white/60"> · 판매명 표기</span> : null}
               {assessed && slot !== "cpu" ? <div className="mt-1 text-xs text-white/80"><strong className="tabular-nums">{assessed.points === null ? assessed.reason : `${assessed.points.toFixed(1)}/5점`}</strong>
                 {assessed.points !== null && <> · {assessed.lines.map(line => line.label).join(" · ")}</>}
+                {assessed.ramDieEstimate && <RamDieEstimateNote estimate={assessed.ramDieEstimate} />}
                 {slot === "ram" && <p data-ram-warranty>램 단품 A/S · {assessed.facts.find(fact => fact.label === "A/S")?.evidence?.[0] ?? "기간 미확인"} · 본체 보증 {row.warranty ?? "기간 미확인"}</p>}
               </div> : quality ? <div className="mt-2 text-xs leading-6 text-white/75">
                 <p className="font-semibold text-cyan-100">부품 품질 {quality.criteria.filter(criterion => criterion.met).length}/5점</p>

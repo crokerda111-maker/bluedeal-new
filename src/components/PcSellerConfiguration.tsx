@@ -4,6 +4,7 @@ import { getBoardPartExpansion } from "../lib/motherboardExpansion";
 import { getPartEditorial } from "../lib/productEditorial";
 import { formatPriceTime } from "./PriceOffer";
 import MotherboardExpansion from "./MotherboardExpansion";
+import RamDieEstimateNote from "./RamDieEstimateNote";
 import type { assessMarketplaceFullPc } from "../lib/marketplacePcQuality";
 
 export default function PcSellerConfiguration({ product, quality }: { product: CatalogProduct; quality?: ReturnType<typeof assessMarketplaceFullPc> }) {
@@ -37,6 +38,7 @@ export default function PcSellerConfiguration({ product, quality }: { product: C
             <summary className="cursor-pointer text-cyan-200">점수 산정 근거</summary>
             {rating.lines.map(line => <p key={line.label}>{line.label} · {line.amount > 0 ? "+" : ""}{line.amount}점 <a className="text-cyan-200 underline" href={line.source}>근거</a></p>)}
           </details>}
+          {rating?.ramDieEstimate && <RamDieEstimateNote estimate={rating.ramDieEstimate} />}
           {rating?.slot === "ram" && <p data-ram-warranty className="mt-1 text-xs text-white/80">램 단품 A/S · {rating.facts.find(fact => fact.label === "A/S")?.evidence?.[0] ?? "기간 미확인"}
             {" · 본체 보증 "}{fields.find(field => field.key === "warranty")?.values.join(" / ") || "기간 미확인"}</p>}
           <span className="mt-1 block text-xs text-white/65">{source}{values.length > 1 ? " · 주문 옵션에 따라 달라집니다" : ""}</span>

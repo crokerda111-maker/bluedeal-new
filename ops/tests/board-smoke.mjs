@@ -957,6 +957,16 @@ try {
     assert.match(ram.find('[data-ram-warranty]').text(), /램 단품 A\/S.*기간 미확인.*본체 보증.*하드웨어 1년 무상 A\/S/);
     assert.equal(foryou('[data-part-quality="gpu"] strong.tabular-nums').text(), '2.5/5점');
     assert.equal(foryou('[data-part-quality="storage"] strong.tabular-nums').text(), '4.8/5점');
+    assert.equal(foryou('[data-ram-die-estimate]').length, 0);
+    for (const [id, chip] of [['reviewed-fullpc-11st-8675734943','SK하이닉스 계열'], ['reviewed-mixed-fullpc-seorin-163047','SK하이닉스 A다이']]) {
+      const response = await fetch(`${app.base}/products/${id}`);
+      assert.equal(response.status, 200);
+      const ram = load(await response.text())('[data-part-quality="ram"]');
+      assert.equal(ram.find('strong.tabular-nums').text(), '3.5/5점');
+      assert.ok(ram.find('[data-ram-die-estimate]').text().includes(chip + '일 가능성이 높습니다'));
+      assert.match(ram.find('[data-ram-die-estimate] a').attr('href'), /^https:/);
+      assert.match(ram.find('[data-ram-warranty]').text(), /평생 보증/);
+    }
     const partialResponse = await fetch(`${app.base}/products/reviewed-fullpc-gmarket-4532495414`);
     assert.equal(partialResponse.status, 200);
     const partial = load(await partialResponse.text());

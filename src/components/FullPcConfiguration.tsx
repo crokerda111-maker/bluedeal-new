@@ -7,6 +7,7 @@ import { asrockRyzen9000Advisory, getBoardPartExpansion, hasAsrockRyzen9000Advis
 import { fmtWon, formatPriceTime } from "./PriceOffer";
 import MotherboardExpansion from "./MotherboardExpansion";
 import PcPartDetailsDrawer from "./PcPartDetailsDrawer";
+import RamDieEstimateNote from "./RamDieEstimateNote";
 
 const sourceStyle = "text-cyan-200 underline underline-offset-4";
 export default function FullPcConfiguration({ review, quality }: { review: FullPcReview; quality: ReturnType<typeof assessMarketplaceFullPc> }) {
@@ -38,7 +39,7 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
         <p className="mt-2">확인된 항목만 가감하고 소수 첫째 자리로 표시합니다. CPU와 내장 그래픽은 평균에서 제외하며, 평가 대상 부품은 모두 같은 비중으로 반영합니다.</p>
       </details>
       <div className="divide-y divide-white/10 rounded-xl border border-white/15 bg-slate-950/25">
-        {quality.slots.map(({ slot, points, reason, lines, facts, attention, gpuGrade, noise }) => {
+        {quality.slots.map(({ slot, points, reason, lines, facts, attention, gpuGrade, noise, ramDieEstimate }) => {
           const editorial = getPartEditorial(review.parts[slot]);
           const board = slot === "board" && !review.configurationConflict ? getBoardPartExpansion(review.parts.board) : undefined;
           const stateColor = points !== null && points >= 4 ? "text-cyan-100" : "text-white/75";
@@ -66,6 +67,7 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
               </span>}
             </div>
             {reason && points !== null && <p className="mt-1 text-xs text-amber-100">{reason} · 최저점 적용</p>}
+            {ramDieEstimate && <RamDieEstimateNote estimate={ramDieEstimate} />}
             {slot === "ram" && <p className="mt-1 text-xs text-white/80" data-ram-warranty>
               램 단품 A/S · {(!review.configurationConflict && facts.find(item => item.label === "A/S")?.evidence?.[0]) || "기간 미확인"}
               {review.purchaseTerms && <> · 본체 보증 {review.purchaseTerms.warranty} <a className={sourceStyle} href={review.purchaseTerms.source} target="_blank" rel="noopener noreferrer">판매처 안내</a></>}

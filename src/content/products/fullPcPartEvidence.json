@@ -3123,8 +3123,8 @@
           "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
         ],
         "A/S": [
-          "제조사 제한적 평생 보증. 국내 완본체는 유통사·판매처 보증 경로 확인.",
-          "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
+          "KLEVV 제조사 제한적 평생 보증입니다. 국내 접수 조건은 구매처와 유통사에서 확인하세요.",
+          "https://klevv.com/kko/support/spec?product=fit_v"
         ]
       },
       "verified": {
@@ -3149,8 +3149,13 @@
       "rating": {
         "warranty": [
           "lifetime",
-          "https://www.klevv.com/kko/products_details/memory/Klevv_FITV.php"
-        ]
+          "https://klevv.com/kko/support/spec?product=fit_v"
+        ],
+        "ramDieEstimate": {
+          "chip": "SK하이닉스 계열",
+          "evidence": "국내 판매 사양에 FIT V BLACK AMD 16GB×2의 DDR5-6000 CL28-36-36-76과 SK하이닉스가 함께 표기돼 있습니다. 출고품의 A·M 리비전과 단면 여부는 미확인입니다.",
+          "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1366881"
+        }
       }
     },
     {
@@ -4909,6 +4914,10 @@
         "이슈·구매 확인": [
           "국내 판매처는 동일 명칭 블랙 16GB 단품에서 Intel Core Ultra 200S(Arrow Lake) 호환을 제한한다고 안내합니다.",
           "https://www.guidecom.co.kr/shop/detail.html?gid=375562"
+        ],
+        "A/S": [
+          "파인인포 정식 유통 단품 기준 제한적 평생 보증입니다. 완본체 구매 시 유통 스티커와 접수처를 확인하세요.",
+          "https://www.ilovepc.co.kr/news/articleView.html?idxno=58417"
         ]
       },
       "verified": {
@@ -4925,7 +4934,18 @@
           "https://ai.esmplus.com/foryoucom1/MARKET/OPEN/MAIN/SPEC/6746.jpg"
         ]
       },
-      "attention": "32GB 두 장 구성으로, DDR5-6000은 메모리 프로필을 적용한 속도입니다. Core Ultra 200S용 보드로 옮길 계획이면 국내 유통사가 안내한 호환 제한을 확인하세요."
+      "attention": "16GB 두 장으로 총 32GB인 구성으로, DDR5-6000은 메모리 프로필을 적용한 속도입니다. Core Ultra 200S용 보드로 옮길 계획이면 국내 유통사가 안내한 호환 제한을 확인하세요.",
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://www.ilovepc.co.kr/news/articleView.html?idxno=58417"
+        ],
+        "ramDieEstimate": {
+          "chip": "SK하이닉스 계열",
+          "evidence": "SIGNATURE PREMIUM EVO 16GB의 DDR5-6000 CL30-40-40-76 제품 자료에서 SK하이닉스 칩을 확인했습니다. 출고품의 세부 다이 리비전은 미확인입니다.",
+          "source": "https://www.ilovepc.co.kr/news/articleView.html?idxno=58417"
+        }
+      }
     },
     {
       "slot": "ram",
@@ -6431,6 +6451,144 @@
           "lifetime",
           "https://resources.lexar.com/download/1446/documents/14770/lexar-productsheet-ddr5-udimm-en-202508.pdf"
         ]
+      }
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "[에센코어] KLEVV DDR5 PC5-44800 CL30 FIT V 서린 [16GB] (5600) ▶ PC용◀ 1개"
+      ],
+      "facts": {
+        "A/S": [
+          "KLEVV 제조사 제한적 평생 보증입니다. 국내 접수 조건은 구매처와 유통사에서 확인하세요.",
+          "https://klevv.com/kko/support/spec?product=fit_v"
+        ]
+      },
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://klevv.com/kko/support/spec?product=fit_v"
+        ],
+        "ramDieEstimate": {
+          "chip": "SK하이닉스 계열",
+          "evidence": "FIT V 16GB 단품의 판매 사양에 DDR5-5600 CL30-36-36-88과 SK하이닉스가 함께 표기돼 있습니다. 출고품의 세부 리비전은 미확인입니다.",
+          "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1250065"
+        }
+      }
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "[에센코어] KLEVV DDR5 PC5-48000 CL30 CRAS V RGB 서린 [32GB (16GB*2)] (6000) ▶ PC용◀ 1개"
+      ],
+      "facts": {
+        "A/S": [
+          "KLEVV 제조사 제한적 평생 보증입니다. 국내 접수 조건은 구매처와 유통사에서 확인하세요.",
+          "https://www.klevv.com/en/technical/product/spec?product=cras_v_rgb"
+        ]
+      },
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://www.klevv.com/en/technical/product/spec?product=cras_v_rgb"
+        ],
+        "ramDieEstimate": {
+          "chip": "SK하이닉스 A다이",
+          "evidence": "DDR5-6000 CL30 16GB×2 키트(KD5AGUA80-60A300G) 시험품에서 HWiNFO로 A다이를 확인했습니다. 출고 시기에 따라 달라질 수 있습니다.",
+          "source": "https://akiba-pc.watch.impress.co.jp/docs/topic/special/2099315.html"
+        }
+      }
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "ESSENCORE KLEVV DDR5-6000 CL28 CRAS V RGB 패키지 서린 (32GB(16Gx2))"
+      ],
+      "facts": {
+        "A/S": [
+          "KLEVV 제조사 제한적 평생 보증입니다. 국내 접수 조건은 구매처와 유통사에서 확인하세요.",
+          "https://www.klevv.com/en/technical/product/spec?product=cras_v_rgb"
+        ]
+      },
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://www.klevv.com/en/technical/product/spec?product=cras_v_rgb"
+        ],
+        "ramDieEstimate": {
+          "chip": "SK하이닉스 A다이",
+          "evidence": "KitGuru가 테스트한 DDR5-6000 CL28 16GB×2 키트(KD5AGUA80-60B280G)에는 SK하이닉스 A다이가 쓰였습니다. 실제 출고 리비전은 달라질 수 있습니다.",
+          "source": "https://www.kitguru.net/components/memory/simon-crisp/klevv-cras-v-rgb-6000mt-s-32gb-ddr5-review/all/1/"
+        }
+      }
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "Patriot Signature Premium EVO White DDR5-6000 CL30 32GB (16GB × 2)"
+      ],
+      "facts": {
+        "A/S": [
+          "파인인포 정식 유통 단품 기준 제한적 평생 보증입니다. 완본체 구매 시 유통 스티커와 접수처를 확인하세요.",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1310902"
+        ]
+      },
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1310902"
+        ],
+        "ramDieEstimate": {
+          "chip": "SK하이닉스 계열",
+          "evidence": "SIGNATURE PREMIUM EVO 16GB의 DDR5-6000 CL30-40-40-76 제품 자료에서 SK하이닉스 칩을 확인했습니다. 출고품의 세부 다이 리비전은 미확인입니다.",
+          "source": "https://www.ilovepc.co.kr/news/articleView.html?idxno=58417"
+        }
+      }
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "[PATRIOT] DDR5 PC5-48000 CL30 SIGNATURE PREMIUM EVO 화이트 [16GB] (6000) ▶ PC용◀ 1개"
+      ],
+      "facts": {
+        "A/S": [
+          "파인인포 정식 유통 단품 기준 제한적 평생 보증입니다. 완본체 구매 시 유통 스티커와 접수처를 확인하세요.",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1310902"
+        ]
+      },
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1310902"
+        ],
+        "ramDieEstimate": {
+          "chip": "SK하이닉스 계열",
+          "evidence": "SIGNATURE PREMIUM EVO 16GB의 DDR5-6000 CL30-40-40-76 제품 자료에서 SK하이닉스 칩을 확인했습니다. 출고품의 세부 다이 리비전은 미확인입니다.",
+          "source": "https://www.ilovepc.co.kr/news/articleView.html?idxno=58417"
+        }
+      }
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "[SK hynix] SK하이닉스 DDR5 PC5-44800 [16GB] (5600) ▶ PC용◀ 1개"
+      ],
+      "facts": {
+        "A/S": [
+          "컴퓨존 PC용 단품 고시 기준 구매일로부터 1년입니다. 소비자 과실은 제외됩니다.",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1201007"
+        ]
+      },
+      "rating": {
+        "warranty": [
+          1,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1201007"
+        ],
+        "ramDieEstimate": {
+          "chip": "SK하이닉스 계열",
+          "evidence": "컴퓨존이 SK하이닉스 DDR5-5600 16GB PC용 단품으로 기재했습니다. 출고 리비전과 칩의 단면 배치는 공개되지 않았습니다.",
+          "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1201007"
+        }
       }
     }
   ]

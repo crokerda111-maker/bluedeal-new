@@ -290,3 +290,23 @@ test("판매처 부품표만 있는 완본체도 동일 모델을 채점하고 �
   assert.equal(office.rated, 6);
   assert.equal(office.slots.find(slot => slot.slot === "psu").points, 3.4);
 });
+
+test("RAM 다이 추정은 같은 모델의 근거가 있을 때만 점수와 설명에 반영한다", () => {
+  const fit = fullPcReviews.find(r => r.productId === "reviewed-fullpc-11st-8675734943");
+  const ram = review => assessMarketplaceFullPc(review).slots.find(s => s.slot === "ram");
+  assert.equal(ram(fit).points, 3.5);
+  assert.equal(ram(fit).ramDieEstimate.chip, "SK하이닉스 계열");
+  const cras = fullPcReviews.find(r => r.productId === "compuzone-pc-1389996");
+  assert.equal(ram(cras).ramDieEstimate.chip, "SK하이닉스 A다이");
+  assert.equal(ram(fullPcReviews.find(r => r.productId === "compuzone-pc-1391636")).points, 2.8);
+  for (const unknown of [{...fit, configurationConflict:"출고 모델 가변"}, {...fit, parts:{...fit.parts, ram:"DDR5-6000 CL28 32GB"}}]) {
+    assert.equal(ram(unknown).points, 2);
+    assert.equal(ram(unknown).ramDieEstimate, undefined);
+  }
+  const rated = ratePrebuiltPart(fit, "ram", {facts:{}, rating:{
+    ramDie:["hynix-single-sided", fit.partsUrl], ramDieEstimate:ram(cras).ramDieEstimate,
+    warranty:["lifetime", fit.partsUrl],
+  }});
+  assert.equal(rated.points, 4.8);
+  assert.equal(rated.ramDieEstimate, undefined);
+});
