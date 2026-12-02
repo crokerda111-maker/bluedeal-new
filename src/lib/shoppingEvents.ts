@@ -266,7 +266,9 @@ const eventTime = new Intl.DateTimeFormat("ko-KR", {
 export function shoppingEventDates({ startsOn, endsOn, startsAt, endsAt }: ShoppingEvent) {
   const dateLabel = (date: string) => `${Number(date.slice(5, 7))}월 ${Number(date.slice(8))}일`;
   const start = startsAt ? `${dateLabel(startsOn)} ${eventTime.format(new Date(startsAt))}` : dateLabel(startsOn);
-  if (startsOn === endsOn) return endsAt ? `${start}~${eventTime.format(new Date(endsAt))}` : start;
-  const end = startsOn.slice(0, 7) === endsOn.slice(0, 7) ? `${Number(endsOn.slice(8))}일` : dateLabel(endsOn);
-  return endsAt ? `${start}~${end} ${eventTime.format(new Date(endsAt))}` : `${start}~${end}`;
+  const cutoff = endsAt ? new Date(endsAt) : undefined;
+  const endDate = cutoff ? kstDay(cutoff.getTime()) : endsOn;
+  if (startsOn === endDate) return cutoff ? `${start}~${eventTime.format(cutoff)}` : start;
+  const end = startsOn.slice(0, 7) === endDate.slice(0, 7) ? `${Number(endDate.slice(8))}일` : dateLabel(endDate);
+  return cutoff ? `${start}~${end} ${eventTime.format(cutoff)}` : `${start}~${end}`;
 }

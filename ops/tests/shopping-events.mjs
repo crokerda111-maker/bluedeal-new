@@ -40,3 +40,11 @@ test("공식 종료 시각이 있으면 당일에도 그 시각부터 종료로 
   assert.equal(status(live, "2026-12-01T11:59:59Z"), "진행");
   assert.equal(status(live, "2026-12-01T12:00:00Z"), "종료");
 });
+
+test("자정 종료 시각은 다음 날의 날짜로 표시하고 마지막 행사일은 유지한다", () => {
+  const asus = event("asus-component-upgrade-npay-2026");
+  assert.equal(asus.endsOn, "2026-12-31");
+  assert.equal(shoppingEventDates(asus), "10월 17일 00:00~1월 1일 00:00");
+  assert.equal(status(asus, "2026-12-31T14:59:59Z"), "진행");
+  assert.equal(status(asus, "2026-12-31T15:00:00Z"), "종료");
+});
