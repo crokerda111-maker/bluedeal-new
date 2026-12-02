@@ -2932,17 +2932,35 @@
       "attention": "브론즈 750W CX750입니다. 같은 모델명으로 다른 생산분이 있을 수 있으니 세부 규격과 GPU 전원 커넥터는 출고품 라벨을 확인하세요."
     },
     {
+      "slot": "gpu",
+      "names": ["ASUS PRIME Radeon RX 9070 EVO OC 16GB"],
+      "facts": {
+        "칩 성능급": ["RX 9070 · GDDR6 16GB. 기본 모드 최대 부스트 2,590MHz.", "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"],
+        "제조사 라인업": ["ASUS PRIME OC 모델입니다. 2.5슬롯 두께에 팬 3개와 성능·정숙 모드 듀얼 BIOS를 갖췄습니다.", "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/"],
+        "냉각·전원": ["카드 길이 304mm, 8핀 보조전원 2개, ASUS 권장 파워 650W입니다.", "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"]
+      },
+      "verified": {
+        "0": [true, "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"],
+        "1": [true, "https://www.asus.com/ch-en/motherboards-components/graphics-cards/prime/prime-rx9070-o16g-evo/techspec/"]
+      },
+      "attention": "RX 9070 16GB의 ASUS PRIME EVO OC 모델입니다. 304mm 카드이므로 다른 케이스로 옮길 때 장착 길이와 8핀 전원 두 개를 확인하세요."
+    },
+    {
       "slot": "storage",
       "names": [
         "컴이지 KINGDOM New PM M.2 NVMe 1TB"
       ],
       "facts": {
         "낸드 유형": [
-          "TLC (국내 벌크 판매 사양 표기)",
+          "TLC (국내 단품 판매 사양 표기)",
           "https://kjwwang.com/shop/product_detail.html?pd_no=126416"
         ],
+        "DRAM": [
+          "국내 단품 판매 사양은 전용 DRAM 미탑재이며 컨트롤러는 고정 품번으로 안내되지 않습니다. 완본체 출고분은 제조 라벨을 확인하세요.",
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1320969"
+        ],
         "순차 읽기·쓰기": [
-          "판매처 표기 3,556/2,837MB/s. 상품 표기에서 DRAM 유무는 확인되지 않습니다.",
+          "단품 판매 사양의 순차 읽기 3,556MB/s, 쓰기 2,837MB/s입니다.",
           "https://kjwwang.com/shop/product_detail.html?pd_no=126416"
         ],
         "내구성·보증": [
@@ -2954,6 +2972,14 @@
         "0": [
           true,
           "https://kjwwang.com/shop/product_detail.html?pd_no=126416"
+        ],
+        "1": [
+          true,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1320969"
+        ],
+        "2": [
+          false,
+          "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1320969"
         ],
         "3": [
           false,
