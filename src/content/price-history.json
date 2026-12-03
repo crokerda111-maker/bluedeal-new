@@ -626,6 +626,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000002168",
+      "checkedAt": "2026-12-03T09:05:17.967996+09:00",
+      "price": 45900,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000002170",
       "checkedAt": "2026-11-22T03:17:33.565045Z",
       "price": 39900,
@@ -958,6 +964,12 @@
     {
       "offerId": "retail-seorin-1000006831",
       "checkedAt": "2026-12-02T07:00:08.888535+00:00",
+      "price": 109000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006831",
+      "checkedAt": "2026-12-03T09:05:14.890618+09:00",
       "price": 109000,
       "shippingFee": 2500
     },

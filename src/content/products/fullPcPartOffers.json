@@ -928,5 +928,68 @@
     "shipping": 2500,
     "checkedAt": "2026-12-02T09:00:06+09:00",
     "availabilityCheckedAt": "2026-12-02T09:00:06+09:00"
+  },
+  {
+    "slot": "storage",
+    "model": "AGI AI818 M.2 NVMe 서린 1TB",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "availability": "out-of-stock",
+    "seller": "서린 공식몰",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008771",
+    "goCode": "Cn0WRY3w8O7rVgTP",
+    "checkedAt": "2026-12-02T05:44:44.463141+00:00",
+    "availabilityCheckedAt": "2026-12-03T09:05:11.863428+09:00"
+  },
+  {
+    "slot": "case",
+    "model": "LIAN LI LANCOOL 207 블랙",
+    "quantity": 1,
+    "price": 109000,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "seller": "서린 공식몰",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000006831",
+    "goCode": "7N0qL_CId5ZGNGaB",
+    "checkedAt": "2026-12-03T09:05:14.890618+09:00",
+    "availabilityCheckedAt": "2026-12-03T09:05:14.890618+09:00"
+  },
+  {
+    "slot": "cooler",
+    "model": "Thermalright Peerless Assassin 120 SE ARGB 서린",
+    "quantity": 1,
+    "price": 45900,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "seller": "서린 공식몰",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000002168",
+    "goCode": "Ds9VEbfHIT7t4tCs",
+    "checkedAt": "2026-12-03T09:05:17.967996+09:00",
+    "availabilityCheckedAt": "2026-12-03T09:05:17.967996+09:00"
+  },
+  {
+    "slot": "cpu",
+    "model": "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)",
+    "quantity": 1,
+    "price": 329000,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "seller": "컴퓨존",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1013843",
+    "checkedAt": "2026-12-03T09:06:13.984+09:00",
+    "availabilityCheckedAt": "2026-12-03T09:06:13.984+09:00"
+  },
+  {
+    "slot": "gpu",
+    "model": "GIGABYTE Radeon RX 9070 XT GAMING OC D6 16GB",
+    "quantity": 1,
+    "price": 1466000,
+    "shipping": 0,
+    "availability": "in-stock",
+    "seller": "컴퓨존 · 피씨디렉트 유통",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1219657",
+    "checkedAt": "2026-12-03T09:10:55.794+09:00",
+    "availabilityCheckedAt": "2026-12-03T09:10:55.794+09:00"
   }
 ]
