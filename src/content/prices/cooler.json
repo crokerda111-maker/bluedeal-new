@@ -1,7 +1,7 @@
 {
   "category": "cooler",
-  "updatedAt": "2026-12-03T00:27:35.003626+00:00",
-  "generatedAt": "2026-12-03T00:29:24.281Z",
+  "updatedAt": "2026-12-03T13:14:20.014335+09:00",
+  "generatedAt": "2026-12-03T04:20:53.083Z",
   "items": [
     {
       "id": "reviewed-antec-nova-120-pwm-black-1pack-controller-retailer-compuzone-1252712",
@@ -15,12 +15,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "기본 배송비 · 제주·도서산간·묶음 수량 추가비 판매처 확인",
-      "priceNote": "확인 시점 수량1 주문 상품가입니다. 리뷰·적립·경유 보상을 차감하지 않았습니다. 화면의 교차선 기준가나 할인율을 독립적으로 확인된 정가·할인율로 사용하지 않았습니다. 표시된 토스 계좌50만원 이상·삼성80만원 이상·Npay40만원 이상 등의 결제 혜택은 이 상품1개의 금액만으로 충족되지 않아 차감하지 않았습니다.",
+      "shippingNote": "일반 택배 1박스 2,500원 · 회원 등급·합배송 등의 조건부 혜택 제외.",
+      "priceNote": "컴퓨존 판매 상세에 표시된 기본 상품 1개 비회원 판매가입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-21T07:58:50.489000Z",
-      "updatedAt": "2026-11-21T07:58:50.489000Z",
-      "availability": "unknown"
+      "checkedAt": "2026-12-03T13:14:20.014335+09:00",
+      "updatedAt": "2026-12-03T13:14:20.014335+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-03T13:14:20.014335+09:00"
     },
     {
       "id": "retail-seorin-1000008944",
@@ -554,12 +555,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "기본 배송비 · 제주·도서산간·묶음 수량 추가비 판매처 확인",
-      "priceNote": "확인 시점 수량1 주문 상품가입니다. 리뷰·적립·경유 보상을 차감하지 않았습니다. 화면의 교차선 기준가나 할인율을 독립적으로 확인된 정가·할인율로 사용하지 않았습니다. 표시된 토스 계좌50만원 이상·삼성80만원 이상·Npay40만원 이상 등의 결제 혜택은 이 상품1개의 금액만으로 충족되지 않아 차감하지 않았습니다.",
+      "shippingNote": "일반 택배 1박스 2,500원 · 회원 등급·합배송 등의 조건부 혜택 제외.",
+      "priceNote": "컴퓨존 판매 상세에 표시된 기본 상품 1개 비회원 판매가입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-21T07:58:45.320000Z",
-      "updatedAt": "2026-11-21T07:58:45.320000Z",
-      "availability": "unknown"
+      "checkedAt": "2026-12-03T13:14:07.886986+09:00",
+      "updatedAt": "2026-12-03T13:14:07.886986+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-03T13:14:07.886986+09:00"
     },
     {
       "id": "retail-seorin-1000002822",
@@ -785,7 +787,7 @@
       "id": "reviewed-msi-mpg-coreliquid-p22-360-black-retailer-compuzone-1384874",
       "name": "MSI MPG 코어리퀴드 P22 360 블랙",
       "spec": "CPU 수랭 쿨러 · [MSI] MPG 코어리퀴드 P22 360 [CPU쿨러] [블랙] · 수량1 · 장착 공간·브래킷·구성품·국내 보증 추가 확인",
-      "price": 139000,
+      "price": 131990,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -793,12 +795,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "기본 배송비 · 제주·도서산간·묶음 수량 추가비 판매처 확인",
-      "priceNote": "확인 시점 수량1 주문 상품가입니다. 리뷰·적립·경유 보상을 차감하지 않았습니다. 화면의 교차선 기준가나 할인율을 독립적으로 확인된 정가·할인율로 사용하지 않았습니다. 표시된 토스 계좌50만원 이상·삼성80만원 이상·Npay40만원 이상 등의 결제 혜택은 이 상품1개의 금액만으로 충족되지 않아 차감하지 않았습니다.",
+      "shippingNote": "일반 택배 1박스 2,500원 · 회원 등급·합배송 등의 조건부 혜택 제외.",
+      "priceNote": "컴퓨존 판매 상세에 표시된 기본 상품 1개 비회원 판매가입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-21T07:58:47.179000Z",
-      "updatedAt": "2026-11-21T07:58:47.179000Z",
-      "availability": "unknown"
+      "checkedAt": "2026-12-03T13:14:11.949572+09:00",
+      "updatedAt": "2026-12-03T13:14:11.949572+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-03T13:14:11.949572+09:00"
     },
     {
       "id": "retail-seorin-1000008140",
@@ -884,7 +887,7 @@
       "id": "reviewed-tcomas-neox-360-argb-white-retailer-compuzone-1384425",
       "name": "TCOMAS NEOX 360 ARGB 화이트",
       "spec": "CPU 수랭 쿨러 · [TCOMAS] NEOX 360 ARGB [CPU쿨러] [화이트] · 수량1 · 장착 공간·브래킷·구성품·국내 보증 추가 확인",
-      "price": 298980,
+      "price": 298950,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -892,12 +895,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "기본 배송비 · 제주·도서산간·묶음 수량 추가비 판매처 확인",
-      "priceNote": "확인 시점 수량1 주문 상품가입니다. 리뷰·적립·경유 보상을 차감하지 않았습니다. 화면의 교차선 기준가나 할인율을 독립적으로 확인된 정가·할인율로 사용하지 않았습니다. 표시된 토스 계좌50만원 이상·삼성80만원 이상·Npay40만원 이상 등의 결제 혜택은 이 상품1개의 금액만으로 충족되지 않아 차감하지 않았습니다.",
+      "shippingNote": "일반 택배 1박스 2,500원 · 회원 등급·합배송 등의 조건부 혜택 제외.",
+      "priceNote": "컴퓨존 판매 상세에 표시된 기본 상품 1개 비회원 판매가입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-21T07:58:48.884000Z",
-      "updatedAt": "2026-11-21T07:58:48.884000Z",
-      "availability": "unknown"
+      "checkedAt": "2026-12-03T13:14:15.949455+09:00",
+      "updatedAt": "2026-12-03T13:14:15.949455+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-03T13:14:15.949455+09:00"
     },
     {
       "id": "reviewed-noctua-nl-lc1-36-retailer-ssg-1000848335149",

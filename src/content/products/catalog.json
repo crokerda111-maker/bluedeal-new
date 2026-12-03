@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogHash": "14caee03bd5a6eea067a38f2d63cd3701aaabd821fdf988e68b7d994e71ab393",
+  "catalogHash": "7fee01769bd2243be7d2765854dbaa44ed936cf59badc04c66813e152e400ef5",
   "entries": 849,
   "products": [
     {
@@ -4226,6 +4226,22 @@
         {
           "label": "라디에이터",
           "value": "상단·하단 최대 360 mm"
+        },
+        {
+          "label": "기본 팬 수",
+          "value": "5"
+        },
+        {
+          "label": "기본 팬 구성",
+          "value": "PA2 120mm PWM ARGB 5개 · 측면 리버스 팬 3개 포함"
+        },
+        {
+          "label": "흡기 구조",
+          "value": "측면 리버스 팬으로 흡기 · 전면 강화유리"
+        },
+        {
+          "label": "국내 정품 품질보증",
+          "value": "서린씨앤아이 2년"
         }
       ],
       "facts": [
@@ -4288,6 +4304,46 @@
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "retailer-listing"
           }
+        },
+        {
+          "key": "includedFans",
+          "value": "5",
+          "source": {
+            "label": "서린씨앤아이 · 국내 Crystal Z7 PA2 출시 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2217018",
+            "observedAt": "2026-12-03T04:20:35.495Z",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "coolerHeight",
+          "value": "175",
+          "source": {
+            "label": "서린씨앤아이 · 국내 Crystal Z7 PA2 출시 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2217018",
+            "observedAt": "2026-12-03T04:20:35.495Z",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "sideIntake",
+          "value": "측면 리버스 흡기 팬 3개",
+          "source": {
+            "label": "서린씨앤아이 · 국내 Crystal Z7 PA2 출시 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2217018",
+            "observedAt": "2026-12-03T04:20:35.495Z",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "domesticWarranty",
+          "value": "2년",
+          "source": {
+            "label": "서린씨앤아이 · 국내 Crystal Z7 PA2 출시 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2217018",
+            "observedAt": "2026-12-03T04:20:35.495Z",
+            "kind": "retailer-listing"
+          }
         }
       ],
       "sources": [
@@ -4298,14 +4354,15 @@
           "kind": "retailer-listing"
         },
         {
-          "label": "국내 공식 유통사 제품 발표",
+          "label": "서린씨앤아이 · 국내 Crystal Z7 PA2 출시 사양",
           "url": "https://quasarzone.com/bbs/qn_partner/views/2217018",
-          "observedAt": "2026-11-22T00:00:00+09:00",
+          "observedAt": "2026-12-03T04:20:35.495Z",
           "kind": "retailer-listing"
         }
       ],
       "notes": [
-        "정확한 제조사 품번·상세 사양·국내 보증은 판매명과 별도로 대조해야 합니다. 제휴 여부와 품질 평가를 연결하지 않습니다."
+        "정확한 제조사 품번·상세 사양·국내 보증은 판매명과 별도로 대조해야 합니다. 제휴 여부와 품질 평가를 연결하지 않습니다.",
+        "측면 리버스 팬 3개가 그래픽카드 방향으로 공기를 보내는 구성입니다. 실제 장착할 그래픽카드와 전원 케이블, 하단 라디에이터가 서로 닿지 않는지 확인하세요."
       ],
       "name": "포뮬라 브이라인 Crystal Z7 PA2 (블랙)",
       "category": "case",
@@ -4368,6 +4425,22 @@
         {
           "label": "라디에이터",
           "value": "상단·하단 최대 360 mm"
+        },
+        {
+          "label": "기본 팬 수",
+          "value": "5"
+        },
+        {
+          "label": "기본 팬 구성",
+          "value": "PA2 120mm PWM ARGB 5개 · 측면 리버스 팬 3개 포함"
+        },
+        {
+          "label": "흡기 구조",
+          "value": "측면 리버스 팬으로 흡기 · 전면 강화유리"
+        },
+        {
+          "label": "국내 정품 품질보증",
+          "value": "서린씨앤아이 2년"
         }
       ],
       "facts": [
@@ -4430,6 +4503,46 @@
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "retailer-listing"
           }
+        },
+        {
+          "key": "includedFans",
+          "value": "5",
+          "source": {
+            "label": "서린씨앤아이 · 국내 Crystal Z7 PA2 출시 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2217018",
+            "observedAt": "2026-12-03T04:20:35.495Z",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "coolerHeight",
+          "value": "175",
+          "source": {
+            "label": "서린씨앤아이 · 국내 Crystal Z7 PA2 출시 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2217018",
+            "observedAt": "2026-12-03T04:20:35.495Z",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "sideIntake",
+          "value": "측면 리버스 흡기 팬 3개",
+          "source": {
+            "label": "서린씨앤아이 · 국내 Crystal Z7 PA2 출시 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2217018",
+            "observedAt": "2026-12-03T04:20:35.495Z",
+            "kind": "retailer-listing"
+          }
+        },
+        {
+          "key": "domesticWarranty",
+          "value": "2년",
+          "source": {
+            "label": "서린씨앤아이 · 국내 Crystal Z7 PA2 출시 사양",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2217018",
+            "observedAt": "2026-12-03T04:20:35.495Z",
+            "kind": "retailer-listing"
+          }
         }
       ],
       "sources": [
@@ -4440,14 +4553,15 @@
           "kind": "retailer-listing"
         },
         {
-          "label": "국내 공식 유통사 제품 발표",
+          "label": "서린씨앤아이 · 국내 Crystal Z7 PA2 출시 사양",
           "url": "https://quasarzone.com/bbs/qn_partner/views/2217018",
-          "observedAt": "2026-11-22T00:00:00+09:00",
+          "observedAt": "2026-12-03T04:20:35.495Z",
           "kind": "retailer-listing"
         }
       ],
       "notes": [
-        "정확한 제조사 품번·상세 사양·국내 보증은 판매명과 별도로 대조해야 합니다. 제휴 여부와 품질 평가를 연결하지 않습니다."
+        "정확한 제조사 품번·상세 사양·국내 보증은 판매명과 별도로 대조해야 합니다. 제휴 여부와 품질 평가를 연결하지 않습니다.",
+        "측면 리버스 팬 3개가 그래픽카드 방향으로 공기를 보내는 구성입니다. 실제 장착할 그래픽카드와 전원 케이블, 하단 라디에이터가 서로 닿지 않는지 확인하세요."
       ],
       "name": "포뮬라 브이라인 Crystal Z7 PA2 (화이트)",
       "category": "case",
@@ -91908,8 +92022,15 @@
       "listObservedAt": null,
       "strengths": [],
       "issues": [],
-      "reviewSummary": null,
-      "reviewSources": [],
+      "reviewSummary": "퀘이사존은 Ryzen 9 9950X와 ASUS TUF GAMING X870-PRO WIFI7 W NEO(BIOS 1683)에서 192GB 키트의 6000 MT/s CL26 EXPO를 시험했어요. 전용 팬 속도 60% 설정에서는 100% 설정보다 평균 온도가 5.3°C 높고 소음이 12dB(A) 낮았습니다. 결과는 해당 시험 시스템과 설정 기준이에요.",
+      "reviewSources": [
+        {
+          "label": "퀘이사존 · Origin Code VORTEX 192GB 키트 실측",
+          "url": "https://quasarzone.com/bbs/qc_qsz/views/2177356",
+          "observedAt": "2026-12-03T04:20:35.495Z",
+          "kind": "independent-review"
+        }
+      ],
       "listings": [
         {
           "id": "reviewed-biwin-origin-code-vortex-rgb-6000-cl26-192gb-compuzone-1381972",

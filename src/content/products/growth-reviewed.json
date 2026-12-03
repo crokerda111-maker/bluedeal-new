@@ -1520,6 +1520,257 @@
           "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Spec%20sheet/Apacer_Consumer_PCIe_Gen5_M.2_2280_SSD_AS2280F4L_3D%20NAND_Spec_v1.1.pdf#page=2"
         }
       ]
+    },
+    {
+      "id": "curated-biwin-dw100-rgb-white-6000-cl28-48gb",
+      "expectedName": "BIWIN DW100 RGB 화이트 DDR5-6000 CL28 48GB(24GB×2)",
+      "checkedOn": "2026-12-03",
+      "headline": "화이트 RGB 방열판을 쓴 DDR5-6000 CL28 48GB 키트예요. 24GB 모듈 두 장으로 구성됩니다.",
+      "advantage": "32GB가 부족한 편집·개발 작업에 48GB를 확보하면서 보드의 DIMM 슬롯 두 개만 사용해요. 제조사 화이트 사양의 표준 프로필은 CL28-36-36-72, 1.40V입니다.",
+      "caution": "6000 MT/s는 메모리 프로필 적용값이에요. CPU와 보드의 QVL, BIOS, 높이 50.24mm 방열판과 공랭 쿨러 간섭을 확인하세요. 국내 판매분의 실제 품번을 본 뒤 제조사 문서에 나온 랭크·다이와 대조하세요.",
+      "source": "https://cn.biwintech.com/wp-content/uploads/2025/02/BLACK-OPAL%E9%BB%91%E8%80%80%E7%B3%BB%E5%88%97-DW100%E5%86%85%E5%AD%98%E8%A7%84%E6%A0%BC%E4%B9%A6-RGB%E7%89%88%E6%9C%AC.pdf#page=3",
+      "facts": [
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격"
+        },
+        {
+          "key": "capacity",
+          "value": "48",
+          "label": "키트 총용량(GB)"
+        },
+        {
+          "key": "modules",
+          "value": "2",
+          "label": "모듈 수"
+        },
+        {
+          "key": "speed",
+          "value": "6000",
+          "label": "메모리 속도(MT/s)"
+        },
+        {
+          "key": "latency",
+          "value": "28",
+          "label": "CAS 지연(CL)"
+        },
+        {
+          "key": "color",
+          "value": "화이트",
+          "label": "색상"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "제한적 평생 보증",
+          "label": "제조사 제한적 보증 표기",
+          "source": "https://www.biwintech.com/product/black-opal-dw100-ddr5-rgb-memory/"
+        },
+        {
+          "key": "timing",
+          "value": "CL28-36-36-72",
+          "label": "메모리 타이밍"
+        },
+        {
+          "key": "profileVoltage",
+          "value": "1.40 V",
+          "label": "프로필 전압"
+        },
+        {
+          "key": "memoryProfile",
+          "value": "Intel XMP 3.0 / AMD EXPO",
+          "label": "메모리 프로필"
+        },
+        {
+          "key": "moduleHeight",
+          "value": "50.24 mm",
+          "label": "모듈 높이",
+          "source": "https://www.biwintech.com/product/black-opal-dw100-ddr5-rgb-memory/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-biwin-origin-code-vortex-rgb-6000-cl26-192gb",
+      "expectedName": "BIWIN Origin Code VORTEX RGB DDR5-6000 CL26 192GB(48GB×4)",
+      "checkedOn": "2026-12-03",
+      "headline": "48GB 모듈 네 장을 묶은 192GB 미러 실버 DDR5 키트예요. 제조사 프로필은 6000 MT/s, CL26-35-35-102입니다.",
+      "advantage": "메모리를 많이 쓰는 영상·3D 작업이나 로컬 모델에서 192GB를 한 키트로 구성할 수 있어요. 전용 트리플 팬 냉각 모듈이 포함됩니다.",
+      "caution": "6000 MT/s는 네 장을 지원하는 CPU·메인보드와 BIOS 조합에서 적용하는 프로필입니다. 47.3mm 램 방열판과 별도 팬 모듈이 CPU 공랭 쿨러에 닿는지 확인하세요.",
+      "source": "https://www.origincode.com/product/vortex-ddr5/",
+      "facts": [
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격"
+        },
+        {
+          "key": "capacity",
+          "value": "192",
+          "label": "키트 총용량(GB)"
+        },
+        {
+          "key": "modules",
+          "value": "4",
+          "label": "모듈 수"
+        },
+        {
+          "key": "speed",
+          "value": "6000",
+          "label": "메모리 속도(MT/s)"
+        },
+        {
+          "key": "latency",
+          "value": "26",
+          "label": "CAS 지연(CL)"
+        },
+        {
+          "key": "color",
+          "value": "미러 실버",
+          "label": "색상"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "제한적 평생 보증",
+          "label": "제조사 제한적 보증 표기"
+        },
+        {
+          "key": "timing",
+          "value": "CL26-35-35-102",
+          "label": "메모리 타이밍"
+        },
+        {
+          "key": "profileVoltage",
+          "value": "1.45 V",
+          "label": "프로필 전압"
+        },
+        {
+          "key": "moduleHeight",
+          "value": "47.3 mm",
+          "label": "메모리 모듈 높이"
+        },
+        {
+          "key": "coolingModule",
+          "value": "전용 트리플 팬 액티브 쿨링 모듈",
+          "label": "추가 냉각 구성"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb",
+      "expectedName": "G.SKILL RIPJAWS S5 J 화이트 DDR5-6000 CL30 32GB(16GB×2)",
+      "checkedOn": "2026-12-03",
+      "headline": "화이트 방열판을 장착한 DDR5 32GB 듀얼 모듈 키트예요. XMP 설정은 6000 MT/s에 CL30-40-40-96입니다.",
+      "advantage": "16GB 두 장의 같은 키트를 쓰고, XMP 3.0을 지원하는 보드에서 메모리 프로필을 적용할 수 있어요.",
+      "caution": "제조사 표기 SPD 기본값은 4800 MT/s, 1.10V입니다. 6000 MT/s 프로필이 필요하면 보드의 CPU별 QVL과 BIOS를 보세요. 유통 페이지의 축약 품번만으로 정확한 포장 접미사나 출고 다이를 확정하기 어려워요.",
+      "source": "https://www.gskill.com/cn/specification/204/379/1649234720/F5-6000J3040F16GX2-RS5W-Specification",
+      "facts": [
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격"
+        },
+        {
+          "key": "capacity",
+          "value": "32",
+          "label": "키트 총용량(GB)"
+        },
+        {
+          "key": "modules",
+          "value": "2",
+          "label": "모듈 수"
+        },
+        {
+          "key": "speed",
+          "value": "6000",
+          "label": "메모리 속도(MT/s)"
+        },
+        {
+          "key": "latency",
+          "value": "30",
+          "label": "CAS 지연(CL)"
+        },
+        {
+          "key": "color",
+          "value": "화이트",
+          "label": "색상"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "제한적 평생 보증",
+          "label": "제조사 제한적 보증 표기"
+        },
+        {
+          "key": "timing",
+          "value": "CL30-40-40-96",
+          "label": "XMP 타이밍"
+        },
+        {
+          "key": "profileVoltage",
+          "value": "1.35 V",
+          "label": "XMP 전압"
+        },
+        {
+          "key": "memoryProfile",
+          "value": "Intel XMP 3.0",
+          "label": "메모리 프로필"
+        },
+        {
+          "key": "spdSpeed",
+          "value": "4800 MT/s",
+          "label": "SPD 기본 속도"
+        },
+        {
+          "key": "spdVoltage",
+          "value": "1.10 V",
+          "label": "SPD 기본 전압"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000000877",
+      "expectedName": "프렉탈디자인 Define 7 Compact 블랙",
+      "checkedOn": "2026-12-03",
+      "headline": "전면 패널 측면으로 공기를 들이는 컴팩트 ATX 케이스예요. 전면 140mm와 후면 120mm 팬이 기본입니다.",
+      "advantage": "기본 팬 두 개와 전면·상단·하단 먼지 필터를 갖췄어요. 최대 169mm 공랭 쿨러를 지원합니다.",
+      "caution": "전면 팬이 장착된 상태에서 그래픽카드는 최대 341mm입니다. 전면 라디에이터를 달 때는 여유 길이를 다시 계산하고, 전면 흡기구를 가구로 가리지 않도록 공간을 남겨 두세요.",
+      "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/9469a1a218e61563c36ec487d1401fc21f583103.pdf",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "2",
+          "label": "기본 팬 수"
+        },
+        {
+          "key": "fanPlacement",
+          "value": "전면 140mm 1개 · 후면 120mm 1개",
+          "label": "기본 팬 구성"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "169",
+          "label": "최대 CPU 쿨러 높이(mm)"
+        },
+        {
+          "key": "meshIntake",
+          "value": "없음",
+          "label": "전면 풀메시 흡기"
+        },
+        {
+          "key": "radiatorCompatibility",
+          "value": "전면 최대 360 mm · 상단 최대 240 mm",
+          "label": "라디에이터 장착"
+        },
+        {
+          "key": "filters",
+          "value": "전면 · 상단 · 하단",
+          "label": "먼지 필터"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "2",
+          "label": "제조사 보증 (년)"
+        }
+      ]
     }
   ]
 }

@@ -3272,6 +3272,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-antec-nova-120-pwm-black-1pack-controller-retailer-compuzone-1252712",
+      "checkedAt": "2026-12-03T13:14:20.014335+09:00",
+      "price": 7900,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-aone-signature-850-black-gmarket-4654061660",
       "checkedAt": "2026-11-24T09:02:47.673Z",
       "price": 95000,
@@ -3350,6 +3356,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-coolermaster-pl360-flux-black-retailer-compuzone-870947",
+      "checkedAt": "2026-12-03T13:14:07.886986+09:00",
+      "price": 76000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-corsair-rm850x-atx31-gmarket-4770081270",
       "checkedAt": "2026-11-21T05:43:21.594000Z",
       "price": 211110,
@@ -3398,8 +3410,20 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-evga-rtx3070-ftw3-ultra-3767-refurb-bulk-redbitmall",
+      "checkedAt": "2026-12-03T13:14:00.015796+09:00",
+      "price": 470000,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
       "checkedAt": "2026-11-21T07:40:58.195000Z",
+      "price": 440000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
+      "checkedAt": "2026-12-03T13:14:03.817723+09:00",
       "price": 440000,
       "shippingFee": 0
     },
@@ -4094,6 +4118,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-msi-mpg-coreliquid-p22-360-black-retailer-compuzone-1384874",
+      "checkedAt": "2026-12-03T13:14:11.949572+09:00",
+      "price": 131990,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-msi-rtx5080-vanguard-soc-cl-16gb-retailer-gmarket-4356738541",
       "checkedAt": "2026-11-21T06:59:18.373000Z",
       "price": 3689200,
@@ -4187,6 +4217,12 @@
       "offerId": "reviewed-tcomas-neox-360-argb-white-retailer-compuzone-1384425",
       "checkedAt": "2026-11-21T07:58:48.884000Z",
       "price": 298980,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-tcomas-neox-360-argb-white-retailer-compuzone-1384425",
+      "checkedAt": "2026-12-03T13:14:15.949455+09:00",
+      "price": 298950,
       "shippingFee": 2500
     },
     {

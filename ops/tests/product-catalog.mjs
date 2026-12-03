@@ -206,13 +206,12 @@ test('pagination links preserve filters and escape text as query parameters',()=
   assert.equal(url.searchParams.get('q'),'RAM & DDR5');assert.equal(url.searchParams.get('page'),'2');
 });
 
-test('public records do not invent current prices, stock, ratings or reviewed buyer sentiment',()=>{
+test('public records separate current offers and scores from sourced review summaries',()=>{
   for(const product of products){
-    assert.equal(product.reviewSummary,null);
-    assert.equal(product.reviewSources.length,0);
+    assert.equal(Boolean(product.reviewSummary?.trim()),product.reviewSources.length>0);
     for(const field of ['price','rating','score','stock','affiliateUrl','goCode','qualityScore']) assert.ok(!(field in product));
     assert.ok(product.sources.length>0);
-    for(const source of product.sources){const url=new URL(source.url);assert.equal(url.protocol,'https:');assert.equal(url.username,'');assert.equal(url.password,'');}
+    for(const source of [...product.sources,...product.reviewSources]){const url=new URL(source.url);assert.equal(url.protocol,'https:');assert.equal(url.username,'');assert.equal(url.password,'');}
   }
 });
 

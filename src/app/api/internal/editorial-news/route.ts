@@ -12,6 +12,7 @@ const day = 86_400_000;
 
 function isOfficialManufacturerPage(url: URL) {
   return (url.hostname === "newsroom.amd.com" && /^\/news\/[a-z0-9-]+\/?$/i.test(url.pathname)) ||
+    (url.hostname === "www.nvidia.com" && /^\/en-us\/geforce\/news\/[a-z0-9-]+\/?$/i.test(url.pathname)) ||
     (url.hostname === "www.gigabyte.com" && /^\/Graphics-Card\/GV-[a-z0-9-]+(?:\/sp)?\/?$/i.test(url.pathname));
 }
 

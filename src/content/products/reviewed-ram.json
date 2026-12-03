@@ -2014,8 +2014,15 @@
     "listObservedAt": null,
     "strengths": [],
     "issues": [],
-    "reviewSummary": null,
-    "reviewSources": [],
+    "reviewSummary": "퀘이사존은 Ryzen 9 9950X와 ASUS TUF GAMING X870-PRO WIFI7 W NEO(BIOS 1683)에서 192GB 키트의 6000 MT/s CL26 EXPO를 시험했어요. 전용 팬 속도 60% 설정에서는 100% 설정보다 평균 온도가 5.3°C 높고 소음이 12dB(A) 낮았습니다. 결과는 해당 시험 시스템과 설정 기준이에요.",
+    "reviewSources": [
+      {
+        "label": "퀘이사존 · Origin Code VORTEX 192GB 키트 실측",
+        "url": "https://quasarzone.com/bbs/qc_qsz/views/2177356",
+        "observedAt": "2026-12-03T04:20:35.495Z",
+        "kind": "independent-review"
+      }
+    ],
     "listings": [
       {
         "id": "reviewed-biwin-origin-code-vortex-rgb-6000-cl26-192gb-compuzone-1381972",

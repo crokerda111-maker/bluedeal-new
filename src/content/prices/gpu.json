@@ -1,7 +1,7 @@
 {
   "category": "gpu",
-  "updatedAt": "2026-11-29T04:22:00Z",
-  "generatedAt": "2026-11-29T04:25:52.640543Z",
+  "updatedAt": "2026-12-03T13:14:03.817723+09:00",
+  "generatedAt": "2026-12-03T04:20:53.083Z",
   "items": [
     {
       "id": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
@@ -15,13 +15,14 @@
       "source": "레드빗몰",
       "seller": "(주)이엠텍아이엔씨",
       "shippingFee": 0,
-      "shippingNote": "기본 무료배송 · 제주·도서산간 추가비 판매처 확인",
-      "priceNote": "확인 시점 리퍼·벌크 수량1 상품가 · AS3개월. 신품 가격과 분리합니다. 적립금1%·쿠폰·리뷰·경유 혜택은 차감하지 않았습니다. 쿠폰·결제 할인 상세조건은 미확인입니다.",
+      "shippingNote": "기본 무료배송 · 도서산간 등은 판매처의 지역별 추가 배송비를 확인하세요.",
+      "priceNote": "레드빗몰 판매 상세의 리퍼비시·벌크·A/S 3개월 옵션 1개 일반가입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-21T07:40:58.195000Z",
-      "updatedAt": "2026-11-21T07:40:58.195000Z",
+      "checkedAt": "2026-12-03T13:14:03.817723+09:00",
+      "updatedAt": "2026-12-03T13:14:03.817723+09:00",
       "condition": "refurbished",
-      "availability": "unknown"
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-03T13:14:03.817723+09:00"
     },
     {
       "id": "reviewed-evga-rtx3070-ftw3-ultra-3767-refurb-bulk-redbitmall",
@@ -35,13 +36,14 @@
       "source": "레드빗몰",
       "seller": "(주)이엠텍아이엔씨",
       "shippingFee": 0,
-      "shippingNote": "기본 무료배송 · 제주·도서산간 추가비 판매처 확인",
-      "priceNote": "확인 시점 리퍼·벌크 수량1 상품가 · AS3개월. 신품 가격과 분리합니다. 적립금1%·쿠폰·리뷰·경유 혜택은 차감하지 않았습니다. 쿠폰·결제 할인 상세조건은 미확인입니다.",
+      "shippingNote": "기본 무료배송 · 도서산간 등은 판매처의 지역별 추가 배송비를 확인하세요.",
+      "priceNote": "레드빗몰 판매 상세의 리퍼비시·벌크·A/S 3개월 옵션 1개 일반가입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-21T07:40:54.013000Z",
-      "updatedAt": "2026-11-21T07:40:54.013000Z",
+      "checkedAt": "2026-12-03T13:14:00.015796+09:00",
+      "updatedAt": "2026-12-03T13:14:00.015796+09:00",
       "condition": "refurbished",
-      "availability": "unknown"
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-03T13:14:00.015796+09:00"
     },
     {
       "id": "reviewed-powercolor-rx9060xt-reaper-8gb-daewon-gmarket-4879077247",
