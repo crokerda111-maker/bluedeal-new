@@ -1771,6 +1771,354 @@
           "label": "제조사 보증 (년)"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000001187",
+      "expectedName": "팀그룹 MS30 M.2 SATA 512GB",
+      "checkedOn": "2026-12-03",
+      "headline": "팀그룹 MS30 512GB M.2 SATA SSD",
+      "advantage": "SATA를 지원하는 M.2 슬롯에 케이블 없이 장착할 수 있습니다. 512GB 모델의 제조사 최대 순차 읽기·쓰기는 530·430MB/s이며 쓰기 내구성 표기는 256TBW입니다.",
+      "caution": "M.2 2280 규격이며 메인보드 설명서에서 해당 슬롯의 SATA 지원 여부를 확인하세요. 전용 DRAM이 없는 모델입니다. 제조사 보증은 3년입니다.",
+      "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7512G0C101/",
+      "manufacturerPartNumber": "TM8PS7512G0C101",
+      "facts": [
+        {
+          "key": "capacity",
+          "value": "512 GB",
+          "label": "제조사 표기 용량",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7512G0C101/"
+        },
+        {
+          "key": "storageBus",
+          "value": "SATA III 6Gb/s",
+          "label": "인터페이스",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7512G0C101/"
+        },
+        {
+          "key": "formFactor",
+          "value": "M.2 2280",
+          "label": "폼팩터",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7512G0C101/"
+        },
+        {
+          "key": "sequentialRead",
+          "value": "530 MB/s",
+          "label": "제조사 표기 최대 순차 읽기",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7512G0C101/"
+        },
+        {
+          "key": "sequentialWrite",
+          "value": "430 MB/s",
+          "label": "제조사 표기 최대 순차 쓰기",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7512G0C101/"
+        },
+        {
+          "key": "dram",
+          "value": "없음",
+          "label": "전용 DRAM",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7512G0C101/"
+        },
+        {
+          "key": "tbw",
+          "value": "256 TBW",
+          "label": "제조사 표기 쓰기 내구성",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7512G0C101/"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "3년",
+          "label": "제조사 표기 보증 기간",
+          "source": "https://images.teamgroupinc.com/products/ssd/m2/ms30/spec-sheet/ms30-en.pdf"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000001188",
+      "expectedName": "팀그룹 MS30 M.2 SATA 256GB",
+      "checkedOn": "2026-12-03",
+      "headline": "팀그룹 MS30 256GB M.2 SATA SSD",
+      "advantage": "SATA를 지원하는 M.2 슬롯에 케이블 없이 장착할 수 있습니다. 256GB 모델의 제조사 최대 순차 읽기·쓰기는 500·400MB/s이며 쓰기 내구성 표기는 128TBW입니다.",
+      "caution": "M.2 2280 규격이며 메인보드 설명서에서 해당 슬롯의 SATA 지원 여부를 확인하세요. 전용 DRAM이 없는 모델입니다. 제조사 보증은 3년입니다.",
+      "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7256G0C101/",
+      "manufacturerPartNumber": "TM8PS7256G0C101",
+      "facts": [
+        {
+          "key": "capacity",
+          "value": "256 GB",
+          "label": "제조사 표기 용량",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7256G0C101/"
+        },
+        {
+          "key": "storageBus",
+          "value": "SATA III 6Gb/s",
+          "label": "인터페이스",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7256G0C101/"
+        },
+        {
+          "key": "formFactor",
+          "value": "M.2 2280",
+          "label": "폼팩터",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7256G0C101/"
+        },
+        {
+          "key": "sequentialRead",
+          "value": "500 MB/s",
+          "label": "제조사 표기 최대 순차 읽기",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7256G0C101/"
+        },
+        {
+          "key": "sequentialWrite",
+          "value": "400 MB/s",
+          "label": "제조사 표기 최대 순차 쓰기",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7256G0C101/"
+        },
+        {
+          "key": "dram",
+          "value": "없음",
+          "label": "전용 DRAM",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7256G0C101/"
+        },
+        {
+          "key": "tbw",
+          "value": "128 TBW",
+          "label": "제조사 표기 쓰기 내구성",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/ms30-2280/ms30-2280-TM8PS7256G0C101/"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "3년",
+          "label": "제조사 표기 보증 기간",
+          "source": "https://images.teamgroupinc.com/products/ssd/m2/ms30/spec-sheet/ms30-en.pdf"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000003727",
+      "expectedName": "프렉탈디자인 North Mesh 초크 화이트",
+      "checkedOn": "2026-12-03",
+      "headline": "프렉탈디자인 North Mesh 초크 화이트 미들타워",
+      "advantage": "오크 전면과 메시 측면을 쓰는 초크 화이트 모델입니다. 전면에 Aspect 14 PWM 140mm 팬 2개가 기본 장착됩니다.",
+      "caution": "측면 팬 브래킷을 상단이나 중단에 달면 공랭 높이 한도가 170mm에서 145mm로 줄어듭니다. 그래픽카드는 기본 전면 팬을 장착하면 최대 355mm, 전면에 360mm 라디에이터를 달면 최대 300mm입니다.",
+      "source": "https://www.fractal-design.com/products/cases/north-series/north/north-chalk-white/",
+      "manufacturerPartNumber": "FD-C-NOR1C-03",
+      "facts": [
+        {
+          "key": "caseType",
+          "value": "ATX 미들타워",
+          "label": "케이스 종류",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north/north-chalk-white/"
+        },
+        {
+          "key": "includedFans",
+          "value": "2",
+          "label": "기본 팬 수",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north/north-chalk-white/"
+        },
+        {
+          "key": "fanLayout",
+          "value": "전면 Aspect 14 PWM 140mm × 2",
+          "label": "기본 팬 배치",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north/north-chalk-white/"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "전면 개방형 흡기 및 측면 메시",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north/north-chalk-white/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "355 mm",
+          "label": "전면 기본 팬 장착 시 GPU 길이",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north/north-chalk-white/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "170 mm",
+          "label": "측면 팬 브래킷 미장착 시 공랭 높이",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000189455-north"
+        },
+        {
+          "key": "coolerHeightWithBracket",
+          "value": "145 mm",
+          "label": "측면 상단·중단 팬 브래킷 장착 시 공랭 높이",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000189455-north"
+        },
+        {
+          "key": "radiatorLayout",
+          "value": "전면 최대 360mm · 상단 최대 240mm",
+          "label": "라디에이터 장착",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north/north-chalk-white/"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "2년",
+          "label": "제조사 표기 보증 기간",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north/north-chalk-white/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000005522",
+      "expectedName": "리안리 PC-O11D EVO RGB 블랙",
+      "checkedOn": "2026-12-03",
+      "headline": "리안리 O11 Dynamic EVO RGB 블랙",
+      "advantage": "전면·측면 강화유리와 상단·하단 조명 스트립을 갖췄습니다. 측면과 하단에 최대 360mm 라디에이터를 배치할 수 있습니다.",
+      "caution": "상단 420mm 라디에이터에는 별도 브래킷이 필요합니다. 팬 구성은 판매 옵션에 따라 확인하세요. 전면 메시 킷은 별매입니다.",
+      "source": "https://lian-li.com/product/o11d-evo-rgb/",
+      "manufacturerPartNumber": "O11DERGBX",
+      "facts": [
+        {
+          "key": "caseType",
+          "value": "듀얼 챔버 타워",
+          "label": "케이스 종류",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "frontPanel",
+          "value": "전면·측면 강화유리",
+          "label": "패널 재질",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "455.7 mm",
+          "label": "제조사 표기 최대 GPU 길이",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "167 mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "radiatorLayout",
+          "value": "상단 최대 420mm(별도 브래킷) · 측면·하단 최대 360mm",
+          "label": "라디에이터 장착",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "dimensions",
+          "value": "깊이 478 × 너비 290 × 높이 471 mm",
+          "label": "케이스 크기",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000005523",
+      "expectedName": "리안리 PC-O11D EVO RGB 화이트",
+      "checkedOn": "2026-12-03",
+      "headline": "리안리 O11 Dynamic EVO RGB 화이트",
+      "advantage": "전면·측면 강화유리와 상단·하단 조명 스트립을 갖췄습니다. 측면과 하단에 최대 360mm 라디에이터를 배치할 수 있습니다.",
+      "caution": "상단 420mm 라디에이터에는 별도 브래킷이 필요합니다. 팬 구성은 판매 옵션에 따라 확인하세요. 전면 메시 킷은 별매입니다.",
+      "source": "https://lian-li.com/product/o11d-evo-rgb/",
+      "manufacturerPartNumber": "O11DERGBW",
+      "facts": [
+        {
+          "key": "caseType",
+          "value": "듀얼 챔버 타워",
+          "label": "케이스 종류",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "frontPanel",
+          "value": "전면·측면 강화유리",
+          "label": "패널 재질",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "455.7 mm",
+          "label": "제조사 표기 최대 GPU 길이",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "167 mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "radiatorLayout",
+          "value": "상단 최대 420mm(별도 브래킷) · 측면·하단 최대 360mm",
+          "label": "라디에이터 장착",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "dimensions",
+          "value": "깊이 478 × 너비 290 × 높이 471 mm",
+          "label": "케이스 크기",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000006830",
+      "expectedName": "LIAN LI LANCOOL 207 (화이트)",
+      "checkedOn": "2026-12-03",
+      "headline": "리안리 LANCOOL 207 화이트 미들타워",
+      "advantage": "전면 메시 뒤에 140mm 팬 2개, 그래픽카드 아래에 120mm 팬 2개가 기본 장착됩니다. 길이 375mm까지 그래픽카드를 장착할 수 있습니다.",
+      "caution": "ATX 파워 본체 길이는 160mm 미만이 기준입니다. 모듈러 파워는 커넥터와 케이블이 꺾일 공간까지 여유를 두세요. 전면 먼지 필터는 별매입니다.",
+      "source": "https://lian-li.com/product/lancool-207/",
+      "manufacturerPartNumber": "LAN207RW",
+      "facts": [
+        {
+          "key": "caseType",
+          "value": "ATX 미들타워",
+          "label": "케이스 종류",
+          "source": "https://lian-li.com/product/lancool-207/"
+        },
+        {
+          "key": "includedFans",
+          "value": "4",
+          "label": "기본 팬 수",
+          "source": "https://lian-li.com/product/lancool-207/"
+        },
+        {
+          "key": "fanLayout",
+          "value": "전면 140mm × 2 · 파워 덮개 위 120mm × 2",
+          "label": "기본 팬 배치",
+          "source": "https://lian-li.com/product/lancool-207/"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "전면 메시 흡기",
+          "source": "https://lian-li.com/product/lancool-207/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "375 mm",
+          "label": "제조사 표기 최대 GPU 길이",
+          "source": "https://lian-li.com/product/lancool-207/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "180 mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://lian-li.com/product/lancool-207/"
+        },
+        {
+          "key": "psuLength",
+          "value": "160mm 미만",
+          "label": "ATX 파워 장착 길이",
+          "source": "https://lian-li.com/product/lancool-207/"
+        },
+        {
+          "key": "radiatorLayout",
+          "value": "상단 최대 360mm",
+          "label": "라디에이터 장착",
+          "source": "https://lian-li.com/product/lancool-207/"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "1년",
+          "label": "제조사 표기 보증 기간",
+          "source": "https://lian-li.com/product/lancool-207/"
+        }
+      ]
     }
   ]
 }

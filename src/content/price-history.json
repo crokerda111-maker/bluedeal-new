@@ -446,6 +446,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "motherboard-compuzone-1377854",
+      "checkedAt": "2026-12-03T08:18:34+00:00",
+      "price": 473380,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "motherboard-gmarket-3785146015",
       "checkedAt": "2026-11-27T13:54:36.131Z",
       "price": 149000,
@@ -3188,6 +3194,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-1stplayer-wa7-k-rgb-black-retailer-compuzone-1377849",
+      "checkedAt": "2026-12-03T08:18:22+00:00",
+      "price": 44990,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-acer-predator-gm9000-2tb-retailer-gmarket-4691332268",
       "checkedAt": "2026-11-21T06:36:02.312000Z",
       "price": 721690,
@@ -3374,6 +3386,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-darkflash-floatron-f1-argb-black-retailer-compuzone-1368746",
+      "checkedAt": "2026-12-03T08:18:31+00:00",
+      "price": 125000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-darkflash-perfectmost-750-white-darkflash-785",
       "checkedAt": "2026-11-21T05:47:18.782000Z",
       "price": 115000,
@@ -3401,6 +3419,12 @@
       "offerId": "reviewed-deepcool-lt360-vision-argb-black-retailer-compuzone-1332721",
       "checkedAt": "2026-11-21T07:59:57.596000Z",
       "price": 147810,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-deepcool-lt360-vision-argb-black-retailer-compuzone-1332721",
+      "checkedAt": "2026-12-03T08:18:19+00:00",
+      "price": 148480,
       "shippingFee": 2500
     },
     {
@@ -4157,6 +4181,12 @@
       "offerId": "reviewed-phanteks-ex5-black-retailer-compuzone-1384367",
       "checkedAt": "2026-11-21T08:18:11.238000Z",
       "price": 176740,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-phanteks-ex5-black-retailer-compuzone-1384367",
+      "checkedAt": "2026-12-03T08:18:25+00:00",
+      "price": 176860,
       "shippingFee": 2500
     },
     {

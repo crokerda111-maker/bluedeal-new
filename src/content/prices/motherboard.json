@@ -1,7 +1,7 @@
 {
   "category": "motherboard",
-  "updatedAt": "2026-12-02T17:22:17.257+09:00",
-  "generatedAt": "2026-12-02T12:13:25.191Z",
+  "updatedAt": "2026-12-03T08:18:34+00:00",
+  "generatedAt": "2026-12-03T08:20:09.321Z",
   "items": [
     {
       "id": "motherboard-ssg-1000884757174",
@@ -35,13 +35,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "기본 택배 1박스 2,500원",
-      "priceNote": "메인보드 단품 기본 판매가입니다. 판매처 상품정보고시 기준 구매일로부터 A/S 3년이며 소비자 과실은 제외됩니다. 신규 가입 할인과 결제수단·최소금액 조건은 별도입니다.",
+      "shippingNote": "기본 택배 1박스 2,500원. 지역별 추가 운임과 회원 혜택은 판매처에서 확인하세요.",
+      "priceNote": "컴퓨존 판매 상세의 기본 옵션 1개 일반 판매가입니다. 별도로 표시되는 조건부 금액과 회원 배송 혜택은 합계에서 제외합니다.",
       "officialUrl": null,
-      "checkedAt": "2026-11-29T08:27:00.000Z",
-      "updatedAt": "2026-11-29T08:27:00.000Z",
+      "checkedAt": "2026-12-03T08:18:34+00:00",
+      "updatedAt": "2026-12-03T08:18:34+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-11-29T08:27:00.000Z"
+      "availabilityCheckedAt": "2026-12-03T08:18:34+00:00"
     },
     {
       "id": "colorful-a520m-k-v14-gm4697504736",

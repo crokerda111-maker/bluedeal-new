@@ -88,7 +88,7 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     id: "gmarket-december-first-sale",
     store: "G마켓",
     title: "G마켓 12월 월첫세일",
-    description: "행사 대상 상품의 7% 중복쿠폰은 25만 원 이상 최대 3만 원, 5만 원 이상 최대 1만 원, 1원 이상 최대 2천 원 한도입니다. 적용 쿠폰과 카드 할인은 결제 화면에서 확인하세요.",
+    description: "행사 대상 상품의 7% 중복쿠폰은 25만 원 이상 최대 3만 원, 5만 원 이상 최대 1만 원, 1원 이상 최대 2천 원 한도입니다. 일부 상품은 지정 카드로 2만 원 이상 결제 시 7% 할인(최대 1만 원, ID당 하루 한도)이 적용됩니다.",
     officialUrl: "https://m.gmarket.co.kr/n/showroom/170",
     startsOn: "2026-12-01",
     endsOn: "2026-12-04",
