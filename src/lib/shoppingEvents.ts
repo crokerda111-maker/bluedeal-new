@@ -141,6 +141,16 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     endsOn: "2026-12-05",
   },
   {
+    id: "emart-goraeit-winter-2026",
+    store: "이마트",
+    title: "이마트 고래잇 페스타 윈터 어메이징 세일",
+    description: "겨울 먹거리와 생활용품 행사입니다. 공식 공지에서 국내산 딸기 500g은 신세계포인트 적립 대상이며, 냉장 한우 등심 1·1+등급은 12월 4~6일 지정 카드로 결제할 때 할인을 안내합니다. 품목별 적용일과 점포 재고는 방문 전에 확인하세요.",
+    officialUrl: "https://www.shinsegaegroupnewsroom.com/emart-hosts-final-goraeit-festa-of-2026/",
+    startsOn: "2026-12-03",
+    endsOn: "2026-12-06",
+    announceOn: "2026-12-02",
+  },
+  {
     id: "11st-december-msi-time-deal",
     store: "11번가",
     title: "11번가 MSI PRO MP275 E14L 모니터 타임딜",

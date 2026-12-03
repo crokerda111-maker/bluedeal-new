@@ -1584,6 +1584,24 @@
       "caution": "판매 제품의 방열판 포함 여부와 Gen5 슬롯, 방열판 공간을 확인하세요.",
       "source": "https://www.predatorstorage.com/wp-content/uploads/2025/10/Predator-GM9000-Specifications.pdf",
       "checkedOn": "2026-11-27"
+    },
+    {
+      "checkedOn": "2026-12-03",
+      "catalogIds": [
+        "distributor-seorin-1000008275"
+      ],
+      "advantage": "Tom’s Hardware의 AGI AI828 1TB 시험에서 pSLC 캐시가 남아 있는 구간은 약 6.4GB/s로 약 51초 동안 이어졌습니다.",
+      "caution": "같은 실측에서 캐시가 차면 연속 쓰기 속도가 크게 내려갔습니다. 이 결과는 해당 1TB 시험품의 결과이며, 출고 제품의 낸드 종류와 부품을 보증하지 않습니다.",
+      "source": "https://www.tomshardware.com/pc-components/ssds/agi-ai828-ssd-review"
+    },
+    {
+      "checkedOn": "2026-12-03",
+      "catalogIds": [
+        "distributor-seorin-1000008770"
+      ],
+      "advantage": "Tom’s Hardware의 512GB 시험품은 짧은 읽기와 일반 작업에 사용할 수 있는 성능을 보였습니다.",
+      "caution": "같은 시험에서 512GB는 쓰기 캐시가 작았고 PS5 게임을 이 SSD로 옮기는 쓰기 시험에서 속도 저하가 관찰됐습니다. 1TB와 다른 결과이므로 두 용량을 같은 성능으로 비교하지 마세요.",
+      "source": "https://www.tomshardware.com/pc-components/ssds/agi-ai828-ssd-review"
     }
   ]
 }
