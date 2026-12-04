@@ -83702,6 +83702,12 @@
           "url": "https://lian-li.com/product/sp-platinum/?cn-reloaded=1",
           "observedAt": "2026-11-22T00:00:00+09:00",
           "kind": "manufacturer-specifications"
+        },
+        {
+          "label": "서린 공식몰 일반 판매 구성",
+          "url": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000007956",
+          "observedAt": "2026-12-04T00:29:37.779772+00:00",
+          "kind": "retailer-listing"
         }
       ],
       "listObservedAt": null,
@@ -83715,6 +83721,12 @@
           "merchant": "서린익스프레스",
           "seller": "서린씨앤아이(서린익스프레스)",
           "pricePage": "/prices/psu#lianli-sp1000-white-se1000008591"
+        },
+        {
+          "id": "lianli-sp1000-white-se1000007956",
+          "merchant": "서린익스프레스",
+          "seller": "서린씨앤아이(서린익스프레스)",
+          "pricePage": "/prices/psu#lianli-sp1000-white-se1000007956"
         }
       ],
       "facts": [

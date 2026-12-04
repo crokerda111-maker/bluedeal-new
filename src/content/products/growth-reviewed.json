@@ -2119,6 +2119,298 @@
           "source": "https://lian-li.com/product/lancool-207/"
         }
       ]
+    },
+    {
+      "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer",
+      "expectedName": "1STPlayer 와칠 WA7-K RGB 블랙",
+      "checkedOn": "2026-12-04",
+      "headline": "기본 팬 4개가 제공되는 WA7-K 블랙 국내 RGB 구성",
+      "advantage": "전면 140mm 팬 3개와 후면 120mm 팬 1개를 기본으로 쓰는 구성입니다. 제조사는 CPU 공랭 쿨러 높이 170mm까지 지원한다고 안내합니다.",
+      "caution": "그래픽카드 길이 한도는 310mm이며 상단 수랭 라디에이터는 240mm까지 지원합니다. 해외 유통판에는 팬이 빠진 별도 품번도 있습니다.",
+      "source": "https://1stplayer.com/product/pc-case-wa7-k/",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "4개",
+          "label": "기본 팬 수",
+          "source": "https://www.maxelite.co.kr/goods/list.php?M2_IDX=30564"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "170mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "310mm",
+          "label": "최대 그래픽카드 길이",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "240mm",
+          "label": "상단 라디에이터 한도",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "boardSize",
+          "value": "ATX / Micro-ATX / Mini-ITX",
+          "label": "메인보드 규격",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-darkflash-floatron-f1-argb-black-retailer",
+      "expectedName": "darkFlash FLOATRON F1 ARGB 블랙",
+      "checkedOn": "2026-12-04",
+      "headline": "하단과 측면에서 흡기하는 FLOATRON F1 ARGB 블랙 ATX 케이스",
+      "advantage": "옆면 팬을 그래픽카드 쪽으로 기울여 장착하는 구조입니다. CPU 공랭 쿨러 높이 180mm와 카드 길이 415mm까지 지원합니다.",
+      "caution": "국내 ATX 블랙 기본 구성에는 팬이 포함되지 않습니다. 흡기·배기 팬 비용을 따로 잡고 상단 360mm 라디에이터와 보드 방열판 간섭을 확인하세요.",
+      "source": "https://www.darkflash.com/product/floatron-f1-atx",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "0개",
+          "label": "기본 팬 수",
+          "source": "https://darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/44489/"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "측면 메시와 하단 흡기",
+          "source": "https://darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/44489/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "180mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://www.darkflash.com/product/floatron-f1-atx"
+        },
+        {
+          "key": "gpuLength",
+          "value": "415mm",
+          "label": "최대 그래픽카드 길이",
+          "source": "https://www.darkflash.com/product/floatron-f1-atx"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "360mm",
+          "label": "상단 라디에이터 한도",
+          "source": "https://www.darkflash.com/product/floatron-f1-atx"
+        },
+        {
+          "key": "boardSize",
+          "value": "ATX / Micro-ATX / Mini-ITX",
+          "label": "메인보드 규격",
+          "source": "https://www.darkflash.com/product/floatron-f1-atx"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000006832",
+      "expectedName": "리안리 O11 VISION COMPACT (블랙)",
+      "checkedOn": "2026-12-04",
+      "headline": "상단 유리와 메시 패널을 바꿔 쓸 수 있는 O11 VISION COMPACT 블랙",
+      "advantage": "상단 패널을 메시로 바꾸면 상단 팬과 라디에이터를 장착할 수 있습니다. 그래픽카드는 최대 408mm까지 들어갑니다.",
+      "caution": "공랭 쿨러 높이는 167mm까지입니다. 상단 라디에이터를 쓰려면 메시 모드로 조립하고 판매 옵션에서 기본형과 5FAN 모델을 구분하세요.",
+      "source": "https://lian-li.com/product/o11-vision-compact/",
+      "manufacturerPartNumber": "O11VPX",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "value": "167mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "408mm",
+          "label": "최대 그래픽카드 길이",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "topPanel",
+          "value": "강화유리 또는 메시",
+          "label": "교체 가능한 상단 패널",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "360mm (메시 모드)",
+          "label": "상단 라디에이터 한도",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "radiatorSide",
+          "value": "360mm",
+          "label": "측면 라디에이터 한도",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "boardSize",
+          "value": "E-ATX 폭 280mm 미만 / ATX / Micro-ATX / Mini-ITX",
+          "label": "메인보드 규격",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000006833",
+      "expectedName": "리안리 O11 VISION COMPACT (화이트)",
+      "checkedOn": "2026-12-04",
+      "headline": "상단 유리와 메시 패널을 바꿔 쓸 수 있는 O11 VISION COMPACT 화이트",
+      "advantage": "상단 패널을 메시로 바꾸면 상단 팬과 라디에이터를 장착할 수 있습니다. 그래픽카드는 최대 408mm까지 들어갑니다.",
+      "caution": "공랭 쿨러 높이는 167mm까지입니다. 상단 라디에이터를 쓰려면 메시 모드로 조립하고 판매 옵션에서 기본형과 5FAN 모델을 구분하세요.",
+      "source": "https://lian-li.com/product/o11-vision-compact/",
+      "manufacturerPartNumber": "O11VPW",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "value": "167mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "408mm",
+          "label": "최대 그래픽카드 길이",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "topPanel",
+          "value": "강화유리 또는 메시",
+          "label": "교체 가능한 상단 패널",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "360mm (메시 모드)",
+          "label": "상단 라디에이터 한도",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "radiatorSide",
+          "value": "360mm",
+          "label": "측면 라디에이터 한도",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "boardSize",
+          "value": "E-ATX 폭 280mm 미만 / ATX / Micro-ATX / Mini-ITX",
+          "label": "메인보드 규격",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007533",
+      "expectedName": "프렉탈디자인 Meshify 3 Solid 블랙",
+      "checkedOn": "2026-12-04",
+      "headline": "전면 메시와 팬 3개를 갖춘 Meshify 3 블랙 스틸 측면 패널 모델",
+      "advantage": "전면에 Momentum 14 팬 3개가 설치돼 있고 메시 전면으로 흡기합니다. 최대 349mm 그래픽카드를 지원합니다.",
+      "caution": "전면 라디에이터를 추가한다면 그래픽카드와의 간섭을 확인하세요. 공랭 쿨러 높이는 제품 사양표 기준 173mm까지입니다.",
+      "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-solid/",
+      "manufacturerPartNumber": "FD-C-MES3A-01",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "3개",
+          "label": "기본 팬 수",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-solid/"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "전면 메시 흡기",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-solid/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "173mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-solid/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "349mm",
+          "label": "최대 그래픽카드 길이",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-solid/"
+        },
+        {
+          "key": "radiatorFront",
+          "value": "360mm",
+          "label": "전면 라디에이터 한도",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-solid/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "280mm",
+          "label": "상단 라디에이터 한도",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-solid/"
+        },
+        {
+          "key": "sidePanel",
+          "value": "스틸 측면 패널",
+          "label": "측면 패널",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-solid/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007534",
+      "expectedName": "프렉탈디자인 Meshify 3 강화유리 블랙",
+      "checkedOn": "2026-12-04",
+      "headline": "전면 메시와 팬 3개를 갖춘 Meshify 3 블랙 옅게 틴팅한 강화유리 측면 패널 모델",
+      "advantage": "전면에 Momentum 14 팬 3개가 설치돼 있고 메시 전면으로 흡기합니다. 최대 349mm 그래픽카드를 지원합니다.",
+      "caution": "전면 라디에이터를 추가한다면 그래픽카드와의 간섭을 확인하세요. 공랭 쿨러 높이는 강화유리 구성 매뉴얼 기준 171.5mm까지입니다.",
+      "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-tg-light-tint/",
+      "manufacturerPartNumber": "FD-C-MES3A-02",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "3개",
+          "label": "기본 팬 수",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-tg-light-tint/"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "전면 메시 흡기",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-tg-light-tint/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "171.5mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://www.fractal-design.com/app/uploads/2025/05/Meshify_3_Manual_V1.1.pdf#page=4"
+        },
+        {
+          "key": "gpuLength",
+          "value": "349mm",
+          "label": "최대 그래픽카드 길이",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-tg-light-tint/"
+        },
+        {
+          "key": "radiatorFront",
+          "value": "360mm",
+          "label": "전면 라디에이터 한도",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-tg-light-tint/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "280mm",
+          "label": "상단 라디에이터 한도",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-tg-light-tint/"
+        },
+        {
+          "key": "sidePanel",
+          "value": "옅게 틴팅한 강화유리 측면 패널",
+          "label": "측면 패널",
+          "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-tg-light-tint/"
+        }
+      ]
     }
   ]
 }
