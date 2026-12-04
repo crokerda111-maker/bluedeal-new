@@ -1,7 +1,7 @@
 {
   "category": "gpu",
-  "updatedAt": "2026-12-03T13:14:03.817723+09:00",
-  "generatedAt": "2026-12-03T04:20:53.083Z",
+  "updatedAt": "2026-12-04T12:13:06.939564+00:00",
+  "generatedAt": "2026-12-04T12:16:18.455Z",
   "items": [
     {
       "id": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
@@ -36,14 +36,14 @@
       "source": "레드빗몰",
       "seller": "(주)이엠텍아이엔씨",
       "shippingFee": 0,
-      "shippingNote": "기본 무료배송 · 도서산간 등은 판매처의 지역별 추가 배송비를 확인하세요.",
-      "priceNote": "레드빗몰 판매 상세의 리퍼비시·벌크·A/S 3개월 옵션 1개 일반가입니다.",
+      "shippingNote": "기본 무료배송 표시. 제주·도서산간은 지역별 추가 배송비가 적용될 수 있습니다.",
+      "priceNote": "EVGA RTX 3070 FTW3 ULTRA (3767), EV0143-1 리퍼비시 벌크 1개입니다. 판매처 표기 A/S는 3개월입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-03T13:14:00.015796+09:00",
-      "updatedAt": "2026-12-03T13:14:00.015796+09:00",
+      "checkedAt": "2026-12-04T12:13:06.939564+00:00",
+      "updatedAt": "2026-12-04T12:13:06.939564+00:00",
       "condition": "refurbished",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-03T13:14:00.015796+09:00"
+      "availabilityCheckedAt": "2026-12-04T12:13:06.939564+00:00"
     },
     {
       "id": "reviewed-powercolor-rx9060xt-reaper-8gb-daewon-gmarket-4879077247",

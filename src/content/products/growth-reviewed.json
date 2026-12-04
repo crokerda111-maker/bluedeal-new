@@ -2771,6 +2771,420 @@
           "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
         }
       ]
+    },
+    {
+      "id": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb",
+      "expectedName": "Kingston FURY Beast 화이트 DDR5-5600 CL36 단일 32GB 코잇",
+      "checkedOn": "2026-12-04",
+      "headline": "흰색 방열판을 씌운 DDR5 32GB 단일 UDIMM입니다.",
+      "advantage": "AMD EXPO와 Intel XMP 3.0에서 DDR5-5600 CL36 프로필을 제공합니다. 모듈 높이는 34.9mm입니다.",
+      "caution": "한 개 구성이라 처음부터 두 채널을 모두 쓰려면 같은 보드에서 검증된 2개 키트를 비교하세요. 국내 코잇 접수 조건은 구매처에서 확인하세요.",
+      "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf",
+      "manufacturerPartNumber": "KF556C36BWE-32",
+      "facts": [
+        {
+          "key": "capacity",
+          "value": "32GB",
+          "label": "등록 용량(GB)",
+          "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf"
+        },
+        {
+          "key": "modules",
+          "value": "1개",
+          "label": "모듈 수",
+          "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf"
+        },
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 종류",
+          "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf"
+        },
+        {
+          "key": "speed",
+          "value": "5600 MT/s",
+          "label": "제조사 표기 동작 속도",
+          "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf"
+        },
+        {
+          "key": "latency",
+          "value": "36 CL",
+          "label": "CAS 지연",
+          "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf"
+        },
+        {
+          "key": "selectedPackage",
+          "value": "화이트 비RGB UDIMM 32GB 1개",
+          "label": "판매 구성 표기",
+          "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf"
+        },
+        {
+          "key": "memoryRank",
+          "value": "2Rx8 (듀얼 랭크)",
+          "label": "모듈 랭크",
+          "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf"
+        },
+        {
+          "key": "memoryProfile",
+          "value": "DDR5-5600 CL36-38-38 · 1.25V (EXPO/XMP)",
+          "label": "오버클럭 프로필",
+          "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf"
+        },
+        {
+          "key": "jedec",
+          "value": "DDR5-4800 CL40-39-39 · 1.1V",
+          "label": "JEDEC 기본값",
+          "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf"
+        },
+        {
+          "key": "moduleHeight",
+          "value": "34.9mm",
+          "label": "모듈 높이",
+          "source": "https://www.kingston.com/datasheets/KF556C36BWE-32.pdf"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "제한적 평생 보증 (제품 수명 기준)",
+          "label": "제조사 제한 보증",
+          "source": "https://www.kingston.com/en/company/warranty"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007709",
+      "expectedName": "프렉탈디자인 Epoch RGB 강화유리 화이트",
+      "checkedOn": "2026-12-04",
+      "headline": "투명 강화유리와 전면 RGB 팬 3개가 들어 있는 화이트 Epoch입니다.",
+      "advantage": "메시 전면 뒤에 120mm 팬 3개를 기본으로 제공하며 공랭 쿨러 높이 170mm를 지원합니다.",
+      "caution": "그래픽카드 최대 372mm는 전면 기본 팬 장착 기준입니다. 전면 수랭을 달면 라디에이터 두께만큼 공간을 다시 확인하세요.",
+      "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/",
+      "manufacturerPartNumber": "FD-C-EPO1A-05",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "3개",
+          "label": "기본 제공 팬",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "fanLayout",
+          "value": "전면 Momentum 12 RGB 3개",
+          "label": "기본 팬 배치",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000219373-epoch"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "전면 메시 흡기",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "170mm",
+          "label": "CPU 공랭 높이",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "372mm (전면 기본 팬 장착 시)",
+          "label": "그래픽카드 최대 길이",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "최대 240mm",
+          "label": "상단 라디에이터",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "radiatorFront",
+          "value": "최대 360mm",
+          "label": "전면 라디에이터",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "sidePanel",
+          "value": "투명 강화유리",
+          "label": "측면 패널",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007753",
+      "expectedName": "LIAN LI O11D MINI V2 FLOW 화이트",
+      "checkedOn": "2026-12-04",
+      "headline": "화이트 O11D MINI V2 FLOW입니다. 기본 팬은 측면 2개와 하단 3개입니다.",
+      "advantage": "ATX 파워와 그래픽카드 길이 400mm, 공랭 쿨러 높이 160mm를 지원합니다.",
+      "caution": "확장 슬롯이 5개입니다. 메인보드의 GPU 슬롯 위치에 따라 수직 장착과 별매 라이저 케이블이 필요합니다.",
+      "source": "https://lian-li.com/product/o11-dynamic-mini-v2/",
+      "manufacturerPartNumber": "O11DMIV2FW",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "5개",
+          "label": "기본 제공 팬",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "fanLayout",
+          "value": "측면 120mm 2개 · 하단 120mm 3개 (리버스 블레이드 PWM)",
+          "label": "기본 팬 배치",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "메시 패널과 측면·하단 흡기",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "160mm",
+          "label": "CPU 공랭 높이",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "400mm",
+          "label": "그래픽카드 최대 길이",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "psuLength",
+          "value": "200mm 미만",
+          "label": "ATX 파워 길이",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "최대 360mm",
+          "label": "상단 라디에이터",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "radiatorSide",
+          "value": "최대 240mm",
+          "label": "측면 라디에이터",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "expansionSlots",
+          "value": "5개",
+          "label": "확장 슬롯",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "sidePanel",
+          "value": "강화유리",
+          "label": "메인 측면 패널",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007754",
+      "expectedName": "LIAN LI O11D MINI V2 FLOW 블랙",
+      "checkedOn": "2026-12-04",
+      "headline": "블랙 O11D MINI V2 FLOW입니다. 기본 팬은 측면 2개와 하단 3개입니다.",
+      "advantage": "ATX 파워와 그래픽카드 길이 400mm, 공랭 쿨러 높이 160mm를 지원합니다.",
+      "caution": "확장 슬롯이 5개입니다. 메인보드의 GPU 슬롯 위치에 따라 수직 장착과 별매 라이저 케이블이 필요합니다.",
+      "source": "https://lian-li.com/product/o11-dynamic-mini-v2/",
+      "manufacturerPartNumber": "O11DMIV2FX",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "5개",
+          "label": "기본 제공 팬",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "fanLayout",
+          "value": "측면 120mm 2개 · 하단 120mm 3개 (리버스 블레이드 PWM)",
+          "label": "기본 팬 배치",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "메시 패널과 측면·하단 흡기",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "160mm",
+          "label": "CPU 공랭 높이",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "400mm",
+          "label": "그래픽카드 최대 길이",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "psuLength",
+          "value": "200mm 미만",
+          "label": "ATX 파워 길이",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "최대 360mm",
+          "label": "상단 라디에이터",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "radiatorSide",
+          "value": "최대 240mm",
+          "label": "측면 라디에이터",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "expansionSlots",
+          "value": "5개",
+          "label": "확장 슬롯",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "sidePanel",
+          "value": "강화유리",
+          "label": "메인 측면 패널",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007755",
+      "expectedName": "LIAN LI O11D MINI V2 화이트",
+      "checkedOn": "2026-12-04",
+      "headline": "화이트 O11D MINI V2입니다. 기본 팬은 별매입니다.",
+      "advantage": "ATX 파워와 그래픽카드 길이 400mm, 공랭 쿨러 높이 160mm를 지원합니다.",
+      "caution": "확장 슬롯이 5개입니다. 메인보드의 GPU 슬롯 위치에 따라 수직 장착과 별매 라이저 케이블이 필요합니다.",
+      "source": "https://lian-li.com/product/o11-dynamic-mini-v2/",
+      "manufacturerPartNumber": "O11DMIV2W",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "0개",
+          "label": "기본 제공 팬",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "fanLayout",
+          "value": "측면·하단 팬 별매",
+          "label": "기본 팬 배치",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "메시 패널과 측면·하단 흡기",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "160mm",
+          "label": "CPU 공랭 높이",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "400mm",
+          "label": "그래픽카드 최대 길이",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "psuLength",
+          "value": "200mm 미만",
+          "label": "ATX 파워 길이",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "최대 360mm",
+          "label": "상단 라디에이터",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "radiatorSide",
+          "value": "최대 240mm",
+          "label": "측면 라디에이터",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "expansionSlots",
+          "value": "5개",
+          "label": "확장 슬롯",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        },
+        {
+          "key": "sidePanel",
+          "value": "강화유리",
+          "label": "메인 측면 패널",
+          "source": "https://lian-li.com/product/o11-dynamic-mini-v2/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007858",
+      "expectedName": "HYTE X50 AIR (스노우 화이트)",
+      "checkedOn": "2026-12-04",
+      "headline": "전면과 측면의 곡면 마이크로 메시가 특징인 HYTE X50 Air 스노우 화이트입니다.",
+      "advantage": "그래픽카드 길이 430mm, 공랭 쿨러 높이 170mm를 지원하고 전면·측면에 360mm 라디에이터를 장착할 수 있습니다.",
+      "caution": "기본 팬이 포함되지 않아 흡기·배기에 쓸 팬을 따로 준비하세요. 전면과 측면을 함께 채울 때는 라디에이터와 그래픽카드의 간섭을 확인하세요.",
+      "source": "https://hyte.com/store/x50/cs-hyte-x50a-ww",
+      "manufacturerPartNumber": "CS-HYTE-X50A-WW",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "0개",
+          "label": "기본 제공 팬",
+          "source": "https://content.ibuypower.com/hyte/product-page-pdfs/x50.pdf#page=1"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "마이크로 메시 흡기",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50a-ww"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "170mm",
+          "label": "CPU 공랭 높이",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50a-ww"
+        },
+        {
+          "key": "gpuLength",
+          "value": "430mm",
+          "label": "그래픽카드 최대 길이",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50a-ww"
+        },
+        {
+          "key": "psuLength",
+          "value": "최대 223mm",
+          "label": "파워 장착 길이",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50a-ww"
+        },
+        {
+          "key": "radiatorFront",
+          "value": "최대 360mm",
+          "label": "전면 라디에이터",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50a-ww"
+        },
+        {
+          "key": "radiatorSide",
+          "value": "최대 360mm · 두께 70mm",
+          "label": "측면 라디에이터",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50a-ww"
+        },
+        {
+          "key": "sidePanel",
+          "value": "곡면 마이크로 메시",
+          "label": "측면 패널",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50a-ww"
+        }
+      ]
     }
   ]
 }
