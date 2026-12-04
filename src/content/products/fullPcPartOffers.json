@@ -991,5 +991,60 @@
     "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1219657",
     "checkedAt": "2026-12-03T09:10:55.794+09:00",
     "availabilityCheckedAt": "2026-12-03T09:10:55.794+09:00"
+  },
+  {
+    "slot": "cpu",
+    "model": "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)",
+    "quantity": 1,
+    "price": 327000,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "seller": "컴퓨존",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1013843",
+    "checkedAt": "2026-12-04T09:07:19+09:00",
+    "availabilityCheckedAt": "2026-12-04T09:07:19+09:00"
+  },
+  {
+    "slot": "gpu",
+    "model": "GIGABYTE Radeon RX 9070 XT GAMING OC D6 16GB",
+    "quantity": 1,
+    "price": 1466000,
+    "shipping": 0,
+    "availability": "in-stock",
+    "seller": "컴퓨존 · 피씨디렉트 유통",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1219657",
+    "checkedAt": "2026-12-04T09:07:22+09:00",
+    "availabilityCheckedAt": "2026-12-04T09:07:22+09:00",
+    "option": "블랙 · 피씨디렉트 · 수량 1",
+    "orderBenefits": {
+      "cardPrice": 1416000,
+      "cardStartsOn": "2026-12-04",
+      "cardEndsOn": "2026-12-31",
+      "cardNote": "판매처 공식 행사 조건으로 계산한 예시입니다. 로그인 후 토스페이 대상 NH농협카드 또는 삼성카드로 배송비 포함 80만원 이상 결제 시 5%, 주문당 최대 5만원 할인(행사 기간 최대 3회)입니다. 대상 카드와 실제 적용가는 결제 화면에서 확인하세요."
+    }
+  },
+  {
+    "slot": "cooler",
+    "model": "ZALMAN CNPS12X BP 휨제로 ARGB (블랙)",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1370323",
+    "seller": "컴퓨존",
+    "availability": "out-of-stock",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-11-30T09:05:00+09:00",
+    "availabilityCheckedAt": "2026-12-04T09:07:28+09:00"
+  },
+  {
+    "slot": "case",
+    "model": "DAVEN D7 Mesh 세븐팬 (블랙)",
+    "quantity": 1,
+    "price": 52500,
+    "shipping": 2500,
+    "seller": "컴퓨존",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1307174",
+    "availability": "in-stock",
+    "checkedAt": "2026-12-04T09:08:18+09:00",
+    "availabilityCheckedAt": "2026-12-04T09:08:18+09:00"
   }
 ]

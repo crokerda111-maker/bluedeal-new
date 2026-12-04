@@ -1992,7 +1992,7 @@
       "ram": "옵티머스 DDR5-5600 32GB (16GB × 2)",
       "storage": "TAMMUZ M830 PRO M.2 NVMe 1TB",
       "psu": "Cooler Master MWE Gold 850 V3 (블랙)",
-      "cooler": "ZALMAN CNPS12X BP 힐제로 ARGB (블랙)",
+      "cooler": "ZALMAN CNPS12X BP 휨제로 ARGB (블랙)",
       "case": "DAVEN D7 Mesh 세븐팬 (블랙)"
     },
     "quantities": {
@@ -2039,7 +2039,7 @@
           null,
           null
         ],
-        "fact": "판매 부품표에 CNPS12X BP 힐제로 ARGB 모델 명시.",
+        "fact": "판매 부품표에 CNPS12X BP 휨제로 ARGB 모델 명시.",
         "url": "https://ai.esmplus.com/assacom1/ASC/Product/Spec/251101/EV_A78D-A97T-C1T_L_2611251625.jpg"
       },
       "case": {
