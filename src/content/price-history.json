@@ -254,6 +254,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "curated-biwin-dw100-rgb-white-6000-cl28-48gb-compuzone-1270920",
+      "checkedAt": "2026-12-04T08:16:00+00:00",
+      "price": 999000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "curated-klevv-fit-v-white-6000-cl30-32gb-11st-8323227821",
       "checkedAt": "2026-11-21T06:22:09.547000Z",
       "price": 799000,
@@ -4244,6 +4250,12 @@
       "shippingFee": 33000
     },
     {
+      "offerId": "reviewed-biwin-origin-code-vortex-rgb-6000-cl26-192gb-compuzone-1381972",
+      "checkedAt": "2026-12-04T08:15:54+00:00",
+      "price": 5990000,
+      "shippingFee": 33000
+    },
+    {
       "offerId": "reviewed-coolermaster-pl360-flux-black-retailer-compuzone-870947",
       "checkedAt": "2026-11-21T07:58:45.320000Z",
       "price": 76000,
@@ -4850,6 +4862,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb-seorinexpress-1000002375",
+      "checkedAt": "2026-12-04T08:15:55.381853+00:00",
+      "price": 999000,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-halfpc-11st-8847096814-offer",
       "checkedAt": "2026-11-27T12:42:00.000Z",
       "price": 2003780,
@@ -4922,9 +4940,21 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb-compuzone-1275775",
+      "checkedAt": "2026-12-04T08:15:57+00:00",
+      "price": 993610,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb-compuzone-1296171",
       "checkedAt": "2026-11-21T06:13:44.892000Z",
       "price": 953000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb-compuzone-1296171",
+      "checkedAt": "2026-12-04T08:16:03+00:00",
+      "price": 750000,
       "shippingFee": 2500
     },
     {
