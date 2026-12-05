@@ -5105,5 +5105,83 @@
     "priceOption": "R5 R6_L · D6 MESH 블랙 · DDR4-3200 8GB × 2 · CN600 512GB · Windows 미포함",
     "comparisonStatus": "같은 출고 부품 8종과 1년 출장 보증의 조립 비용까지 당일 가격으로 확인해야 절약률을 계산할 수 있어요.",
     "verdict": "백만 원 안팎에서 FHD 게임용을 고를 때 비교할 만해요. 게임을 여러 개 설치하거나 방송·편집을 함께 한다면 32GB 램과 1TB SSD 구성의 실제 추가 비용을 보세요."
+  },
+  {
+    "productId": "reviewed-fullpc-11st-8023533873",
+    "condition": "넥스피씨 E252 · 11번가 N30 블랙 기본 옵션",
+    "checkedOn": "2026-12-05",
+    "sellerUrl": "https://www.11st.co.kr/products/8023533873",
+    "partsUrl": "https://www.11st.co.kr/products/8023533873",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9700X",
+      "gpu": "GeForce RTX 5070 Ti 16GB",
+      "board": "GIGABYTE B850M AORUS ELITE WIFI6E ICE",
+      "ram": "마이크론 Crucial DDR5-6400 · 11번가 용량·장수 미표기",
+      "storage": "마이크론 Crucial T500 M.2 NVMe 1TB 대원씨티에스",
+      "psu": "Segotep GM850W 80PLUS Gold 블랙 850W",
+      "cooler": "Thermalright FROZEN HORIZON 360 ARGB 블랙",
+      "case": "잘만 N30 백사십 PLUS 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 4슬롯 · NVMe M.2 2개 · 2.5GbE",
+        "url": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp"
+      },
+      "ram": {
+        "results": [
+          null,
+          null,
+          true
+        ],
+        "fact": "마이크론 Crucial DDR5-6400 · 11번가 용량·장수 미표기",
+        "url": "https://www.11st.co.kr/products/8023533873"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "마이크론 Crucial T500 M.2 NVMe 1TB 대원씨티에스",
+        "url": "https://www.11st.co.kr/products/8023533873"
+      },
+      "psu": {
+        "results": [
+          null,
+          null,
+          true
+        ],
+        "fact": "Segotep GM850W 80PLUS Gold 블랙 850W · 리비전 미표기",
+        "url": "https://www.11st.co.kr/products/8023533873"
+      },
+      "cooler": {
+        "results": [
+          null,
+          true
+        ],
+        "fact": "Thermalright FROZEN HORIZON 360 ARGB 블랙 · 360mm 수랭",
+        "url": "https://www.11st.co.kr/products/8023533873"
+      },
+      "case": {
+        "results": [
+          null,
+          null
+        ],
+        "fact": "잘만 N30 백사십 PLUS 블랙",
+        "url": "https://www.11st.co.kr/products/8023533873"
+      }
+    },
+    "notes": [
+      "11번가 기본 블랙 옵션의 상품정보고시에 Crucial DDR5-6400이 표시됩니다. 넥스피씨 자체몰의 같은 모델은 32GB(16GB 두 장)로 표시되며 11번가 출고 수량은 판매자 확인이 필요합니다.",
+      "SSD는 선택한 11번가 판매번호의 상품정보고시에 명시된 Crucial T500 1TB 기준입니다. 그래픽카드 제조사와 파워 리비전은 출고 전에 확인하세요.",
+      "Windows 별매는 넥스피씨 모델 사양 기준이며, 11번가 상품정보고시는 보증 범위를 상세설명 참조로 안내합니다."
+    ],
+    "comparisonStatus": "그래픽카드 세부 모델과 11번가 출고 메모리·보증 조건을 확인한 뒤 동일 부품 구매가를 비교합니다.",
+    "priceOption": "E252 · 잘만 N30 백사십 PLUS 블랙 · Crucial DDR5-6400 · Crucial T500 1TB · Windows 별매",
+    "verdict": "1TB T500과 360mm 수랭이 명시된 구성입니다. 같은 9700X·5070 Ti 조합 안에서도 메모리 장수, 그래픽카드 세부 모델과 보증을 확인한 뒤 총액을 비교하세요."
   }
 ]

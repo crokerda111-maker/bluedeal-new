@@ -5403,5 +5403,92 @@
         "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4577329514-offer"
       }
     ]
+  },
+  {
+    "id": "reviewed-fullpc-11st-8023533873",
+    "name": "넥스피씨 E252 · 9700X · RTX 5070 Ti · 1TB · N30 블랙 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "넥스피씨",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 7 9700X · RTX 5070 Ti 16GB",
+      "Crucial DDR5-6400 · Crucial T500 NVMe 1TB",
+      "잘만 N30 백사십 PLUS 블랙 · 360mm 수랭"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · 프로세서",
+        "value": "AMD Ryzen 7 9700X"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GeForce RTX 5070 Ti 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "GIGABYTE B850M AORUS ELITE WIFI6E ICE"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "마이크론 Crucial DDR5-6400 · 11번가 용량·장수 미표기"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "마이크론 Crucial T500 M.2 NVMe 1TB 대원씨티에스"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "Segotep GM850W 80PLUS Gold 블랙 850W"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "Thermalright FROZEN HORIZON 360 ARGB 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "잘만 N30 백사십 PLUS 블랙"
+      },
+      {
+        "label": "운영체제",
+        "value": "Windows 별매(넥스피씨 사양 기준)"
+      }
+    ],
+    "description": "라이젠 7 9700X와 RTX 5070 Ti 16GB에 B850M Wi-Fi 6E 보드, Crucial T500 1TB SSD, 360mm 수랭 쿨러를 조합한 블랙 완본체입니다.",
+    "notes": [
+      "11번가 기본 블랙 옵션의 상품정보고시에 Crucial DDR5-6400이 표시됩니다. 넥스피씨 자체몰의 같은 모델은 32GB(16GB 두 장)로 표시되며 11번가 출고 수량은 판매자 확인이 필요합니다.",
+      "SSD는 선택한 11번가 판매번호의 상품정보고시에 명시된 Crucial T500 1TB 기준입니다. 그래픽카드 제조사와 파워 리비전은 출고 전에 확인하세요.",
+      "Windows 별매는 넥스피씨 모델 사양 기준이며, 11번가 상품정보고시는 보증 범위를 상세설명 참조로 안내합니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "E252",
+    "sources": [
+      {
+        "label": "11번가 기본 블랙 옵션·상품정보고시",
+        "url": "https://www.11st.co.kr/products/8023533873",
+        "observedAt": "2026-12-05T23:19:00+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "넥스피씨 E252 판매 구성표",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710942",
+        "observedAt": "2026-12-05T15:14:59+09:00",
+        "kind": "retailer-component-table"
+      }
+    ],
+    "listObservedAt": null,
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-8023533873-offer",
+        "merchant": "11번가",
+        "seller": "넥스피씨",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8023533873-offer"
+      }
+    ]
   }
 ]

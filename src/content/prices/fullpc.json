@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-05T19:24:11+09:00",
-  "generatedAt": "2026-12-05T10:24:11.000Z",
+  "updatedAt": "2026-12-05T23:19:00+09:00",
+  "generatedAt": "2026-12-05T14:19:00.000Z",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4577318097-offer",
@@ -329,14 +329,14 @@
       "seller": "넥스피씨",
       "shippingFee": 0,
       "shippingNote": "기본 무료배송 · 제주 및 도서산간 5,000원 추가",
-      "priceNote": "할인 전 표시 기준가입니다. 기본 옵션 자동쿠폰 적용 결제 표시가는 3,692,340원입니다.",
-      "couponPrice": 3692340,
-      "couponNote": "수량 1 기본 합계에 246,660원 쿠폰이 자동 적용됐습니다. 별도 광고 쿠폰을 포함하지 않은 금액입니다.",
+      "priceNote": "할인 전 표시 기준가입니다. 기본 옵션 1대 자동쿠폰 적용 합계는 3,691,930원으로 표시됐습니다.",
+      "couponPrice": 3691930,
+      "couponNote": "상품의 추가 즉시할인쿠폰 247,070원 적용중으로 표시됐습니다. 계정과 결제 단계에 따라 적용 조건을 확인하세요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-02T15:16:00+09:00",
-      "updatedAt": "2026-12-02T15:16:00+09:00",
+      "checkedAt": "2026-12-05T23:19:00+09:00",
+      "updatedAt": "2026-12-05T23:19:00+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-02T15:16:00+09:00"
+      "availabilityCheckedAt": "2026-12-05T23:19:00+09:00"
     },
     {
       "id": "reviewed-fullpc-gmarket-4388195874-offer",
@@ -1829,6 +1829,26 @@
       "cardRequiresCoupon": true,
       "cardStartsOn": "2026-12-05",
       "cardEndsOn": "2026-12-08"
+    },
+    {
+      "id": "reviewed-fullpc-11st-8023533873-offer",
+      "name": "넥스피씨 E252 · 9700X · RTX 5070 Ti · 1TB · N30 블랙 완본체",
+      "spec": "E252 · 잘만 N30 백사십 PLUS 블랙 · Crucial DDR5-6400 · Crucial T500 1TB · Windows 별매",
+      "price": 4629000,
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "source": "11번가",
+      "seller": "넥스피씨",
+      "shippingFee": 0,
+      "shippingNote": "기본 무료배송 · 제주 및 도서산간 5,000원 추가",
+      "priceNote": "케이스1 잘만 N30 백사십 PLUS 블랙 기본 옵션 1대 주문 합계 4,629,000원입니다. 해당 화면에 적용 가능한 쿠폰이 표시되지 않았습니다.",
+      "goCode": "d737f325ba848ea8",
+      "officialUrl": null,
+      "checkedAt": "2026-12-05T23:19:00+09:00",
+      "updatedAt": "2026-12-05T23:19:00+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-05T23:19:00+09:00"
     }
   ]
 }
