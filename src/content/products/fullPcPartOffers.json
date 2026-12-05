@@ -1046,5 +1046,99 @@
     "availability": "in-stock",
     "checkedAt": "2026-12-04T09:08:18+09:00",
     "availabilityCheckedAt": "2026-12-04T09:08:18+09:00"
+  },
+  {
+    "slot": "cpu",
+    "model": "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)",
+    "quantity": 1,
+    "price": 327000,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "seller": "컴퓨존",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1013843",
+    "checkedAt": "2026-12-05T08:59:35+09:00",
+    "availabilityCheckedAt": "2026-12-05T08:59:35+09:00",
+    "option": "멀티팩 · 수량 1"
+  },
+  {
+    "slot": "gpu",
+    "model": "GIGABYTE Radeon RX 9070 XT GAMING OC D6 16GB",
+    "quantity": 1,
+    "price": 1466000,
+    "shipping": 0,
+    "availability": "in-stock",
+    "seller": "컴퓨존 · 피씨디렉트 유통",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1219657",
+    "checkedAt": "2026-12-05T08:59:38+09:00",
+    "availabilityCheckedAt": "2026-12-05T08:59:38+09:00",
+    "option": "블랙 · 피씨디렉트 · 수량 1",
+    "orderBenefits": {
+      "cardPrice": 1416000,
+      "cardStartsOn": "2026-12-04",
+      "cardEndsOn": "2026-12-31",
+      "cardNote": "판매처 공식 행사 조건으로 계산한 예시입니다. 로그인 후 토스페이 대상 NH농협카드 또는 삼성카드로 배송비 포함 80만원 이상 결제 시 5%, 주문당 최대 5만원 할인(행사 기간 최대 3회)입니다. 대상 카드와 실제 적용가는 결제 화면에서 확인하세요."
+    }
+  },
+  {
+    "slot": "case",
+    "model": "DAVEN D7 Mesh 세븐팬 (블랙)",
+    "quantity": 1,
+    "price": 52500,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "seller": "컴퓨존",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1307174",
+    "checkedAt": "2026-12-05T08:59:47+09:00",
+    "availabilityCheckedAt": "2026-12-05T08:59:47+09:00",
+    "option": "블랙 · 수량 1"
+  },
+  {
+    "slot": "cooler",
+    "model": "[ID-COOLING] FROZN A620 PRO XE 데이븐 [CPU쿨러] [블랙]",
+    "quantity": 1,
+    "price": 37280,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "seller": "컴퓨존",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1380847",
+    "checkedAt": "2026-12-05T08:59:53+09:00",
+    "availabilityCheckedAt": "2026-12-05T08:59:53+09:00",
+    "option": "데이븐 유통 · 블랙 · 수량 1"
+  },
+  {
+    "slot": "cooler",
+    "model": "ZALMAN CNPS12X BP 휨제로 ARGB (블랙)",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "availability": "out-of-stock",
+    "seller": "컴퓨존",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1370323",
+    "checkedAt": "2026-11-30T09:05:00+09:00",
+    "availabilityCheckedAt": "2026-12-05T08:59:50+09:00"
+  },
+  {
+    "slot": "storage",
+    "model": "AGI AI818 M.2 NVMe 서린 1TB",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "availability": "out-of-stock",
+    "seller": "서린씨앤아이",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008771",
+    "checkedAt": "2026-12-02T05:44:44.463141+00:00",
+    "availabilityCheckedAt": "2026-12-05T09:02:35.848066+09:00"
+  },
+  {
+    "slot": "cooler",
+    "model": "Thermalright Peerless Assassin 120 SE ARGB 서린",
+    "quantity": 1,
+    "price": 45900,
+    "shipping": 2500,
+    "availability": "in-stock",
+    "seller": "서린씨앤아이",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000002168",
+    "checkedAt": "2026-12-05T09:02:41.866933+09:00",
+    "availabilityCheckedAt": "2026-12-05T09:02:41.866933+09:00"
   }
 ]
