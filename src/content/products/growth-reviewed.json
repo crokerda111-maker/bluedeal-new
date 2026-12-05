@@ -3935,6 +3935,390 @@
           "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000008066",
+      "expectedName": "프렉탈디자인 Pop 2 Air RGB 강화유리 (화이트)",
+      "checkedOn": "2026-12-05",
+      "headline": "전면과 상단에 메시를 적용하고 120mm RGB 팬 3개를 기본 제공하는 화이트 케이스입니다.",
+      "advantage": "그래픽카드 길이 416mm와 공랭 쿨러 높이 170mm까지 지원합니다. 상단에 360mm 라디에이터를 달 수 있습니다.",
+      "caution": "그래픽카드 폭은 175mm, ATX 파워 길이는 180mm 한도입니다. 굵은 그래픽카드 전원선과 파워 케이블을 연결할 공간도 확인하세요.",
+      "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-white-tg-rgb/",
+      "manufacturerPartNumber": "FD-C-POA2A-01",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "3개",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-white-tg-rgb/"
+        },
+        {
+          "key": "fanLayout",
+          "label": "포함 팬",
+          "value": "Aspect 12X RGB 120mm 3개",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000225916-pop-2-air"
+        },
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-white-tg-rgb/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "170mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-white-tg-rgb/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "416mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-white-tg-rgb/"
+        },
+        {
+          "key": "gpuWidth",
+          "label": "그래픽카드 최대 폭",
+          "value": "175mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-white-tg-rgb/"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-white-tg-rgb/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 최대 길이",
+          "value": "180mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-white-tg-rgb/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "2년",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-air/pop-2-air-white-tg-rgb/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008131",
+      "expectedName": "써멀라이트 A70 ARGB (화이트)",
+      "checkedOn": "2026-12-05",
+      "headline": "그래픽카드 길이 420mm까지 들어가는 화이트 파노라믹 케이스입니다.",
+      "advantage": "측면 또는 하단에 360mm 라디에이터를 지원하며, 최대 168.4mm 공랭 쿨러를 장착할 수 있습니다.",
+      "caution": "제조사 사양표에는 기본 장착 팬이 미포함으로 표시됩니다. 추가 팬 비용과 국내 판매 옵션의 동봉 구성을 확인하세요.",
+      "source": "https://www.thermalright.com/product/a70-argb-white/",
+      "manufacturerPartNumber": "TR-A70 ARGB WHITE",
+      "facts": [
+        {
+          "key": "factoryFans",
+          "label": "제조사 사양표 기본 장착 팬",
+          "value": "미장착",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "fanLayout",
+          "label": "120mm 팬 장착 자리",
+          "value": "하단 3개 · 측면 3개 · 후면 2개",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "168.4mm",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "420mm",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "radiatorBottom",
+          "label": "하단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 최대 길이",
+          "value": "200mm",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "1년",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008132",
+      "expectedName": "써멀라이트 A70 ARGB (블랙)",
+      "checkedOn": "2026-12-05",
+      "headline": "그래픽카드 길이 420mm까지 들어가는 블랙 파노라믹 케이스입니다.",
+      "advantage": "측면 또는 하단에 360mm 라디에이터를 지원하며, 최대 168.4mm 공랭 쿨러를 장착할 수 있습니다.",
+      "caution": "제조사 사양표에는 기본 장착 팬이 미포함으로 표시됩니다. 추가 팬 비용과 국내 판매 옵션의 동봉 구성을 확인하세요.",
+      "source": "https://www.thermalright.com/product/a70-argb/",
+      "manufacturerPartNumber": "TR-A70 ARGB",
+      "facts": [
+        {
+          "key": "factoryFans",
+          "label": "제조사 사양표 기본 장착 팬",
+          "value": "미장착",
+          "source": "https://www.thermalright.com/product/a70-argb/"
+        },
+        {
+          "key": "fanLayout",
+          "label": "120mm 팬 장착 자리",
+          "value": "하단 3개 · 측면 3개 · 후면 2개",
+          "source": "https://www.thermalright.com/product/a70-argb/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "168.4mm",
+          "source": "https://www.thermalright.com/product/a70-argb/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "420mm",
+          "source": "https://www.thermalright.com/product/a70-argb/"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.thermalright.com/product/a70-argb/"
+        },
+        {
+          "key": "radiatorBottom",
+          "label": "하단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.thermalright.com/product/a70-argb/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 최대 길이",
+          "value": "200mm",
+          "source": "https://www.thermalright.com/product/a70-argb/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "1년",
+          "source": "https://www.thermalright.com/product/a70-argb/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008151",
+      "expectedName": "프렉탈디자인 North Momentum Edition 블랙",
+      "checkedOn": "2026-12-05",
+      "headline": "블랙 오크 전면과 전면 Momentum 12 PWM 팬 3개를 갖춘 North Momentum Edition입니다.",
+      "advantage": "높이 170mm의 공랭 쿨러와 전면 360mm 라디에이터를 지원합니다. 옅게 착색된 측면 강화유리로 내부가 보입니다.",
+      "caution": "상단 라디에이터는 최대 240mm를 지원합니다. 전면 라디에이터 장착 시 그래픽카드 공간이 줄어드니 함께 확인하세요.",
+      "source": "https://www.fractal-design.com/products/cases/north-series/north-momentum-edition/north-momentum-edition/",
+      "manufacturerPartNumber": "FD-C-NOR1C-05",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "3개",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north-momentum-edition/north-momentum-edition/"
+        },
+        {
+          "key": "fanLayout",
+          "label": "포함 팬",
+          "value": "전면 Momentum 12 PWM 120mm 3개",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000226408-north-momentum-edition"
+        },
+        {
+          "key": "frontPanel",
+          "label": "전면 패널",
+          "value": "블랙 오크 슬랫",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north-momentum-edition/north-momentum-edition/"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "옅게 착색된 강화유리",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000226408-north-momentum-edition"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "170mm",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north-momentum-edition/north-momentum-edition/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이 · 전면 기본 팬",
+          "value": "355mm",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north-momentum-edition/north-momentum-edition/"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north-momentum-edition/north-momentum-edition/"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 240mm",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north-momentum-edition/north-momentum-edition/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "2년",
+          "source": "https://www.fractal-design.com/products/cases/north-series/north-momentum-edition/north-momentum-edition/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008201",
+      "expectedName": "프렉탈디자인 Pop 2 Vision (블랙)",
+      "checkedOn": "2026-12-05",
+      "headline": "전면·측면이 강화유리인 블랙 일반형으로, 측면과 하단에 기본 흡기 팬 4개가 달려 있습니다.",
+      "advantage": "172mm 공랭 쿨러와 412mm 그래픽카드, 상단 360mm 라디에이터를 지원합니다.",
+      "caution": "기본 팬 전원은 3핀입니다. 팬 속도를 조절하려면 메인보드 팬 헤더의 DC 제어 지원을 확인하세요.",
+      "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black/",
+      "manufacturerPartNumber": "FD-C-POV2A-01",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "4개",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
+        },
+        {
+          "key": "fanLayout",
+          "label": "포함 팬 배치",
+          "value": "Aspect 12X Reverse 120mm · 측면 2개, 하단 2개",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
+        },
+        {
+          "key": "fanControl",
+          "label": "포함 팬 전원",
+          "value": "3핀",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
+        },
+        {
+          "key": "frontPanel",
+          "label": "전면 패널",
+          "value": "강화유리",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "172mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "412mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black/"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 최대 길이",
+          "value": "190mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "2년",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008202",
+      "expectedName": "프렉탈디자인 Pop 2 Vision RGB (블랙)",
+      "checkedOn": "2026-12-05",
+      "headline": "전면·측면이 강화유리인 블랙 RGB형으로, 측면과 하단에 기본 흡기 팬 4개가 달려 있습니다.",
+      "advantage": "172mm 공랭 쿨러와 412mm 그래픽카드, 상단 360mm 라디에이터를 지원합니다.",
+      "caution": "기본 팬 전원은 3핀입니다. 팬 속도를 조절하려면 메인보드 팬 헤더의 DC 제어 지원을 확인하세요.",
+      "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/",
+      "manufacturerPartNumber": "FD-C-POV2A-02",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "4개",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
+        },
+        {
+          "key": "fanLayout",
+          "label": "포함 팬 배치",
+          "value": "Aspect 12X Reverse RGB 120mm · 측면 2개, 하단 2개",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
+        },
+        {
+          "key": "fanControl",
+          "label": "포함 팬 전원",
+          "value": "3핀",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
+        },
+        {
+          "key": "frontPanel",
+          "label": "전면 패널",
+          "value": "강화유리",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "172mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "412mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 최대 길이",
+          "value": "190mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "2년",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        }
+      ]
     }
   ]
 }
