@@ -5587,5 +5587,108 @@
         "pricePage": "/prices/fullpc#reviewed-fullpc-11st-9644133116-offer"
       }
     ]
+  },
+  {
+    "id": "reviewed-fullpc-11st-9038458226",
+    "name": "파이온PC AXIS DF750-NX56T · 7500F · RTX 5060 Ti 8GB · 16GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "파이온PC",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 5 7500F · RTX 5060 Ti OC 8GB",
+      "LEXAR DDR5-5600 16GB 한 장 · PCIe 4.0 NVMe 1TB",
+      "FreeDOS · Windows 미포함"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · 프로세서",
+        "value": "AMD Ryzen 5 7500F"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GeForce RTX 5060 Ti OC 8GB (제조사 가변)"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "ASUS PRIME A620AM-A"
+      },
+      {
+        "label": "판매처 부품표 · RAM",
+        "value": "LEXAR DDR5-5600 16GB (16GB × 1)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "LEXAR PCIe 4.0 NVMe 1TB (세부 품번 미표기)"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "에디 REACTOR 700W 80 PLUS Bronze ATX 3.1"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "JIUSHARK JF100RS Crystal 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "ZALMAN N6 백사십 (블랙)"
+      },
+      {
+        "label": "운영체제",
+        "value": "FreeDOS · Windows 미포함"
+      },
+      {
+        "label": "판매처 보증",
+        "value": "판매처 표기 무상 1년·유상 2년"
+      }
+    ],
+    "description": "라이젠 5 7500F와 RTX 5060 Ti 8GB를 조합하고 DDR5 16GB 한 장과 NVMe SSD 1TB를 넣은 파이온PC 완본체입니다.",
+    "notes": [
+      "모델별 기본 부품표는 램 16GB 한 장과 LEXAR PCIe 4.0 NVMe 1TB를 표기합니다. 출고 시 램·SSD 제조사와 정확한 품번을 판매자에게 확인하세요.",
+      "부품표 기준 그래픽카드는 RTX 5060 Ti OC 8GB입니다. 판매자가 재고에 따라 그래픽카드 제조사와 일부 부품을 변경할 수 있다고 안내합니다.",
+      "FreeDOS 구성으로 Windows는 포함되지 않습니다. 판매자 모델 안내 기준 무상 보증 1년, 유상 보증 2년입니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "AXIS DF750-NX56T",
+    "sources": [
+      {
+        "label": "11번가 기본 옵션·가격·무료배송",
+        "url": "https://www.11st.co.kr/products/9038458226",
+        "observedAt": "2026-12-06T07:16:46.820+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "판매자 모델별 기본 부품표",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/11%20AXIS_DF750-NX56T_spec.jpg",
+        "observedAt": "2026-12-06T07:16:46.820+09:00",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "판매자 모델별 보증 안내",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/05%20AXIS_DF750-NX56T.jpg",
+        "observedAt": "2026-12-06T07:16:46.820+09:00",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "ASUS PRIME A620AM-A 제조사 사양",
+        "url": "https://www.asus.com/uk/motherboards-components/motherboards/prime/prime-a620am-a/techspec/",
+        "observedAt": "2026-12-06T07:16:46.820+09:00",
+        "kind": "manufacturer-specifications"
+      }
+    ],
+    "listObservedAt": null,
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-9038458226-offer",
+        "merchant": "11번가",
+        "seller": "파이온PC",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-9038458226-offer"
+      }
+    ]
   }
 ]

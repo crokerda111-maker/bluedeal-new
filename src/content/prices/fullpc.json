@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-06T03:14:48.544+09:00",
-  "generatedAt": "2026-12-05T18:14:48.544Z",
+  "updatedAt": "2026-12-06T07:16:46.820+09:00",
+  "generatedAt": "2026-12-05T22:16:46.820Z",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4577318097-offer",
@@ -1871,6 +1871,28 @@
       "updatedAt": "2026-12-06T03:14:48.544+09:00",
       "availability": "in-stock",
       "availabilityCheckedAt": "2026-12-06T03:14:48.544+09:00"
+    },
+    {
+      "id": "reviewed-fullpc-11st-9038458226-offer",
+      "name": "파이온PC AXIS DF750-NX56T · 7500F · RTX 5060 Ti 8GB · 16GB · 1TB 완본체",
+      "spec": "AXIS DF750-NX56T 기본 · LEXAR DDR5-5600 16GB × 1 · LEXAR PCIe 4.0 NVMe 1TB · FreeDOS",
+      "price": 1794000,
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "source": "11번가",
+      "seller": "파이온PC",
+      "shippingFee": 0,
+      "shippingNote": "기본 무료배송 · 지역별 추가 배송 조건은 주문 전 확인",
+      "priceNote": "할인 전 표시가입니다. FreeDOS 기본 1대 주문 영역의 자동쿠폰가는 1,722,240원입니다.",
+      "couponPrice": 1722240,
+      "couponNote": "수량 1대 주문 영역의 71,760원 자동쿠폰 적용 표시가입니다. 별도 카드 혜택과 적립은 가격에 포함하지 않았습니다.",
+      "goCode": "d561289a30d4630c",
+      "officialUrl": null,
+      "checkedAt": "2026-12-06T07:16:46.820+09:00",
+      "updatedAt": "2026-12-06T07:16:46.820+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-06T07:16:46.820+09:00"
     }
   ]
 }

@@ -5269,5 +5269,91 @@
     "priceOption": "STAI-V239 · RTX 5060 Ti 8GB · DDR5 32GB(16GB × 2) · M.2 NVMe 1TB · Windows 미설치",
     "comparisonStatus": "메인보드와 파워 등 출고 부품 모델을 확인한 뒤 동일 부품 구매가를 비교합니다.",
     "verdict": "메모리 16GB 두 장과 1TB SSD는 확인됐습니다. 5060 Ti 8GB의 용량과 Windows 별도 비용을 감안하고, 부품 모델과 입고 보증 조건을 확인한 뒤 비교하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-11st-9038458226",
+    "condition": "AXIS DF750-NX56T · 11번가 FreeDOS 기본 구성",
+    "checkedOn": "2026-12-06",
+    "sellerUrl": "https://www.11st.co.kr/products/9038458226",
+    "partsUrl": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/11%20AXIS_DF750-NX56T_spec.jpg",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500F",
+      "gpu": "GeForce RTX 5060 Ti OC 8GB (제조사 가변)",
+      "board": "ASUS PRIME A620AM-A",
+      "ram": "LEXAR DDR5-5600 16GB (16GB × 1)",
+      "storage": "LEXAR PCIe 4.0 NVMe 1TB (세부 품번 미표기)",
+      "psu": "에디 REACTOR 700W 80 PLUS Bronze ATX 3.1",
+      "cooler": "JIUSHARK JF100RS Crystal 블랙",
+      "case": "ZALMAN N6 백사십 (블랙)"
+    },
+    "quantities": {
+      "ram": 1
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          false
+        ],
+        "fact": "DDR5 슬롯 4개, M.2 슬롯 2개, 기가비트 유선 LAN",
+        "url": "https://www.asus.com/uk/motherboards-components/motherboards/prime/prime-a620am-a/techspec/"
+      },
+      "ram": {
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "fact": "LEXAR DDR5-5600 16GB (16GB × 1)",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/11%20AXIS_DF750-NX56T_spec.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "LEXAR PCIe 4.0 NVMe 1TB (세부 품번 미표기)",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/11%20AXIS_DF750-NX56T_spec.jpg"
+      },
+      "psu": {
+        "results": [
+          null,
+          true,
+          false
+        ],
+        "fact": "판매처 표기 700W · ATX 3.1 · Bronze. 그래픽카드 제조사와 세부 모델은 출고 확인 필요.",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/11%20AXIS_DF750-NX56T_spec.jpg"
+      },
+      "cooler": {
+        "results": [
+          null,
+          null
+        ],
+        "fact": "JIUSHARK JF100RS Crystal 블랙 판매처 표기",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/11%20AXIS_DF750-NX56T_spec.jpg"
+      },
+      "case": {
+        "results": [
+          null,
+          null
+        ],
+        "fact": "ZALMAN N6 백사십 (블랙) 판매처 표기",
+        "url": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/11%20AXIS_DF750-NX56T_spec.jpg"
+      }
+    },
+    "purchaseTerms": {
+      "os": "FreeDOS · Windows 미포함",
+      "warranty": "판매처 표기 무상 1년·유상 2년",
+      "source": "https://gi.esmplus.com/einscom/%ED%8C%8C%EC%9D%B4%EC%98%A8PC/7500F/05%20AXIS_DF750-NX56T.jpg"
+    },
+    "notes": [
+      "모델별 기본 부품표는 램 16GB 한 장과 LEXAR PCIe 4.0 NVMe 1TB를 표기합니다. 출고 시 램·SSD 제조사와 정확한 품번을 판매자에게 확인하세요.",
+      "부품표 기준 그래픽카드는 RTX 5060 Ti OC 8GB입니다. 판매자가 재고에 따라 그래픽카드 제조사와 일부 부품을 변경할 수 있다고 안내합니다.",
+      "FreeDOS 구성으로 Windows는 포함되지 않습니다. 판매자 모델 안내 기준 무상 보증 1년, 유상 보증 2년입니다."
+    ],
+    "priceOption": "AXIS DF750-NX56T 기본 · LEXAR DDR5-5600 16GB × 1 · LEXAR PCIe 4.0 NVMe 1TB · FreeDOS",
+    "comparisonStatus": "GPU·SSD 정확한 출고 모델과 당일 동일 부품 개별 구매가 확인 후 절약률을 계산합니다.",
+    "verdict": "1TB SSD를 기본 제공하지만 램 16GB 한 장은 게임과 여러 작업을 병행할 때 여유가 적을 수 있습니다. 출고 부품과 Windows 추가 비용을 확인하세요."
   }
 ]
