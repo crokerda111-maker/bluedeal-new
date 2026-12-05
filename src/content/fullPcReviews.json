@@ -2494,10 +2494,10 @@
   },
   {
     "productId": "reviewed-fullpc-gmarket-4864804103",
-    "condition": "씨넥스 CY75F5616G1T_261126 · G마켓 기본 16GB 구성",
-    "checkedOn": "2026-11-29",
+    "condition": "씨넥스 CY75F5616G1T_261204 · G마켓 기본 16GB 구성",
+    "checkedOn": "2026-12-05",
     "sellerUrl": "https://item.gmarket.co.kr/Item?goodsCode=4864804103",
-    "partsUrl": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg",
+    "partsUrl": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261204.jpg",
     "parts": {
       "cpu": "AMD Ryzen 5 7500F",
       "gpu": "MANLI GeForce RTX 5060 Nebula D7 8GB",
@@ -2525,7 +2525,7 @@
           false
         ],
         "fact": "총 16GB · DDR5-5600 CL46",
-        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg"
+        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261204.jpg"
       },
       "storage": {
         "results": [
@@ -2542,7 +2542,7 @@
           false
         ],
         "fact": "650W · ATX 3.1 · Bronze 표기",
-        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg"
+        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261204.jpg"
       },
       "cooler": {
         "results": [
@@ -2550,7 +2550,7 @@
           false
         ],
         "fact": "CV-420 블랙 공랭 쿨러",
-        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg"
+        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261204.jpg"
       },
       "case": {
         "results": [
@@ -2558,7 +2558,7 @@
           true
         ],
         "fact": "전면 140mm 팬 3개, 후면 140mm 팬 1개",
-        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg"
+        "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261204.jpg"
       }
     },
     "notes": [
@@ -2571,7 +2571,7 @@
       "warranty": "하드웨어 이상 기준 1년 무상·2년 유상, 부품 제조사 보증 범위 적용",
       "source": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg"
     },
-    "priceOption": "CY75F5616G1T_261126 · KLEVV DDR5-5600 CL46 16GB · HIKSEMI FUTURE Lite 1TB · Windows 미포함",
+    "priceOption": "CY75F5616G1T_261204 · KLEVV DDR5-5600 CL46 16GB · HIKSEMI FUTURE Lite 1TB · Windows 미포함",
     "verdict": "FHD 게임 위주 기본형입니다. 방송·편집을 같이 켠다면 16GB 램의 증설을 먼저 고려하세요. 대용량 쓰기 작업이 잦다면 SSD 출고 품번과 지속 쓰기 실측이 공개된 모델을 비교하세요."
   },
   {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogHash": "7fee01769bd2243be7d2765854dbaa44ed936cf59badc04c66813e152e400ef5",
+  "catalogHash": "d72a5c266aaf72c88621916bc920670959821a85293ff782db316d1202f7b081",
   "entries": 849,
   "products": [
     {
@@ -56788,7 +56788,7 @@
     },
     {
       "id": "reviewed-fullpc-gmarket-4864804103",
-      "name": "씨넥스 CY75F5616G1T_261126 · 7500F · RTX 5060 · 16GB · 1TB 완본체",
+      "name": "씨넥스 CY75F5616G1T_261204 · 7500F · RTX 5060 · 16GB · 1TB 완본체",
       "category": "fullpc",
       "subtype": "assembled-pc",
       "brand": "씨넥스",
@@ -56847,18 +56847,18 @@
       ],
       "lifecycle": "unknown",
       "domesticState": "listing-observed",
-      "manufacturerPartNumber": "CY75F5616G1T_261126",
+      "manufacturerPartNumber": "CY75F5616G1T_261204",
       "sources": [
         {
           "label": "G마켓 판매 옵션·가격·배송",
           "url": "https://item.gmarket.co.kr/Item?goodsCode=4864804103",
-          "observedAt": "2026-11-28T18:24:26.252Z",
+          "observedAt": "2026-12-05T19:24:11+09:00",
           "kind": "retailer-listing"
         },
         {
           "label": "씨넥스 기본 부품 사양표",
-          "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261126.jpg",
-          "observedAt": "2026-11-28T18:24:26.252Z",
+          "url": "https://cynex.hgodo.com/cynexpc/db/event/mos/CY75F5616G1T_261204.jpg",
+          "observedAt": "2026-12-05T19:24:11+09:00",
           "kind": "retailer-component-table"
         },
         {
