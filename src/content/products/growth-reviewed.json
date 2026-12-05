@@ -4319,6 +4319,419 @@
           "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000008203",
+      "expectedName": "프렉탈디자인 Pop 2 Vision RGB (화이트)",
+      "checkedOn": "2026-12-05",
+      "headline": "전면과 측면에 강화유리를 쓰고 120mm 리버스 RGB 팬 4개를 기본 제공하는 화이트 케이스입니다.",
+      "advantage": "앞쪽 오른편과 하단에 팬이 두 개씩 달립니다. 그래픽카드는 최대 412mm, 공랭 쿨러는 최대 172mm까지 들어갑니다.",
+      "caution": "기본 팬은 PWM을 지원하지 않습니다. 팬을 바꾸거나 상단 360mm 라디에이터를 달 때 나사 규격과 조립 간섭을 확인하세요.",
+      "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-white-rgb/",
+      "manufacturerPartNumber": "FD-C-POV2A-03",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "4개",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
+        },
+        {
+          "key": "fanLayout",
+          "label": "기본 팬 규격",
+          "value": "Aspect 12X Reverse RGB 화이트 120mm 4개",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
+        },
+        {
+          "key": "fanPwm",
+          "label": "기본 팬 PWM",
+          "value": "미지원",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
+        },
+        {
+          "key": "frontPanel",
+          "label": "전면 패널",
+          "value": "강화유리",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "172mm",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "412mm",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "280mm 또는 360mm까지",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 최대 길이",
+          "value": "190mm",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008256",
+      "expectedName": "리안리 O11 VISION-M (블랙)",
+      "checkedOn": "2026-12-05",
+      "headline": "140mm PWM 팬 1개와 그래픽카드 지지대를 기본 제공하는 블랙 듀얼 챔버 케이스입니다.",
+      "advantage": "mATX 보드로도 길이 410mm 그래픽카드와 최대 360mm 상단 라디에이터를 구성할 수 있습니다.",
+      "caution": "mATX 보드의 두 번째 슬롯에 4슬롯 그래픽카드를 달면 하단 팬을 장착할 수 없습니다. 후면 커넥터 메인보드와 ATX 메인보드 설치가 필요한지도 확인하세요.",
+      "source": "https://lian-li.com/product/o11-vision-m/",
+      "manufacturerPartNumber": "O11VMX",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "1개",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "fanLayout",
+          "label": "기본 팬 규격",
+          "value": "보조 챔버 측면 140mm 4핀 PWM 1개",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "boardSupport",
+          "label": "메인보드 지원",
+          "value": "Micro-ATX / Mini-ITX",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "rearConnect",
+          "label": "후면 커넥터 보드",
+          "value": "미지원",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "162mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "410mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "240mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 길이",
+          "value": "182mm 미만",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "factoryLcd",
+          "label": "기본 LCD",
+          "value": "미포함",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "1년",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008257",
+      "expectedName": "리안리 O11 VISION-M (화이트)",
+      "checkedOn": "2026-12-05",
+      "headline": "140mm PWM 팬 1개와 그래픽카드 지지대를 기본 제공하는 화이트 듀얼 챔버 케이스입니다.",
+      "advantage": "mATX 보드로도 길이 410mm 그래픽카드와 최대 360mm 상단 라디에이터를 구성할 수 있습니다.",
+      "caution": "mATX 보드의 두 번째 슬롯에 4슬롯 그래픽카드를 달면 하단 팬을 장착할 수 없습니다. 후면 커넥터 메인보드와 ATX 메인보드 설치가 필요한지도 확인하세요.",
+      "source": "https://lian-li.com/product/o11-vision-m/",
+      "manufacturerPartNumber": "O11VMW",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "1개",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "fanLayout",
+          "label": "기본 팬 규격",
+          "value": "보조 챔버 측면 140mm 4핀 PWM 1개",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "boardSupport",
+          "label": "메인보드 지원",
+          "value": "Micro-ATX / Mini-ITX",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "rearConnect",
+          "label": "후면 커넥터 보드",
+          "value": "미지원",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "162mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "410mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "240mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 길이",
+          "value": "182mm 미만",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "factoryLcd",
+          "label": "기본 LCD",
+          "value": "미포함",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "1년",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008277",
+      "expectedName": "AGI AI298 M.2 NVMe 서린 (512GB)",
+      "checkedOn": "2026-12-05",
+      "headline": "PCIe 3.0 x4를 쓰는 AGI AI298 512GB M.2 2280 SSD입니다.",
+      "advantage": "512GB 모델의 제조사 최대 순차 읽기는 3,000MB/s, 쓰기는 1,400MB/s이며 쓰기 내구도는 300TBW입니다.",
+      "caution": "M.2 슬롯이 PCIe NVMe 규격을 지원하는지 확인하세요. 최대 전송률은 제조사 시험값이며 대용량 파일을 계속 쓸 때의 속도와 다를 수 있습니다.",
+      "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_v1.3_20241115.pdf",
+      "manufacturerPartNumber": "AGI512GIMAI298",
+      "facts": [
+        {
+          "key": "capacity",
+          "label": "SSD 용량(GB)",
+          "value": "512",
+          "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_v1.3_20241115.pdf"
+        },
+        {
+          "key": "interface",
+          "label": "연결 규격",
+          "value": "PCIe 3.0",
+          "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_v1.3_20241115.pdf"
+        },
+        {
+          "key": "storageBus",
+          "label": "연결과 프로토콜",
+          "value": "PCIe 3.0 x4 · NVMe 1.3",
+          "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_v1.3_20241115.pdf"
+        },
+        {
+          "key": "formFactor",
+          "label": "장착 규격",
+          "value": "M.2 2280",
+          "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_v1.3_20241115.pdf"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "제조사 표기 순차 읽기",
+          "value": "3,000MB/s",
+          "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_v1.3_20241115.pdf"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "제조사 표기 순차 쓰기",
+          "value": "1,400MB/s",
+          "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_v1.3_20241115.pdf"
+        },
+        {
+          "key": "tbw",
+          "label": "제조사 표기 쓰기 내구도",
+          "value": "300TBW",
+          "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_v1.3_20241115.pdf"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "3년",
+          "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_v1.3_20241115.pdf"
+        },
+        {
+          "key": "nandFamily",
+          "label": "낸드 구조",
+          "value": "3D NAND",
+          "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_v1.3_20241115.pdf"
+        },
+        {
+          "key": "hmbSupport",
+          "label": "호스트 메모리 버퍼",
+          "value": "HMB 지원",
+          "source": "https://agi-gear.com/product/ai298-m-2-pcie-ssd/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008523",
+      "expectedName": "HYTE X50 (아스트랄 오렌지)",
+      "checkedOn": "2026-12-05",
+      "headline": "곡면 측면 유리와 미세 메시 흡기 구조를 갖춘 아스트랄 오렌지 ATX 케이스입니다.",
+      "advantage": "그래픽카드는 길이 430mm, 공랭 쿨러는 높이 170mm까지 들어갑니다. 바닥 120mm 팬 장착부 3곳은 GPU 쪽으로 공기를 보낼 수 있습니다.",
+      "caution": "전면 360mm 라디에이터와 팬의 합계 두께는 최대 105mm, 측면은 70mm입니다. 같은 색상의 FA12 팬이 들어가는 판매 구성을 따로 확인하세요.",
+      "source": "https://hyte.com/store/x50/cs-hyte-x50g-ao",
+      "manufacturerPartNumber": "CS-HYTE-X50G-AO",
+      "facts": [
+        {
+          "key": "meshIntake",
+          "label": "미세 메시 흡기",
+          "value": "있음",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ao"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "170mm",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ao"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "430mm",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ao"
+        },
+        {
+          "key": "gpuHeight",
+          "label": "그래픽카드 최대 높이",
+          "value": "160mm",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ao"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm · 최대 두께 105mm",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ao"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm · 최대 두께 70mm",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ao"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 최대 길이",
+          "value": "223mm",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ao"
+        },
+        {
+          "key": "bottomFans",
+          "label": "하단 팬 장착",
+          "value": "120mm 최대 3개 · 두께 최대 32mm",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ao"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "4년",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ao"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008563",
+      "expectedName": "써멀라이트 A70 WITH M12Q SERIES (블랙)",
+      "checkedOn": "2026-12-05",
+      "headline": "국내 M12Q 번들의 기반인 써멀라이트 A70은 측면과 하단에 360mm 라디에이터를 달 수 있습니다.",
+      "advantage": "A70 본체는 길이 420mm 그래픽카드와 높이 168.4mm 공랭 쿨러를 지원하며, 일부 ASUS·MSI 후면 커넥터 ATX 보드를 지원합니다.",
+      "caution": "아래 장착 규격은 제조사 A70 본체 기준입니다. M12Q 번들과 기본형은 팬 구성과 국내 보증이 다를 수 있으니 구입 옵션을 확인하세요.",
+      "source": "https://www.thermalright.com/product/a70/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "168.4mm",
+          "source": "https://www.thermalright.com/product/a70/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "420mm",
+          "source": "https://www.thermalright.com/product/a70/"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.thermalright.com/product/a70/"
+        },
+        {
+          "key": "radiatorBottom",
+          "label": "하단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.thermalright.com/product/a70/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 최대 길이",
+          "value": "200mm",
+          "source": "https://www.thermalright.com/product/a70/"
+        },
+        {
+          "key": "boardSupport",
+          "label": "메인보드 지원",
+          "value": "ATX / Micro-ATX / Mini-ITX",
+          "source": "https://www.thermalright.com/product/a70/"
+        },
+        {
+          "key": "fanMounts",
+          "label": "120mm 팬 장착",
+          "value": "하단 3개 · 측면 3개 · 후면 2개",
+          "source": "https://www.thermalright.com/product/a70/"
+        },
+        {
+          "key": "dimensions",
+          "label": "본체 크기(길이 × 폭 × 높이)",
+          "value": "450.8 × 289.5 × 477mm",
+          "source": "https://www.thermalright.com/product/a70/"
+        }
+      ]
     }
   ]
 }
