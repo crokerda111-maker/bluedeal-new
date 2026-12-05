@@ -5490,5 +5490,102 @@
         "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8023533873-offer"
       }
     ]
+  },
+  {
+    "id": "reviewed-fullpc-11st-9644133116",
+    "name": "STCOM STAI-V239 · 7500F · RTX 5060 Ti 8GB · 32GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "STCOM",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 5 7500F · RTX 5060 Ti 8GB",
+      "DDR5 32GB(16GB × 2) · M.2 NVMe 1TB",
+      "Windows 미설치"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · 프로세서",
+        "value": "AMD Ryzen 5 7500F"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GeForce RTX 5060 Ti 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "AMD B850 칩셋 · 모델 미표기"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "DDR5 32GB(16GB × 2) · 세부 모델 미표기"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "M.2 NVMe 1TB · 세부 모델 미표기"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "정격 700W · 세부 모델 미표기"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "공랭 · 모델 미표기"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "RGB 강화유리 케이스 · 모델 미표기"
+      },
+      {
+        "label": "운영체제",
+        "value": "Windows 미설치"
+      },
+      {
+        "label": "판매처 A/S",
+        "value": "하드웨어 1년 무상·이후 5년 유상, 방문 또는 택배 입고"
+      }
+    ],
+    "description": "라이젠 5 7500F와 RTX 5060 Ti 8GB에 DDR5 램 32GB, 1TB NVMe를 구성한 조립PC입니다. 이 판매번호는 Windows 미설치 옵션입니다.",
+    "notes": [
+      "11번가 기본 구성은 Windows 미설치입니다. 같은 모델명으로 유통되는 Windows 11 DSP 포함 판매 옵션과 총액을 구분해 비교하세요.",
+      "기본 램은 16GB 두 장입니다. 그래픽카드 제조사와 메인보드·SSD·파워·쿨러·케이스 세부 모델이 공개되지 않아 주문 전에 출고 부품을 확인하세요.",
+      "무상보증은 하드웨어 1년입니다. 이후 5년은 유상이며 출장 서비스는 제공되지 않습니다. 사진은 제조사 예시입니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "STAI-V239",
+    "sources": [
+      {
+        "label": "11번가 기본 옵션·가격·배송",
+        "url": "https://www.11st.co.kr/products/9644133116",
+        "observedAt": "2026-12-06T03:14:48.544+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "11번가 기본 사양표·A/S 안내",
+        "url": "https://cdn.011st.com/11dims/thumbnail/11src/editorImg/20260928/20889533/1790574302307_E.jpg",
+        "observedAt": "2026-12-06T03:17:00+09:00",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "STCOM 모델명·CPU와 GPU 용량",
+        "url": "https://stcom.co.kr/product/stai-v239",
+        "observedAt": "2026-12-06T03:17:00+09:00",
+        "kind": "manufacturer-specifications"
+      }
+    ],
+    "listObservedAt": null,
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-9644133116-offer",
+        "merchant": "11번가",
+        "seller": "STCOM공식스토어",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-9644133116-offer"
+      }
+    ]
   }
 ]

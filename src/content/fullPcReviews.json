@@ -5183,5 +5183,91 @@
     "comparisonStatus": "그래픽카드 세부 모델과 11번가 출고 메모리·보증 조건을 확인한 뒤 동일 부품 구매가를 비교합니다.",
     "priceOption": "E252 · 잘만 N30 백사십 PLUS 블랙 · Crucial DDR5-6400 · Crucial T500 1TB · Windows 별매",
     "verdict": "1TB T500과 360mm 수랭이 명시된 구성입니다. 같은 9700X·5070 Ti 조합 안에서도 메모리 장수, 그래픽카드 세부 모델과 보증을 확인한 뒤 총액을 비교하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-11st-9644133116",
+    "condition": "STCOM STAI-V239 · 11번가 Windows 미설치 기본 구성",
+    "checkedOn": "2026-12-06",
+    "sellerUrl": "https://www.11st.co.kr/products/9644133116",
+    "partsUrl": "https://cdn.011st.com/11dims/thumbnail/11src/editorImg/20260928/20889533/1790574302307_E.jpg",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500F",
+      "gpu": "GeForce RTX 5060 Ti 8GB",
+      "board": "AMD B850 칩셋 · 모델 미표기",
+      "ram": "DDR5 32GB(16GB × 2) · 세부 모델 미표기",
+      "storage": "M.2 NVMe 1TB · 세부 모델 미표기",
+      "psu": "정격 700W · 세부 모델 미표기",
+      "cooler": "공랭 · 모델 미표기",
+      "case": "RGB 강화유리 케이스 · 모델 미표기"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          null,
+          null,
+          null
+        ],
+        "fact": "AMD B850 칩셋 · 모델 미표기",
+        "url": "https://cdn.011st.com/11dims/thumbnail/11src/editorImg/20260928/20889533/1790574302307_E.jpg"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          null
+        ],
+        "fact": "DDR5 32GB(16GB × 2) · 세부 모델 미표기",
+        "url": "https://cdn.011st.com/11dims/thumbnail/11src/editorImg/20260928/20889533/1790574302307_E.jpg"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "M.2 NVMe 1TB · 세부 모델 미표기",
+        "url": "https://cdn.011st.com/11dims/thumbnail/11src/editorImg/20260928/20889533/1790574302307_E.jpg"
+      },
+      "psu": {
+        "results": [
+          null,
+          null,
+          null
+        ],
+        "fact": "정격 700W · 세부 모델 미표기",
+        "url": "https://cdn.011st.com/11dims/thumbnail/11src/editorImg/20260928/20889533/1790574302307_E.jpg"
+      },
+      "cooler": {
+        "results": [
+          null,
+          null
+        ],
+        "fact": "공랭 · 모델 미표기",
+        "url": "https://cdn.011st.com/11dims/thumbnail/11src/editorImg/20260928/20889533/1790574302307_E.jpg"
+      },
+      "case": {
+        "results": [
+          null,
+          null
+        ],
+        "fact": "RGB 강화유리 케이스 · 모델 미표기",
+        "url": "https://cdn.011st.com/11dims/thumbnail/11src/editorImg/20260928/20889533/1790574302307_E.jpg"
+      }
+    },
+    "purchaseTerms": {
+      "os": "Windows 미설치",
+      "warranty": "하드웨어 1년 무상·이후 5년 유상, 방문 또는 택배 입고",
+      "source": "https://cdn.011st.com/11dims/thumbnail/11src/editorImg/20260928/20889533/1790574302307_E.jpg"
+    },
+    "notes": [
+      "11번가 기본 구성은 Windows 미설치입니다. 같은 모델명으로 유통되는 Windows 11 DSP 포함 판매 옵션과 총액을 구분해 비교하세요.",
+      "기본 램은 16GB 두 장입니다. 그래픽카드 제조사와 메인보드·SSD·파워·쿨러·케이스 세부 모델이 공개되지 않아 주문 전에 출고 부품을 확인하세요.",
+      "무상보증은 하드웨어 1년입니다. 이후 5년은 유상이며 출장 서비스는 제공되지 않습니다. 사진은 제조사 예시입니다."
+    ],
+    "quantities": {
+      "ram": 2
+    },
+    "priceOption": "STAI-V239 · RTX 5060 Ti 8GB · DDR5 32GB(16GB × 2) · M.2 NVMe 1TB · Windows 미설치",
+    "comparisonStatus": "메인보드와 파워 등 출고 부품 모델을 확인한 뒤 동일 부품 구매가를 비교합니다.",
+    "verdict": "메모리 16GB 두 장과 1TB SSD는 확인됐습니다. 5060 Ti 8GB의 용량과 Windows 별도 비용을 감안하고, 부품 모델과 입고 보증 조건을 확인한 뒤 비교하세요."
   }
 ]

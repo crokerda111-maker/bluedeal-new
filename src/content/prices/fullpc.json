@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-05T23:19:00+09:00",
-  "generatedAt": "2026-12-05T14:19:00.000Z",
+  "updatedAt": "2026-12-06T03:14:48.544+09:00",
+  "generatedAt": "2026-12-05T18:14:48.544Z",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4577318097-offer",
@@ -1849,6 +1849,28 @@
       "updatedAt": "2026-12-05T23:19:00+09:00",
       "availability": "in-stock",
       "availabilityCheckedAt": "2026-12-05T23:19:00+09:00"
+    },
+    {
+      "id": "reviewed-fullpc-11st-9644133116-offer",
+      "name": "STCOM STAI-V239 · 7500F · RTX 5060 Ti 8GB · 32GB · 1TB 완본체",
+      "spec": "STAI-V239 · RTX 5060 Ti 8GB · DDR5 32GB(16GB × 2) · M.2 NVMe 1TB · Windows 미설치",
+      "price": 2288000,
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "source": "11번가",
+      "seller": "STCOM공식스토어",
+      "shippingFee": 0,
+      "shippingNote": "기본 무료배송 · 제주 및 도서산간 5,000원 추가",
+      "priceNote": "할인 전 표시가입니다. Windows 미설치 구성 1대 주문 요약은 자동 쿠폰 적용 2,196,480원입니다.",
+      "couponPrice": 2196480,
+      "couponNote": "수량 1 주문 영역에 91,520원 쿠폰이 자동 적용됐습니다. 사후 적립과 광고 쿠폰은 차감하지 않았습니다.",
+      "goCode": "8d1ec914644884af",
+      "officialUrl": null,
+      "checkedAt": "2026-12-06T03:14:48.544+09:00",
+      "updatedAt": "2026-12-06T03:14:48.544+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-06T03:14:48.544+09:00"
     }
   ]
 }
