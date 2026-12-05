@@ -1,7 +1,7 @@
 {
   "category": "motherboard",
-  "updatedAt": "2026-12-04T12:13:18+00:00",
-  "generatedAt": "2026-12-04T12:16:18.455Z",
+  "updatedAt": "2026-12-05T13:17:23+09:00",
+  "generatedAt": "2026-12-05T04:19:25.372Z",
   "items": [
     {
       "id": "motherboard-ssg-1000884757174",
@@ -371,7 +371,7 @@
       "id": "asus-tuf-x870e-plus-wifi7-cz1292012",
       "name": "ASUS TUF GAMING X870E-PLUS WIFI7 · 대원씨티에스",
       "spec": "대원씨티에스 · 단일 보드 · 수량 1",
-      "price": 385000,
+      "price": 379290,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -379,13 +379,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "일반 택배 1박스 2,500원. 주문지와 회원별 무료배송 조건은 판매처에서 확인하세요.",
-      "priceNote": "일반 주문에서 기본 구성 1개에 표시된 금액입니다. 대상 카드 80만 원 이상 조건은 이 단일 주문에 적용되지 않습니다.",
+      "shippingNote": "일반 택배 한 박스 2,500원. 도서산간 추가 배송비는 판매처에서 확인하세요.",
+      "priceNote": "동일 유통·구성의 일반 주문 수량 1 판매가입니다. 회원·쿠폰·카드 혜택은 합산하지 않았습니다.",
       "officialUrl": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/TUF_GAMING_X870E-PLUS_WIFI7/E26142_TUF_GAMING_X870E-PLUS_WIFI7_EM_WEB.pdf",
-      "checkedAt": "2026-12-04T00:26:18+00:00",
-      "updatedAt": "2026-12-04T00:26:18+00:00",
+      "checkedAt": "2026-12-05T13:17:20+09:00",
+      "updatedAt": "2026-12-05T13:17:20+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-04T00:26:18+00:00"
+      "availabilityCheckedAt": "2026-12-05T13:17:20+09:00"
     },
     {
       "id": "asus-tuf-x870e-plus-wifi7-gm4816037105",
@@ -497,13 +497,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "일반 택배 1박스 2,500원. 주문지와 회원별 무료배송 조건은 판매처에서 확인하세요.",
-      "priceNote": "일반 주문에서 기본 구성 1개에 표시된 금액입니다. 대상 카드 80만 원 이상 조건은 이 단일 주문에 적용되지 않습니다.",
+      "shippingNote": "일반 택배 한 박스 2,500원. 도서산간 추가 배송비는 판매처에서 확인하세요.",
+      "priceNote": "동일 유통·구성의 일반 주문 수량 1 판매가입니다. 회원·쿠폰·카드 혜택은 합산하지 않았습니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-04T00:26:21+00:00",
-      "updatedAt": "2026-12-04T00:26:21+00:00",
+      "checkedAt": "2026-12-05T13:17:23+09:00",
+      "updatedAt": "2026-12-05T13:17:23+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-04T00:26:21+00:00"
+      "availabilityCheckedAt": "2026-12-05T13:17:23+09:00"
     },
     {
       "id": "asus-rog-crosshair-x870e-apex-gm4654032883",

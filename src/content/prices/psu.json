@@ -1,7 +1,7 @@
 {
   "category": "psu",
-  "updatedAt": "2026-12-05T00:20:19.300666+00:00",
-  "generatedAt": "2026-12-05T00:20:54.008Z",
+  "updatedAt": "2026-12-05T13:17:24+09:00",
+  "generatedAt": "2026-12-05T04:19:25.372Z",
   "items": [
     {
       "id": "reviewed-nzxt-c650-bulk-retailer-gmarket-4717840102",
@@ -88,13 +88,13 @@
       "source": "다크플래쉬 공식몰",
       "seller": "(주)투웨이(다크플래쉬 공식몰)",
       "shippingFee": 3000,
-      "shippingNote": "국내 기본 택배비 3,000원. 주문 150만원 이상은 무료 배송이며 지역에 따라 추가될 수 있습니다.",
-      "priceNote": "화이트 단품 1개 기준 일반 판매가입니다.",
+      "shippingNote": "일반 택배 3,000원. 150만원 이상 주문 시 무료 표기가 있습니다.",
+      "priceNote": "다크플래쉬 공식몰의 화이트 단품 수량 1 공개 판매가입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-04T00:27:09+00:00",
-      "updatedAt": "2026-12-04T00:27:09+00:00",
+      "checkedAt": "2026-12-05T13:17:21+09:00",
+      "updatedAt": "2026-12-05T13:17:21+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-04T00:27:09+00:00"
+      "availabilityCheckedAt": "2026-12-05T13:17:21+09:00"
     },
     {
       "id": "retail-seorin-1000009110",
@@ -252,13 +252,13 @@
       "source": "다크플래쉬 공식몰",
       "seller": "(주)투웨이(다크플래쉬 공식몰)",
       "shippingFee": 3000,
-      "shippingNote": "국내 기본 택배비 3,000원. 주문 150만원 이상은 무료 배송이며 지역에 따라 추가될 수 있습니다.",
-      "priceNote": "화이트 단품 1개 기준 일반 판매가입니다.",
+      "shippingNote": "일반 택배 3,000원. 150만원 이상 주문 시 무료 표기가 있습니다.",
+      "priceNote": "다크플래쉬 공식몰의 화이트 단품 수량 1 공개 판매가입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-04T00:27:12+00:00",
-      "updatedAt": "2026-12-04T00:27:12+00:00",
+      "checkedAt": "2026-12-05T13:17:24+09:00",
+      "updatedAt": "2026-12-05T13:17:24+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-04T00:27:12+00:00"
+      "availabilityCheckedAt": "2026-12-05T13:17:24+09:00"
     },
     {
       "id": "retail-seorin-1000007942",

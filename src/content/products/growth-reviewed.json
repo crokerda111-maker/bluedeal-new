@@ -3563,6 +3563,378 @@
           "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-white-tg-rgb-clear-tint/"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000007991",
+      "expectedName": "프렉탈디자인 Epoch RGB XL 강화유리 블랙",
+      "checkedOn": "2026-12-05",
+      "headline": "옅게 착색된 강화유리와 전면 Momentum 14 RGB 팬 3개를 갖춘 블랙 Epoch XL입니다.",
+      "advantage": "전면 메시 흡기와 176mm 공랭 쿨러 공간을 갖췄고, 전면·상단에 360mm 라디에이터를 달 수 있습니다.",
+      "caution": "그래픽카드 길이 425mm는 전면 기본 팬 기준입니다. 전면 라디에이터를 달면 그 두께만큼 카드 공간이 줄어듭니다.",
+      "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-black-tg-rgb-light-tint/",
+      "manufacturerPartNumber": "FD-C-EPO1X-04",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "3개",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "fanLayout",
+          "label": "기본 팬 배치",
+          "value": "전면 Momentum 14 RGB 140mm 3개",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://www.fractal-design.com/news/introducing-epoch-xl/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "176mm",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-black-tg-rgb-light-tint/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이 · 전면 기본 팬",
+          "value": "425mm",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000224621-epoch-xl"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "옅게 착색된 강화유리",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-black-tg-rgb-light-tint/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "2년",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-black-tg-rgb-light-tint/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007994",
+      "expectedName": "프렉탈디자인 Epoch XL Solid 블랙",
+      "checkedOn": "2026-12-05",
+      "headline": "스틸 측면 패널과 전면 Momentum 14 팬 3개를 갖춘 블랙 Epoch XL입니다.",
+      "advantage": "전면 메시 흡기와 176mm 공랭 쿨러 공간을 갖췄고, 전면·상단에 360mm 라디에이터를 달 수 있습니다.",
+      "caution": "그래픽카드 길이 425mm는 전면 기본 팬 기준입니다. 전면 라디에이터를 달면 그 두께만큼 카드 공간이 줄어듭니다.",
+      "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-black-solid/",
+      "manufacturerPartNumber": "FD-C-EPO1X-01",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "3개",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "fanLayout",
+          "label": "기본 팬 배치",
+          "value": "전면 Momentum 14 140mm 3개",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://www.fractal-design.com/news/introducing-epoch-xl/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "176mm",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-black-solid/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이 · 전면 기본 팬",
+          "value": "425mm",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000224621-epoch-xl"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "스틸 측면 패널",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-black-solid/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "2년",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-black-solid/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008056",
+      "expectedName": "리안리 LANCOOL 217 INF (화이트)",
+      "checkedOn": "2026-12-05",
+      "headline": "전면 인피니티 미러와 170mm 팬 2개를 갖춘 화이트 미들타워입니다.",
+      "advantage": "후면 140mm 팬도 기본 장착되며, 높이 180mm의 공랭 쿨러와 상단 360mm 라디에이터를 지원합니다.",
+      "caution": "그래픽카드는 길이 380mm까지입니다. 파워 방향을 돌려 설치할 경우 ATX 파워 길이는 180mm 이하로 맞추세요.",
+      "source": "https://lian-li.com/product/lancool-217-inf/",
+      "manufacturerPartNumber": "LAN217INFW",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "공식 사양표 기본 장착 팬",
+          "value": "3개",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "fanLayout",
+          "label": "기본 장착 팬 위치",
+          "value": "전면 170mm 2개 · 후면 140mm 1개",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "meshIntake",
+          "label": "전면 팬 흡기",
+          "value": "메시 적용",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "180mm",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "380mm",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 길이",
+          "value": "기본 방향 220mm · 회전 장착 180mm",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "케이스 1년 · 팬 3년",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008057",
+      "expectedName": "리안리 LANCOOL 217 INF (블랙)",
+      "checkedOn": "2026-12-05",
+      "headline": "전면 인피니티 미러와 170mm 팬 2개를 갖춘 블랙 미들타워입니다.",
+      "advantage": "후면 140mm 팬도 기본 장착되며, 높이 180mm의 공랭 쿨러와 상단 360mm 라디에이터를 지원합니다.",
+      "caution": "그래픽카드는 길이 380mm까지입니다. 파워 방향을 돌려 설치할 경우 ATX 파워 길이는 180mm 이하로 맞추세요.",
+      "source": "https://lian-li.com/product/lancool-217-inf/",
+      "manufacturerPartNumber": "LAN217INFX",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "공식 사양표 기본 장착 팬",
+          "value": "3개",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "fanLayout",
+          "label": "기본 장착 팬 위치",
+          "value": "전면 170mm 2개 · 후면 140mm 1개",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "meshIntake",
+          "label": "전면 팬 흡기",
+          "value": "메시 적용",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "180mm",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "380mm",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 길이",
+          "value": "기본 방향 220mm · 회전 장착 180mm",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "케이스 1년 · 팬 3년",
+          "source": "https://lian-li.com/product/lancool-217-inf/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008061",
+      "expectedName": "팀그룹 MP33 M.2 NVMe 서린 (1TB)",
+      "checkedOn": "2026-12-05",
+      "headline": "외장 DRAM 없이 동작하는 PCIe 3.0 x4 NVMe SSD 1TB 모델입니다.",
+      "advantage": "제조사 표기 최대 순차 읽기 1,800MB/s, 쓰기 1,500MB/s이며 M.2 2280 NVMe 슬롯에 장착합니다.",
+      "caution": "SATA 전용 M.2 슬롯에서는 사용할 수 없습니다. 국내 보증 접수 조건은 판매처의 유통·구매 증빙 안내를 확인하세요.",
+      "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/",
+      "manufacturerPartNumber": "TM8FP6001T0C101",
+      "facts": [
+        {
+          "key": "storageBus",
+          "label": "인터페이스",
+          "value": "PCIe 3.0 x4 · NVMe 1.3",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "formFactor",
+          "label": "폼팩터",
+          "value": "M.2 2280",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "제조사 표기 순차 읽기",
+          "value": "1,800MB/s",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "제조사 표기 순차 쓰기",
+          "value": "1,500MB/s",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "endurance",
+          "label": "제조사 표기 쓰기 내구성",
+          "value": "240TBW",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "dram",
+          "label": "외장 DRAM 캐시",
+          "value": "없음",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "nand",
+          "label": "제조사 낸드 표기",
+          "value": "3D NAND",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "5년 또는 240TBW 중 먼저 도달하는 시점",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008062",
+      "expectedName": "팀그룹 MP33 M.2 NVMe 서린 (512GB)",
+      "checkedOn": "2026-12-05",
+      "headline": "외장 DRAM 없이 동작하는 PCIe 3.0 x4 NVMe SSD 512GB 모델입니다.",
+      "advantage": "제조사 표기 최대 순차 읽기 1,700MB/s, 쓰기 1,400MB/s이며 M.2 2280 NVMe 슬롯에 장착합니다.",
+      "caution": "SATA 전용 M.2 슬롯에서는 사용할 수 없습니다. 국내 보증 접수 조건은 판매처의 유통·구매 증빙 안내를 확인하세요.",
+      "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/",
+      "manufacturerPartNumber": "TM8FP6512G0C101",
+      "facts": [
+        {
+          "key": "storageBus",
+          "label": "인터페이스",
+          "value": "PCIe 3.0 x4 · NVMe 1.3",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "formFactor",
+          "label": "폼팩터",
+          "value": "M.2 2280",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "제조사 표기 순차 읽기",
+          "value": "1,700MB/s",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "제조사 표기 순차 쓰기",
+          "value": "1,400MB/s",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "endurance",
+          "label": "제조사 표기 쓰기 내구성",
+          "value": "120TBW",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "dram",
+          "label": "외장 DRAM 캐시",
+          "value": "없음",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "nand",
+          "label": "제조사 낸드 표기",
+          "value": "3D NAND",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "5년 또는 120TBW 중 먼저 도달하는 시점",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/m2/mp33/mp33-TM8FP6001T0C101/"
+        }
+      ]
     }
   ]
 }
