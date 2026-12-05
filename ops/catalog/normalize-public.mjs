@@ -11,6 +11,8 @@ import { applyObservation } from './apply-observation.mjs';
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const read=async file=>JSON.parse(await readFile(path.join(root,file),'utf8'));
 const write=async(file,data)=>{const text=JSON.stringify(data,null,2)+'\n';const old=await readFile(path.join(root,file),'utf8').catch(e=>e.code==='ENOENT'?'':Promise.reject(e));if(old.replace(/\r\n/g,'\n')!==text)await writeFile(path.join(root,file),text);};
+const runAt=Date.now();
+const meta=await read('src/content/prices/meta.json');
 const catalog=await read('src/content/products/catalog.json');
 const products=enrichCatalogProducts(mergeCatalogProducts(catalog.products,await read('src/content/products/reviewedFullPcs.json')),await read('src/content/products/growth-reviewed.json'));
 const categories=(await read('src/content/priceSnapshot.schema.json')).categories;
@@ -30,7 +32,7 @@ if(argument>=0){
     if(seen.has(row.offerId))throw new Error('Duplicate observed offer: '+row.offerId);
     seen.add(row.offerId);
     const file=files.find(file=>file.data.category===row.category);const item=file?.data.items.find(item=>item.id===row.offerId);
-    const next=applyObservation(item,row,item?links[item.goCode]?.originalUrl:undefined,owners.get(row.offerId));
+    const next=applyObservation(item,row,item?links[item.goCode]?.originalUrl:undefined,owners.get(row.offerId),runAt);
     Object.assign(item,next);
     // applyObservation removes unverified benefit fields from its returned copy.
     for(const key of Object.keys(item))if(!(key in next))delete item[key];
@@ -39,15 +41,18 @@ if(argument>=0){
 }
 files.forEach(({data})=>remember(data.items));
 history.observations=[...observed.values()].sort((a,b)=>a.offerId.localeCompare(b.offerId)||Date.parse(a.checkedAt)-Date.parse(b.checkedAt));
-const generatedAt=new Date().toISOString();
+const all=files.flatMap(entry=>entry.data.items);
+// Rebuilding a published snapshot must preserve the price windows as of its recorded time.
+const recordedTimes=[meta.generatedAt,meta.updatedAt,latestPriceCheck(all),...files.map(entry=>entry.data.generatedAt)]
+  .map(value=>Date.parse(value)).filter(Number.isFinite);
+const referenceAt=argument>=0||!recordedTimes.length?runAt:Math.max(...recordedTimes);
+const generatedAt=new Date(referenceAt).toISOString();
 for(const entry of files){
-  const items=normalizeOfferSpecifications(entry.data.items,products).map(item=>({...item,...observedPriceHistory(item,history.observations,Date.now())}));
+  const items=normalizeOfferSpecifications(entry.data.items,products).map(item=>({...item,...observedPriceHistory(item,history.observations,referenceAt)}));
   const next={...entry.data,updatedAt:latestPriceCheck(items),items};
   if(JSON.stringify(next)!==JSON.stringify(await read(entry.file)))next.generatedAt=generatedAt;
   entry.data=next;await write(entry.file,next);
 }
-const meta=await read('src/content/prices/meta.json');
-const all=files.flatMap(entry=>entry.data.items);
 const nextMeta={...meta,updatedAt:latestPriceCheck(all),note:`판매처 가격 기록 ${all.length}건 · 상품별 실제 확인 시각 기준입니다.`};
 if(JSON.stringify(nextMeta)!==JSON.stringify(meta)||applied)nextMeta.generatedAt=generatedAt;
 await write('src/content/prices/meta.json',nextMeta);

@@ -3395,7 +3395,7 @@
       "manufacturerPartNumber": "AP512GAS2280Q4X-1",
       "facts": [
         {
-          "key": "interface",
+          "key": "storageBus",
           "label": "인터페이스",
           "value": "PCIe 4.0 x4 NVMe",
           "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Apacer%20Consumer%20PCIe%20Gen4%20AS2280Q4X_APxxxXAS2280Q4X-1_Spec_v1.0.pdf#page=2"
@@ -3455,7 +3455,7 @@
       "manufacturerPartNumber": "AP512GAST280X-1",
       "facts": [
         {
-          "key": "interface",
+          "key": "storageBus",
           "label": "인터페이스",
           "value": "SATA III 6Gb/s",
           "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Data%20Sheet_AST280X.pdf#page=2"
@@ -3534,8 +3534,8 @@
         },
         {
           "key": "gpuLength",
-          "label": "그래픽카드 최대 길이",
-          "value": "425mm (전면 기본 팬 장착 시)",
+          "label": "그래픽카드 최대 길이 · 전면 기본 팬",
+          "value": "425mm",
           "source": "https://support.fractal-design.com/support/solutions/articles/4000224621-epoch-xl"
         },
         {
