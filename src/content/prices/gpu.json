@@ -1,7 +1,7 @@
 {
   "category": "gpu",
-  "updatedAt": "2026-12-04T12:13:06.939564+00:00",
-  "generatedAt": "2026-12-04T12:16:18.455Z",
+  "updatedAt": "2026-12-05T09:16:20.580102+09:00",
+  "generatedAt": "2026-12-05T00:20:54.008Z",
   "items": [
     {
       "id": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
@@ -15,14 +15,14 @@
       "source": "레드빗몰",
       "seller": "(주)이엠텍아이엔씨",
       "shippingFee": 0,
-      "shippingNote": "기본 무료배송 · 도서산간 등은 판매처의 지역별 추가 배송비를 확인하세요.",
-      "priceNote": "레드빗몰 판매 상세의 리퍼비시·벌크·A/S 3개월 옵션 1개 일반가입니다.",
+      "shippingNote": "수량 1 기본 배송비 무료 표시. 도서산간 추가비는 판매처에서 확인하세요.",
+      "priceNote": "AS 3개월 리퍼비시·벌크의 공개 판매가. 수량 1 기준이며 개인별 혜택은 포함하지 않았습니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-03T13:14:03.817723+09:00",
-      "updatedAt": "2026-12-03T13:14:03.817723+09:00",
+      "checkedAt": "2026-12-05T09:16:20.580102+09:00",
+      "updatedAt": "2026-12-05T09:16:20.580102+09:00",
       "condition": "refurbished",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-03T13:14:03.817723+09:00"
+      "availabilityCheckedAt": "2026-12-05T09:16:20.580102+09:00"
     },
     {
       "id": "reviewed-evga-rtx3070-ftw3-ultra-3767-refurb-bulk-redbitmall",

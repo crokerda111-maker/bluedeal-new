@@ -3185,6 +3185,384 @@
           "source": "https://hyte.com/store/x50/cs-hyte-x50a-ww"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000007859",
+      "expectedName": "HYTE X50 AIR (피치 블랙)",
+      "checkedOn": "2026-12-05",
+      "headline": "전면과 측면을 메시로 구성한 피치 블랙 X50 Air입니다.",
+      "advantage": "측면에 라디에이터나 팬을 추가할 수 있어 흡기 방향을 용도에 맞춰 구성할 수 있습니다.",
+      "caution": "구매 옵션의 팬 제공 수량을 확인하세요. 전면·측면 라디에이터를 함께 쓸 때는 팬을 포함한 두께와 그래픽카드 간섭도 확인해야 합니다.",
+      "source": "https://hyte.com/en-gb/store/x50/cs-hyte-x50a-bb",
+      "manufacturerPartNumber": "CS-HYTE-X50A-BB",
+      "facts": [
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "170mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "430mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuHeight",
+          "label": "그래픽카드 최대 높이",
+          "value": "160mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm · 두께 105mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm · 두께 70mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "곡면 마이크로 메시",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "psuLength",
+          "label": "파워 최대 길이",
+          "value": "223mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "4년",
+          "source": "https://hyte.com/x50"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007860",
+      "expectedName": "HYTE X50 (말차 밀크)",
+      "checkedOn": "2026-12-05",
+      "headline": "말차 밀크 색상의 X50입니다. 발 모양 받침과 곡면 접합유리가 특징입니다.",
+      "advantage": "전면 메시와 하단 팬 자리를 활용해 그래픽카드 가까이 공기를 공급할 수 있습니다.",
+      "caution": "구매 옵션의 팬 제공 수량을 확인하세요. 전면·측면 라디에이터를 함께 쓸 때는 팬을 포함한 두께와 그래픽카드 간섭도 확인해야 합니다.",
+      "source": "https://hyte.com/store/x50/cs-hyte-x50g-mm",
+      "manufacturerPartNumber": "CS-HYTE-X50G-MM",
+      "facts": [
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "170mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "430mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuHeight",
+          "label": "그래픽카드 최대 높이",
+          "value": "160mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm · 두께 105mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm · 두께 70mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "4mm 곡면 접합유리",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "psuLength",
+          "label": "파워 최대 길이",
+          "value": "223mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "4년",
+          "source": "https://hyte.com/x50"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007864",
+      "expectedName": "HYTE X50 (스노우 화이트)",
+      "checkedOn": "2026-12-05",
+      "headline": "스노우 화이트 색상의 X50입니다. 곡면 접합유리 측면과 일반형 받침이 적용돼 있습니다.",
+      "advantage": "전면과 측면에 각각 최대 360mm 라디에이터를 장착할 수 있도록 설계됐습니다.",
+      "caution": "구매 옵션의 팬 제공 수량을 확인하세요. 전면·측면 라디에이터를 함께 쓸 때는 팬을 포함한 두께와 그래픽카드 간섭도 확인해야 합니다.",
+      "source": "https://hyte.com/store/x50/cs-hyte-x50g-ww",
+      "manufacturerPartNumber": "CS-HYTE-X50G-WW",
+      "facts": [
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "170mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "430mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuHeight",
+          "label": "그래픽카드 최대 높이",
+          "value": "160mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm · 두께 105mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm · 두께 70mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "4mm 곡면 접합유리",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "psuLength",
+          "label": "파워 최대 길이",
+          "value": "223mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "4년",
+          "source": "https://hyte.com/x50"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007931",
+      "expectedName": "Apacer AS2280Q4X M.2 NVMe (512GB)",
+      "checkedOn": "2026-12-05",
+      "headline": "512GB 기준 최대 읽기 4,500MB/s인 PCIe 4.0 NVMe SSD입니다.",
+      "advantage": "M.2 2280 슬롯에 장착하며 제조사가 512GB 버전의 내구성을 300TBW로 표기합니다.",
+      "caution": "1TB 이상 버전과 읽기·쓰기 성능이 다릅니다. 메인보드의 NVMe 지원 여부와 실제 유통 옵션을 확인하세요.",
+      "source": "https://www.apacer.com/en/product/personal-product/detail/personal_ssd/as2280q4x",
+      "manufacturerPartNumber": "AP512GAS2280Q4X-1",
+      "facts": [
+        {
+          "key": "interface",
+          "label": "인터페이스",
+          "value": "PCIe 4.0 x4 NVMe",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Apacer%20Consumer%20PCIe%20Gen4%20AS2280Q4X_APxxxXAS2280Q4X-1_Spec_v1.0.pdf#page=2"
+        },
+        {
+          "key": "formFactor",
+          "label": "폼팩터",
+          "value": "M.2 2280",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Apacer%20Consumer%20PCIe%20Gen4%20AS2280Q4X_APxxxXAS2280Q4X-1_Spec_v1.0.pdf#page=2"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "제조사 표기 순차 읽기",
+          "value": "4,500MB/s",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Apacer%20Consumer%20PCIe%20Gen4%20AS2280Q4X_APxxxXAS2280Q4X-1_Spec_v1.0.pdf#page=2"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "제조사 표기 순차 쓰기",
+          "value": "2,500MB/s",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Apacer%20Consumer%20PCIe%20Gen4%20AS2280Q4X_APxxxXAS2280Q4X-1_Spec_v1.0.pdf#page=2"
+        },
+        {
+          "key": "endurance",
+          "label": "제조사 표기 쓰기 내구성",
+          "value": "300TBW",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Apacer%20Consumer%20PCIe%20Gen4%20AS2280Q4X_APxxxXAS2280Q4X-1_Spec_v1.0.pdf#page=2"
+        },
+        {
+          "key": "nand",
+          "label": "낸드 표기",
+          "value": "3D NAND",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Apacer%20Consumer%20PCIe%20Gen4%20AS2280Q4X_APxxxXAS2280Q4X-1_Spec_v1.0.pdf#page=2"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "3년 또는 300TBW 중 먼저 도달하는 시점",
+          "source": "https://www.apacer.com/en/product/personal-product/detail/personal_ssd/as2280q4x"
+        },
+        {
+          "key": "partNumberBulk",
+          "label": "제조사 벌크 품번",
+          "value": "AP512GAS2280Q4X",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Apacer%20Consumer%20PCIe%20Gen4%20AS2280Q4X_APxxxXAS2280Q4X-1_Spec_v1.0.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007934",
+      "expectedName": "Apacer AST280X M.2 SATA (512GB)",
+      "checkedOn": "2026-12-05",
+      "headline": "M.2 SATA를 지원하는 PC에 맞는 512GB SSD입니다.",
+      "advantage": "최대 순차 읽기 520MB/s, 쓰기 500MB/s이며 제조사 표기 내구성은 280TBW입니다.",
+      "caution": "NVMe 전용 M.2 슬롯에서는 사용할 수 없으므로 메인보드나 노트북의 슬롯 규격을 확인하세요.",
+      "source": "https://www.apacer.com/en/product/personal-product/detail/personal_ssd/ast280x",
+      "manufacturerPartNumber": "AP512GAST280X-1",
+      "facts": [
+        {
+          "key": "interface",
+          "label": "인터페이스",
+          "value": "SATA III 6Gb/s",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Data%20Sheet_AST280X.pdf#page=2"
+        },
+        {
+          "key": "formFactor",
+          "label": "폼팩터",
+          "value": "M.2 2280",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Data%20Sheet_AST280X.pdf#page=2"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "제조사 표기 순차 읽기",
+          "value": "520MB/s",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Data%20Sheet_AST280X.pdf#page=2"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "제조사 표기 순차 쓰기",
+          "value": "500MB/s",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Data%20Sheet_AST280X.pdf#page=2"
+        },
+        {
+          "key": "endurance",
+          "label": "제조사 표기 쓰기 내구성",
+          "value": "280TBW",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Data%20Sheet_AST280X.pdf#page=2"
+        },
+        {
+          "key": "nand",
+          "label": "낸드 표기",
+          "value": "3D NAND",
+          "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/SSD/Data%20Sheet_AST280X.pdf#page=2"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "3년 또는 280TBW 중 먼저 도달하는 시점",
+          "source": "https://www.apacer.com/en/product/personal-product/detail/personal_ssd/ast280x"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007990",
+      "expectedName": "프렉탈디자인 Epoch RGB XL 강화유리 화이트",
+      "checkedOn": "2026-12-05",
+      "headline": "투명 강화유리와 전면 140mm RGB 팬 3개가 포함된 화이트 Epoch XL입니다.",
+      "advantage": "높이 176mm 공랭 쿨러와 전면·상단 360mm 라디에이터를 지원합니다.",
+      "caution": "그래픽카드 425mm는 전면 팬 기준입니다. 전면 라디에이터를 장착하면 라디에이터 두께만큼 공간이 줄어듭니다.",
+      "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-white-tg-rgb-clear-tint/",
+      "manufacturerPartNumber": "FD-C-EPO1X-05",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "3개",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "fanLayout",
+          "label": "기본 팬 배치",
+          "value": "전면 Momentum 14 RGB 3개",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000224621-epoch-xl"
+        },
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://www.fractal-design.com/news/introducing-epoch-xl/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "176mm",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "425mm (전면 기본 팬 장착 시)",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000224621-epoch-xl"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/de399fdbd91837bc5c86e3d73302326b169bfc4f.pdf#page=5"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "투명 강화유리",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "2년",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch-xl/epoch-xl-white-tg-rgb-clear-tint/"
+        }
+      ]
     }
   ]
 }

@@ -112,6 +112,17 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     endsOn: "2026-12-11",
   },
   {
+    id: "11st-iphone-17-256-white-2026-12-06",
+    store: "11번가",
+    title: "11번가 아이폰 17 256GB 화이트 타임딜",
+    description: "자급제 모델 MG6K4KH/A의 오후 11시 편성입니다. 가격과 할인율은 타임딜 시작 후 공식 화면에서 공개됩니다.",
+    officialUrl: "https://m.11st.co.kr/display-view/deal/timeDeal",
+    startsOn: "2026-12-06",
+    endsOn: "2026-12-06",
+    startsAt: "2026-12-06T23:00:00+09:00",
+    announceOn: "2026-12-05",
+  },
+  {
     id: "11st-lego-power-brand-show-december-2026",
     store: "11번가",
     title: "11번가 레고 파워브랜드쇼",
