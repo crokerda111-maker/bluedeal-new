@@ -4732,6 +4732,286 @@
           "source": "https://www.thermalright.com/product/a70/"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000008564",
+      "expectedName": "써멀라이트 A70 WITH M12Q SERIES (화이트)",
+      "checkedOn": "2026-12-06",
+      "headline": "전면과 측면을 강화유리로 구성한 화이트 미들타워입니다.",
+      "advantage": "하단과 측면 각각 최대 360mm 라디에이터를 지원합니다. 그래픽카드는 최대 420mm, 공랭 쿨러는 최대 168.4mm까지 장착할 수 있습니다.",
+      "caution": "M12Q 팬은 판매 옵션에서 제공 수량과 사양을 확인하세요. 두 라디에이터를 함께 달 때는 두께와 호스 간섭도 확인하세요.",
+      "source": "https://www.thermalright.com/product/tl-a70-white/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 공랭 높이",
+          "value": "168.4mm"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "420mm"
+        },
+        {
+          "key": "radiatorLayout",
+          "label": "라디에이터 장착",
+          "value": "하단·측면 각각 최대 360mm"
+        },
+        {
+          "key": "fanLayout",
+          "label": "케이스 팬 장착 위치",
+          "value": "하단 120mm 3개 · 측면 120mm 3개 · 후면 120mm 2개"
+        },
+        {
+          "key": "motherboardFormFactor",
+          "label": "지원 메인보드",
+          "value": "ATX · microATX · Mini-ITX"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 케이스 보증",
+          "value": "1년"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008773",
+      "expectedName": "리안리 O11 VISION COMPACT 5FAN (화이트)",
+      "checkedOn": "2026-12-06",
+      "headline": "상단을 강화유리와 메시 사이에서 바꿀 수 있는 화이트 케이스입니다.",
+      "advantage": "케이스 깊이는 447.5mm이며 그래픽카드 408mm, 공랭 쿨러 167mm까지 지원합니다. 측면과 하단에 360mm 라디에이터를 장착할 수 있습니다.",
+      "caution": "상단 라디에이터를 쓸 경우 메시 상단을 선택하세요. 5FAN 묶음의 팬 모델과 컨트롤러 구성은 판매처에서 확인하세요.",
+      "source": "https://lian-li.com/product/o11-vision-compact/",
+      "manufacturerPartNumber": "O11VPW",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 공랭 높이",
+          "value": "167mm"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "408mm"
+        },
+        {
+          "key": "topPanel",
+          "label": "상단 패널",
+          "value": "강화유리 또는 메시"
+        },
+        {
+          "key": "radiatorLayout",
+          "label": "최대 라디에이터",
+          "value": "측면·하단 360mm · 메시 상단 360mm"
+        },
+        {
+          "key": "powerClearance",
+          "label": "파워 길이",
+          "value": "220mm 미만 ATX"
+        },
+        {
+          "key": "motherboardFormFactor",
+          "label": "지원 메인보드",
+          "value": "E-ATX(폭 280mm 미만) · ATX · microATX · Mini-ITX"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008774",
+      "expectedName": "리안리 O11 VISION COMPACT 5FAN (블랙)",
+      "checkedOn": "2026-12-06",
+      "headline": "상단을 강화유리와 메시 사이에서 바꿀 수 있는 블랙 케이스입니다.",
+      "advantage": "케이스 깊이는 447.5mm이며 그래픽카드 408mm, 공랭 쿨러 167mm까지 지원합니다. 측면과 하단에 360mm 라디에이터를 장착할 수 있습니다.",
+      "caution": "상단 라디에이터를 쓸 경우 메시 상단을 선택하세요. 5FAN 묶음의 팬 모델과 컨트롤러 구성은 판매처에서 확인하세요.",
+      "source": "https://lian-li.com/product/o11-vision-compact/",
+      "manufacturerPartNumber": "O11VPX",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 공랭 높이",
+          "value": "167mm"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "408mm"
+        },
+        {
+          "key": "topPanel",
+          "label": "상단 패널",
+          "value": "강화유리 또는 메시"
+        },
+        {
+          "key": "radiatorLayout",
+          "label": "최대 라디에이터",
+          "value": "측면·하단 360mm · 메시 상단 360mm"
+        },
+        {
+          "key": "powerClearance",
+          "label": "파워 길이",
+          "value": "220mm 미만 ATX"
+        },
+        {
+          "key": "motherboardFormFactor",
+          "label": "지원 메인보드",
+          "value": "E-ATX(폭 280mm 미만) · ATX · microATX · Mini-ITX"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-antec-nova-120-pwm-black-1pack-controller-retailer",
+      "expectedName": "Antec NOVA 120 PWM 블랙 [1PACK/컨트롤러] (판매 표기)",
+      "checkedOn": "2026-12-06",
+      "headline": "세 가지 속도 범위를 지원하는 120mm PWM 팬입니다.",
+      "advantage": "FDB 베어링을 사용하고, 제조사 기준 고속 모드의 최대 정압은 6.56mmH₂O입니다.",
+      "caution": "제조사 표기 소음은 저속 21.5dB(A), 고속 38.7dB(A)입니다. 조용한 설정이 중요하면 낮은 속도 범위를 활용하세요. 컨트롤러 포함 여부는 판매 옵션을 확인하세요.",
+      "source": "https://www.antec.com/product/cooling/nova-120",
+      "facts": [
+        {
+          "key": "pwm",
+          "label": "팬 속도 제어",
+          "value": "PWM"
+        },
+        {
+          "key": "bearing",
+          "label": "팬 베어링",
+          "value": "FDB"
+        },
+        {
+          "key": "staticPressure",
+          "label": "정압(고속 모드 최대)",
+          "value": "6.56 mmH₂O"
+        },
+        {
+          "key": "pressureByMode",
+          "label": "정압(저속·중속·고속)",
+          "value": "1.48 · 3.72 · 6.56 mmH₂O"
+        },
+        {
+          "key": "fanSpeed",
+          "label": "속도 범위(저속·중속·고속)",
+          "value": "300~1,500 / 350~2,400 / 400~3,200rpm"
+        },
+        {
+          "key": "ratedNoise",
+          "label": "제조사 표기 소음",
+          "value": "21.5 / 30.8 / 38.7dB(A)"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "5년"
+        },
+        {
+          "key": "fanUpc",
+          "label": "검정 팬 1개 제조사 UPC",
+          "value": "0761345400503"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-kioxia-exceria-plus-g4-2tb-retailer",
+      "expectedName": "KIOXIA EXCERIA PLUS G4 M.2 NVMe 2TB",
+      "checkedOn": "2026-12-06",
+      "headline": "BiCS FLASH TLC를 사용한 PCIe 5.0 ×4 M.2 SSD입니다.",
+      "advantage": "2TB 모델의 제조사 표기 최대 순차 속도는 읽기 10,000MB/s, 쓰기 8,200MB/s입니다. 내구성은 1,200TBW입니다.",
+      "caution": "최대 속도는 PCIe 5.0 ×4 환경 기준입니다. 장착할 M.2 슬롯의 세대와 방열판 여유를 확인하세요.",
+      "source": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-plus-g4-nvme-ssd.html",
+      "manufacturerPartNumber": "LVD10Z002TG8",
+      "facts": [
+        {
+          "key": "capacity",
+          "label": "저장 용량",
+          "value": "2000 GB"
+        },
+        {
+          "key": "nand",
+          "label": "낸드",
+          "value": "BiCS FLASH TLC"
+        },
+        {
+          "key": "storageBus",
+          "label": "연결 규격",
+          "value": "PCIe 5.0 ×4 · NVMe 2.0c"
+        },
+        {
+          "key": "formFactor",
+          "label": "장착 규격",
+          "value": "M.2 2280-S3-M"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "최대 순차 읽기",
+          "value": "10000 MB/s"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "최대 순차 쓰기",
+          "value": "8200 MB/s"
+        },
+        {
+          "key": "endurance",
+          "label": "쓰기 내구성",
+          "value": "1200 TBW"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "5년"
+        },
+        {
+          "key": "hmb",
+          "label": "호스트 메모리 버퍼",
+          "value": "지원"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000000867",
+      "expectedName": "프렉탈디자인 Define 7 Dark 강화유리 블랙",
+      "checkedOn": "2026-12-06",
+      "headline": "어두운 강화유리 측판과 140mm 팬 3개를 갖춘 블랙 케이스입니다.",
+      "advantage": "전면 팬 2개와 후면 팬 1개가 기본입니다. 공랭 쿨러는 최대 185mm, 상단 라디에이터는 최대 420mm까지 지원합니다.",
+      "caution": "그래픽카드 최대 470mm는 전면 팬을 빼고 오픈 레이아웃일 때입니다. 전면 팬을 두면 445mm, 스토리지 레이아웃에서는 290mm까지입니다.",
+      "source": "https://www.fractal-design.com/products/cases/define-series/define-7/define-7-black-dark-tg/",
+      "manufacturerPartNumber": "FD-C-DEF7A-03",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "3개"
+        },
+        {
+          "key": "fanLayout",
+          "label": "기본 팬 구성",
+          "value": "Dynamic X2 GP-14 140mm 전면 2개 · 후면 1개"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 공랭 높이",
+          "value": "185mm"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "470mm"
+        },
+        {
+          "key": "gpuClearanceWithFan",
+          "label": "전면 팬 장착 시 그래픽카드 길이",
+          "value": "445mm"
+        },
+        {
+          "key": "radiatorLayout",
+          "label": "라디에이터 최대 길이",
+          "value": "상단 420mm · 전면 360mm · 하단 280mm"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "2년"
+        }
+      ]
     }
   ]
 }
