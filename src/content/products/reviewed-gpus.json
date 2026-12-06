@@ -2302,5 +2302,431 @@
         "pricePage": "/prices/gpu?condition=refurbished#reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall"
       }
     ]
+  },
+  {
+    "id": "reviewed-zotac-rtx5060ti-twin-edge-oc-16gb",
+    "name": "ZOTAC GAMING GeForce RTX 5060 Ti 16GB Twin Edge OC",
+    "category": "gpu",
+    "subtype": "gpu",
+    "brand": "ZOTAC",
+    "kind": "source-reviewed-model",
+    "features": [
+      "16GB GDDR7",
+      "220.5 mm",
+      "PCIe 8핀 1개"
+    ],
+    "specifications": [
+      {
+        "label": "그래픽 칩",
+        "value": "RTX 5060 Ti"
+      },
+      {
+        "label": "그래픽 메모리",
+        "value": "16GB GDDR7"
+      },
+      {
+        "label": "메모리 버스",
+        "value": "128-bit"
+      },
+      {
+        "label": "제품 치수 (길이 × 높이 × 두께)",
+        "value": "220.5 × 120.25 × 41.6 mm"
+      },
+      {
+        "label": "카드 길이",
+        "value": "220.5 mm"
+      },
+      {
+        "label": "제조사 표기 슬롯 두께",
+        "value": "2슬롯"
+      },
+      {
+        "label": "보조전원",
+        "value": "PCIe 8핀 1개"
+      },
+      {
+        "label": "제조사 표기 시스템 파워",
+        "value": "600W"
+      },
+      {
+        "label": "연결 규격",
+        "value": "PCIe 5.0 ×8"
+      },
+      {
+        "label": "제조사 표기 부스트 클럭",
+        "value": "2602 MHz"
+      },
+      {
+        "label": "출력 단자",
+        "value": "HDMI 2.1b 1개 · DP 2.1b 3개"
+      },
+      {
+        "label": "제조사 표기 최대 소비전력",
+        "value": "180W"
+      }
+    ],
+    "description": "길이 220.5 mm의 2슬롯 그래픽카드입니다. GDDR7 16GB와 PCIe 8핀 보조전원 한 개를 사용합니다.",
+    "notes": [
+      "케이스 장착 공간과 PCIe 8핀 케이블 여유를 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "unverified",
+    "manufacturerPartNumber": "ZT-B50620H-10M",
+    "sources": [
+      {
+        "label": "ZOTAC 모델 공식 사양",
+        "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+        "observedAt": "2026-12-06T00:00:00+09:00",
+        "kind": "manufacturer-specifications"
+      }
+    ],
+    "listObservedAt": null,
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [],
+    "facts": [
+      {
+        "key": "chip",
+        "value": "RTX 5060 Ti",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "capacity",
+        "value": "16",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "memoryBus",
+        "value": "128-bit",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "cardDimensions",
+        "value": "220.5 × 120.25 × 41.6 mm",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "gpuLength",
+        "value": "220.5",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "slotWidth",
+        "value": "2",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "powerConnector",
+        "value": "PCIe 8핀 1개",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "recommendedPsu",
+        "value": "600",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "interface",
+        "value": "PCIe 5.0 ×8",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "boostClock",
+        "value": "2602 MHz",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "displayPorts",
+        "value": "HDMI 2.1b 1개 · DP 2.1b 3개",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "maxBoardPower",
+        "value": "180",
+        "source": {
+          "label": "ZOTAC 모델 공식 사양",
+          "url": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620H-10M-brochure.pdf",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reviewed-powercolor-rx9070gre-reaper-12gb",
+    "name": "PowerColor Reaper Radeon RX 9070 GRE 12GB",
+    "category": "gpu",
+    "subtype": "gpu",
+    "brand": "PowerColor",
+    "kind": "source-reviewed-model",
+    "features": [
+      "12GB GDDR6",
+      "2슬롯",
+      "PCIe 8핀 2개"
+    ],
+    "specifications": [
+      {
+        "label": "그래픽 칩",
+        "value": "RX 9070 GRE"
+      },
+      {
+        "label": "그래픽 메모리",
+        "value": "12GB GDDR6"
+      },
+      {
+        "label": "메모리 버스",
+        "value": "192-bit"
+      },
+      {
+        "label": "제품 치수 (길이 × 높이 × 두께)",
+        "value": "289 × 111 × 41 mm (브래킷 제외)"
+      },
+      {
+        "label": "카드 길이",
+        "value": "289 mm"
+      },
+      {
+        "label": "제조사 표기 슬롯 두께",
+        "value": "2슬롯"
+      },
+      {
+        "label": "보조전원",
+        "value": "PCIe 8핀 2개"
+      },
+      {
+        "label": "제조사 표기 시스템 파워",
+        "value": "650W"
+      },
+      {
+        "label": "연결 규격",
+        "value": "PCIe 5.0 ×16"
+      },
+      {
+        "label": "제조사 표기 부스트 클럭",
+        "value": "2790 MHz"
+      },
+      {
+        "label": "출력 단자",
+        "value": "HDMI 2.1b 1개 · DP 2.1a 3개"
+      },
+      {
+        "label": "제품 치수 (브래킷 포함)",
+        "value": "304 × 127 × 42 mm"
+      },
+      {
+        "label": "제조사 표기 게임 클럭",
+        "value": "2220 MHz"
+      }
+    ],
+    "description": "12GB GDDR6 메모리를 탑재한 2슬롯 RX 9070 GRE입니다. 보조전원은 PCIe 8핀 두 개를 사용합니다.",
+    "notes": [
+      "브래킷 포함 길이는 304 mm입니다. 소형 케이스는 브래킷과 케이블까지 포함해 여유를 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "unverified",
+    "manufacturerPartNumber": "RX9070GRE 12G-A",
+    "sources": [
+      {
+        "label": "PowerColor 모델 공식 사양",
+        "url": "https://www.powercolor.com/product-detail280.htm",
+        "observedAt": "2026-12-06T00:00:00+09:00",
+        "kind": "manufacturer-specifications"
+      }
+    ],
+    "listObservedAt": null,
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [],
+    "facts": [
+      {
+        "key": "chip",
+        "value": "RX 9070 GRE",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "capacity",
+        "value": "12",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "memoryBus",
+        "value": "192-bit",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "cardDimensions",
+        "value": "289 × 111 × 41 mm (브래킷 제외)",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "gpuLength",
+        "value": "289",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "slotWidth",
+        "value": "2",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "powerConnector",
+        "value": "PCIe 8핀 2개",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "recommendedPsu",
+        "value": "650",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "interface",
+        "value": "PCIe 5.0 ×16",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "boostClock",
+        "value": "2790 MHz",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "displayPorts",
+        "value": "HDMI 2.1b 1개 · DP 2.1a 3개",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "cardDimensionsWithBracket",
+        "value": "304 × 127 × 42 mm",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "gameClock",
+        "value": "2220 MHz",
+        "source": {
+          "label": "PowerColor 모델 공식 사양",
+          "url": "https://www.powercolor.com/product-detail280.htm",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      }
+    ]
   }
 ]

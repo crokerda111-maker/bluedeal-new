@@ -5385,6 +5385,332 @@
           "label": "제조사 외형 크기"
         }
       ]
+    },
+    {
+      "id": "reviewed-intel-core-ultra-5-250k-plus-retail",
+      "expectedName": "Intel Core Ultra 5 250K Plus 정품 (판매 표기)",
+      "checkedOn": "2026-12-06",
+      "headline": "P코어 6개, E코어 12개를 갖춘 LGA1851 CPU입니다.",
+      "advantage": "18코어 18스레드와 인텔 내장그래픽을 지원합니다.",
+      "caution": "메인보드의 CPU 지원 BIOS와 메모리 호환 목록을 확인하세요. 제조사 표기 최대 터보 전력은 159W입니다.",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+      "facts": [
+        {
+          "key": "performanceCores",
+          "label": "P코어 수",
+          "value": "6"
+        },
+        {
+          "key": "efficientCores",
+          "label": "E코어 수",
+          "value": "12"
+        },
+        {
+          "key": "performanceBoost",
+          "label": "P코어 최대 터보",
+          "value": "5.3 GHz"
+        },
+        {
+          "key": "efficientBoost",
+          "label": "E코어 최대 터보",
+          "value": "4.6 GHz"
+        },
+        {
+          "key": "l2Cache",
+          "label": "L2 캐시",
+          "value": "30 MB"
+        },
+        {
+          "key": "l3Cache",
+          "label": "인텔 스마트 캐시",
+          "value": "30 MB"
+        },
+        {
+          "key": "igpuMaxClock",
+          "label": "내장그래픽 최대 동작 클럭",
+          "value": "1.9 GHz"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-intel-core-ultra-7-270k-plus-retail",
+      "expectedName": "Intel Core Ultra 7 270K Plus 정품 (판매 표기)",
+      "checkedOn": "2026-12-06",
+      "headline": "P코어 8개, E코어 16개를 갖춘 LGA1851 CPU입니다.",
+      "advantage": "24코어 24스레드와 인텔 내장그래픽을 지원합니다.",
+      "caution": "5.5 GHz는 최대 터보 부스트 맥스 3.0 클럭입니다. 인텔 표기 P코어 최대 터보는 5.4 GHz, 최대 터보 전력은 250W입니다.",
+      "source": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "facts": [
+        {
+          "key": "performanceCores",
+          "label": "P코어 수",
+          "value": "8"
+        },
+        {
+          "key": "efficientCores",
+          "label": "E코어 수",
+          "value": "16"
+        },
+        {
+          "key": "performanceBoost",
+          "label": "P코어 최대 터보",
+          "value": "5.4 GHz"
+        },
+        {
+          "key": "efficientBoost",
+          "label": "E코어 최대 터보",
+          "value": "4.7 GHz"
+        },
+        {
+          "key": "l2Cache",
+          "label": "L2 캐시",
+          "value": "40 MB"
+        },
+        {
+          "key": "l3Cache",
+          "label": "인텔 스마트 캐시",
+          "value": "36 MB"
+        },
+        {
+          "key": "igpuMaxClock",
+          "label": "내장그래픽 최대 동작 클럭",
+          "value": "2.0 GHz"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-msi-mag-b850-tomahawk-max-wifi",
+      "expectedName": "MSI MAG B850 TOMAHAWK MAX WIFI",
+      "checkedOn": "2026-12-06",
+      "headline": "DDR5 슬롯 4개와 NVMe 슬롯 4개가 있는 AM5 ATX 보드입니다.",
+      "advantage": "Ryzen 7000·9000에서 CPU 직결 M.2 두 곳과 주 그래픽 슬롯을 각각 최대 배속으로 쓸 수 있습니다.",
+      "caution": "M.2_3을 사용하면 하단 PCI_E3이 x2로 동작합니다. BIOS에서 PCI_E3을 x4로 지정하면 M.2_3이 꺼집니다.",
+      "source": "https://www.msi.com/Motherboard/MAG-B850-TOMAHAWK-MAX-WIFI/Specification",
+      "facts": [
+        {
+          "key": "memorySlots",
+          "label": "메모리 슬롯",
+          "value": "4"
+        },
+        {
+          "key": "maxMemoryGb",
+          "label": "최대 메모리 용량 (GB)",
+          "value": "256"
+        },
+        {
+          "key": "ethernetGbps",
+          "label": "유선 네트워크 (GbE)",
+          "value": "5"
+        },
+        {
+          "key": "rearUsbC",
+          "label": "후면 USB-C 최대 속도",
+          "value": "20Gbps"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-msi-mag-b850-tomahawk-max-wifi-ii",
+      "expectedName": "MSI MAG B850 TOMAHAWK MAX WIFI II",
+      "checkedOn": "2026-12-06",
+      "headline": "DDR5 슬롯 4개와 NVMe 슬롯 4개가 있는 MAG B850 TOMAHAWK MAX WIFI II입니다.",
+      "advantage": "Ryzen 7000·9000에서 CPU 직결 PCIe 5.0 M.2 두 곳과 주 그래픽 슬롯 x16을 동시에 사용할 수 있습니다.",
+      "caution": "M.2_3과 하단 PCI_E3의 공유 조건을 확인하세요. BIOS는 모델명 끝이 II인 제품 전용 파일을 사용하세요.",
+      "source": "https://www.msi.com/Motherboard/MAG-B850-TOMAHAWK-MAX-WIFI-II/Specification",
+      "facts": [
+        {
+          "key": "memorySlots",
+          "label": "메모리 슬롯",
+          "value": "4"
+        },
+        {
+          "key": "maxMemoryGb",
+          "label": "최대 메모리 용량 (GB)",
+          "value": "256"
+        },
+        {
+          "key": "ethernetGbps",
+          "label": "유선 네트워크 (GbE)",
+          "value": "5"
+        },
+        {
+          "key": "rearUsbC",
+          "label": "후면 USB-C 최대 속도",
+          "value": "20Gbps"
+        },
+        {
+          "key": "biosRom",
+          "label": "BIOS ROM",
+          "value": "64 MB",
+          "source": "https://www.msi.com/Motherboard/MAG-B850-TOMAHAWK-MAX-WIFI-II/Overview"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-asus-tuf-b850i-wifi-neo",
+      "expectedName": "ASUS TUF GAMING B850I WIFI NEO",
+      "checkedOn": "2026-12-06",
+      "headline": "DDR5 슬롯 2개와 NVMe 슬롯 2개를 갖춘 B850 Mini-ITX 보드입니다.",
+      "advantage": "Ryzen 7000·9000에서 첫 M.2 슬롯이 PCIe 5.0 x4로 동작하며 유선랜 2.5GbE와 Wi-Fi 6E를 지원합니다.",
+      "caution": "Ryzen 8000을 쓰면 첫 M.2 슬롯은 PCIe 4.0으로 동작합니다. 램 두 장을 쓰면 추가 슬롯이 없으므로 처음부터 목표 용량에 맞춰 구성하세요.",
+      "source": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850i-wifi-neo/techspec/",
+      "facts": [
+        {
+          "key": "memorySlots",
+          "label": "메모리 슬롯",
+          "value": "2"
+        },
+        {
+          "key": "maxMemoryGb",
+          "label": "최대 메모리 용량 (GB)",
+          "value": "128"
+        },
+        {
+          "key": "ethernetGbps",
+          "label": "유선 네트워크 (GbE)",
+          "value": "2.5"
+        },
+        {
+          "key": "rearUsbC",
+          "label": "후면 USB-C 최대 속도",
+          "value": "20Gbps"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-gigabyte-b850i-aorus-pro-rev-11",
+      "expectedName": "GIGABYTE B850I AORUS PRO (Rev. 1.1)",
+      "checkedOn": "2026-12-06",
+      "headline": "DDR5 슬롯 2개와 NVMe 슬롯 2개를 갖춘 B850 Mini-ITX 보드입니다. 기판 Rev. 1.1 기준입니다.",
+      "advantage": "앞면 PCIe 5.0 M.2 슬롯과 2.5GbE 유선랜을 지원합니다.",
+      "caution": "두 번째 M.2 슬롯은 기판 뒷면에 있습니다. 제조사는 이 리비전의 Wi-Fi 7 모듈에 Windows 10 드라이버를 제공하지 않는다고 안내합니다.",
+      "source": "https://www.gigabyte.com/Motherboard/B850I-AORUS-PRO-rev-11/sp",
+      "facts": [
+        {
+          "key": "memorySlots",
+          "label": "메모리 슬롯",
+          "value": "2"
+        },
+        {
+          "key": "maxMemoryGb",
+          "label": "최대 메모리 용량 (GB)",
+          "value": "128"
+        },
+        {
+          "key": "ethernetGbps",
+          "label": "유선 네트워크 (GbE)",
+          "value": "2.5"
+        },
+        {
+          "key": "rearUsbC",
+          "label": "후면 USB-C 최대 속도",
+          "value": "10Gbps"
+        }
+      ]
+    },
+    {
+      "id": "curated-zotac-rtx-5070-solid-oc-12gb",
+      "expectedName": "ZOTAC GAMING GeForce RTX 5070 SOLID OC 12GB",
+      "checkedOn": "2026-12-06",
+      "headline": "12GB GDDR7과 3팬 쿨러를 사용하는 RTX 5070 SOLID OC입니다.",
+      "advantage": "제조사 표기 2슬롯 모델이며, 실물 두께 41.6 mm와 길이 304.4 mm를 장착 전에 대조할 수 있습니다.",
+      "caution": "케이스에 카드가 들어가도 옆판과 12V-2x6 케이블 사이에 여유가 필요합니다.",
+      "source": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5070/Brochure/ZT-B50700J-10P-brochure.pdf",
+      "manufacturerPartNumber": "ZT-B50700J-10P",
+      "facts": [
+        {
+          "key": "cardDimensions",
+          "label": "제품 치수 (길이 × 높이 × 두께)",
+          "value": "304.4 × 115.8 × 41.6 mm"
+        },
+        {
+          "key": "gpuLength",
+          "label": "카드 길이",
+          "value": "304.4 mm"
+        },
+        {
+          "key": "slotWidth",
+          "label": "제조사 표기 슬롯 두께",
+          "value": "2슬롯"
+        },
+        {
+          "key": "powerConnector",
+          "label": "보조전원",
+          "value": "12V-2x6 1개"
+        },
+        {
+          "key": "recommendedPsu",
+          "label": "제조사 표기 시스템 파워",
+          "value": "650W"
+        },
+        {
+          "key": "interface",
+          "label": "연결 규격",
+          "value": "PCIe 5.0 ×16"
+        },
+        {
+          "key": "boostClock",
+          "label": "제조사 표기 부스트 클럭",
+          "value": "2542 MHz"
+        },
+        {
+          "key": "displayPorts",
+          "label": "출력 단자",
+          "value": "HDMI 2.1b 1개 · DP 2.1b 3개"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-zotac-rtx5060ti-twin-edge-oc-8gb-retailer",
+      "expectedName": "ZOTAC GAMING RTX 5060 Ti Twin Edge OC D7 8GB",
+      "checkedOn": "2026-12-06",
+      "headline": "길이 220.5 mm의 RTX 5060 Ti Twin Edge OC 8GB입니다.",
+      "advantage": "제조사 표기는 2슬롯이며 PCIe 8핀 한 개로 연결합니다.",
+      "caution": "제품명이 같은 16GB 모델도 있으므로 주문 옵션의 VRAM과 품번을 확인하세요.",
+      "source": "https://www.zotac.com/in/us/product/graphics_card/zotac-gaming-geforce-rtx-5060-ti-8gb-twin-edge-oc",
+      "manufacturerPartNumber": "ZT-B50610H-10M",
+      "facts": [
+        {
+          "key": "cardDimensions",
+          "label": "제품 치수 (길이 × 높이 × 두께)",
+          "value": "220.5 × 120.25 × 41.6 mm"
+        },
+        {
+          "key": "gpuLength",
+          "label": "카드 길이",
+          "value": "220.5 mm"
+        },
+        {
+          "key": "slotWidth",
+          "label": "제조사 표기 슬롯 두께",
+          "value": "2슬롯"
+        },
+        {
+          "key": "powerConnector",
+          "label": "보조전원",
+          "value": "PCIe 8핀 1개"
+        },
+        {
+          "key": "recommendedPsu",
+          "label": "제조사 표기 시스템 파워",
+          "value": "600W"
+        },
+        {
+          "key": "interface",
+          "label": "연결 규격",
+          "value": "PCIe 5.0 ×8"
+        },
+        {
+          "key": "boostClock",
+          "label": "제조사 표기 부스트 클럭",
+          "value": "2602 MHz"
+        },
+        {
+          "key": "displayPorts",
+          "label": "출력 단자",
+          "value": "HDMI 2.1b 1개 · DP 2.1b 3개"
+        }
+      ]
     }
   ]
 }
