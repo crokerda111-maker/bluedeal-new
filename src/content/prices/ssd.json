@@ -1,7 +1,7 @@
 {
   "category": "ssd",
   "updatedAt": "2026-12-05T21:27:38.387+09:00",
-  "generatedAt": "2026-12-05T12:33:19.742Z",
+  "generatedAt": "2026-12-06T00:04:34.167Z",
   "items": [
     {
       "id": "retail-seorin-1000001188",
@@ -287,7 +287,7 @@
       "capacityGB": 1000,
       "ssdDram": "unknown",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-05T09:02:35.848066+09:00"
+      "availabilityCheckedAt": "2026-12-06T09:02:21+09:00"
     },
     {
       "id": "retail-seorin-1000008061",
