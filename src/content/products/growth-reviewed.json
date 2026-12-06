@@ -4738,8 +4738,8 @@
       "expectedName": "써멀라이트 A70 WITH M12Q SERIES (화이트)",
       "checkedOn": "2026-12-06",
       "headline": "전면과 측면을 강화유리로 구성한 화이트 미들타워입니다.",
-      "advantage": "하단과 측면 각각 최대 360mm 라디에이터를 지원합니다. 그래픽카드는 최대 420mm, 공랭 쿨러는 최대 168.4mm까지 장착할 수 있습니다.",
-      "caution": "M12Q 팬은 판매 옵션에서 제공 수량과 사양을 확인하세요. 두 라디에이터를 함께 달 때는 두께와 호스 간섭도 확인하세요.",
+      "advantage": "하단과 측면 각각 최대 360mm 라디에이터를 지원합니다. 국내 M12Q 구성에는 120mm ARGB PWM 팬이 하단 3개와 후면 2개 포함됩니다.",
+      "caution": "하단 라디에이터를 달 때 기본 팬을 옮길 공간과 그래픽카드 간섭을 확인하세요. 서린 기준 보증은 케이스 1년, M12Q 팬 3년입니다.",
       "source": "https://www.thermalright.com/product/tl-a70-white/",
       "facts": [
         {
@@ -4779,14 +4779,14 @@
       "expectedName": "리안리 O11 VISION COMPACT 5FAN (화이트)",
       "checkedOn": "2026-12-06",
       "headline": "상단을 강화유리와 메시 사이에서 바꿀 수 있는 화이트 케이스입니다.",
-      "advantage": "케이스 깊이는 447.5mm이며 그래픽카드 408mm, 공랭 쿨러 167mm까지 지원합니다. 측면과 하단에 360mm 라디에이터를 장착할 수 있습니다.",
-      "caution": "상단 라디에이터를 쓸 경우 메시 상단을 선택하세요. 5FAN 묶음의 팬 모델과 컨트롤러 구성은 판매처에서 확인하세요.",
+      "advantage": "국내 5FAN 구성에는 120mm ARGB PWM 팬이 하단 3개와 후면 2개 포함됩니다. 그래픽카드 장착 한도는 408mm입니다.",
+      "caution": "리안리 본체 사양은 공랭 높이를 167mm, 서린의 국내 5FAN 안내는 164mm로 표기합니다. 구매할 때는 164mm를 기준으로 잡으세요. 상단 수랭을 달 때는 메시 패널을 사용하세요.",
       "source": "https://lian-li.com/product/o11-vision-compact/",
       "manufacturerPartNumber": "O11VPW",
       "facts": [
         {
           "key": "coolerHeight",
-          "label": "최대 CPU 공랭 높이",
+          "label": "리안리 본체 표기 공랭 높이",
           "value": "167mm"
         },
         {
@@ -4821,14 +4821,14 @@
       "expectedName": "리안리 O11 VISION COMPACT 5FAN (블랙)",
       "checkedOn": "2026-12-06",
       "headline": "상단을 강화유리와 메시 사이에서 바꿀 수 있는 블랙 케이스입니다.",
-      "advantage": "케이스 깊이는 447.5mm이며 그래픽카드 408mm, 공랭 쿨러 167mm까지 지원합니다. 측면과 하단에 360mm 라디에이터를 장착할 수 있습니다.",
-      "caution": "상단 라디에이터를 쓸 경우 메시 상단을 선택하세요. 5FAN 묶음의 팬 모델과 컨트롤러 구성은 판매처에서 확인하세요.",
+      "advantage": "국내 5FAN 구성에는 120mm ARGB PWM 팬이 하단 3개와 후면 2개 포함됩니다. 그래픽카드 장착 한도는 408mm입니다.",
+      "caution": "리안리 본체 사양은 공랭 높이를 167mm, 서린의 국내 5FAN 안내는 164mm로 표기합니다. 구매할 때는 164mm를 기준으로 잡으세요. 상단 수랭을 달 때는 메시 패널을 사용하세요.",
       "source": "https://lian-li.com/product/o11-vision-compact/",
       "manufacturerPartNumber": "O11VPX",
       "facts": [
         {
           "key": "coolerHeight",
-          "label": "최대 CPU 공랭 높이",
+          "label": "리안리 본체 표기 공랭 높이",
           "value": "167mm"
         },
         {
@@ -4879,8 +4879,8 @@
         },
         {
           "key": "staticPressure",
-          "label": "정압(고속 모드 최대)",
-          "value": "6.56 mmH₂O"
+          "label": "정압(고속 모드 최대, mmH₂O)",
+          "value": "6.56"
         },
         {
           "key": "pressureByMode",
