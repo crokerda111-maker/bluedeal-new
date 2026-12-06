@@ -1,7 +1,7 @@
 {
   "category": "cpu",
-  "updatedAt": "2026-12-05T13:17:26+09:00",
-  "generatedAt": "2026-12-05T04:19:25.372Z",
+  "updatedAt": "2026-12-06T21:19:51+09:00",
+  "generatedAt": "2026-12-06T12:21:33.805Z",
   "items": [
     {
       "id": "amd-ryzen-5-9600x-multipack",
@@ -357,13 +357,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "일반 택배 한 박스 2,500원. 도서산간 추가 배송비는 판매처에서 확인하세요.",
-      "priceNote": "동일 유통·구성의 일반 주문 수량 1 판매가입니다. 회원·쿠폰·카드 혜택은 합산하지 않았습니다.",
+      "shippingNote": "일반 택배 기본 표시 2,500원(1박스). 주문 금액과 회원 등급에 따른 배송 혜택은 판매처에서 확인하세요.",
+      "priceNote": "일반 공개 주문 수량 1 기준. 회원·쿠폰·카드 혜택은 별도 조건입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-05T13:17:26+09:00",
-      "updatedAt": "2026-12-05T13:17:26+09:00",
+      "checkedAt": "2026-12-06T21:19:51+09:00",
+      "updatedAt": "2026-12-06T21:19:51+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-05T13:17:26+09:00"
+      "availabilityCheckedAt": "2026-12-06T21:19:51+09:00"
     },
     {
       "id": "amd-ryzen-7-9800x3d-multipack",

@@ -5385,6 +5385,446 @@
           "label": "제조사 외형 크기"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000005802",
+      "expectedName": "HYTE Y70 (레드)",
+      "checkedOn": "2026-12-06",
+      "headline": "HYTE Y70 블랙 체리(레드) 듀얼 챔버 케이스입니다. 파노라마 강화유리와 기본 제공 PCIe 4.0 x16 라이저로 그래픽카드를 세로로 배치할 수 있습니다.",
+      "advantage": "길이 422 mm·두께 105 mm까지의 그래픽카드를 지원하고, 상단과 측면에 360 mm 라디에이터를 장착할 수 있습니다.",
+      "caution": "책상이나 선반에 폭 320 mm 공간을 확보하세요. 바닥 팬 두께는 32 mm까지이며, 측면 라디에이터를 장착할 때는 부품과 배선 간섭을 확인하세요.",
+      "source": "https://hyte.com/store/y70/cs-hyte-y70-br",
+      "manufacturerPartNumber": "CS-HYTE-Y70-BR",
+      "facts": [
+        {
+          "key": "color",
+          "value": "블랙 체리(레드)",
+          "label": "색상"
+        },
+        {
+          "key": "caseDimensions",
+          "value": "470 × 320 × 470 mm",
+          "label": "외형 크기"
+        },
+        {
+          "key": "motherboardSupport",
+          "value": "E-ATX · ATX · microATX · Mini-ITX",
+          "label": "지원 메인보드"
+        },
+        {
+          "key": "gpuLength",
+          "value": "422 mm",
+          "label": "제조사 표기 최대 GPU 길이"
+        },
+        {
+          "key": "gpuThickness",
+          "value": "105 mm · 최대 4슬롯 수직 장착",
+          "label": "최대 GPU 두께"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "180 mm",
+          "label": "최대 CPU 쿨러 높이"
+        },
+        {
+          "key": "radiatorSupport",
+          "value": "상단 360 mm·두께 최대 68 mm / 측면 360 mm·두께 최대 125 mm",
+          "label": "라디에이터"
+        },
+        {
+          "key": "riserCable",
+          "value": "PCIe 4.0 x16 라이저 케이블 기본 제공",
+          "label": "그래픽카드 라이저"
+        },
+        {
+          "key": "dustFilters",
+          "value": "상단·측면·바닥",
+          "label": "먼지 필터"
+        },
+        {
+          "key": "fanMounts",
+          "value": "상단·측면·바닥 각 120 mm 3개 또는 140 mm 2개 / 후면 120·140 mm 1개 / 바닥 팬 두께 최대 32 mm",
+          "label": "팬 장착 위치"
+        },
+        {
+          "key": "psuLength",
+          "value": "235 mm",
+          "label": "최대 PSU 길이"
+        },
+        {
+          "key": "frontIo",
+          "value": "USB-C 3.2 Gen 2 1개 · USB-A 3.2 Gen 1 2개 · 오디오/마이크 콤보 1개",
+          "label": "전면 단자"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000006393",
+      "expectedName": "HYTE Y70 Touch Infinite Pitch Black",
+      "checkedOn": "2026-12-06",
+      "headline": "HYTE Y70 Touch Infinite 피치 블랙 듀얼 챔버 케이스입니다. 14.9인치 IPS 터치 화면이 케이스에 들어 있습니다.",
+      "advantage": "길이 422 mm·두께 105 mm까지의 그래픽카드를 지원하고, 상단과 측면에 360 mm 라디에이터를 장착할 수 있습니다.",
+      "caution": "터치 화면에 연결할 DisplayPort·USB 2.0 헤더·SATA 전원을 확보하세요. 라디에이터와 팬을 조합할 때는 상단 68 mm·측면 125 mm 두께 제한을 확인하세요.",
+      "source": "https://hyte.com/store/y70/cs-hyte-y70tti-bb",
+      "manufacturerPartNumber": "CS-HYTE-Y70TTI-BB",
+      "facts": [
+        {
+          "key": "color",
+          "value": "피치 블랙",
+          "label": "색상"
+        },
+        {
+          "key": "caseDimensions",
+          "value": "470 × 320 × 470 mm",
+          "label": "외형 크기"
+        },
+        {
+          "key": "motherboardSupport",
+          "value": "E-ATX · ATX · microATX · Mini-ITX",
+          "label": "지원 메인보드"
+        },
+        {
+          "key": "gpuLength",
+          "value": "422 mm",
+          "label": "제조사 표기 최대 GPU 길이"
+        },
+        {
+          "key": "gpuThickness",
+          "value": "105 mm · 최대 4슬롯 수직 장착",
+          "label": "최대 GPU 두께"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "180 mm",
+          "label": "최대 CPU 쿨러 높이"
+        },
+        {
+          "key": "radiatorSupport",
+          "value": "상단 360 mm·두께 최대 68 mm / 측면 360 mm·두께 최대 125 mm",
+          "label": "라디에이터"
+        },
+        {
+          "key": "riserCable",
+          "value": "PCIe 4.0 x16 라이저 케이블 기본 제공",
+          "label": "그래픽카드 라이저"
+        },
+        {
+          "key": "dustFilters",
+          "value": "상단·측면·바닥",
+          "label": "먼지 필터"
+        },
+        {
+          "key": "fanMounts",
+          "value": "상단·측면·바닥 각 120 mm 3개 또는 140 mm 2개 / 후면 120·140 mm 1개 / 바닥 팬 두께 최대 32 mm",
+          "label": "팬 장착 위치"
+        },
+        {
+          "key": "psuLength",
+          "value": "235 mm",
+          "label": "최대 PSU 길이"
+        },
+        {
+          "key": "frontIo",
+          "value": "USB-C 3.2 Gen 2 1개 · USB-A 3.2 Gen 1 2개 · 오디오/마이크 콤보 1개",
+          "label": "전면 단자"
+        },
+        {
+          "key": "caseDisplay",
+          "value": "14.9인치 IPS · 682 × 2560 · 60 Hz · 10점 멀티터치",
+          "label": "내장 터치 화면"
+        },
+        {
+          "key": "displayConnections",
+          "value": "USB 2.0 헤더 · SATA 전원 · DisplayPort",
+          "label": "화면 연결"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000006395",
+      "expectedName": "HYTE Y70 Touch Infinite Black Cherry",
+      "checkedOn": "2026-12-06",
+      "headline": "HYTE Y70 Touch Infinite 블랙 체리 듀얼 챔버 케이스입니다. 14.9인치 IPS 터치 화면이 케이스에 들어 있습니다.",
+      "advantage": "길이 422 mm·두께 105 mm까지의 그래픽카드를 지원하고, 상단과 측면에 360 mm 라디에이터를 장착할 수 있습니다.",
+      "caution": "터치 화면에 연결할 DisplayPort·USB 2.0 헤더·SATA 전원을 확보하세요. 라디에이터와 팬을 조합할 때는 상단 68 mm·측면 125 mm 두께 제한을 확인하세요.",
+      "source": "https://hyte.com/store/y70/cs-hyte-y70tti-rb",
+      "manufacturerPartNumber": "CS-HYTE-Y70TTI-RB",
+      "facts": [
+        {
+          "key": "color",
+          "value": "블랙 체리",
+          "label": "색상"
+        },
+        {
+          "key": "caseDimensions",
+          "value": "470 × 320 × 470 mm",
+          "label": "외형 크기"
+        },
+        {
+          "key": "motherboardSupport",
+          "value": "E-ATX · ATX · microATX · Mini-ITX",
+          "label": "지원 메인보드"
+        },
+        {
+          "key": "gpuLength",
+          "value": "422 mm",
+          "label": "제조사 표기 최대 GPU 길이"
+        },
+        {
+          "key": "gpuThickness",
+          "value": "105 mm · 최대 4슬롯 수직 장착",
+          "label": "최대 GPU 두께"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "180 mm",
+          "label": "최대 CPU 쿨러 높이"
+        },
+        {
+          "key": "radiatorSupport",
+          "value": "상단 360 mm·두께 최대 68 mm / 측면 360 mm·두께 최대 125 mm",
+          "label": "라디에이터"
+        },
+        {
+          "key": "riserCable",
+          "value": "PCIe 4.0 x16 라이저 케이블 기본 제공",
+          "label": "그래픽카드 라이저"
+        },
+        {
+          "key": "dustFilters",
+          "value": "상단·측면·바닥",
+          "label": "먼지 필터"
+        },
+        {
+          "key": "fanMounts",
+          "value": "상단·측면·바닥 각 120 mm 3개 또는 140 mm 2개 / 후면 120·140 mm 1개 / 바닥 팬 두께 최대 32 mm",
+          "label": "팬 장착 위치"
+        },
+        {
+          "key": "psuLength",
+          "value": "235 mm",
+          "label": "최대 PSU 길이"
+        },
+        {
+          "key": "frontIo",
+          "value": "USB-C 3.2 Gen 2 1개 · USB-A 3.2 Gen 1 2개 · 오디오/마이크 콤보 1개",
+          "label": "전면 단자"
+        },
+        {
+          "key": "caseDisplay",
+          "value": "14.9인치 IPS · 682 × 2560 · 60 Hz · 10점 멀티터치",
+          "label": "내장 터치 화면"
+        },
+        {
+          "key": "displayConnections",
+          "value": "USB 2.0 헤더 · SATA 전원 · DisplayPort",
+          "label": "화면 연결"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000006804",
+      "expectedName": "HYTE Y70 (스트로베리 밀크)",
+      "checkedOn": "2026-12-06",
+      "headline": "HYTE Y70 스트로베리 밀크 듀얼 챔버 케이스입니다. 파노라마 강화유리와 기본 제공 PCIe 4.0 x16 라이저로 그래픽카드를 세로로 배치할 수 있습니다.",
+      "advantage": "길이 422 mm·두께 105 mm까지의 그래픽카드를 지원하고, 상단과 측면에 360 mm 라디에이터를 장착할 수 있습니다.",
+      "caution": "책상이나 선반에 폭 320 mm 공간을 확보하세요. 바닥 팬 두께는 32 mm까지이며, 측면 라디에이터를 장착할 때는 부품과 배선 간섭을 확인하세요.",
+      "source": "https://hyte.com/store/y70/cs-hyte-y70-sm",
+      "manufacturerPartNumber": "CS-HYTE-Y70-SM",
+      "facts": [
+        {
+          "key": "color",
+          "value": "스트로베리 밀크",
+          "label": "색상"
+        },
+        {
+          "key": "caseDimensions",
+          "value": "470 × 320 × 470 mm",
+          "label": "외형 크기"
+        },
+        {
+          "key": "motherboardSupport",
+          "value": "E-ATX · ATX · microATX · Mini-ITX",
+          "label": "지원 메인보드"
+        },
+        {
+          "key": "gpuLength",
+          "value": "422 mm",
+          "label": "제조사 표기 최대 GPU 길이"
+        },
+        {
+          "key": "gpuThickness",
+          "value": "105 mm · 최대 4슬롯 수직 장착",
+          "label": "최대 GPU 두께"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "180 mm",
+          "label": "최대 CPU 쿨러 높이"
+        },
+        {
+          "key": "radiatorSupport",
+          "value": "상단 360 mm·두께 최대 68 mm / 측면 360 mm·두께 최대 125 mm",
+          "label": "라디에이터"
+        },
+        {
+          "key": "riserCable",
+          "value": "PCIe 4.0 x16 라이저 케이블 기본 제공",
+          "label": "그래픽카드 라이저"
+        },
+        {
+          "key": "dustFilters",
+          "value": "상단·측면·바닥",
+          "label": "먼지 필터"
+        },
+        {
+          "key": "fanMounts",
+          "value": "상단·측면·바닥 각 120 mm 3개 또는 140 mm 2개 / 후면 120·140 mm 1개 / 바닥 팬 두께 최대 32 mm",
+          "label": "팬 장착 위치"
+        },
+        {
+          "key": "psuLength",
+          "value": "235 mm",
+          "label": "최대 PSU 길이"
+        },
+        {
+          "key": "frontIo",
+          "value": "USB-C 3.2 Gen 2 1개 · USB-A 3.2 Gen 1 2개 · 오디오/마이크 콤보 1개",
+          "label": "전면 단자"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007795",
+      "expectedName": "써멀라이트 TL-M10W VISION (화이트)",
+      "checkedOn": "2026-12-06",
+      "headline": "써멀라이트 TL-M10W VISION 화이트는 microATX와 Mini-ITX 보드를 장착하는 강화유리 케이스입니다. 9.16인치 LCD를 내장합니다.",
+      "advantage": "상단 360 mm 수랭, 높이 185 mm 공랭, 길이 360 mm 그래픽카드를 지원합니다.",
+      "caution": "기본 팬은 0개입니다. 측면·후면 등 팬을 별도로 구성하세요. LCD용 내부 USB 2.0 9핀 헤더도 필요합니다.",
+      "source": "https://www.thermalright.com/product/tl-m10w-vision/",
+      "facts": [
+        {
+          "key": "caseModel",
+          "value": "TL-M10W VISION",
+          "label": "제조사 모델명"
+        },
+        {
+          "key": "caseDimensions",
+          "value": "476 × 230 × 450 mm",
+          "label": "외형 크기"
+        },
+        {
+          "key": "motherboardSupport",
+          "value": "microATX · Mini-ITX",
+          "label": "지원 메인보드"
+        },
+        {
+          "key": "gpuLength",
+          "value": "360 mm",
+          "label": "제조사 표기 최대 GPU 길이"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "185 mm",
+          "label": "최대 CPU 쿨러 높이"
+        },
+        {
+          "key": "radiatorSupport",
+          "value": "상단 120·140·240·280·360 mm / 후면 120 mm",
+          "label": "라디에이터"
+        },
+        {
+          "key": "includedFans",
+          "value": "0개",
+          "label": "기본 팬 수"
+        },
+        {
+          "key": "fanMounts",
+          "value": "상단 120 mm 3개 또는 140 mm 2개 / 측면·파워 가림막 각 120 mm 3개 / 후면 120 mm 1개",
+          "label": "팬 장착 위치"
+        },
+        {
+          "key": "frontIo",
+          "value": "USB 3.0 2개 · USB Type-C 1개 · 오디오/마이크 1개",
+          "label": "전면 단자"
+        },
+        {
+          "key": "psuFormFactor",
+          "value": "ATX",
+          "label": "지원 파워 규격"
+        },
+        {
+          "key": "caseDisplay",
+          "value": "9.16인치 LCD · 1920 × 462",
+          "label": "내장 화면"
+        },
+        {
+          "key": "displayConnections",
+          "value": "내부 USB 2.0 9핀",
+          "label": "화면 연결"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007797",
+      "expectedName": "써멀라이트 TL-M10W (화이트)",
+      "checkedOn": "2026-12-06",
+      "headline": "써멀라이트 TL-M10W 화이트는 microATX와 Mini-ITX 보드를 장착하는 강화유리 케이스입니다.",
+      "advantage": "상단 360 mm 수랭, 높이 185 mm 공랭, 길이 360 mm 그래픽카드를 지원합니다.",
+      "caution": "기본 팬은 0개입니다. 측면·후면 등 팬을 별도로 구성하세요.",
+      "source": "https://www.thermalright.com/product/tl-m10w/",
+      "facts": [
+        {
+          "key": "caseModel",
+          "value": "TL-M10W",
+          "label": "제조사 모델명"
+        },
+        {
+          "key": "caseDimensions",
+          "value": "476 × 230 × 450 mm",
+          "label": "외형 크기"
+        },
+        {
+          "key": "motherboardSupport",
+          "value": "microATX · Mini-ITX",
+          "label": "지원 메인보드"
+        },
+        {
+          "key": "gpuLength",
+          "value": "360 mm",
+          "label": "제조사 표기 최대 GPU 길이"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "185 mm",
+          "label": "최대 CPU 쿨러 높이"
+        },
+        {
+          "key": "radiatorSupport",
+          "value": "상단 120·140·240·280·360 mm / 후면 120 mm",
+          "label": "라디에이터"
+        },
+        {
+          "key": "includedFans",
+          "value": "0개",
+          "label": "기본 팬 수"
+        },
+        {
+          "key": "fanMounts",
+          "value": "상단 120 mm 3개 또는 140 mm 2개 / 측면·파워 가림막 각 120 mm 3개 / 후면 120 mm 1개",
+          "label": "팬 장착 위치"
+        },
+        {
+          "key": "frontIo",
+          "value": "USB 3.0 2개 · USB Type-C 1개 · 오디오/마이크 1개",
+          "label": "전면 단자"
+        },
+        {
+          "key": "psuFormFactor",
+          "value": "ATX",
+          "label": "지원 파워 규격"
+        }
+      ]
     }
   ]
 }

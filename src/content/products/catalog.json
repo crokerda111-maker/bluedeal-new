@@ -10876,7 +10876,7 @@
           "value": "E-ATX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/store/y70/cs-hyte-y70-sm",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70-br",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -10886,7 +10886,7 @@
           "value": "ATX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/store/y70/cs-hyte-y70-sm",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70-br",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -10896,7 +10896,7 @@
           "value": "microATX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/store/y70/cs-hyte-y70-sm",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70-br",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -10906,7 +10906,7 @@
           "value": "Mini-ITX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/store/y70/cs-hyte-y70-sm",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70-br",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -10916,7 +10916,7 @@
           "value": "422",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/store/y70/cs-hyte-y70-sm",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70-br",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -10926,7 +10926,7 @@
           "value": "미들타워",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/store/y70/cs-hyte-y70-sm",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70-br",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -10941,7 +10941,7 @@
         },
         {
           "label": "해당 모델 제조사 공식 사양",
-          "url": "https://hyte.com/store/y70/cs-hyte-y70-sm",
+          "url": "https://hyte.com/store/y70/cs-hyte-y70-br",
           "observedAt": "2026-11-22T00:00:00+09:00",
           "kind": "manufacturer-specifications"
         }
@@ -11570,7 +11570,7 @@
           "value": "E-ATX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-rb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11580,7 +11580,7 @@
           "value": "ATX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-rb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11590,7 +11590,7 @@
           "value": "microATX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-rb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11600,7 +11600,7 @@
           "value": "Mini-ITX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-rb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11610,7 +11610,7 @@
           "value": "422",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-rb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11620,7 +11620,7 @@
           "value": "미들타워",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-rb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11635,7 +11635,7 @@
         },
         {
           "label": "해당 모델 제조사 공식 사양",
-          "url": "https://hyte.com/y70touch",
+          "url": "https://hyte.com/store/y70/cs-hyte-y70tti-rb",
           "observedAt": "2026-11-22T00:00:00+09:00",
           "kind": "manufacturer-specifications"
         }
@@ -11656,8 +11656,15 @@
       "listObservedAt": null,
       "strengths": [],
       "issues": [],
-      "reviewSummary": null,
-      "reviewSources": [],
+      "reviewSummary": "MP1st가 블랙 체리 케이스와 터치 화면으로 조립했습니다. 케이블 채널과 작업 공간은 넉넉했다고 평가했고, 바닥에 서로 연결하는 120 mm 팬 3개를 넣을 때는 장착 순서와 커넥터 공간이 까다로웠다고 설명했습니다. 조립기에서 사용한 별도 팬 구성의 온도는 기본 구성의 실측 점수에 반영하지 않습니다.",
+      "reviewSources": [
+        {
+          "label": "MP1st · 블랙 체리 케이스와 터치 화면 조립기",
+          "url": "https://mp1st.com/news/hyte-y70-touch-infinite-case-review-what-dreams-are-made-of",
+          "observedAt": "2026-12-06T21:23:00+09:00",
+          "kind": "independent-review"
+        }
+      ],
       "listings": [
         {
           "id": "retail-seorin-1000006395",
@@ -11709,7 +11716,7 @@
           "value": "E-ATX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-bb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11719,7 +11726,7 @@
           "value": "ATX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-bb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11729,7 +11736,7 @@
           "value": "microATX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-bb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11739,7 +11746,7 @@
           "value": "Mini-ITX",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-bb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11749,7 +11756,7 @@
           "value": "422",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-bb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11759,7 +11766,7 @@
           "value": "미들타워",
           "source": {
             "label": "해당 모델 제조사 공식 사양",
-            "url": "https://hyte.com/y70touch",
+            "url": "https://hyte.com/store/y70/cs-hyte-y70tti-bb",
             "observedAt": "2026-11-22T00:00:00+09:00",
             "kind": "manufacturer-specifications"
           }
@@ -11774,7 +11781,7 @@
         },
         {
           "label": "해당 모델 제조사 공식 사양",
-          "url": "https://hyte.com/y70touch",
+          "url": "https://hyte.com/store/y70/cs-hyte-y70tti-bb",
           "observedAt": "2026-11-22T00:00:00+09:00",
           "kind": "manufacturer-specifications"
         }
