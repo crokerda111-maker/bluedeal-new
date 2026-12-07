@@ -383,6 +383,16 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     announceOn: "2026-12-02",
   },
   {
+    id: "naver-holiday-plus-sale-2026",
+    store: "네이버",
+    title: "네이버 홀리데이+세일",
+    description: "행사 기간에 네이버 PC 메인 쇼핑 영역의 ‘홀리데이+세일’ 탭에서 참여 상품을 볼 수 있습니다. 상품별 할인과 쿠폰 조건은 구매 전에 확인하세요.",
+    officialUrl: "https://ads.naver.com/notice/35824?categoryId=226&page=1&searchValue=",
+    startsOn: "2026-12-10",
+    endsOn: "2026-12-24",
+    announceOn: "2026-12-03",
+  },
+  {
     id: "steam-winter-sale-2026",
     store: "스팀",
     title: "스팀 2026 겨울 할인",
