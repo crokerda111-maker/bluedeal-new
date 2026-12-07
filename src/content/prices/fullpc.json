@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-07T23:18:04+09:00",
-  "generatedAt": "2026-12-07T14:18:04.000Z",
+  "updatedAt": "2026-12-08T03:18:24+09:00",
+  "generatedAt": "2026-12-07T18:18:24.000Z",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4577318097-offer",
@@ -2082,6 +2082,26 @@
       "cardPrice": 1538500,
       "cardNote": "12월 다운로드 쿠폰과 롯데 또는 삼성 대상 카드 즉시할인 170,950원을 합산한 표시가입니다. 결제 단계에서 즉시할인 선택이 필요하며 간편결제 및 일부 카드는 제외됩니다.",
       "cardRequiresCoupon": true
+    },
+    {
+      "id": "reviewed-fullpc-11st-8261504739-offer",
+      "name": "넥스피씨 G335 · 9700X · RTX 5070 Ti · 32GB · 1TB 블랙 완본체",
+      "spec": "G335 · N30 PLUS 블랙 · DDR5-5600 16GB × 2 · NVMe 1TB · Windows 별매",
+      "source": "11번가",
+      "seller": "넥스피씨",
+      "goCode": "2BqYNcRgc4V4-g4C",
+      "price": 3949000,
+      "shippingFee": 0,
+      "shippingNote": "로젠택배 기본 무료 · 제주·도서산간은 각각 5,000원 추가 표시",
+      "priceNote": "수량 1대 케이스1 N30 PLUS 블랙 가격입니다. 회원 적립·무이자 할부는 결제 금액에서 차감하지 않았습니다.",
+      "officialUrl": null,
+      "checkedAt": "2026-12-08T03:18:24+09:00",
+      "updatedAt": "2026-12-08T03:18:24+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-08T03:18:24+09:00",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null
     }
   ]
 }

@@ -5523,5 +5523,89 @@
     "priceOption": "EV_A75F-N56T-B5G · Apacer DDR5-5600 CL46 총 16GB · ZOTAC RTX 5060 Ti 8GB Twin Edge OC · 타무즈 M740Q 512GB · Windows 미설치",
     "comparisonStatus": "동일한 부품 8종의 당일 배송 포함 개별 구매가가 확인되면 가격 점수를 계산합니다.",
     "verdict": "ZOTAC Twin Edge OC 8GB와 전면 메시·기본 팬 3개를 갖춘 3RSYS R370 RGB가 부품표에 명시됩니다. 대형 게임 여러 개를 설치한다면 처음부터 큰 NVMe를 고르거나 SSD 교체 및 SATA 추가 비용을 비교하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-11st-8261504739",
+    "condition": "넥스피씨 G335 · 11번가 케이스1 N30 PLUS 블랙 기본 옵션",
+    "checkedOn": "2026-12-08",
+    "sellerUrl": "https://www.11st.co.kr/products/8261504739",
+    "partsUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711114",
+    "gpuSource": "https://www.nvidia.com/ko-kr/geforce/graphics-cards/50-series/rtx-5070-family/",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9700X",
+      "gpu": "GeForce RTX 5070 Ti 16GB",
+      "board": "MSI PRO B650M-A WIFI",
+      "ram": "DDR5-5600 32GB (16GB × 2)",
+      "storage": "M.2 NVMe 1TB",
+      "psu": "Segotep GM850W 80PLUS Gold 블랙 850W",
+      "cooler": "Thermalright Peerless Assassin 120 SE",
+      "case": "잘만 N30 백사십 PLUS 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개 · PCIe 4.0 M.2 2개 · 2.5GbE",
+        "url": "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "DDR5-5600 16GB 두 장",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711114"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "NVMe 1TB · 품번 미표기",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711114"
+      },
+      "psu": {
+        "results": [
+          null,
+          null,
+          true
+        ],
+        "fact": "Segotep 850W Gold 판매처 표기 · 리비전 미표기",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711114"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 · 듀얼타워 · 6mm 히트파이프 6개",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se/"
+      },
+      "case": {
+        "results": [
+          null,
+          false
+        ],
+        "fact": "전면 강화유리 어항형 · 본체 출고 팬 수는 판매처 확인",
+        "url": "https://www.zalman.com/KO/Board/NewsDetail.do?seq=711"
+      }
+    },
+    "notes": [
+      "넥스피씨 G335 자체몰의 기본 부품표와 그 페이지에서 연결된 11번가 블랙 옵션을 대조했습니다.",
+      "판매처 부품표는 RTX 5070 Ti 16GB와 NVMe 1TB 용량을 명시합니다. 그래픽카드 제조사·SSD 품번·파워 리비전은 결제 전에 판매자에게 확인하세요.",
+      "Windows는 별매입니다. 넥스피씨 자체몰은 정상 사용 중 하드웨어 1년 무상 입고 A/S를 안내합니다. 11번가 주문의 적용 범위는 판매자에게 확인하세요."
+    ],
+    "priceOption": "G335 · N30 PLUS 블랙 · DDR5-5600 16GB × 2 · NVMe 1TB · Windows 별매",
+    "purchaseTerms": {
+      "os": "Windows 별매",
+      "warranty": "넥스피씨 자체몰 공통 규정상 하드웨어 1년 무상 입고 A/S · 11번가 주문 적용 범위 판매자 확인",
+      "source": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711114"
+    },
+    "comparisonStatus": "출고 SSD 품번과 그래픽카드 세부 모델을 확인해야 동일 부품의 개별 구매 비용을 합산할 수 있습니다.",
+    "verdict": "DDR5 32GB가 두 장으로 구성되고 M.2 슬롯이 두 개라 게임을 여러 개 설치할 때 저장공간을 늘리기 편합니다. 같은 9700X·5070 Ti 완본체끼리 비교할 때는 SSD 품번과 그래픽카드 제조사, Windows 포함 비용을 확인하세요."
   }
 ]

@@ -3735,5 +3735,150 @@
       }
     ],
     "referenceCode": "BD-3775E1D3E6"
+  },
+  {
+    "id": "reviewed-fullpc-11st-8261504739",
+    "name": "넥스피씨 G335 · 9700X · RTX 5070 Ti · 32GB · 1TB 블랙 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "넥스피씨",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "라이젠 7 9700X · RTX 5070 Ti 16GB",
+      "16GB 두 장과 SSD 확장 여유",
+      "Windows 별매"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 7 9700X"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "GeForce RTX 5070 Ti 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "MSI PRO B650M-A WIFI"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "DDR5-5600 32GB (16GB × 2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "M.2 NVMe 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "Segotep GM850W 80PLUS Gold 블랙 850W"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "Thermalright Peerless Assassin 120 SE"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "잘만 N30 백사십 PLUS 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 별매"
+      },
+      {
+        "label": "판매처 공통 보증",
+        "value": "넥스피씨 자체몰 공통 규정상 하드웨어 1년 무상 입고 A/S · 11번가 주문 적용 범위 판매자 확인"
+      }
+    ],
+    "description": "넥스피씨 G335 블랙 기본 구성입니다. 라이젠 7 9700X와 RTX 5070 Ti 16GB, 32GB DDR5를 조합합니다. 무선랜이 포함된 보드와 듀얼타워 공랭을 쓰며 Windows는 별매입니다.",
+    "notes": [
+      "넥스피씨 G335 자체몰의 기본 부품표와 그 페이지에서 연결된 11번가 블랙 옵션을 대조했습니다.",
+      "판매처 부품표는 RTX 5070 Ti 16GB와 NVMe 1TB 용량을 명시합니다. 그래픽카드 제조사·SSD 품번·파워 리비전은 결제 전에 판매자에게 확인하세요.",
+      "Windows는 별매입니다. 넥스피씨 자체몰은 정상 사용 중 하드웨어 1년 무상 입고 A/S를 안내합니다. 11번가 주문의 적용 범위는 판매자에게 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "G335",
+    "sources": [
+      {
+        "label": "11번가 판매가·블랙 옵션·기본 배송",
+        "url": "https://www.11st.co.kr/products/8261504739",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-08T03:18:24+09:00"
+      },
+      {
+        "label": "넥스피씨 G335 부품표와 11번가 판매 연결",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711114",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-08T03:18:24+09:00"
+      },
+      {
+        "label": "MSI PRO B650M-A WIFI 공식 사양",
+        "url": "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-08T03:18:24+09:00"
+      },
+      {
+        "label": "Thermalright Peerless Assassin 120 SE 공식 사양",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se/",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-08T03:18:24+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-08T03:18:24+09:00",
+    "strengths": [
+      {
+        "title": "16GB 두 장과 SSD 확장 여유",
+        "detail": "기본 32GB는 16GB 두 장으로 구성합니다. MSI 보드는 DDR5 슬롯 네 개와 PCIe 4.0 M.2 슬롯 두 개를 제공합니다.",
+        "conditions": "G335 N30 PLUS 블랙 기본 구성",
+        "sources": [
+          {
+            "label": "넥스피씨 G335 부품표와 11번가 판매 연결",
+            "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711114",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-08T03:18:24+09:00"
+          },
+          {
+            "label": "MSI PRO B650M-A WIFI 공식 사양",
+            "url": "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification",
+            "kind": "manufacturer-specification",
+            "observedAt": "2026-12-08T03:18:24+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "그래픽카드·SSD 세부 모델 확인",
+        "summary": "판매처 부품표는 RTX 5070 Ti 16GB와 NVMe 1TB 용량을 명시합니다. 그래픽카드 제조사·SSD 품번·파워 리비전은 결제 전에 판매자에게 확인하세요.",
+        "conditions": "G335 기본 구성",
+        "action": "주문 전 그래픽카드 제조사, SSD 품번과 보증 범위를 문의하세요.",
+        "sources": [
+          {
+            "label": "넥스피씨 G335 부품표와 11번가 판매 연결",
+            "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711114",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-08T03:18:24+09:00"
+          },
+          {
+            "label": "11번가 판매가·블랙 옵션·기본 배송",
+            "url": "https://www.11st.co.kr/products/8261504739",
+            "kind": "retailer-listing",
+            "observedAt": "2026-12-08T03:18:24+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-11st-8261504739-offer",
+        "merchant": "11번가",
+        "seller": "넥스피씨",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8261504739-offer"
+      }
+    ],
+    "referenceCode": "BD-6662C086E1"
   }
 ]

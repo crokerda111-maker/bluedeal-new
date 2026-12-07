@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-07",
+  "checkedOn": "2026-12-08",
   "parts": [
     {
       "slot": "storage",
@@ -6711,6 +6711,23 @@
           "https://3rsys.com/shop/item.php?it_id=1758587790"
         ]
       }
+    },
+    {
+      "slot": "board",
+      "names": [
+        "MSI PRO B650M-A WIFI"
+      ],
+      "facts": {
+        "메모리·저장장치": [
+          "DDR5 4슬롯, Ryzen 9000 사용 시 CPU 연결 PCIe 4.0 ×4 M.2 두 개입니다.",
+          "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification"
+        ],
+        "네트워크": [
+          "2.5GbE와 Wi-Fi 6E를 지원합니다.",
+          "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification"
+        ]
+      },
+      "attention": "공식 매뉴얼의 M.2_2 사용 제한은 Ryzen 8500·8300 계열에 해당합니다."
     }
   ]
 }
