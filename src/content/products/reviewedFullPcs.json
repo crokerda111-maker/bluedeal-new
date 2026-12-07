@@ -3189,5 +3189,261 @@
       }
     ],
     "referenceCode": "BD-FC75A2EFC1"
+  },
+  {
+    "id": "reviewed-fullpc-himart-0044776488",
+    "name": "STCOM STAI-V106 · 7500F · RTX 5060 Ti 8GB · 16GB · 512GB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "STCOM",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 5 7500F · NVIDIA GeForce RTX 5060 Ti 8GB",
+      "DDR5 16GB · NVMe 512GB · Windows 미설치",
+      "판매처 기준 하드웨어 1년 무상 A/S"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 7500F"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "NVIDIA GeForce RTX 5060 Ti 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "AMD A620 칩셋"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "DDR5 총 16GB"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "M.2 NVMe 512GB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "정격 700W"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "공랭 쿨러"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "RGB 강화유리"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미설치"
+      }
+    ],
+    "description": "라이젠 5 7500F와 RTX 5060 Ti 8GB를 조합한 조립 PC입니다. 기본 메모리는 DDR5 16GB, SSD는 NVMe 512GB이며 Windows는 설치되지 않습니다.",
+    "notes": [
+      "판매처 기준 하드웨어 1년 무상·5년 유상 A/S입니다. 센터 방문 또는 택배 접수이며 출장 서비스는 제공하지 않습니다.",
+      "램 장수, 그래픽카드 제조사와 보드·SSD·파워·쿨러·케이스 품번은 주문 전에 확인하세요. 판매처는 구성 부품이 변경될 수 있다고 안내합니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "STAI-V106",
+    "sources": [
+      {
+        "label": "롯데하이마트 기본가·배송·할인 조건",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0044776488",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-07T19:20:53+09:00"
+      },
+      {
+        "label": "STCOM 기본 부품표와 A/S 안내",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0044776488",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-07T19:20:53+09:00"
+      },
+      {
+        "label": "NVIDIA RTX 5060 Ti 공식 사양",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-07T19:20:53+09:00"
+      },
+      {
+        "label": "AMD Ryzen 5 7500F 공식 사양",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500f.html",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-07T19:20:53+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-07T19:20:53+09:00",
+    "strengths": [
+      {
+        "title": "기본 메모리 16GB 및 SSD 512GB",
+        "detail": "기본가를 낮춘 16GB·512GB 구성입니다.",
+        "conditions": "STAI-V106 판매처 기본 구성",
+        "sources": [
+          {
+            "label": "STCOM 기본 부품표와 A/S 안내",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0044776488",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T19:20:53+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "사용할 게임과 작업에 맞는 용량 확인",
+        "summary": "게임과 방송·브라우저를 함께 켜면 메모리가 부족할 수 있습니다. 대형 게임을 여러 개 설치한다면 512GB 저장 공간과 추가 SSD 비용을 확인하세요.",
+        "conditions": "STAI-V106 판매처 기본 구성",
+        "action": "램 장수와 저장장치 확장 슬롯은 주문 전에 확인하세요.",
+        "sources": [
+          {
+            "label": "STCOM 기본 부품표와 A/S 안내",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0044776488",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T19:20:53+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-himart-0044776488-offer",
+        "merchant": "롯데하이마트",
+        "seller": "에스티컴퓨터",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0044776488-offer"
+      }
+    ],
+    "referenceCode": "BD-1FEB24F683"
+  },
+  {
+    "id": "reviewed-fullpc-himart-0065802794",
+    "name": "STCOM STAI-V227 · 7500F · RTX 5060 Ti 8GB · 32GB · 2TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "STCOM",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 5 7500F · NVIDIA GeForce RTX 5060 Ti 8GB",
+      "DDR5 32GB · NVMe 2TB · Windows 미설치",
+      "판매처 기준 하드웨어 1년 무상 A/S"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 7500F"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "NVIDIA GeForce RTX 5060 Ti 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "AMD A620 칩셋"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "DDR5 총 32GB"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "M.2 NVMe 2TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "정격 700W"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "공랭 쿨러"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "RGB 강화유리"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미설치"
+      }
+    ],
+    "description": "라이젠 5 7500F와 RTX 5060 Ti 8GB를 조합한 조립 PC입니다. 기본 메모리는 DDR5 32GB, SSD는 NVMe 2TB이며 Windows는 설치되지 않습니다.",
+    "notes": [
+      "판매처 기준 하드웨어 1년 무상·5년 유상 A/S입니다. 센터 방문 또는 택배 접수이며 출장 서비스는 제공하지 않습니다.",
+      "램 장수, 그래픽카드 제조사와 보드·SSD·파워·쿨러·케이스 품번은 주문 전에 확인하세요. 판매처는 구성 부품이 변경될 수 있다고 안내합니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "STAI-V227",
+    "sources": [
+      {
+        "label": "롯데하이마트 기본가·배송·할인 조건",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0065802794",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-07T19:20:52+09:00"
+      },
+      {
+        "label": "STCOM 기본 부품표와 A/S 안내",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0065802794",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-07T19:20:52+09:00"
+      },
+      {
+        "label": "NVIDIA RTX 5060 Ti 공식 사양",
+        "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-07T19:20:52+09:00"
+      },
+      {
+        "label": "AMD Ryzen 5 7500F 공식 사양",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7500f.html",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-07T19:20:52+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-07T19:20:52+09:00",
+    "strengths": [
+      {
+        "title": "기본 메모리 32GB 및 SSD 2TB",
+        "detail": "기본 램 32GB와 SSD 2TB라 여러 프로그램을 동시에 쓰거나 대형 게임을 여러 개 설치할 때 여유가 있습니다.",
+        "conditions": "STAI-V227 판매처 기본 구성",
+        "sources": [
+          {
+            "label": "STCOM 기본 부품표와 A/S 안내",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0065802794",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T19:20:52+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "사용할 게임과 작업에 맞는 용량 확인",
+        "summary": "고해상도 텍스처를 쓸 계획이라면 RTX 5060 Ti의 8GB VRAM이 원하는 게임 옵션에 충분한지 확인하세요.",
+        "conditions": "STAI-V227 판매처 기본 구성",
+        "action": "램 장수와 저장장치 확장 슬롯은 주문 전에 확인하세요.",
+        "sources": [
+          {
+            "label": "STCOM 기본 부품표와 A/S 안내",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0065802794",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T19:20:52+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-himart-0065802794-offer",
+        "merchant": "롯데하이마트",
+        "seller": "에스티컴퓨터",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0065802794-offer"
+      }
+    ],
+    "referenceCode": "BD-37266737E2"
   }
 ]

@@ -376,5 +376,19 @@
     "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0040275192",
     "sourceLabel": "롯데하이마트",
     "imageSource": "https://static1.e-himart.co.kr/contents/goods/00/40/27/51/92/0040275192__STAI-V80__M_220_220.jpg"
+  },
+  "reviewed-fullpc-himart-0044776488": {
+    "src": "https://static2.e-himart.co.kr/contents/goods/00/44/77/64/88/0044776488__STAI-V106__M_220_220.jpg",
+    "alt": "STCOM STAI-V106 판매처 제공 완본체 이미지",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0044776488",
+    "sourceLabel": "롯데하이마트",
+    "imageSource": "https://static2.e-himart.co.kr/contents/goods/00/44/77/64/88/0044776488__STAI-V106__M_220_220.jpg"
+  },
+  "reviewed-fullpc-himart-0065802794": {
+    "src": "https://static2.e-himart.co.kr/contents/goods/00/65/80/27/94/0065802794__STAI-V227__M_220_220.jpg",
+    "alt": "STCOM STAI-V227 판매처 제공 완본체 이미지",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0065802794",
+    "sourceLabel": "롯데하이마트",
+    "imageSource": "https://static2.e-himart.co.kr/contents/goods/00/65/80/27/94/0065802794__STAI-V227__M_220_220.jpg"
   }
 }
