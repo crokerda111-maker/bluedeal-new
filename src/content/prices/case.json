@@ -1,13 +1,13 @@
 {
   "category": "case",
-  "updatedAt": "2026-12-07T00:27:22.039560+00:00",
-  "generatedAt": "2026-12-07T00:30:56.038Z",
+  "updatedAt": "2026-12-07T13:19:28+09:00",
+  "generatedAt": "2026-12-07T04:24:28.912Z",
   "items": [
     {
       "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer-compuzone-1377849",
       "name": "1STPlayer 와칠 WA7-K RGB 블랙",
       "spec": "케이스 단품 · [1STPlayer] 와칠 WA7-K RGB [미들타워] [블랙] · 수량1 · PSU·PC 부품 미포함 여부와 기본팬·구성품·보증 확인",
-      "price": 44800,
+      "price": 44700,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -18,10 +18,10 @@
       "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
       "priceNote": "컴퓨존 와칠 WA7-K RGB 블랙 수량 1의 일반 주문 표시가입니다. 수량 1 주문은 토스페이 대상 카드 할인 기준인 80만원 미만입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-06T09:14:37+09:00",
-      "updatedAt": "2026-12-06T09:14:37+09:00",
+      "checkedAt": "2026-12-07T13:19:22+09:00",
+      "updatedAt": "2026-12-07T13:19:22+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-06T09:14:37+09:00"
+      "availabilityCheckedAt": "2026-12-07T13:19:22+09:00"
     },
     {
       "id": "retail-seorin-1000009072",
@@ -338,10 +338,10 @@
       "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
       "priceNote": "컴퓨존 FLOATRON F1 ARGB 블랙 수량 1의 일반 주문 표시가입니다. 수량 1 주문은 토스페이 대상 카드 할인 기준인 80만원 미만입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-06T09:14:43+09:00",
-      "updatedAt": "2026-12-06T09:14:43+09:00",
+      "checkedAt": "2026-12-07T13:19:28+09:00",
+      "updatedAt": "2026-12-07T13:19:28+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-06T09:14:43+09:00"
+      "availabilityCheckedAt": "2026-12-07T13:19:28+09:00"
     },
     {
       "id": "retail-seorin-1000009065",
@@ -718,10 +718,10 @@
       "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
       "priceNote": "컴퓨존 PHANTEKS EX5 블랙 수량 1의 일반 주문 표시가입니다. 수량 1 주문은 토스페이 대상 카드 할인 기준인 80만원 미만입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-06T09:14:40+09:00",
-      "updatedAt": "2026-12-06T09:14:40+09:00",
+      "checkedAt": "2026-12-07T13:19:25+09:00",
+      "updatedAt": "2026-12-07T13:19:25+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-06T09:14:40+09:00"
+      "availabilityCheckedAt": "2026-12-07T13:19:25+09:00"
     },
     {
       "id": "retail-seorin-1000008066",

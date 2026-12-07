@@ -6226,6 +6226,443 @@
           "value": "측면 360 mm 역방향 팬 모듈 1개 · 후면 120 mm 팬 1개"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000008944",
+      "expectedName": "ARCTIC Alpine 17 CO 서린",
+      "checkedOn": "2026-12-07",
+      "headline": "인텔 LGA1851·LGA1700용 92mm PWM 다운플로우 공랭 쿨러입니다.",
+      "advantage": "설치 높이 66.25mm로 높이 제한이 있는 소형 케이스에서 검토할 수 있습니다. 팬은 듀얼 볼 베어링 방식이고 MX-4가 미리 도포돼 있습니다.",
+      "caution": "히트파이프 타워 대신 방사형 알루미늄 방열판을 씁니다. 장시간 고부하에 쓸 경우 CPU 전력 설정과 케이스 안의 냉각 성능을 따로 확인하세요.",
+      "source": "https://www.arctic.de/media/40/4d/5a/1690270250/Spec_Sheet_Alpine_17_CO_DE.pdf",
+      "manufacturerPartNumber": "ACALP00041A",
+      "facts": [
+        {
+          "key": "socketList",
+          "label": "지원 소켓",
+          "value": "Intel LGA1851 · LGA1700"
+        },
+        {
+          "key": "coolerDesign",
+          "label": "방열판 구조",
+          "value": "방사형 알루미늄"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "0개"
+        },
+        {
+          "key": "installedHeight",
+          "label": "실제 장착 높이",
+          "value": "66.25 mm"
+        },
+        {
+          "key": "dimensions",
+          "label": "제품 외형",
+          "value": "95 × 95 × 78.8 mm"
+        },
+        {
+          "key": "fanSize",
+          "label": "팬 임펠러 지름",
+          "value": "92 mm"
+        },
+        {
+          "key": "fanSpeed",
+          "label": "팬 회전수",
+          "value": "250–2,700 RPM"
+        },
+        {
+          "key": "fanControl",
+          "label": "팬 연결·제어",
+          "value": "4핀 PWM"
+        },
+        {
+          "key": "bearing",
+          "label": "팬 베어링",
+          "value": "듀얼 볼 베어링"
+        },
+        {
+          "key": "noiseRating",
+          "label": "제조사 소음 표기",
+          "value": "0.3 sone"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 제한적 보증 표기",
+          "value": "6년"
+        },
+        {
+          "key": "thermalPaste",
+          "label": "써멀 컴파운드",
+          "value": "MX-4 사전 도포"
+        },
+        {
+          "key": "ean",
+          "label": "제조사 표기 EAN",
+          "value": "4895213703901"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009061",
+      "expectedName": "포뮬라 브이라인 Crystal Z4M PLUS (화이트)",
+      "checkedOn": "2026-12-07",
+      "headline": "측면·후면·하단에 120mm ARGB 팬 6개가 기본인 화이트 microATX 케이스입니다.",
+      "advantage": "GPU 최대 415mm와 상단 360mm 라디에이터를 지원합니다. 하단 팬은 케이스 아래쪽 타공부로 공기를 끌어옵니다.",
+      "caution": "microATX·Mini-ITX 보드용입니다. 공랭 쿨러의 높이는 160mm 이내여야 하며, 라디에이터와 팬을 함께 달 때는 메인보드 방열판과의 간격을 확인하세요.",
+      "source": "https://www.formulav-line.com/production/crystal-z4m-z4m-plus/",
+      "facts": [
+        {
+          "key": "color",
+          "label": "색상",
+          "value": "화이트"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "크기 (너비 × 깊이 × 높이)",
+          "value": "274 × 439 × 370 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "microATX · Mini-ITX"
+        },
+        {
+          "key": "frontPanel",
+          "label": "전면 재질",
+          "value": "ABS 플라스틱 · 강화유리"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "415 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 공랭 쿨러 높이",
+          "value": "160 mm"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "6개"
+        },
+        {
+          "key": "includedFanLayout",
+          "label": "기본 팬 구성",
+          "value": "120 mm ARGB · 우측 2개 · 후면 1개 · 하단 3개"
+        },
+        {
+          "key": "airIntake",
+          "label": "하단 흡기",
+          "value": "하단 경사부 타공"
+        },
+        {
+          "key": "radSupport",
+          "label": "상단 라디에이터",
+          "value": "최대 360 mm"
+        },
+        {
+          "key": "frontIo",
+          "label": "외부 단자",
+          "value": "USB-C 20Gbps 1개 · USB 3.0 1개 · HD 오디오"
+        },
+        {
+          "key": "ean",
+          "label": "제조사 표기 EAN",
+          "value": "4711401669159"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009062",
+      "expectedName": "포뮬라 브이라인 Crystal Z4M PLUS (블랙)",
+      "checkedOn": "2026-12-07",
+      "headline": "측면·후면·하단에 120mm ARGB 팬 6개가 기본인 블랙 microATX 케이스입니다.",
+      "advantage": "GPU 최대 415mm와 상단 360mm 라디에이터를 지원합니다. 하단 팬은 케이스 아래쪽 타공부로 공기를 끌어옵니다.",
+      "caution": "microATX·Mini-ITX 보드용입니다. 공랭 쿨러의 높이는 160mm 이내여야 하며, 라디에이터와 팬을 함께 달 때는 메인보드 방열판과의 간격을 확인하세요.",
+      "source": "https://www.formulav-line.com/production/crystal-z4m-z4m-plus/",
+      "facts": [
+        {
+          "key": "color",
+          "label": "색상",
+          "value": "블랙"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "크기 (너비 × 깊이 × 높이)",
+          "value": "274 × 439 × 370 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "microATX · Mini-ITX"
+        },
+        {
+          "key": "frontPanel",
+          "label": "전면 재질",
+          "value": "ABS 플라스틱 · 강화유리"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "415 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 공랭 쿨러 높이",
+          "value": "160 mm"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "6개"
+        },
+        {
+          "key": "includedFanLayout",
+          "label": "기본 팬 구성",
+          "value": "120 mm ARGB · 우측 2개 · 후면 1개 · 하단 3개"
+        },
+        {
+          "key": "airIntake",
+          "label": "하단 흡기",
+          "value": "하단 경사부 타공"
+        },
+        {
+          "key": "radSupport",
+          "label": "상단 라디에이터",
+          "value": "최대 360 mm"
+        },
+        {
+          "key": "frontIo",
+          "label": "외부 단자",
+          "value": "USB-C 20Gbps 1개 · USB 3.0 1개 · HD 오디오"
+        },
+        {
+          "key": "ean",
+          "label": "제조사 표기 EAN",
+          "value": "4711401669135"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009063",
+      "expectedName": "포뮬라 브이라인 Crystal Z3 PLUS (화이트)",
+      "checkedOn": "2026-12-07",
+      "headline": "PA2 120mm ARGB PWM 팬 3개와 탈착식 하단 브래킷을 갖춘 화이트 ATX 케이스입니다.",
+      "advantage": "그래픽카드는 최대 425mm, 공랭 쿨러는 최대 180mm까지 장착할 수 있습니다. 하단 팬 브래킷과 먼지 필터를 분리할 수 있어 청소하기 편합니다.",
+      "caution": "제조사 표의 파워 장착 한도는 케이블을 포함해 140mm입니다. 커넥터가 길거나 케이블이 뻣뻣한 파워를 쓰면 실제 공간을 확인하세요.",
+      "source": "https://www.formulav-line.com/production/crystal-z3/",
+      "facts": [
+        {
+          "key": "color",
+          "label": "색상",
+          "value": "화이트"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "외형 크기",
+          "value": "465 × 238 × 470 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "ATX · microATX · Mini-ITX"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "425 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 공랭 쿨러 높이",
+          "value": "180 mm"
+        },
+        {
+          "key": "psuLength",
+          "label": "파워 장착 한도",
+          "value": "케이블 포함 140 mm"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "3개"
+        },
+        {
+          "key": "includedFanLayout",
+          "label": "기본 팬 구성",
+          "value": "PA2 120 mm ARGB PWM · 하단 2개 · 후면 1개"
+        },
+        {
+          "key": "airIntake",
+          "label": "하단 흡기",
+          "value": "하단 전면·측면 통풍구 · 탈착식 팬 브래킷"
+        },
+        {
+          "key": "dustFilters",
+          "label": "탈착식 먼지 필터",
+          "value": "상단 · 측면 · 하단"
+        },
+        {
+          "key": "radSupport",
+          "label": "상단 라디에이터",
+          "value": "최대 360 mm"
+        },
+        {
+          "key": "frontIo",
+          "label": "외부 단자",
+          "value": "USB-C 1개 · USB 3.0 1개 · USB 2.0 1개 · HD 오디오"
+        },
+        {
+          "key": "ean",
+          "label": "제조사 표기 EAN",
+          "value": "4711739820017"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009064",
+      "expectedName": "포뮬라 브이라인 Crystal Z3 PLUS (블랙 로즈골드)",
+      "checkedOn": "2026-12-07",
+      "headline": "PA2 120mm ARGB PWM 팬 3개와 탈착식 하단 브래킷을 갖춘 블랙 로즈골드 ATX 케이스입니다.",
+      "advantage": "그래픽카드는 최대 425mm, 공랭 쿨러는 최대 180mm까지 장착할 수 있습니다. 하단 팬 브래킷과 먼지 필터를 분리할 수 있어 청소하기 편합니다.",
+      "caution": "제조사 표의 파워 장착 한도는 케이블을 포함해 140mm입니다. 커넥터가 길거나 케이블이 뻣뻣한 파워를 쓰면 실제 공간을 확인하세요.",
+      "source": "https://www.formulav-line.com/production/crystal-z3/",
+      "facts": [
+        {
+          "key": "color",
+          "label": "색상",
+          "value": "블랙 로즈골드"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "외형 크기",
+          "value": "465 × 238 × 470 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "ATX · microATX · Mini-ITX"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "425 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 공랭 쿨러 높이",
+          "value": "180 mm"
+        },
+        {
+          "key": "psuLength",
+          "label": "파워 장착 한도",
+          "value": "케이블 포함 140 mm"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "3개"
+        },
+        {
+          "key": "includedFanLayout",
+          "label": "기본 팬 구성",
+          "value": "PA2 120 mm ARGB PWM · 하단 2개 · 후면 1개"
+        },
+        {
+          "key": "airIntake",
+          "label": "하단 흡기",
+          "value": "하단 전면·측면 통풍구 · 탈착식 팬 브래킷"
+        },
+        {
+          "key": "dustFilters",
+          "label": "탈착식 먼지 필터",
+          "value": "상단 · 측면 · 하단"
+        },
+        {
+          "key": "radSupport",
+          "label": "상단 라디에이터",
+          "value": "최대 360 mm"
+        },
+        {
+          "key": "frontIo",
+          "label": "외부 단자",
+          "value": "USB-C 1개 · USB 3.0 1개 · USB 2.0 1개 · HD 오디오"
+        },
+        {
+          "key": "ean",
+          "label": "제조사 표기 EAN",
+          "value": "4711739820024"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009065",
+      "expectedName": "포뮬라 브이라인 Air Power G10 (블랙 다크블루)",
+      "checkedOn": "2026-12-07",
+      "headline": "전면 팬의 바람 방향을 0도 또는 10도로 조절할 수 있는 블랙 다크블루 ATX 케이스입니다.",
+      "advantage": "최대 420mm 그래픽카드를 장착할 수 있고, 카드 두께에 맞춰 높이를 바꿀 수 있는 받침대가 들어갑니다. 하단 팬 브래킷은 분리할 수 있습니다.",
+      "caution": "전면 팬의 최대 장착 수량과 기본 제공 수량은 별개입니다. 팬을 추가 구입할 계획이면 국내 판매 구성표에서 포함 수량을 먼저 확인하세요.",
+      "source": "https://www.formulav-line.com/production/air-power-g10/",
+      "facts": [
+        {
+          "key": "color",
+          "label": "색상",
+          "value": "블랙 다크블루"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "외형 크기",
+          "value": "235 × 500 × 489 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "ATX · microATX · Mini-ITX"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "420 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 공랭 쿨러 높이",
+          "value": "182 mm"
+        },
+        {
+          "key": "psuLength",
+          "label": "제조사 표기 파워 규격",
+          "value": "ATX 160 mm"
+        },
+        {
+          "key": "frontFanMount",
+          "label": "전면 팬 장착",
+          "value": "120 mm 최대 3개 · 가이드 0°/10° 조절"
+        },
+        {
+          "key": "radSupport",
+          "label": "상단 라디에이터",
+          "value": "240 mm · 최대 360 mm"
+        },
+        {
+          "key": "dustFilters",
+          "label": "먼지 필터",
+          "value": "전면 · 상단 · 하단"
+        },
+        {
+          "key": "frontIo",
+          "label": "외부 단자",
+          "value": "USB-C 1개 · USB 3.0 2개 · HD 오디오"
+        },
+        {
+          "key": "ean",
+          "label": "제조사 표기 EAN",
+          "value": "4711739820109"
+        }
+      ]
     }
   ]
 }
