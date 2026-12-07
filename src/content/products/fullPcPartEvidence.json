@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-03",
+  "checkedOn": "2026-12-07",
   "parts": [
     {
       "slot": "storage",
@@ -6589,6 +6589,127 @@
           "evidence": "컴퓨존이 SK하이닉스 DDR5-5600 16GB PC용 단품으로 기재했습니다. 출고 리비전과 칩의 단면 배치는 공개되지 않았습니다.",
           "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1201007"
         }
+      }
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "AGI AI828G4L M.2 NVMe 1TB"
+      ],
+      "facts": {
+        "내구성·보증": [
+          "서린 정식 유통 단품에 5년 제한 보증. 조립 PC의 본체 보증과 적용 범위가 다릅니다.",
+          "https://quasarzone.com/bbs/qn_partner/views/2212657"
+        ],
+        "DRAM·낸드": [
+          "PCIe 4.0 ×4 NVMe 1.4, 3D NAND 및 SLC 캐싱 표기입니다.",
+          "https://quasarzone.com/bbs/qn_partner/views/2212657"
+        ]
+      }
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "Thermalright Assassin X 120 Refined SE ARGB 서린"
+      ],
+      "facts": {
+        "방열·팬": [
+          "4개 히트파이프와 120mm PWM ARGB 팬 한 개의 싱글타워 공랭입니다.",
+          "https://www.thermalright.com/product/assassin-x-120-refined-se-argb/"
+        ],
+        "장착·간섭": [
+          "AM5 지원, 높이 148mm입니다.",
+          "https://www.thermalright.com/product/assassin-x-120-refined-se-argb/"
+        ]
+      }
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "ZOTAC GAMING GeForce RTX 5060 Ti 8GB Twin Edge OC"
+      ],
+      "facts": {
+        "칩 성능급": [
+          "RTX 5060 Ti 8GB GDDR7. 텍스처와 해상도를 함께 높이면 VRAM 여유가 줄 수 있습니다.",
+          "https://www.zotac.com/in/us/product/graphics_card/zotac-gaming-geforce-rtx-5060-ti-8gb-twin-edge-oc"
+        ],
+        "제조사 라인업": [
+          "ZOTAC의 소형 듀얼팬 Twin Edge OC 라인으로, 기본형 계열입니다.",
+          "https://www.zotac.com/in/us/product/graphics_card/zotac-gaming-geforce-rtx-5060-ti-8gb-twin-edge-oc"
+        ],
+        "냉각·전원": [
+          "8핀 보조전원 1개, 제조사 권장 시스템 파워 600W입니다.",
+          "https://www.zotac.com/in/us/product/graphics_card/zotac-gaming-geforce-rtx-5060-ti-8gb-twin-edge-oc"
+        ]
+      },
+      "gpuCardGrade": "하급"
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "타무즈 M740Q M.2 NVMe 512GB"
+      ],
+      "facts": {
+        "낸드 유형": [
+          "아싸컴 단품 사양의 512GB M740Q는 QLC입니다.",
+          "https://www.assacom.com/shop/product/acc_view.htm?no=24665"
+        ],
+        "DRAM": [
+          "512GB 벌크 단품의 판매 사양은 전용 DRAM 미탑재로 표시합니다.",
+          "https://www.devicemart.co.kr/goods/view?no=15971485"
+        ],
+        "순차 읽기·쓰기": [
+          "아싸컴 표기 최대 3,000/1,800MB/s, PCIe 3.0 ×4입니다.",
+          "https://www.assacom.com/shop/product/acc_view.htm?no=24665"
+        ]
+      },
+      "rating": {
+        "nand": [
+          "QLC",
+          "https://www.assacom.com/shop/product/acc_view.htm?no=24665"
+        ]
+      }
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "ALSEYE Q120S Plus"
+      ],
+      "facts": {
+        "방열·팬": [
+          "판매처에 싱글타워 공랭으로 표시됩니다. 제조사는 PWM 팬과 상태 표시를 안내합니다.",
+          "https://alseyecorp.com/product/q120s-plus/"
+        ],
+        "장착·간섭": [
+          "제조사가 메모리 간섭을 줄인 구조로 안내합니다.",
+          "https://alseyecorp.com/product/q120s-plus/"
+        ]
+      }
+    },
+    {
+      "slot": "case",
+      "names": [
+        "3RSYS R370 RGB"
+      ],
+      "facts": {
+        "흡기·팬": [
+          "전면 메시와 120mm 기본 팬 3개입니다.",
+          "https://3rsys.com/shop/item.php?it_id=1758587790"
+        ],
+        "장착 한도": [
+          "제조사 표기 그래픽카드 길이 최대 275mm입니다.",
+          "https://3rsys.com/shop/item.php?it_id=1758587790"
+        ]
+      },
+      "verified": {
+        "0": [
+          true,
+          "https://3rsys.com/shop/item.php?it_id=1758587790"
+        ],
+        "1": [
+          true,
+          "https://3rsys.com/shop/item.php?it_id=1758587790"
+        ]
       }
     }
   ]

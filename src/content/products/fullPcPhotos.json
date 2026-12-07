@@ -390,5 +390,19 @@
     "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0065802794",
     "sourceLabel": "롯데하이마트",
     "imageSource": "https://static2.e-himart.co.kr/contents/goods/00/65/80/27/94/0065802794__STAI-V227__M_220_220.jpg"
+  },
+  "reviewed-fullpc-himart-0069147785": {
+    "src": "https://static1.e-himart.co.kr/contents/goods/00/69/14/77/85/0069147785__SRC0042__M_220_220.jpg",
+    "alt": "서린컴퓨터 SRC0042_261202_1 판매처가 제공한 완본체 사진",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069147785",
+    "sourceLabel": "롯데하이마트",
+    "imageSource": "https://static1.e-himart.co.kr/contents/goods/00/69/14/77/85/0069147785__SRC0042__M_220_220.jpg"
+  },
+  "reviewed-fullpc-himart-0063646809": {
+    "src": "https://static2.e-himart.co.kr/contents/goods/00/63/64/68/09/0063646809__EV_A75F-N56T-B5G__M_220_220.jpg",
+    "alt": "아싸컴 EV_A75F-N56T-B5G 판매처가 제공한 완본체 사진",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0063646809",
+    "sourceLabel": "롯데하이마트",
+    "imageSource": "https://static2.e-himart.co.kr/contents/goods/00/63/64/68/09/0063646809__EV_A75F-N56T-B5G__M_220_220.jpg"
   }
 }

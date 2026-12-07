@@ -3445,5 +3445,295 @@
       }
     ],
     "referenceCode": "BD-37266737E2"
+  },
+  {
+    "id": "reviewed-fullpc-himart-0069147785",
+    "name": "서린컴퓨터 SRC0042_261202 · 7500F · RTX 5060 Ti 8GB · 16GB · 1TB 블랙 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "서린컴퓨터",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 5 7500F 멀티팩 · Leadtek WinFast RTX 5060 Ti HURRICANE D7 8GB",
+      "1TB NVMe와 전면 메시 케이스",
+      "판매자 공통 규정 기준 정상 사용 중 하드웨어 고장 1년 무상 A/S"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 7500F 멀티팩"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "Leadtek WinFast RTX 5060 Ti HURRICANE D7 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "GIGABYTE B650M K 피씨디렉트"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "Apacer DDR5-5600 CL46 16GB × 1"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "AGI AI828G4L M.2 NVMe 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "MSI MAG A600DN 80 PLUS Standard"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "Thermalright Assassin X 120 Refined SE ARGB 서린"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "LIAN LI LANCOOL 207 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "FreeDOS · Windows 미포함"
+      },
+      {
+        "label": "판매처 부품표 · 본체 보증",
+        "value": "판매자 공통 규정 기준 정상 사용 중 하드웨어 고장 1년 무상 A/S"
+      }
+    ],
+    "description": "라이젠 5 7500F와 RTX 5060 Ti 8GB를 조합한 서린컴퓨터 완본체입니다. 12월 7일 기본 부품표 기준 DDR5 16GB 한 장, AGI 1TB SSD, LANCOOL 207 블랙 케이스이며 Windows는 별도입니다.",
+    "notes": [
+      "12월 7일자 출고표는 Apacer 16GB 한 장과 AGI AI828G4L 1TB를 명시합니다. 게임과 방송·브라우저를 함께 켤 때는 32GB 구성도 비교하세요.",
+      "기본 600W 파워가 LEADTEK의 최소 600W 요구를 충족합니다. 소비전력이 큰 그래픽카드로 교체할 계획이면 파워 여유와 커넥터를 먼저 확인하세요.",
+      "기본은 FreeDOS입니다. 판매처는 재고에 따라 구성이 달라질 수 있고 변경 시 주문자 확인 후 진행한다고 안내합니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "SRC0042_261202_1",
+    "sources": [
+      {
+        "label": "하이마트 기본가·배송·할인 조건",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069147785",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-07T23:18:04+09:00"
+      },
+      {
+        "label": "서린컴퓨터 기본 출고 부품표",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0069147785",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-07T23:18:04+09:00"
+      },
+      {
+        "label": "서린컴퓨터 보증 안내",
+        "url": "https://seorincomputer.co.kr/shop/customer.html?incurl=customer_04.php",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-07T23:18:04+09:00"
+      },
+      {
+        "label": "그래픽카드 제조사 사양",
+        "url": "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-07T23:18:04+09:00"
+      },
+      {
+        "label": "AGI AI828G4L 국내 유통사 출시 자료",
+        "url": "https://quasarzone.com/bbs/qn_partner/views/2212657",
+        "kind": "distributor-listing",
+        "observedAt": "2026-12-07T23:18:04+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-07T23:18:04+09:00",
+    "strengths": [
+      {
+        "title": "1TB NVMe와 전면 메시 케이스",
+        "detail": "AGI AI828G4L 1TB와 리안리 LANCOOL 207 블랙을 기본으로 묶습니다. LANCOOL 207은 전면과 하단 흡기에 기본 팬 4개를 씁니다.",
+        "conditions": "SRC0042_261202_1 기본 구성",
+        "sources": [
+          {
+            "label": "서린컴퓨터 기본 출고 부품표",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0069147785",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T23:18:04+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "RAM 16GB 한 장과 파워 교체 여유",
+        "summary": "기본 600W 파워가 LEADTEK의 최소 600W 요구를 충족합니다. 소비전력이 큰 그래픽카드로 교체할 계획이면 파워 여유와 커넥터를 먼저 확인하세요.",
+        "conditions": "SRC0042_261202_1 기본 구성",
+        "action": "32GB 증설 비용과, 그래픽카드를 교체할 예정이면 새 카드의 권장 파워를 확인하세요.",
+        "sources": [
+          {
+            "label": "서린컴퓨터 기본 출고 부품표",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0069147785",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T23:18:04+09:00"
+          },
+          {
+            "label": "AGI AI828G4L 국내 유통사 출시 자료",
+            "url": "https://quasarzone.com/bbs/qn_partner/views/2212657",
+            "kind": "distributor-listing",
+            "observedAt": "2026-12-07T23:18:04+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-himart-0069147785-offer",
+        "merchant": "롯데하이마트",
+        "seller": "서린씨앤아이",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0069147785-offer"
+      }
+    ],
+    "referenceCode": "BD-2D88BDCC8E"
+  },
+  {
+    "id": "reviewed-fullpc-himart-0063646809",
+    "name": "아싸컴 EV_A75F-N56T-B5G · 7500F · RTX 5060 Ti 8GB · 16GB · 512GB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "아싸컴",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 5 7500F (국내 정품 표기) · ZOTAC GAMING GeForce RTX 5060 Ti 8GB Twin Edge OC",
+      "정확한 GPU와 전면 메시 케이스",
+      "판매처 기본 부품표 기준 1년 무상 A/S"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 7500F (국내 정품 표기)"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "ZOTAC GAMING GeForce RTX 5060 Ti 8GB Twin Edge OC"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "MSI PRO A620AM-B EVO"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "Apacer DDR5-5600 CL46 총 16GB"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "타무즈 M740Q M.2 NVMe 512GB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "NZXT C650 Gold"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "ALSEYE Q120S Plus"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "3RSYS R370 RGB"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미설치"
+      },
+      {
+        "label": "판매처 부품표 · 본체 보증",
+        "value": "판매처 기본 부품표 기준 1년 무상 A/S"
+      }
+    ],
+    "description": "라이젠 5 7500F와 ZOTAC RTX 5060 Ti 8GB를 조합한 아싸컴 완본체입니다. 판매 제목에는 500GB, 기본 부품표에는 타무즈 M740Q 512GB로 표기됩니다. Windows는 별도입니다.",
+    "notes": [
+      "총 DDR5 16GB로 안내합니다. 게임과 다른 작업을 병행한다면 32GB 구성을 고려하고, 주문 전에 램 장수를 확인하세요.",
+      "기본 SSD는 512GB M740Q입니다. 대형 게임을 여러 개 설치하면 여유 공간이 빨리 줄 수 있습니다. 보드 M.2 슬롯은 한 개이므로 NVMe 증설 계획이 있으면 교체 또는 SATA 추가 비용을 확인하세요.",
+      "기본 Windows 미설치, 판매처 1년 무상 A/S입니다. 광고 구매 혜택과 별도 옵션은 기본 구성에 포함하지 않았습니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "EV_A75F-N56T-B5G",
+    "sources": [
+      {
+        "label": "하이마트 기본가·배송·할인 조건",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0063646809",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-07T23:18:04+09:00"
+      },
+      {
+        "label": "아싸컴 기본 출고 부품표",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0063646809",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-07T23:18:04+09:00"
+      },
+      {
+        "label": "아싸컴 보증 안내",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0063646809",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-07T23:18:04+09:00"
+      },
+      {
+        "label": "그래픽카드 제조사 사양",
+        "url": "https://www.zotac.com/in/us/product/graphics_card/zotac-gaming-geforce-rtx-5060-ti-8gb-twin-edge-oc",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-07T23:18:04+09:00"
+      },
+      {
+        "label": "아싸컴 동일 모델 SSD 단품 사양",
+        "url": "https://www.assacom.com/shop/product/acc_view.htm?no=24665",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-07T23:18:04+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-07T23:18:04+09:00",
+    "strengths": [
+      {
+        "title": "정확한 GPU와 전면 메시 케이스",
+        "detail": "ZOTAC Twin Edge OC 8GB와 전면 메시·기본 팬 3개를 갖춘 3RSYS R370 RGB가 부품표에 명시됩니다.",
+        "conditions": "EV_A75F-N56T-B5G 기본 구성",
+        "sources": [
+          {
+            "label": "아싸컴 기본 출고 부품표",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0063646809",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T23:18:04+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "512GB QLC SSD와 M.2 슬롯 1개",
+        "summary": "기본 SSD는 512GB M740Q입니다. 대형 게임을 여러 개 설치하면 여유 공간이 빨리 줄 수 있습니다. 보드 M.2 슬롯은 한 개이므로 NVMe 증설 계획이 있으면 교체 또는 SATA 추가 비용을 확인하세요.",
+        "conditions": "EV_A75F-N56T-B5G 기본 구성",
+        "action": "대형 게임 여러 개를 설치한다면 처음부터 큰 NVMe를 고르거나 SSD 교체 및 SATA 추가 비용을 비교하세요.",
+        "sources": [
+          {
+            "label": "아싸컴 기본 출고 부품표",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0063646809",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T23:18:04+09:00"
+          },
+          {
+            "label": "아싸컴 동일 모델 SSD 단품 사양",
+            "url": "https://www.assacom.com/shop/product/acc_view.htm?no=24665",
+            "kind": "retailer-listing",
+            "observedAt": "2026-12-07T23:18:04+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-himart-0063646809-offer",
+        "merchant": "롯데하이마트",
+        "seller": "아싸컴",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0063646809-offer"
+      }
+    ],
+    "referenceCode": "BD-3775E1D3E6"
   }
 ]

@@ -5355,5 +5355,173 @@
     "priceOption": "AXIS DF750-NX56T 기본 · LEXAR DDR5-5600 16GB × 1 · LEXAR PCIe 4.0 NVMe 1TB · FreeDOS",
     "comparisonStatus": "GPU·SSD 정확한 출고 모델과 당일 동일 부품 개별 구매가 확인 후 절약률을 계산합니다.",
     "verdict": "1TB SSD를 기본 제공하지만 램 16GB 한 장은 게임과 여러 작업을 병행할 때 여유가 적을 수 있습니다. 출고 부품과 Windows 추가 비용을 확인하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-himart-0069147785",
+    "condition": "서린컴퓨터 SRC0042_261202_1 · 하이마트 기본 구성",
+    "checkedOn": "2026-12-07",
+    "sellerUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069147785",
+    "partsUrl": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0069147785",
+    "gpuSource": "https://www.leadtek.com/eng/products/graphics_cards%281%29/WinFast_RTX_5060_Ti_HURRICANE_16G__8GB%2851036%29/detail",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500F 멀티팩",
+      "gpu": "Leadtek WinFast RTX 5060 Ti HURRICANE D7 8GB",
+      "board": "GIGABYTE B650M K 피씨디렉트",
+      "ram": "Apacer DDR5-5600 CL46 16GB × 1",
+      "storage": "AGI AI828G4L M.2 NVMe 1TB",
+      "psu": "MSI MAG A600DN 80 PLUS Standard",
+      "cooler": "Thermalright Assassin X 120 Refined SE ARGB 서린",
+      "case": "LIAN LI LANCOOL 207 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 4슬롯·NVMe 2슬롯·2.5GbE",
+        "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-10/sp"
+      },
+      "ram": {
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "fact": "Apacer DDR5-5600 CL46 16GB 한 장",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0069147785"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AI828G4L 1TB·PCIe 4.0 ×4",
+        "url": "https://quasarzone.com/bbs/qn_partner/views/2212657"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          false
+        ],
+        "fact": "MSI 정격 600W·80 PLUS Standard, Leadtek 최소 600W",
+        "url": "https://www.msi.com/Power-Supply/MAG-A600DN/Specification"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "AM5 지원 싱글타워·120mm 팬·히트파이프 4개",
+        "url": "https://www.thermalright.com/product/assassin-x-120-refined-se-argb/"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "전면 메시·기본 팬 4개",
+        "url": "https://lian-li.com/product/lancool-207/"
+      }
+    },
+    "notes": [
+      "12월 7일자 출고표는 Apacer 16GB 한 장과 AGI AI828G4L 1TB를 명시합니다. 게임과 방송·브라우저를 함께 켤 때는 32GB 구성도 비교하세요.",
+      "기본 600W 파워가 LEADTEK의 최소 600W 요구를 충족합니다. 소비전력이 큰 그래픽카드로 교체할 계획이면 파워 여유와 커넥터를 먼저 확인하세요.",
+      "기본은 FreeDOS입니다. 판매처는 재고에 따라 구성이 달라질 수 있고 변경 시 주문자 확인 후 진행한다고 안내합니다."
+    ],
+    "purchaseTerms": {
+      "os": "FreeDOS · Windows 미포함",
+      "warranty": "판매자 공통 규정 기준 정상 사용 중 하드웨어 고장 1년 무상 A/S",
+      "source": "https://seorincomputer.co.kr/shop/customer.html?incurl=customer_04.php"
+    },
+    "priceOption": "SRC0042_261202_1 · Apacer DDR5-5600 CL46 16GB × 1 · Leadtek RTX 5060 Ti 8GB · AGI AI828G4L 1TB · MSI MAG A600DN · FreeDOS",
+    "comparisonStatus": "동일한 부품 8종의 당일 배송 포함 개별 구매가가 확인되면 가격 점수를 계산합니다.",
+    "verdict": "AGI AI828G4L 1TB와 리안리 LANCOOL 207 블랙을 기본으로 묶습니다. LANCOOL 207은 전면과 하단 흡기에 기본 팬 4개를 씁니다. 32GB 증설 비용과, 그래픽카드를 교체할 예정이면 새 카드의 권장 파워를 확인하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-himart-0063646809",
+    "condition": "아싸컴 EV_A75F-N56T-B5G · 하이마트 기본 구성",
+    "checkedOn": "2026-12-07",
+    "sellerUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0063646809",
+    "partsUrl": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0063646809",
+    "gpuSource": "https://www.zotac.com/in/us/product/graphics_card/zotac-gaming-geforce-rtx-5060-ti-8gb-twin-edge-oc",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500F (국내 정품 표기)",
+      "gpu": "ZOTAC GAMING GeForce RTX 5060 Ti 8GB Twin Edge OC",
+      "board": "MSI PRO A620AM-B EVO",
+      "ram": "Apacer DDR5-5600 CL46 총 16GB",
+      "storage": "타무즈 M740Q M.2 NVMe 512GB",
+      "psu": "NZXT C650 Gold",
+      "cooler": "ALSEYE Q120S Plus",
+      "case": "3RSYS R370 RGB"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          false,
+          false,
+          true
+        ],
+        "fact": "DDR5 2슬롯·NVMe 1슬롯·2.5GbE",
+        "url": "https://www.msi.com/Motherboard/PRO-A620AM-B-EVO/Specification"
+      },
+      "ram": {
+        "results": [
+          false,
+          null,
+          false
+        ],
+        "fact": "Apacer DDR5-5600 CL46 총 16GB",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0063646809"
+      },
+      "storage": {
+        "results": [
+          false,
+          false
+        ],
+        "fact": "M740Q 512GB·QLC·PCIe 3.0 ×4",
+        "url": "https://www.assacom.com/shop/product/acc_view.htm?no=24665"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          true
+        ],
+        "fact": "NZXT C650 Gold 표기, ZOTAC 권장 600W. 파워 세대는 확인 필요.",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0063646809"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "판매처 AM5 출고 구성·싱글타워 공랭",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0063646809"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "전면 메시·기본 팬 3개·최대 GPU 275mm",
+        "url": "https://3rsys.com/shop/item.php?it_id=1758587790"
+      }
+    },
+    "notes": [
+      "총 DDR5 16GB로 안내합니다. 게임과 다른 작업을 병행한다면 32GB 구성을 고려하고, 주문 전에 램 장수를 확인하세요.",
+      "기본 SSD는 512GB M740Q입니다. 대형 게임을 여러 개 설치하면 여유 공간이 빨리 줄 수 있습니다. 보드 M.2 슬롯은 한 개이므로 NVMe 증설 계획이 있으면 교체 또는 SATA 추가 비용을 확인하세요.",
+      "기본 Windows 미설치, 판매처 1년 무상 A/S입니다. 광고 구매 혜택과 별도 옵션은 기본 구성에 포함하지 않았습니다."
+    ],
+    "purchaseTerms": {
+      "os": "Windows 미설치",
+      "warranty": "판매처 기본 부품표 기준 1년 무상 A/S",
+      "source": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0063646809"
+    },
+    "priceOption": "EV_A75F-N56T-B5G · Apacer DDR5-5600 CL46 총 16GB · ZOTAC RTX 5060 Ti 8GB Twin Edge OC · 타무즈 M740Q 512GB · Windows 미설치",
+    "comparisonStatus": "동일한 부품 8종의 당일 배송 포함 개별 구매가가 확인되면 가격 점수를 계산합니다.",
+    "verdict": "ZOTAC Twin Edge OC 8GB와 전면 메시·기본 팬 3개를 갖춘 3RSYS R370 RGB가 부품표에 명시됩니다. 대형 게임 여러 개를 설치한다면 처음부터 큰 NVMe를 고르거나 SSD 교체 및 SATA 추가 비용을 비교하세요."
   }
 ]

@@ -8492,9 +8492,21 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-fullpc-himart-0063646809-offer",
+      "checkedAt": "2026-12-07T23:18:04+09:00",
+      "price": 1744340,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-fullpc-himart-0065802794-offer",
       "checkedAt": "2026-12-07T19:20:52+09:00",
       "price": 2248000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-himart-0069147785-offer",
+      "checkedAt": "2026-12-07T23:18:04+09:00",
+      "price": 1899000,
       "shippingFee": 0
     },
     {
