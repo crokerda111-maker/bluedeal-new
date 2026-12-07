@@ -2945,5 +2945,249 @@
       }
     ],
     "referenceCode": "BD-593B940785"
+  },
+  {
+    "id": "reviewed-fullpc-himart-0032783176",
+    "name": "STCOM STAI-V7 · 5600 · RX 7600 · DDR4 16GB × 1 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "STCOM",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 5 5600 · AMD Radeon RX 7600 8GB",
+      "DDR4 16GB × 1 · M.2 NVMe 512GB · Windows 미설치",
+      "판매처 하드웨어 1년 무상 A/S"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 5600"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "AMD Radeon RX 7600 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "AMD A520 칩셋"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "DDR4 16GB × 1"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "M.2 NVMe 512GB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "정격 600W"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "공랭 쿨러"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "RGB 강화유리 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미설치"
+      }
+    ],
+    "description": "라이젠 5 5600과 RX 7600을 조합한 1080p 게임용 조립 PC입니다. 기본 메모리는 16GB 한 장이고 Windows는 설치되지 않습니다.",
+    "notes": [
+      "판매처 기준 하드웨어 1년 무상·5년 유상 A/S. 센터 방문 또는 택배 접수이며 출장 서비스는 제공하지 않습니다.",
+      "그래픽카드 제조사와 세부 모델, 메인보드·램·SSD·파워·쿨러·케이스의 정확한 품번은 출고 전에 확인하세요. 판매처는 기본 구성품이 바뀔 수 있다고 안내합니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "STAI-V7",
+    "sources": [
+      {
+        "label": "롯데하이마트 STCOM STAI-V7 기본 주문 조건",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0032783176",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-07T15:18:00+09:00"
+      },
+      {
+        "label": "STCOM STAI-V7 판매처 기본 사양표·A/S 안내",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0032783176",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-07T15:18:00+09:00"
+      },
+      {
+        "label": "AMD Radeon RX 7600 칩 공식 사양",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-07T15:18:00+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-07T15:18:00+09:00",
+    "strengths": [
+      {
+        "title": "기본 램 장수와 보증 명시",
+        "detail": "DDR4 16GB × 1 구성으로 표기되어 증설 계획을 세울 때 참고할 수 있습니다. 판매처 기준 하드웨어 1년 무상·5년 유상 A/S. 센터 방문 또는 택배 접수이며 출장 서비스는 제공하지 않습니다.",
+        "conditions": "롯데하이마트 기본 구성",
+        "sources": [
+          {
+            "label": "STCOM STAI-V7 판매처 기본 사양표·A/S 안내",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0032783176",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T15:18:00+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "기본 메모리 1장",
+        "summary": "16GB 한 장 구성이라 게임에 브라우저·방송을 같이 켜면 메모리 용량과 대역폭이 빠듯할 수 있습니다. 증설을 생각한다면 메모리 품번과 남은 슬롯을 주문 전에 확인하세요. 512GB SSD는 대형 게임 설치 공간도 함께 고려하세요.",
+        "conditions": "DDR4 16GB × 1 기본 구성",
+        "action": "판매처에 메모리 품번과 보드 슬롯 구성을 확인하세요.",
+        "sources": [
+          {
+            "label": "STCOM STAI-V7 판매처 기본 사양표·A/S 안내",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0032783176",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T15:18:00+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-himart-0032783176-offer",
+        "merchant": "롯데하이마트",
+        "seller": "에스티컴퓨터",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0032783176-offer"
+      }
+    ],
+    "referenceCode": "BD-10F54F1B41"
+  },
+  {
+    "id": "reviewed-fullpc-himart-0040275192",
+    "name": "STCOM STAI-V80 · 9800X3D · RX 9070 · DDR5 32GB × 1 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "STCOM",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "AMD Ryzen 7 9800X3D · AMD Radeon RX 9070 16GB",
+      "DDR5 32GB × 1 · M.2 NVMe 1TB · Windows 미설치",
+      "판매처 하드웨어 1년 무상 A/S"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 7 9800X3D"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "AMD Radeon RX 9070 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "AMD B650 칩셋"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "DDR5 32GB × 1"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "M.2 NVMe 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "정격 800W"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "공랭 쿨러"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "RGB 강화유리"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미설치"
+      }
+    ],
+    "description": "라이젠 7 9800X3D와 RX 9070을 조합한 게이밍 조립 PC입니다. 기본 메모리는 DDR5 32GB 한 장이고 Windows는 설치되지 않습니다.",
+    "notes": [
+      "판매처 기준 하드웨어 1년 무상·5년 유상 A/S. 센터 방문 또는 택배 접수이며 출장 서비스는 제공하지 않습니다.",
+      "그래픽카드 제조사와 세부 모델, 메인보드·램·SSD·파워·쿨러·케이스의 정확한 품번은 출고 전에 확인하세요. 판매처는 기본 구성품이 바뀔 수 있다고 안내합니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "STAI-V80",
+    "sources": [
+      {
+        "label": "롯데하이마트 STCOM STAI-V80 기본 주문 조건",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0040275192",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-07T15:17:59+09:00"
+      },
+      {
+        "label": "STCOM STAI-V80 판매처 기본 사양표·A/S 안내",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0040275192",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-07T15:17:59+09:00"
+      },
+      {
+        "label": "AMD Radeon RX 9070 칩 공식 사양",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-07T15:17:59+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-07T15:17:59+09:00",
+    "strengths": [
+      {
+        "title": "기본 램 장수와 보증 명시",
+        "detail": "DDR5 32GB × 1 구성으로 표기되어 증설 계획을 세울 때 참고할 수 있습니다. 판매처 기준 하드웨어 1년 무상·5년 유상 A/S. 센터 방문 또는 택배 접수이며 출장 서비스는 제공하지 않습니다.",
+        "conditions": "롯데하이마트 기본 구성",
+        "sources": [
+          {
+            "label": "STCOM STAI-V80 판매처 기본 사양표·A/S 안내",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0040275192",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T15:17:59+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "기본 메모리 1장",
+        "summary": "메모리 총량 32GB가 한 모듈에 들어 있습니다. 두 장 구성으로 확장하려면 동일 모델의 모듈이나 호환 메모리 키트와 메인보드 슬롯 사양을 확인하세요.",
+        "conditions": "DDR5 32GB × 1 기본 구성",
+        "action": "판매처에 메모리 품번과 보드 슬롯 구성을 확인하세요.",
+        "sources": [
+          {
+            "label": "STCOM STAI-V80 판매처 기본 사양표·A/S 안내",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0040275192",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-07T15:17:59+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-himart-0040275192-offer",
+        "merchant": "롯데하이마트",
+        "seller": "에스티컴퓨터",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0040275192-offer"
+      }
+    ],
+    "referenceCode": "BD-FC75A2EFC1"
   }
 ]
