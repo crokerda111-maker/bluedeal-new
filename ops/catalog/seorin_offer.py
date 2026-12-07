@@ -21,7 +21,25 @@ def parse_offer(html, source):
     soup=BeautifulSoup(html,'html.parser');form=soup.select_one('form#frmView')
     if not form:raise ValueError('MISSING_PRODUCT_FORM')
     fields={}
-    for field in form.select('input[name]'):fields.setdefault(field['name'],[]).append(field.get('value',''))
+    inputs=form.select('input[name]')
+    choices=form.select('.btn_choice_box')
+    # In the separated layout only the primary order panel shares the product
+    # section. The floating cart has its own controls and duplicate inputs.
+    wrapper=form.parent
+    section=wrapper.parent
+    if 'item_photo_info_sec' in wrapper.get('class',[]) and 'content_box' in section.get('class',[]):
+        sibling_choices=section.select(':scope > .btn_choice_box')
+        if not choices and len(sibling_choices)==1:
+            order_lists=section.select(':scope > .item_choice_list')
+            if len(order_lists)>1:
+                raise ValueError('AMBIGUOUS_ORDER_PANEL')
+            if order_lists:
+                inputs+=order_lists[0].select('input[name]')
+        choices+=sibling_choices
+    if len(choices)>1:
+        raise ValueError('AMBIGUOUS_ORDER_PANEL')
+    choice=choices[0] if choices else None
+    for field in inputs:fields.setdefault(field['name'],[]).append(field.get('value',''))
     def single(key):
         values=fields.get(key,[])
         if len(values)!=1:raise ValueError('AMBIGUOUS_FIELD:'+key)
@@ -40,8 +58,7 @@ def parse_offer(html, source):
     if '서린씨앤아이' not in soup.get_text(' ',strip=True):raise ValueError('SELLER_IDENTITY_MISSING')
     result=dict(sourceId=source['sourceId'],name=name,url=source['url'],checkedAt=source['observedAt'],
                 discountReview='공개 일반 판매가 기준. 쿠폰 목록은 로그인 필요로 개인별 쿠폰·회원·카드 조건을 확인하지 못했으며 적용하지 않았습니다.',state='review-required')
-    button=form.select_one('.btn_choice_box .btn_add_order')
-    choice=form.select_one('.btn_choice_box')
+    button=choice.select_one('.btn_add_order') if choice else None
     stock=params.get('setStockCnt','')
     choice_text=choice.get_text(' ',strip=True) if choice else ''
     explicit_unavailable=bool(re.search(r'품절|판매종료|판매중지',choice_text)) or (params.get('setStockFl')=='y' and stock=='0' and bool(re.search(r'구매\s*불가',choice_text)))

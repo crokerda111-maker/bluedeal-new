@@ -5825,6 +5825,407 @@
           "label": "지원 파워 규격"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000007798",
+      "expectedName": "써멀라이트 TL-M10 (블랙)",
+      "checkedOn": "2026-12-07",
+      "headline": "써멀라이트 TL-M10 블랙은 microATX·Mini-ITX용 강화유리 케이스입니다.",
+      "advantage": "상단 360 mm 수랭, 높이 185 mm 공랭, 길이 360 mm 그래픽카드를 지원합니다.",
+      "caution": "기본 팬은 0개입니다. 별도 팬을 고를 때 상단·측면·파워 가림막의 장착 규격을 확인하세요.",
+      "source": "https://www.thermalright.com/product/tl-m10/",
+      "facts": [
+        {
+          "key": "caseModel",
+          "label": "제조사 모델명",
+          "value": "TL-M10"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "외형 크기",
+          "value": "476 × 230 × 450 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "microATX · Mini-ITX"
+        },
+        {
+          "key": "gpuLength",
+          "label": "제조사 표기 최대 GPU 길이",
+          "value": "360 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 쿨러 높이",
+          "value": "185 mm"
+        },
+        {
+          "key": "radSupport",
+          "label": "라디에이터",
+          "value": "상단 최대 360 mm · 후면 120 mm"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "0개"
+        },
+        {
+          "key": "fanMounts",
+          "label": "팬 장착",
+          "value": "상단 120 mm 3개 또는 140 mm 2개 · 측면 120 mm 3개 · 파워 가림막 120 mm 3개 · 후면 120 mm 1개"
+        },
+        {
+          "key": "frontIo",
+          "label": "외부 I/O",
+          "value": "USB 3.0 2개 · USB-C 1개 · 오디오/마이크 1개"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "1년"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008253",
+      "expectedName": "HYTE Y70 토키도키 X 홀로라이브 어드벤트 에디션 (케이스)",
+      "checkedOn": "2026-12-07",
+      "headline": "HYTE Y70 토키도키 × 홀로라이브 어드벤트 에디션은 듀얼 챔버 구조의 ATX 미들타워입니다.",
+      "advantage": "그래픽카드 수직 장착용 PCIe 4.0 x16 라이저가 포함됩니다. 상단과 측면에 각각 최대 360 mm 라디에이터를 설치할 수 있습니다.",
+      "caution": "상단 라디에이터 두께는 최대 68 mm, 측면은 최대 125 mm로 표기됩니다. 기본 팬 수량과 국내 보증 조건은 판매 구성에서 확인하세요.",
+      "source": "https://hyte.com/store/tokidoki-hololive-y70/cs-hyte-y70-toki",
+      "facts": [
+        {
+          "key": "caseModel",
+          "label": "제조사 모델명",
+          "value": "Y70 tokidoki × hololive English -Advent-"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "외형 크기",
+          "value": "470 × 320 × 470 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "E-ATX · ATX · microATX · Mini-ITX"
+        },
+        {
+          "key": "riser",
+          "label": "기본 라이저",
+          "value": "PCIe 4.0 x16"
+        },
+        {
+          "key": "gpuLength",
+          "label": "제조사 표기 최대 GPU 길이",
+          "value": "422 mm"
+        },
+        {
+          "key": "gpuThickness",
+          "label": "그래픽카드 최대 두께",
+          "value": "105 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 쿨러 높이",
+          "value": "180 mm"
+        },
+        {
+          "key": "psuLength",
+          "label": "최대 파워 길이",
+          "value": "235 mm"
+        },
+        {
+          "key": "radSupport",
+          "label": "라디에이터",
+          "value": "상단 360 mm(68 mm 두께) · 측면 360 mm(125 mm 두께)"
+        },
+        {
+          "key": "dustFilters",
+          "label": "먼지 필터",
+          "value": "상단 · 측면 · 하단"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "3년"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008275",
+      "expectedName": "AGI AI828 M.2 NVMe (1TB)",
+      "checkedOn": "2026-12-07",
+      "headline": "AGI AI828 1TB는 PCIe 4.0 x4용 M.2 2280 SSD입니다.",
+      "advantage": "제조사 데이터시트의 1TB 기준 순차 읽기 최대 7,400 MB/s, 쓰기 최대 5,200 MB/s, 내구성 표기는 750 TBW입니다.",
+      "caution": "제조사는 낸드를 3D NAND로 표기합니다. 출고 품번과 방열판 포함 여부, 국내 보증 접수 조건은 구매 옵션에서 확인하세요.",
+      "source": "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI828_0413.pdf",
+      "facts": [
+        {
+          "key": "storageBus",
+          "label": "인터페이스",
+          "value": "PCIe 4.0 x4 · NVMe 1.4"
+        },
+        {
+          "key": "formFactor",
+          "label": "폼팩터",
+          "value": "M.2 2280"
+        },
+        {
+          "key": "capacity",
+          "label": "SSD 용량(GB)",
+          "value": "1000"
+        },
+        {
+          "key": "documentedPartNumber",
+          "label": "제조사 데이터시트의 해당 용량 품번",
+          "value": "AGI1T0G44AI828-CB"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "제조사 표기 순차 읽기",
+          "value": "7,400 MB/s"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "제조사 표기 순차 쓰기",
+          "value": "5,200 MB/s"
+        },
+        {
+          "key": "endurance",
+          "label": "제조사 표기 내구성",
+          "value": "750 TBW"
+        },
+        {
+          "key": "nand",
+          "label": "제조사 표기 낸드",
+          "value": "3D NAND"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 제한적 보증 표기",
+          "value": "5년"
+        },
+        {
+          "key": "moduleHeight",
+          "label": "제조사 표기 모듈 두께",
+          "value": "방열판 포함 9 mm · 미포함 2.2 mm"
+        },
+        {
+          "key": "interface",
+          "label": "연결 규격",
+          "value": "PCIe 4.0"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008770",
+      "expectedName": "AGI AI828 M.2 NVMe (512GB)",
+      "checkedOn": "2026-12-07",
+      "headline": "AGI AI828 512GB는 PCIe 4.0 x4용 M.2 2280 SSD입니다.",
+      "advantage": "제조사 데이터시트의 512GB 기준 순차 읽기 최대 6,800 MB/s, 쓰기 최대 4,100 MB/s, 내구성 표기는 350 TBW입니다.",
+      "caution": "제조사는 낸드를 3D NAND로 표기합니다. 출고 품번과 방열판 포함 여부, 국내 보증 접수 조건은 구매 옵션에서 확인하세요.",
+      "source": "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI828_0413.pdf",
+      "facts": [
+        {
+          "key": "storageBus",
+          "label": "인터페이스",
+          "value": "PCIe 4.0 x4 · NVMe 1.4"
+        },
+        {
+          "key": "formFactor",
+          "label": "폼팩터",
+          "value": "M.2 2280"
+        },
+        {
+          "key": "capacity",
+          "label": "SSD 용량(GB)",
+          "value": "512"
+        },
+        {
+          "key": "documentedPartNumber",
+          "label": "제조사 데이터시트의 해당 용량 품번",
+          "value": "AGI512G44AI828-CB"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "제조사 표기 순차 읽기",
+          "value": "6,800 MB/s"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "제조사 표기 순차 쓰기",
+          "value": "4,100 MB/s"
+        },
+        {
+          "key": "endurance",
+          "label": "제조사 표기 내구성",
+          "value": "350 TBW"
+        },
+        {
+          "key": "nand",
+          "label": "제조사 표기 낸드",
+          "value": "3D NAND"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 제한적 보증 표기",
+          "value": "5년"
+        },
+        {
+          "key": "moduleHeight",
+          "label": "제조사 표기 모듈 두께",
+          "value": "방열판 포함 9 mm · 미포함 2.2 mm"
+        },
+        {
+          "key": "interface",
+          "label": "연결 규격",
+          "value": "PCIe 4.0"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008933",
+      "expectedName": "HYTE Y50 RGB (블랙 체리)",
+      "checkedOn": "2026-12-07",
+      "headline": "HYTE Y50 RGB 블랙 체리는 파노라마 강화유리 패널의 듀얼 챔버 ATX 미들타워입니다.",
+      "advantage": "측면 360 mm 역방향 블레이드 팬과 후면 120 mm 팬이 기본 장착됩니다. ATX 후면 커넥터 보드를 지원합니다.",
+      "caution": "그래픽카드는 길이 360 mm·폭 170 mm, 공랭 쿨러는 높이 160 mm 이내인지 확인하세요. 후면 커넥터 보드를 쓰면 파워 최대 길이는 225 mm입니다.",
+      "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-rb",
+      "facts": [
+        {
+          "key": "color",
+          "label": "색상",
+          "value": "블랙 체리"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "외형 크기",
+          "value": "473 × 288 × 461 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "E-ATX · ATX · microATX · Mini-ITX"
+        },
+        {
+          "key": "rearConnect",
+          "label": "지원 후면 커넥터 보드",
+          "value": "ATX ASUS BTF · GIGABYTE STEALTH · MSI PROJECT ZERO"
+        },
+        {
+          "key": "gpuLength",
+          "label": "제조사 표기 최대 GPU 길이",
+          "value": "360 mm"
+        },
+        {
+          "key": "gpuWidth",
+          "label": "제조사 표기 최대 GPU 폭",
+          "value": "170 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 쿨러 높이",
+          "value": "160 mm"
+        },
+        {
+          "key": "psuLength",
+          "label": "최대 파워 길이",
+          "value": "250 mm · 후면 커넥터 보드 장착 시 225 mm"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "4개"
+        },
+        {
+          "key": "radSupport",
+          "label": "라디에이터 공간",
+          "value": "상단 길이 410 mm·두께 46 mm 이내 · 측면 길이 410 mm·두께 83 mm 이내"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "4년"
+        },
+        {
+          "key": "includedFanLayout",
+          "label": "기본 팬 구성",
+          "value": "측면 360 mm 역방향 팬 모듈 1개 · 후면 120 mm 팬 1개"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008935",
+      "expectedName": "HYTE Y50 RGB (피치 블랙)",
+      "checkedOn": "2026-12-07",
+      "headline": "HYTE Y50 RGB 피치 블랙는 파노라마 강화유리 패널의 듀얼 챔버 ATX 미들타워입니다.",
+      "advantage": "측면 360 mm 역방향 블레이드 팬과 후면 120 mm 팬이 기본 장착됩니다. ATX 후면 커넥터 보드를 지원합니다.",
+      "caution": "그래픽카드는 길이 360 mm·폭 170 mm, 공랭 쿨러는 높이 160 mm 이내인지 확인하세요. 후면 커넥터 보드를 쓰면 파워 최대 길이는 225 mm입니다.",
+      "source": "https://hyte.com/en-US/store/y50/cs-hyte-y50rgb-bb",
+      "facts": [
+        {
+          "key": "color",
+          "label": "색상",
+          "value": "피치 블랙"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "외형 크기",
+          "value": "473 × 288 × 461 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "E-ATX · ATX · microATX · Mini-ITX"
+        },
+        {
+          "key": "rearConnect",
+          "label": "지원 후면 커넥터 보드",
+          "value": "ATX ASUS BTF · GIGABYTE STEALTH · MSI PROJECT ZERO"
+        },
+        {
+          "key": "gpuLength",
+          "label": "제조사 표기 최대 GPU 길이",
+          "value": "360 mm"
+        },
+        {
+          "key": "gpuWidth",
+          "label": "제조사 표기 최대 GPU 폭",
+          "value": "170 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 쿨러 높이",
+          "value": "160 mm"
+        },
+        {
+          "key": "psuLength",
+          "label": "최대 파워 길이",
+          "value": "250 mm · 후면 커넥터 보드 장착 시 225 mm"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "4개"
+        },
+        {
+          "key": "radSupport",
+          "label": "라디에이터 공간",
+          "value": "상단 길이 410 mm·두께 46 mm 이내 · 측면 길이 410 mm·두께 83 mm 이내"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "4년"
+        },
+        {
+          "key": "includedFanLayout",
+          "label": "기본 팬 구성",
+          "value": "측면 360 mm 역방향 팬 모듈 1개 · 후면 120 mm 팬 1개"
+        }
+      ]
     }
   ]
 }

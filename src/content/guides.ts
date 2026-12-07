@@ -26,7 +26,7 @@ export const GUIDE_POSTS: Guide[] = [
     slug: "prebuilt-vs-diy-total-cost",
     title: "완본체와 직접 조립, 같은 구성의 총비용을 비교하는 방법",
     description: "CPU와 그래픽카드 이름만 맞추지 말고 메모리, SSD, 파워, Windows와 보증까지 같은 조건으로 비교하세요.",
-    checkedOn: "2026-12-02",
+    checkedOn: "2026-12-07",
     category: "PC 구매 가이드",
     relatedCategories: ["fullpc", "halfpc", "cpu", "gpu", "ram", "ssd", "psu"],
     relatedLinks: [
@@ -66,6 +66,14 @@ export const GUIDE_POSTS: Guide[] = [
         },
       },
       {
+        title: "메모리를 추가할지, 두 장을 교체할지 비교하세요",
+        paragraphs: [
+          "램 슬롯이 남아 있어도 같은 속도로 확장할 수 있는지는 CPU와 메인보드에 따라 달라집니다. AMD가 표기한 Ryzen 7 9800X3D의 최대 메모리 속도는 램 두 장에서 DDR5-5600, 네 장에서 DDR5-3600입니다. 두 경우 모두 싱글랭크와 듀얼랭크에 같은 수치를 안내합니다.",
+          "같은 CPU를 고른다면 기존 램을 유지하고 필요한 용량만 추가하는 비용과, 목표 용량을 두 장으로 맞추는 비용을 각각 계산하세요. 원하는 속도와 용량 조합을 메인보드의 메모리 지원 목록에서 확인하고, EXPO 설정은 제조사가 안내한 기본 지원 속도와 구분하세요.",
+        ],
+        sourceIndexes: [2, 3],
+      },
+      {
         title: "Windows 설치와 라이선스 포함을 구분하세요",
         paragraphs: [
           "판매 설명의 ‘Windows 설치’만으로 사용할 수 있는 라이선스까지 포함됐다고 판단하지 마세요. 포함 에디션, 라이선스 제공 방식, 구매 증빙을 판매자에게 확인합니다. Microsoft는 정품 인증 상태 확인 방법을 안내하면서, 인증 절차 자체가 정품 여부를 보증하지는 않는다고 설명합니다.",
@@ -95,6 +103,8 @@ export const GUIDE_POSTS: Guide[] = [
     sources: [
       { label: "Intel 완본체·맞춤 조립·직접 조립 비교 안내", url: "https://www.intel.com/content/www/us/en/gaming/resources/how-to-choose-pre-built-vs-custom-pc.html" },
       { label: "Microsoft Windows 정품 인증 안내", url: "https://support.microsoft.com/en-us/windows/activation/activate-windows" },
+      { label: "AMD Ryzen 7 9800X3D 공식 메모리 사양", url: "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3D.html" },
+      { label: "AMD Ryzen 오버클럭 메모리 호환 목록", url: "https://www.amd.com/en/products/processors/ryzen-compatible-memory.html" },
     ],
   },
   {
