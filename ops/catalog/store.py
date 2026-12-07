@@ -22,6 +22,10 @@ def merchant_identity(url):
     parsed = urlsplit(url)
     if parsed.scheme != 'https' or parsed.username or parsed.password or parsed.port or parsed.fragment:
         raise ValueError('INVALID_MERCHANT_URL')
+    if parsed.hostname == 'www.e-himart.co.kr' and parsed.path == '/app/goods/goodsDetail':
+        key, sep, code = parsed.query.partition('=')
+        if sep and key == 'goodsNo' and len(code) == 10 and code.isascii() and code.isdigit():
+            return 'himart', code
     if parsed.hostname == 'store.ohou.se' and not parsed.query:
         segments = parsed.path.strip('/').split('/')
         if len(segments) == 2 and segments[0] == 'goods' and segments[1].isascii() and segments[1].isdigit():

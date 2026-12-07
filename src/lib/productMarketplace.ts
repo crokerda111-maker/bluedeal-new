@@ -138,5 +138,5 @@ export const MARKETPLACE_NAMES: Record<Merchant, string> = {
   gmarket: "G마켓", "11st": "11번가", ssg: "SSG.COM", lotteon: "롯데온", auction: "옥션",
   coupang: "쿠팡", aliexpress: "AliExpress", naver: "네이버", compuzone: "컴퓨존",
   seorinexpress: "서린 공식몰", darkflash: "다크플래쉬", icoda: "아이코다",
-  redbitmall: "레드빗몰", ohou: "오늘의집",
+  redbitmall: "레드빗몰", ohou: "오늘의집", himart: "롯데하이마트",
 };

@@ -2017,6 +2017,18 @@
         "url": "https://gi.esmplus.com/systemrise/PERFLAB/Market/AMD/AVR5-R76/AVR5-R76_01.jpg",
         "observedAt": "2026-12-02T03:17:00+09:00",
         "kind": "retailer-component-table"
+      },
+      {
+        "label": "롯데하이마트 퍼플랩 AVR5-R76 기본 판매가·배송",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0040737380",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-07T11:15:21+09:00"
+      },
+      {
+        "label": "롯데하이마트 퍼플랩 AVR5-R76 기본 사양표·A/S 안내",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0040737380",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-07T11:15:21+09:00"
       }
     ],
     "listObservedAt": "2026-12-01T20:20:00+09:00",
@@ -2097,6 +2109,12 @@
         "merchant": "11번가",
         "seller": "PERFLAB",
         "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8076884361-offer"
+      },
+      {
+        "id": "reviewed-fullpc-himart-0040737380-offer",
+        "merchant": "롯데하이마트",
+        "seller": "퍼플랩",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0040737380-offer"
       }
     ],
     "referenceCode": "BD-AVR5R7601"

@@ -67,6 +67,14 @@ class CollectorSmokeTests(unittest.TestCase):
             self.build()
         self.assertEqual(previous, self.snapshot())
 
+    def test_himart_uses_only_the_canonical_product_page(self):
+        url = "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0040737380"
+        self.assertEqual(collector.normalize_url(url), (url, "himart"))
+        for invalid in (url + "&goodsNo=0061972750", url.replace("goodsDetail", "goodsList"),
+                        url.replace("www.e-himart.co.kr", "secure.e-himart.co.kr")):
+            with self.subTest(url=invalid), self.assertRaises(ValueError):
+                collector.normalize_url(invalid)
+
     def test_dry_run_writes_no_output(self):
         self.write_input(self.rows)
         self.assertEqual(self.build(dry_run=True), 0)

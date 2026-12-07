@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-06T07:16:46.820+09:00",
-  "generatedAt": "2026-12-05T22:16:46.820Z",
+  "updatedAt": "2026-12-07T11:15:21+09:00",
+  "generatedAt": "2026-12-07T02:15:21.000Z",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4577318097-offer",
@@ -1893,6 +1893,33 @@
       "updatedAt": "2026-12-06T07:16:46.820+09:00",
       "availability": "in-stock",
       "availabilityCheckedAt": "2026-12-06T07:16:46.820+09:00"
+    },
+    {
+      "id": "reviewed-fullpc-himart-0040737380-offer",
+      "name": "퍼플랩 AVR5-R76 · 5600T · RX 7600 8GB · 16GB · 512GB 완본체",
+      "spec": "AVR5-R76 · Ryzen 5 5600T · DDR4-3200 CL22 총 16GB · COLORFUL CN600 NVMe 512GB · Windows 미포함",
+      "source": "롯데하이마트",
+      "seller": "퍼플랩",
+      "goCode": "iw4_5ZXnjT7aQn9J",
+      "price": 1126330,
+      "shippingFee": 0,
+      "shippingNote": "기본 일반배송 무료 · 제주 및 도서산간 4,000원 추가 표시",
+      "priceNote": "기본 구성 수량 1대 기준. 판매 제목에는 5600·500GB, 기본 부품표에는 5600T·512GB로 표시됩니다. 메모리는 총 16GB이며 모듈 장수는 판매처 확인이 필요합니다. 판매자는 택배 접수 하드웨어 1년 무상 A/S, 일부 도서·산간 제한 및 GPU 별도 포장 가능성을 안내합니다.",
+      "officialUrl": null,
+      "checkedAt": "2026-12-07T11:15:21+09:00",
+      "updatedAt": "2026-12-07T11:15:21+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-07T11:15:21+09:00",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "couponPrice": 1103800,
+      "couponNote": "12월 데스크탑 2% 다운로드 쿠폰 22,530원 적용 기준. 쿠폰 발급과 주문 적용 여부를 확인하세요.",
+      "couponStartsOn": "2026-11-30",
+      "couponEndsOn": "2026-12-31",
+      "cardPrice": 993420,
+      "cardNote": "12월 다운로드 쿠폰과 롯데 또는 삼성 대상 카드 즉시할인 110,380원을 함께 반영한 판매처 표시 혜택가입니다. 결제 단계에서 해당 즉시할인을 선택해야 하며 간편결제와 일부 카드에 제한이 있습니다.",
+      "cardRequiresCoupon": true
     }
   ]
 }

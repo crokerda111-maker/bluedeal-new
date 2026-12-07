@@ -7,6 +7,7 @@ type MerchantRule = {
 };
 
 const MERCHANT_RULES: MerchantRule[] = [
+  { merchant: "himart", hosts: [/^www\.e-himart\.co\.kr$/i] },
   { merchant: "ohou", hosts: [/^store\.ohou\.se$/i] },
   { merchant: "redbitmall", hosts: [/^www\.redbitmall\.com$/i] },
   { merchant: "darkflash", hosts: [/(^|\.)darkflash\.co\.kr$/i] },
@@ -112,7 +113,9 @@ export function normalizeOutboundUrl(raw: string): string | null {
 
   if (url.protocol !== "http:" && url.protocol !== "https:") return null;
   if (url.username || url.password || url.port) return null;
-  if (!detectMerchant(url.hostname)) return null;
+  const merchant = detectMerchant(url.hostname);
+  if (!merchant) return null;
+  if (merchant === "himart" && (url.pathname !== "/app/goods/goodsDetail" || !/^\?goodsNo=[0-9]{10}$/.test(url.search))) return null;
 
   url.protocol = "https:";
   url.hostname = url.hostname.toLowerCase().replace(/\.$/, "");

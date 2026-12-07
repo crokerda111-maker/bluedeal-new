@@ -2,6 +2,16 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { getRegisteredOutboundLink, normalizeOutboundUrl, resolveAffiliateUrl } from '../../src/lib/affiliate.ts';
 
+test('Hi-Mart accepts only official numbered product links and resolves them directly', () => {
+  const url = 'https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0040737380';
+  assert.equal(normalizeOutboundUrl(url), url);
+  assert.deepEqual(resolveAffiliateUrl({ code: 'himart-product', merchant: 'himart', originalUrl: url }),
+    { merchant: 'himart', url, mode: 'passthrough' });
+  assert.equal(normalizeOutboundUrl(url.replace('/goodsDetail', '/goodsList')), null);
+  assert.equal(normalizeOutboundUrl(url + '&goodsNo=0061972750'), null);
+  assert.equal(normalizeOutboundUrl(url.replace('www.e-himart.co.kr', 'secure.e-himart.co.kr')), null);
+});
+
 test('allowed merchant domains never accept deceptive boundaries, credentials or ports', () => {
   for (const url of ['https://www.coupang.com.evil.invalid/p', 'https://evilcoupang.com/p',
     'https://user:password@www.coupang.com/p', 'https://www.coupang.com:8443/p',
