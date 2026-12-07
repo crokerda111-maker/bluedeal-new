@@ -7658,6 +7658,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-antec-nova-120-pwm-black-1pack-controller-retailer-compuzone-1252712",
+      "checkedAt": "2026-12-07T17:18:27+09:00",
+      "price": 7900,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-aone-signature-850-black-gmarket-4654061660",
       "checkedAt": "2026-11-24T09:02:47.673Z",
       "price": 95000,
@@ -7762,6 +7768,12 @@
     {
       "offerId": "reviewed-coolermaster-pl360-flux-black-retailer-compuzone-870947",
       "checkedAt": "2026-12-06T13:28:26+09:00",
+      "price": 76000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-coolermaster-pl360-flux-black-retailer-compuzone-870947",
+      "checkedAt": "2026-12-07T17:18:26+09:00",
       "price": 76000,
       "shippingFee": 2500
     },
@@ -7942,6 +7954,12 @@
     {
       "offerId": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
       "checkedAt": "2026-12-06T13:28:23.459176+09:00",
+      "price": 440000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
+      "checkedAt": "2026-12-07T17:18:26+09:00",
       "price": 440000,
       "shippingFee": 0
     },
@@ -8834,6 +8852,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-msi-mpg-coreliquid-p22-360-black-retailer-compuzone-1384874",
+      "checkedAt": "2026-12-07T17:18:26+09:00",
+      "price": 131990,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-msi-rtx5080-vanguard-soc-cl-16gb-retailer-gmarket-4356738541",
       "checkedAt": "2026-11-21T06:59:18.373000Z",
       "price": 3689200,
@@ -8968,6 +8992,12 @@
     {
       "offerId": "reviewed-tcomas-neox-360-argb-white-retailer-compuzone-1384425",
       "checkedAt": "2026-12-06T13:28:32+09:00",
+      "price": 291500,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-tcomas-neox-360-argb-white-retailer-compuzone-1384425",
+      "checkedAt": "2026-12-07T17:18:27+09:00",
       "price": 291500,
       "shippingFee": 2500
     },

@@ -314,6 +314,17 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     announceOn: "2026-12-02",
   },
   {
+    id: "steam-winter-sale-2026",
+    store: "스팀",
+    title: "스팀 2026 겨울 할인",
+    description: "PC 게임을 대상으로 하는 스팀 겨울 할인입니다. 행사 기간에 스팀 어워드 투표도 진행됩니다. 게임별 가격과 할인율은 행사 시작 후 상점에서 확인하세요.",
+    officialUrl: "https://partner.steamgames.com/doc/marketing/upcoming_events/2026_winter_sale",
+    startsOn: "2026-12-18",
+    endsOn: "2027-01-05",
+    startsAt: "2026-12-18T03:00:00+09:00",
+    endsAt: "2027-01-05T03:00:00+09:00",
+  },
+  {
     id: "gmarket-december-perflab-live",
     store: "G마켓",
     title: "G마켓 G라이브 AMD × 퍼플랩 조립PC",

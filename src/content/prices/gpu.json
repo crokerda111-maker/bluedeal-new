@@ -1,7 +1,7 @@
 {
   "category": "gpu",
-  "updatedAt": "2026-12-07T13:19:20+09:00",
-  "generatedAt": "2026-12-07T04:24:28.912Z",
+  "updatedAt": "2026-12-07T17:18:26+09:00",
+  "generatedAt": "2026-12-07T08:24:41.218Z",
   "items": [
     {
       "id": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
@@ -15,14 +15,14 @@
       "source": "레드빗몰",
       "seller": "(주)이엠텍아이엔씨",
       "shippingFee": 0,
-      "shippingNote": "기본 무료배송",
-      "priceNote": "판매처 공개 일반 판매가 · 수량 1 · 쿠폰·카드 조건 미적용",
+      "shippingNote": "기본 택배 배송비 무료 표시. 도서산간 추가비는 판매처에서 확인하세요.",
+      "priceNote": "EVGA RTX 3070 XC3 ULTRA GAMING 3755 (EV0145-1) 리퍼·벌크의 수량 1 표시가입니다. 판매 상품 A/S는 3개월입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-06T13:28:23.459176+09:00",
-      "updatedAt": "2026-12-06T13:28:23.459176+09:00",
+      "checkedAt": "2026-12-07T17:18:26+09:00",
+      "updatedAt": "2026-12-07T17:18:26+09:00",
       "condition": "refurbished",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-06T13:28:23.459176+09:00"
+      "availabilityCheckedAt": "2026-12-07T17:18:26+09:00"
     },
     {
       "id": "reviewed-evga-rtx3070-ftw3-ultra-3767-refurb-bulk-redbitmall",
