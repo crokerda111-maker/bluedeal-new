@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-08T03:18:24+09:00",
-  "generatedAt": "2026-12-07T18:18:24.000Z",
+  "updatedAt": "2026-12-08T07:22:56+09:00",
+  "generatedAt": "2026-12-07T22:22:56.000Z",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4577318097-offer",
@@ -2102,6 +2102,54 @@
       "low7d": null,
       "low30d": null,
       "change24hPct": null
+    },
+    {
+      "id": "reviewed-fullpc-gmarket-4288356510-offer",
+      "name": "STCOM STAI-V7 · 5600 · RX 7600 · DDR4 16GB × 1 완본체",
+      "spec": "STAI-V7 · DDR4 16GB × 1 · A520 · NVMe 512GB · 정격 600W · Windows 미설치",
+      "source": "G마켓",
+      "seller": "STCOM공식스토어",
+      "goCode": "Bs9LhMNXhhQaocVg",
+      "price": 1176000,
+      "shippingFee": 0,
+      "officialUrl": null,
+      "checkedAt": "2026-12-08T07:22:56+09:00",
+      "updatedAt": "2026-12-08T07:22:56+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-08T07:22:56+09:00",
+      "priceNote": "STAI-V7 기본 1대, Windows 미설치 구성의 할인 전 판매가입니다.",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "couponPrice": 1105440,
+      "shippingNote": "로젠택배 기본 무료 · 제주 3,000원, 도서산간 5,000원 추가 표시",
+      "couponNote": "노트북·데스크탑 6% 쿠폰 70,560원 적용 표시입니다. 주문 단계에서 발급과 적용 여부를 확인하세요.",
+      "cardPrice": 1005950,
+      "cardEndsOn": "2026-12-08",
+      "cardRequiresCoupon": true,
+      "cardNote": "6% 쿠폰 적용 후 G마켓 삼성카드 또는 대상 IBK 나라사랑카드로 스마일페이 결제 시 표시가입니다. 7만원 이상 결제 시 9%, 최대 20만원까지 할인합니다."
+    },
+    {
+      "id": "reviewed-fullpc-11st-7923128262-offer",
+      "name": "STCOM STAI-V7 · 5600 · RX 7600 · DDR4 16GB × 1 완본체",
+      "spec": "STAI-V7 · DDR4 16GB × 1 · A520 · NVMe 512GB · 정격 600W · Windows 미설치",
+      "source": "11번가",
+      "seller": "STCOM공식스토어",
+      "goCode": "jyXUi1Bn5wOKDO5e",
+      "price": 1300000,
+      "shippingFee": 0,
+      "officialUrl": null,
+      "checkedAt": "2026-12-08T07:20:58+09:00",
+      "updatedAt": "2026-12-08T07:20:58+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-08T07:20:58+09:00",
+      "priceNote": "STAI-V7 기본 1대, Windows 미설치 구성의 할인 전 판매가입니다.",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "couponPrice": 1248000,
+      "shippingNote": "로젠택배 기본 무료 · 제주·도서산간 각각 5,000원 추가 표시",
+      "couponNote": "상품 상세에 4% 쿠폰 적용가가 표시됩니다. 주문 단계에서 쿠폰 발급·적용 여부를 확인하세요."
     }
   ]
 }

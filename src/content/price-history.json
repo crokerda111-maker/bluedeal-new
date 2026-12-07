@@ -7994,6 +7994,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-fullpc-11st-7923128262-offer",
+      "checkedAt": "2026-12-08T07:20:58+09:00",
+      "price": 1300000,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-fullpc-11st-8023533873-offer",
       "checkedAt": "2026-12-05T23:19:00+09:00",
       "price": 4629000,
@@ -8249,6 +8255,12 @@
       "offerId": "reviewed-fullpc-gmarket-3951478263-offer",
       "checkedAt": "2026-11-24T09:08:21.518Z",
       "price": 3723290,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-gmarket-4288356510-offer",
+      "checkedAt": "2026-12-08T07:22:56+09:00",
+      "price": 1176000,
       "shippingFee": 0
     },
     {

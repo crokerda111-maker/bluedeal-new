@@ -3022,9 +3022,33 @@
         "url": "https://www.amd.com/en/products/graphics/desktops/radeon/7000-series/amd-radeon-rx-7600.html",
         "kind": "manufacturer-specification",
         "observedAt": "2026-12-07T15:18:00+09:00"
+      },
+      {
+        "label": "G마켓 STCOM 공식 판매 상세·쿠폰·카드 조건",
+        "url": "https://item.gmarket.co.kr/Item?goodsCode=4288356510",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-08T07:22:56+09:00"
+      },
+      {
+        "label": "11번가 STCOM 공식 판매 상세·쿠폰·배송",
+        "url": "https://www.11st.co.kr/products/7923128262",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-08T07:20:58+09:00"
+      },
+      {
+        "label": "STCOM 공식 판매점 기본 부품표·보증",
+        "url": "https://ai.esmplus.com/gded/s/t/20250207/10/1738892294201f3dfb96.jpg",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-08T07:22:56+09:00"
+      },
+      {
+        "label": "STCOM 공식 STAI-V7 Windows 미설치 제품 안내",
+        "url": "https://stcom.co.kr/product/stai-v7",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-08T07:22:56+09:00"
       }
     ],
-    "listObservedAt": "2026-12-07T15:18:00+09:00",
+    "listObservedAt": "2026-12-08T07:22:56+09:00",
     "strengths": [
       {
         "title": "기본 램 장수와 보증 명시",
@@ -3064,6 +3088,18 @@
         "merchant": "롯데하이마트",
         "seller": "에스티컴퓨터",
         "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0032783176-offer"
+      },
+      {
+        "id": "reviewed-fullpc-gmarket-4288356510-offer",
+        "merchant": "G마켓",
+        "seller": "STCOM공식스토어",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-gmarket-4288356510-offer"
+      },
+      {
+        "id": "reviewed-fullpc-11st-7923128262-offer",
+        "merchant": "11번가",
+        "seller": "STCOM공식스토어",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-11st-7923128262-offer"
       }
     ],
     "referenceCode": "BD-10F54F1B41"
