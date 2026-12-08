@@ -6853,6 +6853,160 @@
         ]
       },
       "attention": "전면 메시로 공기를 들이며 팬 속도 설정에 따라 체감 소음이 달라질 수 있습니다."
+    },
+    {
+      "slot": "gpu",
+      "names": [
+        "ASUS PRIME GeForce RTX 5070 OC D7 12GB"
+      ],
+      "facts": {
+        "칩·메모리": [
+          "RTX 5070 · GDDR7 12GB, 192비트.",
+          "https://www.asus.com/us/motherboards-components/graphics-cards/prime/prime-rtx5070-o12g/techspec/"
+        ],
+        "제조사 라인업": [
+          "ASUS PRIME OC는 3팬 공장 오버클럭 모델입니다.",
+          "https://www.asus.com/us/motherboards-components/graphics-cards/prime/prime-rtx5070-o12g/techspec/"
+        ],
+        "전원·크기": [
+          "권장 750W, 16핀 보조전원 한 개, 길이 304mm 및 2.5슬롯 규격입니다.",
+          "https://www.asus.com/us/motherboards-components/graphics-cards/prime/prime-rtx5070-o12g/techspec/"
+        ]
+      },
+      "attention": "QHD에서 쓰기 좋은 12GB 카드입니다. 고해상도에서 텍스처를 최대로 올리는 게임은 VRAM 여유를 확인하세요.",
+      "verified": {
+        "0": [
+          true,
+          "https://www.asus.com/us/motherboards-components/graphics-cards/prime/prime-rtx5070-o12g/techspec/"
+        ],
+        "1": [
+          true,
+          "https://www.asus.com/us/motherboards-components/graphics-cards/prime/prime-rtx5070-o12g/techspec/"
+        ]
+      },
+      "gpuCardGrade": "중급"
+    },
+    {
+      "slot": "board",
+      "names": [
+        "ASUS PRIME B650EM-A"
+      ],
+      "facts": {
+        "전원부": [
+          "ASUS 공식 8+2+1 페이즈, 디스크리트 MOSFET과 전원부 방열판입니다.",
+          "https://www.asus.com/motherboards-components/motherboards/prime/prime-b650em-a/"
+        ],
+        "PCIe·M.2": [
+          "Ryzen 7000 기준 PCIe 5.0 ×16과 M.2 3개(5.0 ×4 한 개, 4.0 ×4 두 개)입니다.",
+          "https://www.asus.com/ie/motherboards-components/motherboards/prime/prime-b650em-a/techspec/"
+        ],
+        "메모리·네트워크": [
+          "DDR5 슬롯 4개와 2.5GbE 유선랜입니다.",
+          "https://www.asus.com/ie/motherboards-components/motherboards/prime/prime-b650em-a/techspec/"
+        ]
+      },
+      "attention": "7800X3D에서는 Gen5 SSD를 첫 M.2 슬롯에 달고 나머지 두 곳에 Gen4 SSD를 추가할 수 있습니다."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "KIOXIA EXCERIA PLUS G4 M.2 NVMe 1TB"
+      ],
+      "facts": {
+        "낸드·HMB": [
+          "BiCS FLASH TLC, PCIe 5.0 ×4와 HMB 지원입니다.",
+          "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-plus-g4-nvme-ssd.html"
+        ],
+        "속도·내구성": [
+          "최대 순차 읽기 10,000MB/s, 쓰기 7,900MB/s, 내구성 600TBW.",
+          "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-plus-g4-nvme-ssd.html"
+        ]
+      },
+      "attention": "최대 순차 쓰기 수치는 캐시가 남아 있는 조건입니다. 대용량 파일을 길게 쓰는 작업은 지속 쓰기와 발열을 따로 살펴보세요.",
+      "rating": {
+        "nand": [
+          "TLC",
+          "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-plus-g4-nvme-ssd.html"
+        ]
+      }
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "KIOXIA EXCERIA PLUS G4 M.2 NVMe 2TB"
+      ],
+      "facts": {
+        "낸드·HMB": [
+          "BiCS FLASH TLC, PCIe 5.0 ×4와 HMB 지원입니다.",
+          "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-plus-g4-nvme-ssd.html"
+        ],
+        "속도·내구성": [
+          "최대 순차 읽기 10,000MB/s, 쓰기 8,200MB/s, 내구성 1,200TBW.",
+          "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-plus-g4-nvme-ssd.html"
+        ],
+        "외장 DRAM": [
+          "독립 분해 리뷰의 2TB 샘플은 외장 DRAM 없이 Phison E31T 컨트롤러를 사용했습니다.",
+          "https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-plus-g4-2tb-ssd-review"
+        ]
+      },
+      "attention": "최대 순차 쓰기 수치는 캐시가 남아 있는 조건입니다. 대용량 파일을 길게 쓰는 작업은 지속 쓰기와 발열을 따로 살펴보세요.",
+      "rating": {
+        "nand": [
+          "TLC",
+          "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-plus-g4-nvme-ssd.html"
+        ]
+      }
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "ZALMAN GigaMax III 750W 80 PLUS Bronze"
+      ],
+      "facts": {
+        "효율·출력": [
+          "정격 750W, 80 PLUS Bronze. 잘만은 ATX 3.1 가이드 호환을 표기합니다.",
+          "https://www.zalman.com/US/Product/ProductDetail.do?pageIndex=1&pageSize=10&pageUnit=12&productSeq=1491&searchCategory1="
+        ],
+        "케이블": [
+          "세미 모듈러로 일부 케이블을 분리할 수 있습니다. 실제 출고 커넥터를 확인하세요.",
+          "https://www.zalman.com/US/Product/ProductDetail.do?pageIndex=1&pageSize=10&pageUnit=12&productSeq=1491&searchCategory1="
+        ]
+      },
+      "attention": "상위 그래픽카드로 교체할 계획이면 새 GPU의 권장 정격과 보조전원 구성까지 확인하세요."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "ZALMAN GigaMax III 850W 80 PLUS Bronze"
+      ],
+      "facts": {
+        "효율·출력": [
+          "정격 850W, 80 PLUS Bronze. 잘만은 ATX 3.1 가이드 호환을 표기합니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"
+        ],
+        "케이블": [
+          "세미 모듈러로 일부 케이블을 분리할 수 있습니다. 실제 출고 커넥터를 확인하세요.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1492"
+        ]
+      },
+      "attention": "상위 그래픽카드로 교체할 계획이면 새 GPU의 권장 정격과 보조전원 구성까지 확인하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "ZALMAN ALPHA2 V2 A36 (블랙)"
+      ],
+      "facts": {
+        "방열·팬": [
+          "AM5 지원 360mm급 일체형 수랭입니다.",
+          "https://gzhls.at/blob/ldb/d/3/5/e/0a2f7f9c4ecf0ca3393f1e3c5b4d480761d4.pdf#page=4"
+        ],
+        "장착·간섭": [
+          "케이스 상단 장착 조건, 라디에이터와 케이블·램 사이의 여유를 확인하세요.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?active=pro_featureTab&pageIndex=1&pageSize=10&productSeq=1747&searchCategory1=4&searchCategory2=49&searchCategory3=-99&searchKey=&searchWord="
+        ]
+      },
+      "attention": "장시간 작업 소음은 팬 설정과 펌프 속도에 따라 달라집니다."
     }
   ]
 }
