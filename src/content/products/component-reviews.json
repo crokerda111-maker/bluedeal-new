@@ -1,0 +1,78 @@
+[
+  {
+    "id": "distributor-seorin-1000007957",
+    "expectedName": "리안리 SP1000 80PLUS플래티넘 블랙",
+    "summary": "230V에서 전체 부하 조합의 평균은 34.59dB(A)였습니다. 흡기 30.5°C에서 정격 100% 부하일 때 39.6dB(A)로 올라갔습니다. SFX 케이스에서 높은 부하를 오래 유지한다면 이 차이를 고려하세요.",
+    "noiseCriterionMet": false,
+    "source": {
+      "label": "Cybenetics SP1000P 시험",
+      "url": "https://www.cybenetics.com/evaluations/psus/3110/cert/",
+      "observedAt": "2026-12-08T17:18:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000007995",
+    "expectedName": "프렉탈디자인 Ion 3 1000W 80PLUS골드 화이트",
+    "summary": "KitGuru의 화이트 1000W 실측에서 500W는 31.0dB(A), 750W는 33.4dB(A), 1000W는 35.5dB(A)였습니다. 정격에 가까울수록 팬 소음이 커졌습니다.",
+    "noiseCriterionMet": false,
+    "source": {
+      "label": "KitGuru Ion 3 Gold 1000W 화이트 실측",
+      "url": "https://www.kitguru.net/components/power-supplies/zardon/fractal-ion-3-gold-1000w-psu-review/all/1/",
+      "observedAt": "2026-12-08T17:18:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008001",
+    "expectedName": "리안리 SX1000 80PLUS플래티넘 화이트",
+    "summary": "SX1000P 모델의 230V 전체 부하 조합 평균은 31.88dB(A)였습니다. 흡기 30.7°C에서 정격 100% 부하일 때는 39.8dB(A)였습니다. 측정 보고서에는 시료 색상이 표시되지 않습니다.",
+    "noiseCriterionMet": false,
+    "source": {
+      "label": "Cybenetics SX1000P 시험",
+      "url": "https://www.cybenetics.com/evaluations/psus/3167/cert/en/",
+      "observedAt": "2026-12-08T17:18:00+09:00",
+      "kind": "independent-review"
+    },
+    "issues": [
+      {
+        "title": "SX Platinum 화이트 케이블 색감",
+        "summary": "리안리는 초기 화이트 케이블이 조명에 따라 옅은 보라색으로 보일 수 있다고 공지했습니다.",
+        "conditions": "SX Platinum 화이트 동봉 케이블의 색상 관련 공지",
+        "action": "출고 케이블 색감을 판매처에 확인하거나 제조사 지원 양식을 통해 순백색 케이블 교체 조건을 문의하세요.",
+        "sources": [
+          {
+            "label": "리안리 SX Platinum 화이트 케이블 공지",
+            "url": "https://lian-li.com/sx-platinum-series-psu-important-notice/",
+            "kind": "manufacturer-support",
+            "observedAt": "2026-12-08T17:18:00+09:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "distributor-seorin-1000008027",
+    "expectedName": "리안리 RS1200 80PLUS골드 with hub 화이트",
+    "summary": "RS1200G 모델은 Cybenetics LAMBDA A 등급입니다. 1,450개 이상 부하 조합에서 평균 소음은 115V 24.59dB(A), 230V 24.85dB(A)였습니다. 제조사는 두 색상에 동일한 RS1200G 전기 모델을 표시합니다.",
+    "noiseCriterionMet": true,
+    "source": {
+      "label": "Cybenetics RS1200G 시험",
+      "url": "https://www.cybenetics.com/evaluations/psus/2921/cert/en/",
+      "observedAt": "2026-12-08T17:18:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008028",
+    "expectedName": "리안리 RS1200 80PLUS골드 with hub 블랙",
+    "summary": "RS1200G 모델은 Cybenetics LAMBDA A 등급입니다. 1,450개 이상 부하 조합에서 평균 소음은 115V 24.59dB(A), 230V 24.85dB(A)였습니다. 제조사는 두 색상에 동일한 RS1200G 전기 모델을 표시합니다.",
+    "noiseCriterionMet": true,
+    "source": {
+      "label": "Cybenetics RS1200G 시험",
+      "url": "https://www.cybenetics.com/evaluations/psus/2921/cert/en/",
+      "observedAt": "2026-12-08T17:18:00+09:00",
+      "kind": "independent-review"
+    }
+  }
+]

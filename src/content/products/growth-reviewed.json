@@ -7745,6 +7745,433 @@
           "value": "풀모듈러"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000007957",
+      "expectedName": "리안리 SP1000 80PLUS플래티넘 블랙",
+      "checkedOn": "2026-12-08",
+      "headline": "깊이 100mm의 SFX 규격에 정격 1000W를 담은 블랙 파워입니다.",
+      "advantage": "SFX 장착 공간에서 탈착식 케이블과 기본 12V-2×6로 배선을 줄일 수 있습니다.",
+      "caution": "케이스에서 12V-2×6 커넥터 뒤쪽의 배선 공간과 SFX 장착 규격을 확인하세요.",
+      "source": "https://lian-li.com/product/sp-platinum/",
+      "manufacturerPartNumber": "SP1000P",
+      "facts": [
+        {
+          "key": "formFactor",
+          "value": "SFX",
+          "label": "파워 장착 규격"
+        },
+        {
+          "key": "wattage",
+          "value": "1000 W",
+          "label": "정격 출력"
+        },
+        {
+          "key": "atx",
+          "value": "3.1",
+          "label": "ATX 설계 규격"
+        },
+        {
+          "key": "efficiency",
+          "value": "80 PLUS Platinum",
+          "label": "효율 인증"
+        },
+        {
+          "key": "modular",
+          "value": "풀모듈러",
+          "label": "케이블 방식"
+        },
+        {
+          "key": "dimensions",
+          "value": "125 × 63.5 × 100 mm (폭·높이·깊이)",
+          "label": "외형 치수"
+        },
+        {
+          "key": "fan",
+          "value": "92mm FDB · 팬 정지 모드 지원",
+          "label": "팬 구성"
+        },
+        {
+          "key": "capacitors",
+          "value": "일본 Rubycon 105°C",
+          "label": "캐패시터"
+        },
+        {
+          "key": "gpuConnector",
+          "value": "600W 12V-2×6 1개",
+          "label": "그래픽카드 전원"
+        },
+        {
+          "key": "rail12v",
+          "value": "999.6 W",
+          "label": "+12V 합산 출력"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "10년",
+          "label": "제조사 보증"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007995",
+      "expectedName": "프렉탈디자인 Ion 3 1000W 80PLUS골드 화이트",
+      "checkedOn": "2026-12-08",
+      "headline": "프렉탈 Ion 3 Gold 1000W의 화이트 모델입니다.",
+      "advantage": "풀모듈러 UltraFlex 케이블과 팬 정지 모드를 지원해 배선과 저부하 냉각을 조절할 수 있습니다.",
+      "caution": "파워 깊이 150mm 외에 모듈러 단자와 케이블이 들어갈 공간을 확인하세요.",
+      "source": "https://www.fractal-design.com/products/power-supplies/ion-series/ion-3-gold/ion-3-gold-1000w-white/",
+      "manufacturerPartNumber": "FD-P-IA3G-101",
+      "facts": [
+        {
+          "key": "formFactor",
+          "value": "ATX",
+          "label": "파워 장착 규격"
+        },
+        {
+          "key": "wattage",
+          "value": "1000 W",
+          "label": "정격 출력"
+        },
+        {
+          "key": "atx",
+          "value": "3.1",
+          "label": "ATX 설계 규격"
+        },
+        {
+          "key": "efficiency",
+          "value": "80 PLUS Gold",
+          "label": "효율 인증"
+        },
+        {
+          "key": "modular",
+          "value": "풀모듈러",
+          "label": "케이블 방식"
+        },
+        {
+          "key": "dimensions",
+          "value": "150 × 150 × 86 mm (길이·폭·높이)",
+          "label": "외형 치수"
+        },
+        {
+          "key": "fan",
+          "value": "Momentum 14 FDB · Zero RPM 모드 지원",
+          "label": "팬 구성"
+        },
+        {
+          "key": "capacitors",
+          "value": "일본산 105°C",
+          "label": "캐패시터"
+        },
+        {
+          "key": "gpuConnector",
+          "value": "12V-2×6 1개",
+          "label": "그래픽카드 전원"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "10년",
+          "label": "제조사 보증"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008001",
+      "expectedName": "리안리 SX1000 80PLUS플래티넘 화이트",
+      "checkedOn": "2026-12-08",
+      "headline": "깊이 140mm의 ATX 규격을 쓰는 화이트 1000W 파워입니다.",
+      "advantage": "일반 ATX 케이스에서 깊이가 짧아 모듈러 케이블을 정리할 공간을 확보하기 좋습니다.",
+      "caution": "화이트 케이블 색감이 중요하면 판매처에 출고 케이블을 확인하세요.",
+      "source": "https://lian-li.com/product/sx-platinum/",
+      "manufacturerPartNumber": "SX1000P",
+      "facts": [
+        {
+          "key": "formFactor",
+          "value": "ATX",
+          "label": "파워 장착 규격"
+        },
+        {
+          "key": "wattage",
+          "value": "1000 W",
+          "label": "정격 출력"
+        },
+        {
+          "key": "atx",
+          "value": "3.1",
+          "label": "ATX 설계 규격"
+        },
+        {
+          "key": "efficiency",
+          "value": "80 PLUS Platinum",
+          "label": "효율 인증"
+        },
+        {
+          "key": "modular",
+          "value": "풀모듈러",
+          "label": "케이블 방식"
+        },
+        {
+          "key": "dimensions",
+          "value": "150 × 86 × 140 mm (폭·높이·깊이)",
+          "label": "외형 치수"
+        },
+        {
+          "key": "fan",
+          "value": "120mm FDB · 팬 정지 모드 지원",
+          "label": "팬 구성"
+        },
+        {
+          "key": "capacitors",
+          "value": "일본산 105°C 전해·고체 (Rubycon·Nippon Chemi-Con·Nichicon 표기)",
+          "label": "캐패시터"
+        },
+        {
+          "key": "gpuConnector",
+          "value": "12V-2×6",
+          "label": "그래픽카드 전원"
+        },
+        {
+          "key": "rail12v",
+          "value": "999.6 W",
+          "label": "+12V 합산 출력"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "10년",
+          "label": "제조사 보증"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008027",
+      "expectedName": "리안리 RS1200 80PLUS골드 with hub 화이트",
+      "checkedOn": "2026-12-08",
+      "headline": "회전식 AC 입력과 분리형 RS Hub가 포함된 화이트 1200W 파워입니다.",
+      "advantage": "AC 입력부를 90도 돌릴 수 있고, RS Hub로 케이스 내부 USB 장치의 배선을 정리할 수 있습니다.",
+      "caution": "LANCOOL 207·207 Digital은 하단 팬이 24핀 단자 구역을 가려 제조사가 호환되지 않는다고 안내합니다.",
+      "source": "https://lian-li.com/product/rs/",
+      "manufacturerPartNumber": "RS1200G.WH00",
+      "facts": [
+        {
+          "key": "formFactor",
+          "value": "ATX",
+          "label": "파워 장착 규격"
+        },
+        {
+          "key": "wattage",
+          "value": "1200 W",
+          "label": "정격 출력"
+        },
+        {
+          "key": "atx",
+          "value": "3.1",
+          "label": "ATX 설계 규격"
+        },
+        {
+          "key": "efficiency",
+          "value": "80 PLUS Gold",
+          "label": "효율 인증"
+        },
+        {
+          "key": "modular",
+          "value": "풀모듈러",
+          "label": "케이블 방식"
+        },
+        {
+          "key": "dimensions",
+          "value": "150 × 86 × 150 mm (폭·높이·깊이)",
+          "label": "외형 치수"
+        },
+        {
+          "key": "fan",
+          "value": "135mm FDB · 팬 정지 모드 지원",
+          "label": "팬 구성"
+        },
+        {
+          "key": "capacitors",
+          "value": "독일 EPCOS (제조사 표기)",
+          "label": "캐패시터"
+        },
+        {
+          "key": "gpuConnector",
+          "value": "12V-2×6",
+          "label": "그래픽카드 전원"
+        },
+        {
+          "key": "rail12v",
+          "value": "1200 W",
+          "label": "+12V 합산 출력"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "10년",
+          "label": "제조사 보증"
+        },
+        {
+          "key": "hub",
+          "value": "RS Hub 포함 · 허브 제조사 보증 2년",
+          "label": "USB 허브 구성"
+        },
+        {
+          "key": "acInlet",
+          "value": "90도 회전식",
+          "label": "AC 입력부"
+        },
+        {
+          "key": "caseCompatibility",
+          "value": "LANCOOL 207·207 Digital 미호환 (24핀 단자 간섭)",
+          "label": "케이스 호환 주의"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008028",
+      "expectedName": "리안리 RS1200 80PLUS골드 with hub 블랙",
+      "checkedOn": "2026-12-08",
+      "headline": "회전식 AC 입력과 분리형 RS Hub가 포함된 블랙 1200W 파워입니다.",
+      "advantage": "AC 입력부를 90도 돌릴 수 있고, RS Hub로 케이스 내부 USB 장치의 배선을 정리할 수 있습니다.",
+      "caution": "LANCOOL 207·207 Digital은 하단 팬이 24핀 단자 구역을 가려 제조사가 호환되지 않는다고 안내합니다.",
+      "source": "https://lian-li.com/product/rs/",
+      "manufacturerPartNumber": "RS1200G.BH00",
+      "facts": [
+        {
+          "key": "formFactor",
+          "value": "ATX",
+          "label": "파워 장착 규격"
+        },
+        {
+          "key": "wattage",
+          "value": "1200 W",
+          "label": "정격 출력"
+        },
+        {
+          "key": "atx",
+          "value": "3.1",
+          "label": "ATX 설계 규격"
+        },
+        {
+          "key": "efficiency",
+          "value": "80 PLUS Gold",
+          "label": "효율 인증"
+        },
+        {
+          "key": "modular",
+          "value": "풀모듈러",
+          "label": "케이블 방식"
+        },
+        {
+          "key": "dimensions",
+          "value": "150 × 86 × 150 mm (폭·높이·깊이)",
+          "label": "외형 치수"
+        },
+        {
+          "key": "fan",
+          "value": "135mm FDB · 팬 정지 모드 지원",
+          "label": "팬 구성"
+        },
+        {
+          "key": "capacitors",
+          "value": "독일 EPCOS (제조사 표기)",
+          "label": "캐패시터"
+        },
+        {
+          "key": "gpuConnector",
+          "value": "12V-2×6",
+          "label": "그래픽카드 전원"
+        },
+        {
+          "key": "rail12v",
+          "value": "1200 W",
+          "label": "+12V 합산 출력"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "10년",
+          "label": "제조사 보증"
+        },
+        {
+          "key": "hub",
+          "value": "RS Hub 포함 · 허브 제조사 보증 2년",
+          "label": "USB 허브 구성"
+        },
+        {
+          "key": "acInlet",
+          "value": "90도 회전식",
+          "label": "AC 입력부"
+        },
+        {
+          "key": "caseCompatibility",
+          "value": "LANCOOL 207·207 Digital 미호환 (24핀 단자 간섭)",
+          "label": "케이스 호환 주의"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008050",
+      "expectedName": "리안리 SP850 V2 80PLUS골드 화이트",
+      "checkedOn": "2026-12-08",
+      "headline": "깊이 100mm의 화이트 850W SFX 파워입니다.",
+      "advantage": "풀모듈러 케이블과 팬 정지 모드를 지원해 소형 케이스에 필요한 케이블만 연결할 수 있습니다.",
+      "caution": "기존 SP850과 판매명이 비슷하므로 V2 모델 표기와 케이스의 SFX 장착 규격을 확인하세요.",
+      "source": "https://lian-li.com/product/sp-v2/",
+      "manufacturerPartNumber": "SP850G",
+      "facts": [
+        {
+          "key": "formFactor",
+          "value": "SFX",
+          "label": "파워 장착 규격"
+        },
+        {
+          "key": "wattage",
+          "value": "850 W",
+          "label": "정격 출력"
+        },
+        {
+          "key": "atx",
+          "value": "3.1",
+          "label": "ATX 설계 규격"
+        },
+        {
+          "key": "efficiency",
+          "value": "80 PLUS Gold",
+          "label": "효율 인증"
+        },
+        {
+          "key": "modular",
+          "value": "풀모듈러",
+          "label": "케이블 방식"
+        },
+        {
+          "key": "dimensions",
+          "value": "125 × 63.5 × 100 mm (폭·높이·깊이)",
+          "label": "외형 치수"
+        },
+        {
+          "key": "fan",
+          "value": "92mm FDB · 팬 정지 모드 지원",
+          "label": "팬 구성"
+        },
+        {
+          "key": "capacitors",
+          "value": "일본산 전해 캐패시터",
+          "label": "캐패시터"
+        },
+        {
+          "key": "gpuConnector",
+          "value": "12V-2×6",
+          "label": "그래픽카드 전원"
+        },
+        {
+          "key": "rail12v",
+          "value": "840 W",
+          "label": "+12V 합산 출력"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "10년",
+          "label": "제조사 보증"
+        }
+      ]
     }
   ]
 }

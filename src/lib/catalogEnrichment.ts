@@ -1,4 +1,7 @@
 import type { CatalogProduct, ProductSource } from "./productCatalog";
+import componentReviews from "../content/products/component-reviews.json" with { type: "json" };
+
+const componentReviewById = new Map(componentReviews.map(review => [review.id, review]));
 
 export type ReviewedProduct = {
   id: string; headline: string; advantage: string; caution: string; source: string;
@@ -11,6 +14,21 @@ export type ReviewedProduct = {
 export function enrichCatalogProducts(products: readonly CatalogProduct[], review: { checkedOn: string; products: ReviewedProduct[] }): CatalogProduct[] {
   const byId = new Map(review.products.map(product => [product.id, product]));
   return products.map(product => {
+    const componentReview = componentReviewById.get(product.id);
+    if (componentReview) {
+      if (componentReview.expectedName !== product.name) throw new Error(`COMPONENT_REVIEW_NAME_MISMATCH: ${product.id}`);
+      product = {
+        ...product,
+        reviewSummary: [product.reviewSummary, componentReview.summary].filter(Boolean).join(" "),
+        reviewSources: [...new Map([...product.reviewSources, componentReview.source].map(source => [source.url, source])).values()],
+        issues: [...product.issues, ...(componentReview.issues ?? [])],
+        facts: [...(product.facts ?? []), {
+          key: "psuNoiseTest",
+          value: componentReview.noiseCriterionMet ? "지원" : "미지원",
+          source: componentReview.source,
+        }],
+      };
+    }
     const entry = byId.get(product.id);
     if (!entry) return product;
     if (entry.expectedName && entry.expectedName !== product.name) throw new Error(`REVIEWED_PRODUCT_NAME_MISMATCH: ${product.id}`);
