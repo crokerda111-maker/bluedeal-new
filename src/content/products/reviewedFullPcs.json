@@ -3934,5 +3934,150 @@
       }
     ],
     "referenceCode": "BD-6662C086E1"
+  },
+  {
+    "id": "reviewed-fullpc-himart-0042686471",
+    "name": "프리플로우 ULTRA GAMING X7 G57TI · 7800X3D · RTX 5070 Ti · 32GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "프리플로우",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "라이젠 7 7800X3D · RTX 5070 Ti 16GB",
+      "DDR5 32GB 두 장과 여분 M.2 슬롯",
+      "Windows 미포함"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 7 7800X3D"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "PALIT GeForce RTX 5070 Ti GamingPro-S D7 16GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "GIGABYTE B650M K"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "타무즈 DDR5-5600 CL46 32GB (16GB × 2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "SK하이닉스 PC801 M.2 NVMe 1TB 도우정보"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "Cooler Master MWE Gold 850 V3 ATX 3.1"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "JONSBO CR-3000E AUTO RGB"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "darkFlash DRX70 MESH RGB"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미포함"
+      },
+      {
+        "label": "판매처 공통 보증",
+        "value": "하드웨어 이상 기준 1년 무상 출장 A/S · 일부 도서·산간과 분리 배송 GPU 장착은 적용 제한"
+      }
+    ],
+    "description": "프리플로우 HS199404입니다. 라이젠 7 7800X3D와 RTX 5070 Ti 16GB, DDR5 16GB 두 장의 조합입니다. 판매처 하단 스펙표의 파워와 SSD 표기가 상단 안내와 달라 출고 품번을 확인하세요.",
+    "notes": [
+      "판매처 하단의 변경 일자가 명시된 스펙표 기준입니다. 상단은 전원 800W·SSD PVC10, 하단은 850W MWE Gold V3·SSD PC801로 표기가 다릅니다. 결제 전 출고 부품을 판매자에게 확인하세요.",
+      "프리플로우는 RTX 5070 Ti 등 일부 그래픽카드를 보호를 위해 분리 포장할 수 있고 장착은 방문 A/S 범위에서 제외될 수 있다고 안내합니다.",
+      "케이스는 DRX70 MESH RGB로 안내되며 소개 이미지에는 검정과 흰색이 함께 나옵니다. 기본 주문에 적용되는 색상을 판매처에 확인하세요."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "HS199404",
+    "sources": [
+      {
+        "label": "롯데하이마트 수량 1대 가격·배송·할인",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0042686471",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-08T19:15:29+09:00"
+      },
+      {
+        "label": "프리플로우 출고 구성 변경일·하드웨어 출장 보증 표기",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0042686471",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-08T19:15:29+09:00"
+      },
+      {
+        "label": "GIGABYTE B650M K 공식 사양",
+        "url": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-08T19:15:29+09:00"
+      },
+      {
+        "label": "SK하이닉스 PC801 공식 사양",
+        "url": "https://product.skhynix.com/products/ssd/cssd/pc801_bc901.go?appTypCd=APX02",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-08T19:15:29+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-08T19:15:29+09:00",
+    "strengths": [
+      {
+        "title": "DDR5 32GB 두 장과 여분 M.2 슬롯",
+        "detail": "기본 16GB 모듈 두 개를 사용합니다. B650M K에는 NVMe M.2 슬롯이 두 개 있어 1TB SSD 외에 하나를 더 추가할 수 있습니다.",
+        "conditions": "하단 판매 사양표에 적힌 B650M K 기본 조합",
+        "sources": [
+          {
+            "label": "프리플로우 출고 구성 변경일·하드웨어 출장 보증 표기",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0042686471",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-08T19:15:29+09:00"
+          },
+          {
+            "label": "GIGABYTE B650M K 공식 사양",
+            "url": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp",
+            "kind": "manufacturer-specification",
+            "observedAt": "2026-12-08T19:15:29+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "파워와 SSD의 상·하단 표기가 다릅니다",
+        "summary": "판매처 하단의 변경 일자가 명시된 스펙표 기준입니다. 상단은 전원 800W·SSD PVC10, 하단은 850W MWE Gold V3·SSD PC801로 표기가 다릅니다. 결제 전 출고 부품을 판매자에게 확인하세요.",
+        "conditions": "하이마트 HS199404 판매 화면",
+        "action": "파워 용량·모델, SSD 품번과 케이스 색상을 주문 전 판매처에서 확인하세요.",
+        "sources": [
+          {
+            "label": "프리플로우 출고 구성 변경일·하드웨어 출장 보증 표기",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0042686471",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-08T19:15:29+09:00"
+          },
+          {
+            "label": "롯데하이마트 수량 1대 가격·배송·할인",
+            "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0042686471",
+            "kind": "retailer-listing",
+            "observedAt": "2026-12-08T19:15:29+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-himart-0042686471-offer",
+        "merchant": "롯데하이마트",
+        "seller": "프리플로우",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0042686471-offer"
+      }
+    ],
+    "referenceCode": "BD-10CD41B4BD"
   }
 ]
