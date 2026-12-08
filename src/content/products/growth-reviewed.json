@@ -2209,102 +2209,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000006832",
-      "expectedName": "리안리 O11 VISION COMPACT (블랙)",
-      "checkedOn": "2026-12-04",
-      "headline": "상단 유리와 메시 패널을 바꿔 쓸 수 있는 O11 VISION COMPACT 블랙",
-      "advantage": "상단 패널을 메시로 바꾸면 상단 팬과 라디에이터를 장착할 수 있습니다. 그래픽카드는 최대 408mm까지 들어갑니다.",
-      "caution": "공랭 쿨러 높이는 167mm까지입니다. 상단 라디에이터를 쓰려면 메시 모드로 조립하고 판매 옵션에서 기본형과 5FAN 모델을 구분하세요.",
-      "source": "https://lian-li.com/product/o11-vision-compact/",
-      "manufacturerPartNumber": "O11VPX",
-      "facts": [
-        {
-          "key": "coolerHeight",
-          "value": "167mm",
-          "label": "최대 CPU 쿨러 높이",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        },
-        {
-          "key": "gpuLength",
-          "value": "408mm",
-          "label": "최대 그래픽카드 길이",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        },
-        {
-          "key": "topPanel",
-          "value": "강화유리 또는 메시",
-          "label": "교체 가능한 상단 패널",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        },
-        {
-          "key": "radiatorTop",
-          "value": "360mm (메시 모드)",
-          "label": "상단 라디에이터 한도",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        },
-        {
-          "key": "radiatorSide",
-          "value": "360mm",
-          "label": "측면 라디에이터 한도",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        },
-        {
-          "key": "boardSize",
-          "value": "E-ATX 폭 280mm 미만 / ATX / Micro-ATX / Mini-ITX",
-          "label": "메인보드 규격",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000006833",
-      "expectedName": "리안리 O11 VISION COMPACT (화이트)",
-      "checkedOn": "2026-12-04",
-      "headline": "상단 유리와 메시 패널을 바꿔 쓸 수 있는 O11 VISION COMPACT 화이트",
-      "advantage": "상단 패널을 메시로 바꾸면 상단 팬과 라디에이터를 장착할 수 있습니다. 그래픽카드는 최대 408mm까지 들어갑니다.",
-      "caution": "공랭 쿨러 높이는 167mm까지입니다. 상단 라디에이터를 쓰려면 메시 모드로 조립하고 판매 옵션에서 기본형과 5FAN 모델을 구분하세요.",
-      "source": "https://lian-li.com/product/o11-vision-compact/",
-      "manufacturerPartNumber": "O11VPW",
-      "facts": [
-        {
-          "key": "coolerHeight",
-          "value": "167mm",
-          "label": "최대 CPU 쿨러 높이",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        },
-        {
-          "key": "gpuLength",
-          "value": "408mm",
-          "label": "최대 그래픽카드 길이",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        },
-        {
-          "key": "topPanel",
-          "value": "강화유리 또는 메시",
-          "label": "교체 가능한 상단 패널",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        },
-        {
-          "key": "radiatorTop",
-          "value": "360mm (메시 모드)",
-          "label": "상단 라디에이터 한도",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        },
-        {
-          "key": "radiatorSide",
-          "value": "360mm",
-          "label": "측면 라디에이터 한도",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        },
-        {
-          "key": "boardSize",
-          "value": "E-ATX 폭 280mm 미만 / ATX / Micro-ATX / Mini-ITX",
-          "label": "메인보드 규격",
-          "source": "https://lian-li.com/product/o11-vision-compact/"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000007533",
       "expectedName": "프렉탈디자인 Meshify 3 Solid 블랙",
       "checkedOn": "2026-12-04",
@@ -5335,58 +5239,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000005801",
-      "expectedName": "HYTE Y70 (블랙)",
-      "checkedOn": "2026-12-06",
-      "headline": "파노라마 강화유리를 적용한 HYTE Y70 피치 블랙 표준형입니다.",
-      "advantage": "듀얼 챔버에 최대 4슬롯 GPU를 세로로 장착할 수 있으며 PCIe 4.0 x16 라이저가 포함됩니다.",
-      "caution": "케이스 폭이 320mm입니다. 측면·하단 팬과 라디에이터를 계획할 때 GPU 두께와 함께 치수를 확인하세요.",
-      "source": "https://hyte.com/store/y70/cs-hyte-y70-b",
-      "manufacturerPartNumber": "CS-HYTE-Y70-B",
-      "facts": [
-        {
-          "key": "caseColor",
-          "value": "피치 블랙",
-          "label": "색상"
-        },
-        {
-          "key": "sidePanel",
-          "value": "3면 파노라마 강화유리",
-          "label": "패널 구성"
-        },
-        {
-          "key": "riserCable",
-          "value": "PCIe 4.0 x16 라이저 포함",
-          "label": "그래픽카드 라이저"
-        },
-        {
-          "key": "gpuLength",
-          "value": "422 mm",
-          "label": "제조사 표기 최대 GPU 길이"
-        },
-        {
-          "key": "gpuThickness",
-          "value": "105 mm",
-          "label": "제조사 표기 최대 GPU 두께"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "180 mm",
-          "label": "최대 CPU 쿨러 높이"
-        },
-        {
-          "key": "caseAirflow",
-          "value": "측면·하단 팬 장착, 상단·측면·하단 필터",
-          "label": "흡기 팬·필터 위치"
-        },
-        {
-          "key": "dimensions",
-          "value": "470 × 320 × 470 mm",
-          "label": "제조사 외형 크기"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000005802",
       "expectedName": "HYTE Y70 (레드)",
       "checkedOn": "2026-12-06",
@@ -5823,67 +5675,6 @@
           "key": "psuFormFactor",
           "value": "ATX",
           "label": "지원 파워 규격"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000007798",
-      "expectedName": "써멀라이트 TL-M10 (블랙)",
-      "checkedOn": "2026-12-07",
-      "headline": "써멀라이트 TL-M10 블랙은 microATX·Mini-ITX용 강화유리 케이스입니다.",
-      "advantage": "상단 360 mm 수랭, 높이 185 mm 공랭, 길이 360 mm 그래픽카드를 지원합니다.",
-      "caution": "기본 팬은 0개입니다. 별도 팬을 고를 때 상단·측면·파워 가림막의 장착 규격을 확인하세요.",
-      "source": "https://www.thermalright.com/product/tl-m10/",
-      "facts": [
-        {
-          "key": "caseModel",
-          "label": "제조사 모델명",
-          "value": "TL-M10"
-        },
-        {
-          "key": "caseDimensions",
-          "label": "외형 크기",
-          "value": "476 × 230 × 450 mm"
-        },
-        {
-          "key": "motherboardSupport",
-          "label": "지원 메인보드",
-          "value": "microATX · Mini-ITX"
-        },
-        {
-          "key": "gpuLength",
-          "label": "제조사 표기 최대 GPU 길이",
-          "value": "360 mm"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "최대 CPU 쿨러 높이",
-          "value": "185 mm"
-        },
-        {
-          "key": "radSupport",
-          "label": "라디에이터",
-          "value": "상단 최대 360 mm · 후면 120 mm"
-        },
-        {
-          "key": "includedFans",
-          "label": "기본 팬 수",
-          "value": "0개"
-        },
-        {
-          "key": "fanMounts",
-          "label": "팬 장착",
-          "value": "상단 120 mm 3개 또는 140 mm 2개 · 측면 120 mm 3개 · 파워 가림막 120 mm 3개 · 후면 120 mm 1개"
-        },
-        {
-          "key": "frontIo",
-          "label": "외부 I/O",
-          "value": "USB 3.0 2개 · USB-C 1개 · 오디오/마이크 1개"
-        },
-        {
-          "key": "warrantyYears",
-          "label": "제조사 표기 보증 기간",
-          "value": "1년"
         }
       ]
     },
@@ -7512,6 +7303,446 @@
           "label": "제조사 소켓 지원",
           "value": "LGA115x · LGA1200 · LGA1700 · LGA1851 · LGA2011 · LGA2066 · AM4 · AM5",
           "source": "https://www.thermalright.com/product/si-100/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-darkflash-perfectmost-750-white",
+      "expectedName": "darkFlash PERFECTMOST 750W ATX3.1 White",
+      "checkedOn": "2026-12-08",
+      "headline": "ATX 3.1과 140mm 깊이를 갖춘 PMT750 화이트",
+      "advantage": "필요한 케이블만 연결하는 풀모듈러 설계이고, 12V-2×6 연결이 필요한 그래픽카드에도 대응합니다.",
+      "caution": "투웨이 국내 정식 유통품은 무상 10년으로 안내합니다. 글로벌 제품 페이지의 750W 보증 표기는 5년이므로 구매처의 국내 유통·접수 조건을 확인하세요.",
+      "source": "https://www.darkflash.com/product/pmt-series-white",
+      "manufacturerPartNumber": "PMT750",
+      "facts": [
+        {
+          "key": "psuModel",
+          "label": "제조사 모델명",
+          "value": "PMT750 화이트",
+          "source": "https://www.darkflash.us/products/pmt750w-gold-fully-modular-power-supply"
+        },
+        {
+          "key": "psuDimensions",
+          "label": "파워 크기",
+          "value": "140 × 150 × 86 mm"
+        },
+        {
+          "key": "inputVoltage",
+          "label": "입력 범위",
+          "value": "100–240V / 50–60Hz"
+        },
+        {
+          "key": "voltageTopology",
+          "label": "전원 설계",
+          "value": "액티브 PFC · 하프브리지 LLC · DC-DC"
+        },
+        {
+          "key": "protections",
+          "label": "보호 회로",
+          "value": "OVP · OCP · OPP · SCP · OTP · UVP · NLP"
+        },
+        {
+          "key": "cableMode",
+          "label": "케이블 방식",
+          "value": "풀모듈러",
+          "source": "https://www.darkflash.us/products/pmt750w-gold-fully-modular-power-supply"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 글로벌 보증",
+          "value": "5년"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000005801",
+      "expectedName": "HYTE Y70 (블랙)",
+      "checkedOn": "2026-12-08",
+      "headline": "피치 블랙 Y70, 수직 GPU용 라이저가 포함된 듀얼 챔버 케이스",
+      "advantage": "하단 팬이 그래픽카드 쪽으로 공기를 보낼 수 있고 측면과 상단에 360mm 라디에이터를 장착할 수 있습니다.",
+      "caution": "GPU 두께 한도는 105mm입니다. 측면 라디에이터와 팬 합계 125mm, 상단 68mm, 하단 팬 32mm 한도를 함께 확인하세요.",
+      "source": "https://hyte.com/store/y70/cs-hyte-y70-b",
+      "manufacturerPartNumber": "CS-HYTE-Y70-B",
+      "facts": [
+        {
+          "key": "caseColor",
+          "value": "피치 블랙",
+          "label": "색상"
+        },
+        {
+          "key": "sidePanel",
+          "value": "3면 파노라마 강화유리",
+          "label": "패널 구성"
+        },
+        {
+          "key": "riserCable",
+          "value": "PCIe 4.0 x16 라이저 포함",
+          "label": "그래픽카드 라이저"
+        },
+        {
+          "key": "gpuLength",
+          "value": "422 mm",
+          "label": "제조사 표기 최대 GPU 길이"
+        },
+        {
+          "key": "gpuThickness",
+          "value": "105 mm",
+          "label": "제조사 표기 최대 GPU 두께"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "180 mm",
+          "label": "최대 CPU 쿨러 높이"
+        },
+        {
+          "key": "caseAirflow",
+          "value": "측면·하단 팬 장착, 상단·측면·하단 필터",
+          "label": "흡기 팬·필터 위치"
+        },
+        {
+          "key": "dimensions",
+          "value": "470 × 320 × 470 mm",
+          "label": "제조사 외형 크기"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360 mm · 두께 68 mm 한도"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360 mm · 두께 125 mm 한도"
+        },
+        {
+          "key": "bottomFan",
+          "label": "하단 팬 장착",
+          "value": "120 mm × 3 또는 140 mm × 2 · 두께 32 mm 이하"
+        },
+        {
+          "key": "psuLength",
+          "label": "최대 파워 깊이",
+          "value": "235 mm"
+        },
+        {
+          "key": "storageBays",
+          "label": "저장장치 장착",
+          "value": "3.5인치 2개 또는 2.5인치 4개"
+        },
+        {
+          "key": "usbPorts",
+          "label": "외부 I/O",
+          "value": "USB-C 3.2 Gen 2 1개 · USB-A 3.2 Gen 1 2개 · 3.5mm 오디오 1개"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000006832",
+      "expectedName": "리안리 O11 VISION COMPACT (블랙)",
+      "checkedOn": "2026-12-08",
+      "headline": "상단 유리와 메시를 교체할 수 있는 O11 Vision Compact 블랙",
+      "advantage": "상단 메시 모드는 라디에이터를 추가 장착할 수 있고, 하단 먼지 필터는 옆으로 빼서 청소할 수 있습니다.",
+      "caution": "측면 브래킷에는 폭이 넓은 Galahad II Trinity Performance를 장착할 수 없습니다. 별도 팬 패키지와 일반 판매 구성을 확인하세요.",
+      "source": "https://lian-li.com/product/o11-vision-compact/",
+      "manufacturerPartNumber": "O11VPX",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "value": "167mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "408mm",
+          "label": "최대 그래픽카드 길이",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "topPanel",
+          "value": "강화유리 또는 메시",
+          "label": "교체 가능한 상단 패널",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "360mm (메시 모드)",
+          "label": "상단 라디에이터 한도",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "radiatorSide",
+          "value": "360mm",
+          "label": "측면 라디에이터 한도",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "boardSize",
+          "value": "E-ATX 폭 280mm 미만 / ATX / Micro-ATX / Mini-ITX",
+          "label": "메인보드 규격",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "케이스 외형 크기",
+          "value": "447.5 × 287.5 × 446.4 mm (깊이 × 너비 × 높이)"
+        },
+        {
+          "key": "fanModes",
+          "label": "팬 장착 한도",
+          "value": "메시 최대 11개 · 상단 강화유리 최대 8개 (120 mm)"
+        },
+        {
+          "key": "radiatorBottom",
+          "label": "하단 라디에이터",
+          "value": "240 mm 또는 360 mm"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 한도",
+          "value": "220 mm 미만"
+        },
+        {
+          "key": "gpuSupportBracket",
+          "label": "기본 GPU 지지대",
+          "value": "높이 조절식 · 길이 278–408 mm GPU용"
+        },
+        {
+          "key": "dustFilters",
+          "label": "먼지 필터",
+          "value": "하단 1개 · 측면에서 분리"
+        },
+        {
+          "key": "storageBays",
+          "label": "저장장치 장착",
+          "value": "트레이 뒤 2.5인치 2개 · 케이지 3.5인치 또는 2.5인치 2개"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000006833",
+      "expectedName": "리안리 O11 VISION COMPACT (화이트)",
+      "checkedOn": "2026-12-08",
+      "headline": "상단 유리와 메시를 교체할 수 있는 O11 Vision Compact 화이트",
+      "advantage": "상단 메시 모드는 라디에이터를 추가 장착할 수 있고, 하단 먼지 필터는 옆으로 빼서 청소할 수 있습니다.",
+      "caution": "측면 브래킷에는 폭이 넓은 Galahad II Trinity Performance를 장착할 수 없습니다. 별도 팬 패키지와 일반 판매 구성을 확인하세요.",
+      "source": "https://lian-li.com/product/o11-vision-compact/",
+      "manufacturerPartNumber": "O11VPW",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "value": "167mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "408mm",
+          "label": "최대 그래픽카드 길이",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "topPanel",
+          "value": "강화유리 또는 메시",
+          "label": "교체 가능한 상단 패널",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "360mm (메시 모드)",
+          "label": "상단 라디에이터 한도",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "radiatorSide",
+          "value": "360mm",
+          "label": "측면 라디에이터 한도",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "boardSize",
+          "value": "E-ATX 폭 280mm 미만 / ATX / Micro-ATX / Mini-ITX",
+          "label": "메인보드 규격",
+          "source": "https://lian-li.com/product/o11-vision-compact/"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "케이스 외형 크기",
+          "value": "447.5 × 287.5 × 446.4 mm (깊이 × 너비 × 높이)"
+        },
+        {
+          "key": "fanModes",
+          "label": "팬 장착 한도",
+          "value": "메시 최대 11개 · 상단 강화유리 최대 8개 (120 mm)"
+        },
+        {
+          "key": "radiatorBottom",
+          "label": "하단 라디에이터",
+          "value": "240 mm 또는 360 mm"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 한도",
+          "value": "220 mm 미만"
+        },
+        {
+          "key": "gpuSupportBracket",
+          "label": "기본 GPU 지지대",
+          "value": "높이 조절식 · 길이 278–408 mm GPU용"
+        },
+        {
+          "key": "dustFilters",
+          "label": "먼지 필터",
+          "value": "하단 1개 · 측면에서 분리"
+        },
+        {
+          "key": "storageBays",
+          "label": "저장장치 장착",
+          "value": "트레이 뒤 2.5인치 2개 · 케이지 3.5인치 또는 2.5인치 2개"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007798",
+      "expectedName": "써멀라이트 TL-M10 (블랙)",
+      "checkedOn": "2026-12-08",
+      "headline": "상단 360mm 수랭을 장착할 수 있는 TL-M10 microATX 케이스",
+      "advantage": "185mm 높이 공랭과 360mm 길이 그래픽카드를 지원하며, 저장장치 베이와 5개 확장 슬롯을 제공합니다.",
+      "caution": "기본 팬은 제공하지 않습니다. 추가할 팬 비용과 그래픽카드·상단 라디에이터의 실제 여유를 함께 확인하세요.",
+      "source": "https://www.thermalright.com/product/tl-m10/",
+      "facts": [
+        {
+          "key": "caseModel",
+          "label": "제조사 모델명",
+          "value": "TL-M10"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "외형 크기",
+          "value": "476 × 230 × 450 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "microATX · Mini-ITX"
+        },
+        {
+          "key": "gpuLength",
+          "label": "제조사 표기 최대 GPU 길이",
+          "value": "360 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 쿨러 높이",
+          "value": "185 mm"
+        },
+        {
+          "key": "radSupport",
+          "label": "라디에이터",
+          "value": "상단 최대 360 mm · 후면 120 mm"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "0개"
+        },
+        {
+          "key": "fanMounts",
+          "label": "팬 장착",
+          "value": "상단 120 mm 3개 또는 140 mm 2개 · 측면 120 mm 3개 · 파워 가림막 120 mm 3개 · 후면 120 mm 1개"
+        },
+        {
+          "key": "frontIo",
+          "label": "외부 I/O",
+          "value": "USB 3.0 2개 · USB-C 1개 · 오디오/마이크 1개"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "1년"
+        },
+        {
+          "key": "caseWeight",
+          "label": "케이스 순중량",
+          "value": "6.3 kg"
+        },
+        {
+          "key": "caseMaterials",
+          "label": "재질",
+          "value": "ABS · SPCC 냉간압연강 · 강화유리"
+        },
+        {
+          "key": "expansionSlots",
+          "label": "확장 슬롯",
+          "value": "5개"
+        },
+        {
+          "key": "storageBays",
+          "label": "저장장치 베이",
+          "value": "3.5인치 2개 · 2.5인치 1개"
+        },
+        {
+          "key": "psuFormat",
+          "label": "지원 파워 규격",
+          "value": "ATX"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007942",
+      "expectedName": "리안리 SP750 V2 80PLUS골드 블랙",
+      "checkedOn": "2026-12-08",
+      "headline": "SP750 V2 Gold 블랙, 깊이 100mm 750W SFX 파워",
+      "advantage": "풀모듈러 케이블과 12V-2×6을 지원하며, 저부하에서 팬을 정지하는 모드가 있습니다.",
+      "caution": "케이스의 SFX 장착 여부와 GPU 전원 커넥터 공간을 확인하세요. 제조사 소음 수치에는 부하 조건이 공개되지 않아 독립 실측 점수에 반영하지 않았습니다.",
+      "source": "https://lian-li.com/product/sp-v2/",
+      "manufacturerPartNumber": "SP750G",
+      "facts": [
+        {
+          "key": "psuModel",
+          "label": "제조사 모델명",
+          "value": "SP750G"
+        },
+        {
+          "key": "psuDimensions",
+          "label": "외형 크기",
+          "value": "125 × 63.5 × 100 mm (너비 × 높이 × 깊이)"
+        },
+        {
+          "key": "combined12V",
+          "label": "12V 합산 최대 출력",
+          "value": "744W"
+        },
+        {
+          "key": "efficiencyRating",
+          "label": "효율 인증",
+          "value": "80 PLUS Gold"
+        },
+        {
+          "key": "gpuConnector",
+          "label": "그래픽카드 전원",
+          "value": "12V-2×6"
+        },
+        {
+          "key": "psuFan",
+          "label": "냉각 팬",
+          "value": "92 mm FDB · 팬 정지 모드"
+        },
+        {
+          "key": "manufacturerNoise",
+          "label": "제조사 표기 소음",
+          "value": "32.5 dBA @ 25°C (부하 조건 미공개)"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 보증",
+          "value": "10년"
+        },
+        {
+          "key": "cableMode",
+          "label": "케이블 방식",
+          "value": "풀모듈러"
         }
       ]
     }

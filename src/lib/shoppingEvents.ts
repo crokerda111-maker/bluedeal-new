@@ -394,6 +394,16 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     announceOn: "2026-12-02",
   },
   {
+    id: "samsung-year-end-package-2026",
+    store: "삼성전자",
+    title: "삼성전자 12월 송년기획전",
+    description: "일반 구매와 삼성 AI 구독을 포함해 행사 모델 2품목 이상을 함께 선택하면 품목 수에 따라 혜택을 제공합니다. PC·태블릿은 구독 조건이며 일부 모델과 구매처에 따라 적용 및 지급 방식이 달라집니다.",
+    officialUrl: "https://www.samsung.com/sec/event/samsungsale/2612/",
+    startsOn: "2026-12-01",
+    endsOn: "2026-12-31",
+    announceOn: "2026-12-08",
+  },
+  {
     id: "naver-holiday-plus-sale-2026",
     store: "네이버",
     title: "네이버 홀리데이+세일",

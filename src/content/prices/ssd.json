@@ -1,7 +1,7 @@
 {
   "category": "ssd",
-  "updatedAt": "2026-12-08T00:22:22.104815+00:00",
-  "generatedAt": "2026-12-08T00:29:36.805Z",
+  "updatedAt": "2026-12-08T13:15:05+09:00",
+  "generatedAt": "2026-12-08T04:18:32.323Z",
   "items": [
     {
       "id": "retail-seorin-1000001188",
@@ -414,14 +414,14 @@
       "seller": "아이코다",
       "shippingFee": 2500,
       "shippingNote": "수량 1 기본 택배 배송 2,500원. 제주·도서산간 및 배송지별 추가비는 별도 확인.",
-      "priceNote": "아이코다 판매 페이지에서 EXCERIA PLUS G4 2TB 1개 합계를 확인했습니다. 1TB 선택지, 회원 혜택, 적립과 무이자 할부는 가격에 합산하지 않았습니다.",
+      "priceNote": "아이코다 동일 2TB 판매번호에서 수량 1 기준 장바구니 버튼과 일반 판매가를 확인했습니다. 결제수단별 공개 표시가도 같았습니다.",
       "officialUrl": "https://europe.kioxia.com/en-europe/personal/ssd/exceria-plus-g4-nvme-ssd.html",
-      "checkedAt": "2026-12-07T09:29:46+09:00",
-      "updatedAt": "2026-12-07T09:29:46+09:00",
+      "checkedAt": "2026-12-08T13:15:05+09:00",
+      "updatedAt": "2026-12-08T13:15:05+09:00",
       "capacityGB": 2000,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-07T09:29:46+09:00"
+      "availabilityCheckedAt": "2026-12-08T13:15:05+09:00"
     },
     {
       "id": "reviewed-samsung-9100-pro-1tb-mz-vap1t0bw-gmarket-4392204970",

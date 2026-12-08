@@ -1,7 +1,7 @@
 {
   "category": "ram",
-  "updatedAt": "2026-12-07T09:29:46.773898+09:00",
-  "generatedAt": "2026-12-07T00:30:56.038Z",
+  "updatedAt": "2026-12-08T13:14:09+09:00",
+  "generatedAt": "2026-12-08T04:18:32.323Z",
   "items": [
     {
       "id": "reviewed-samsung-ddr5-5600-24gb-retailer-gmarket-4763093282",
@@ -499,16 +499,16 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "판매 상세의 택배 기본요금은 1박스 2,500원입니다. 비회원·일반 60만원 이상 주문 시 1박스 무료 안내가 있으며 실제 적용 여부와 지역 추가비는 결제 단계에서 확인하세요.",
-      "priceNote": "코잇 32GB 단일 모듈 화이트 1개의 일반 판매가입니다. 수량 1 가격은 해당 판매처의 토스페이 카드 할인 최소 결제금액인 80만원 미만입니다.",
+      "priceNote": "컴퓨존 동일 유통·모델의 수량 1 일반 판매가입니다. 표시된 토스페이 대상 카드 할인은 80만원 이상 결제 조건입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-07T09:28:25+09:00",
-      "updatedAt": "2026-12-07T09:28:25+09:00",
+      "checkedAt": "2026-12-08T13:14:03+09:00",
+      "updatedAt": "2026-12-08T13:14:03+09:00",
       "capacityGB": 32,
       "moduleCapacityGB": 32,
       "moduleCount": 1,
       "memoryType": "DDR5",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-07T09:28:25+09:00"
+      "availabilityCheckedAt": "2026-12-08T13:14:03+09:00"
     },
     {
       "id": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb-compuzone-1275775",
@@ -523,16 +523,16 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "판매 상세의 택배 기본요금은 1박스 2,500원입니다. 비회원·일반 60만원 이상 주문 시 1박스 무료 안내가 있으며 실제 적용 여부와 지역 추가비는 결제 단계에서 확인하세요.",
-      "priceNote": "코잇 16GB 모듈 2개(32GB) RGB 블랙 키트 1개의 일반 판매가입니다. 토스페이 대상 NH농협·삼성카드 5% 즉시할인 안내가 있습니다. 12월 4~31일, 배송비 포함 결제금액 80만원 이상, 주문당 최대 5만원, 행사 기간 최대 3회, 로그인 후 대상 상품 주문 조건입니다.",
+      "priceNote": "컴퓨존 동일 유통·모델의 수량 1 일반 판매가입니다. 12월 4~31일 토스페이 대상 NH농협·삼성카드 80만원 이상 5%, 주문당 최대 5만원, 기간 최대 3회 조건은 결제 단계에서 확인하세요.",
       "officialUrl": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf",
-      "checkedAt": "2026-12-07T09:28:28+09:00",
-      "updatedAt": "2026-12-07T09:28:28+09:00",
+      "checkedAt": "2026-12-08T13:14:06+09:00",
+      "updatedAt": "2026-12-08T13:14:06+09:00",
       "capacityGB": 32,
       "moduleCapacityGB": 16,
       "moduleCount": 2,
       "memoryType": "DDR5",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-07T09:28:28+09:00"
+      "availabilityCheckedAt": "2026-12-08T13:14:06+09:00"
     },
     {
       "id": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb-seorinexpress-1000002375",
@@ -549,14 +549,14 @@
       "shippingNote": "기본 배송비 0원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-07T09:29:46.773898+09:00",
-      "updatedAt": "2026-12-07T09:29:46.773898+09:00",
+      "checkedAt": "2026-12-08T13:14:02+09:00",
+      "updatedAt": "2026-12-08T13:14:02+09:00",
       "capacityGB": 32,
       "moduleCapacityGB": 16,
       "moduleCount": 2,
       "memoryType": "DDR5",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-07T09:29:46.773898+09:00"
+      "availabilityCheckedAt": "2026-12-08T13:14:02+09:00"
     },
     {
       "id": "curated-biwin-dw100-rgb-white-6000-cl28-48gb-compuzone-1270920",
@@ -571,12 +571,12 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "판매 상세의 택배 기본요금은 1박스 2,500원입니다. 비회원·일반 60만원 이상 주문 시 1박스 무료 안내가 있으며 실제 적용 여부와 지역 추가비는 결제 단계에서 확인하세요.",
-      "priceNote": "코잇 24GB 모듈 2개(48GB) RGB 화이트 키트 1개의 일반 판매가입니다. 토스페이 대상 NH농협·삼성카드 5% 즉시할인 안내가 있습니다. 12월 4~31일, 배송비 포함 결제금액 80만원 이상, 주문당 최대 5만원, 행사 기간 최대 3회, 로그인 후 대상 상품 주문 조건입니다.",
+      "priceNote": "컴퓨존 동일 유통·모델의 수량 1 일반 판매가입니다. 12월 4~31일 토스페이 대상 NH농협·삼성카드 80만원 이상 5%, 주문당 최대 5만원, 기간 최대 3회 조건은 결제 단계에서 확인하세요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-07T09:28:31+09:00",
-      "updatedAt": "2026-12-07T09:28:31+09:00",
+      "checkedAt": "2026-12-08T13:14:09+09:00",
+      "updatedAt": "2026-12-08T13:14:09+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-07T09:28:31+09:00"
+      "availabilityCheckedAt": "2026-12-08T13:14:09+09:00"
     },
     {
       "id": "agi-turbojet-ud858-rgb-black-6000-cl30-48gb",
