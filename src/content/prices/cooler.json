@@ -1,7 +1,7 @@
 {
   "category": "cooler",
-  "updatedAt": "2026-12-07T17:18:27+09:00",
-  "generatedAt": "2026-12-07T08:24:41.218Z",
+  "updatedAt": "2026-12-08T09:07:42+09:00",
+  "generatedAt": "2026-12-08T00:12:03.236Z",
   "items": [
     {
       "id": "reviewed-antec-nova-120-pwm-black-1pack-controller-retailer-compuzone-1252712",
@@ -308,7 +308,7 @@
       "name": "써멀라이트 Peerless Assassin 120 SE ARGB 서린",
       "spec": "써멀라이트 Peerless Assassin 120 SE ARGB 서린 · 수량1 · 추가 선택 없음",
       "price": 45900,
-      "low7d": null,
+      "low7d": 45900,
       "low30d": null,
       "change24hPct": 0,
       "goCode": "Ds9VEbfHIT7t4tCs",
@@ -318,10 +318,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-07T09:08:01.945282+09:00",
-      "updatedAt": "2026-12-07T09:08:01.945282+09:00",
+      "checkedAt": "2026-12-08T09:07:42+09:00",
+      "updatedAt": "2026-12-08T09:07:42+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-07T09:08:01.945282+09:00"
+      "availabilityCheckedAt": "2026-12-08T09:07:42+09:00"
     },
     {
       "id": "retail-seorin-1000001682",
