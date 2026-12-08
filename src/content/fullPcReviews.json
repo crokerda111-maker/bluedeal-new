@@ -5692,5 +5692,89 @@
     "comparisonStatus": "출고 파워·SSD·색상을 확인하고 동일 부품과 1년 출장 보증을 반영한 당일 견적을 확보하면 가격 점수를 계산할 수 있습니다.",
     "verdict": "QHD 게임에서 7800X3D와 5070 Ti의 성능을 활용할 수 있고, 32GB가 16GB 두 장으로 구성됩니다. 같은 조합의 다른 본체와 비교한다면 SSD·파워 실물 품번과 RTX 5070 Ti 수령 후 장착 여부까지 물어보세요.",
     "configurationConflict": "판매처 상단은 파워 800W·SSD PVC10, 하단 변경일 스펙표는 850W MWE Gold V3·SSD PC801로 다릅니다. 실제 출고 품번을 확인할 때까지 완본체 점수와 추천을 보류합니다."
+  },
+  {
+    "productId": "reviewed-fullpc-himart-0067943678",
+    "condition": "서린 SRC0041_261202 블랙 · 하이마트 수량 1대 · 판매 상세 12월 3일자 부품표",
+    "checkedOn": "2026-12-08",
+    "sellerUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0067943678",
+    "partsUrl": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0067943678",
+    "gpuSource": "https://www.gigabyte.com/kr/Graphics-Card/GV-R907GREGAMING-OC-12GD/sp",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500X3D",
+      "gpu": "GIGABYTE Radeon RX 9070 GRE GAMING OC D6 12GB",
+      "board": "GIGABYTE B650M K 피씨디렉트",
+      "ram": "Apacer DDR5-5600 CL46 32GB (16GB × 2)",
+      "storage": "AGI AI828G4L M.2 NVMe 1TB",
+      "psu": "NEWZEN SKULL 750EM 80PLUS브론즈 ATX 3.1",
+      "cooler": "Thermalright Peerless Assassin 120 SE ARGB 서린",
+      "case": "LIAN LI LANCOOL 207 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 4슬롯, PCIe 4.0 M.2 두 개와 2.5GbE 유선랜. 기본 SSD를 장착하면 M.2 슬롯 한 개가 남습니다.",
+        "url": "https://www.gigabyte.com/eu/Motherboard/B650M-K-rev-10/sp"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "DDR5-5600 CL46 16GB 두 장. 게임과 여러 앱을 함께 켜기 좋은 용량이며 메모리 지연에 민감한 작업에는 DDR5-6000 저지연 구성과 비교할 만합니다.",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0067943678"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AGI AI828G4L 1TB, PCIe 4.0 ×4 NVMe 1.4. 국내 유통사 표기 최대 순차 읽기 7,200MB/s, 쓰기 4,700MB/s이며 대용량 연속 쓰기 속도와는 차이가 날 수 있습니다.",
+        "url": "https://quasarzone.com/bbs/qn_partner/views/2212657"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "750W Bronze ATX 3.1 고정 케이블입니다. GIGABYTE의 권장 출력 750W를 충족합니다.",
+        "url": "https://www.gigabyte.com/kr/Graphics-Card/GV-R907GREGAMING-OC-12GD/sp"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 호환 듀얼타워 공랭, 히트파이프 6개, 높이 155mm. 높은 램 방열판으로 교체할 때 전면 팬 간섭을 확인하세요.",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se-argb/"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "전면 메시, 전면 140mm 두 개와 파워 덮개 위 120mm 두 개. 제조사 안내 ATX 파워 길이 160mm 미만.",
+        "url": "https://lian-li.com/product/lancool-207/"
+      }
+    },
+    "notes": [
+      "하이마트 판매 상세의 12월 3일자 부품표입니다. 서린은 재고 사정에 따라 주문자에게 안내한 뒤 구성을 바꿀 수 있다고 명시합니다. 주문 전 그래픽카드 장착 배송 여부도 확인하세요.",
+      "파워는 기본형 750W Bronze 고정 케이블 모델입니다. GIGABYTE가 표기한 이 카드의 권장 750W와 같습니다. 그래픽카드를 상위 모델로 바꿀 계획이면 새 카드의 권장 출력과 커넥터를 다시 비교하세요.",
+      "Free DOS로 Windows 설치·라이선스가 별도입니다. 부품의 단품 보증은 본체 출장 A/S와 적용 조건이 다릅니다."
+    ],
+    "priceOption": "SRC0041_261202 블랙 · Apacer DDR5-5600 CL46 16GB × 2 · AGI AI828G4L 1TB · Windows 미포함",
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "정상 사용 중 하드웨어 이상 시 구매일 기준 1년 무상 출장 A/S · 판매처 안내의 반품·교환 및 배송 적용 조건 확인",
+      "source": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0067943678"
+    },
+    "comparisonStatus": "동일한 8개 부품의 배송 포함 가격과 동등한 조립·출장 보증 견적을 당일 확보한 뒤 가격 점수를 계산합니다.",
+    "verdict": "QHD 게임용으로 볼 만한 조합이에요. 7500X3D는 게임용 캐시가 강점이고, 게임과 CPU 인코딩을 동시에 돌린다면 8코어급보다 여유가 적어요. 32GB 두 장과 듀얼타워 공랭은 장점입니다. 그래픽카드 업그레이드를 염두에 두면 권장 출력에 맞춰 넣은 Bronze 파워부터 비교해 보세요."
   }
 ]

@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-08T21:15:35+09:00",
-  "generatedAt": "2026-12-08T12:20:47.371Z",
+  "updatedAt": "2026-12-08T23:18:38+09:00",
+  "generatedAt": "2026-12-08T14:18:38.000Z",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4577318097-offer",
@@ -2204,6 +2204,33 @@
       "cardPrice": 3629800,
       "cardNote": "12월 쿠폰과 삼성·롯데 대상 카드 또는 카카오페이·네이버페이 대상 결제의 즉시할인 300,000원을 함께 적용한 판매처 표시 혜택가입니다. 주문 단계에서 해당 할인과 결제수단을 선택하세요.",
       "cardRequiresCoupon": true
+    },
+    {
+      "id": "reviewed-fullpc-himart-0067943678-offer",
+      "name": "서린컴퓨터 SRC0041_261202 · 7500X3D · RX 9070 GRE · 32GB · 1TB 블랙 완본체",
+      "spec": "SRC0041_261202 블랙 · Apacer DDR5-5600 CL46 16GB × 2 · AGI AI828G4L 1TB · Windows 미포함",
+      "source": "롯데하이마트",
+      "seller": "서린컴퓨터",
+      "goCode": "E7Bq059n1d8Rz7mg",
+      "price": 2549000,
+      "shippingFee": 0,
+      "shippingNote": "기본 일반배송 무료 · 제주 및 도서산간은 추가 배송비가 붙을 수 있음",
+      "priceNote": "하이마트 SRC0041_261202 블랙 수량 1대 기준입니다. 적립·할부는 배송 포함 기본가에서 차감하지 않았습니다.",
+      "officialUrl": null,
+      "checkedAt": "2026-12-08T23:18:38+09:00",
+      "updatedAt": "2026-12-08T23:18:38+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-08T23:18:38+09:00",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null,
+      "couponPrice": 2498020,
+      "couponStartsOn": "2026-11-30",
+      "couponEndsOn": "2026-12-31",
+      "couponNote": "12월 데스크탑 2% 다운로드 쿠폰 50,980원 적용가입니다. 주문할 때 발급·적용 조건을 확인하세요.",
+      "cardPrice": 2248220,
+      "cardRequiresCoupon": true,
+      "cardNote": "2% 다운로드 쿠폰과 대상 삼성·롯데 카드 249,800원 즉시할인 동시 적용 시 판매처 표시가입니다. 대상 카카오페이·네이버페이는 즉시할인 224,820원으로 별도 조건입니다."
     }
   ]
 }

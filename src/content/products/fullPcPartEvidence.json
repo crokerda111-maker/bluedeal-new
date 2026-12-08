@@ -5416,7 +5416,7 @@
           "https://www.gigabyte.com/kr/Graphics-Card/GV-R907GREGAMING-OC-12GD/sp"
         ]
       },
-      "attention": "QHD용으로 볼 만한 12GB 카드입니다. 이 완본체는 GPU 동봉 배송으로 수령 후 장착이 필요합니다.",
+      "attention": "QHD용으로 볼 만한 12GB 카드입니다. 고해상도에서 텍스처 옵션을 높일 때는 16GB 제품보다 여유가 적습니다.",
       "gpuCardGrade": "중급"
     },
     {
@@ -6604,6 +6604,10 @@
         "DRAM·낸드": [
           "PCIe 4.0 ×4 NVMe 1.4, 3D NAND 및 SLC 캐싱 표기입니다.",
           "https://quasarzone.com/bbs/qn_partner/views/2212657"
+        ],
+        "규격·최대 속도": [
+          "PCIe 4.0 ×4 NVMe 1.4, 국내 공식 유통사 기준 최대 순차 읽기 7,200MB/s와 쓰기 4,700MB/s.",
+          "https://quasarzone.com/bbs/qn_partner/views/2212657"
         ]
       }
     },
@@ -6728,6 +6732,31 @@
         ]
       },
       "attention": "공식 매뉴얼의 M.2_2 사용 제한은 Ryzen 8500·8300 계열에 해당합니다."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "NEWZEN SKULL 750EM 80PLUS브론즈 ATX 3.1"
+      ],
+      "facts": {
+        "출력·효율": [
+          "750W ATX 3.1 · 80 PLUS Bronze. 220V 전용입니다.",
+          "https://quasarzone.com/bbs/qn_partner/views/2221174"
+        ],
+        "케이블·크기": [
+          "고정 케이블 방식, 깊이 140mm. 750EM에 12V-2x6 단자를 제공합니다.",
+          "https://quasarzone.com/bbs/qn_partner/views/2221174"
+        ],
+        "캐패시터": [
+          "뉴젠은 SKULL EM 시리즈에 105°C 일본 브랜드 콘덴서를 적용했다고 안내합니다.",
+          "https://quasarzone.com/bbs/qn_partner/views/1904471"
+        ],
+        "보증": [
+          "EM 계열 단품의 6년 보증과 조립 PC 판매처의 출장 보증은 적용 범위가 다릅니다.",
+          "https://quasarzone.com/bbs/qn_partner/views/2221174"
+        ]
+      },
+      "attention": "기본형 Bronze 파워입니다. 그래픽카드를 교체할 때 새 카드의 권장 출력과 필요한 단자를 먼저 보세요."
     }
   ]
 }
