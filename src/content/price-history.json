@@ -608,6 +608,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "motherboard-compuzone-1377854",
+      "checkedAt": "2026-12-08T21:15:43+09:00",
+      "price": 473380,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "motherboard-gmarket-3785146015",
       "checkedAt": "2026-11-27T13:54:36.131Z",
       "price": 149000,
@@ -8654,6 +8660,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-darkflash-floatron-f1-argb-black-retailer-compuzone-1368746",
+      "checkedAt": "2026-12-08T21:15:40+09:00",
+      "price": 125000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-darkflash-perfectmost-750-white-darkflash-785",
       "checkedAt": "2026-11-21T05:47:18.782000Z",
       "price": 115000,
@@ -8792,6 +8804,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-evga-rtx3070-ftw3-ultra-3767-refurb-bulk-redbitmall",
+      "checkedAt": "2026-12-08T21:15:48.382199+09:00",
+      "price": 470000,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
       "checkedAt": "2026-11-21T07:40:58.195000Z",
       "price": 440000,
@@ -8818,6 +8836,12 @@
     {
       "offerId": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
       "checkedAt": "2026-12-07T17:18:26+09:00",
+      "price": 440000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk-redbitmall",
+      "checkedAt": "2026-12-08T21:15:51.416010+09:00",
       "price": 440000,
       "shippingFee": 0
     },
@@ -9392,6 +9416,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-fullpc-himart-0044776488-offer",
+      "checkedAt": "2026-12-08T21:15:35+09:00",
+      "price": 1729000,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-fullpc-himart-0060228363-offer",
       "checkedAt": "2026-12-08T15:19:11+09:00",
       "price": 2978120,
@@ -9406,6 +9436,12 @@
     {
       "offerId": "reviewed-fullpc-himart-0065802794-offer",
       "checkedAt": "2026-12-07T19:20:52+09:00",
+      "price": 2248000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-himart-0065802794-offer",
+      "checkedAt": "2026-12-08T21:15:32+09:00",
       "price": 2248000,
       "shippingFee": 0
     },

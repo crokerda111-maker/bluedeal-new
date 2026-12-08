@@ -74,5 +74,28 @@
       "observedAt": "2026-12-08T17:18:00+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "distributor-seorin-1000008933",
+    "expectedName": "HYTE Y50 RGB (블랙 체리)",
+    "summary": "Neoseeker는 블랙 체리에 MSI X870E Carbon WiFi와 360mm 수랭, RTX 4080 SUPER를 조립해 구동을 확인했습니다. 같은 리뷰에서 온도·소음 비교 측정은 진행하지 않았습니다.",
+    "source": {
+      "label": "Neoseeker · Y50 RGB 블랙 체리 조립 검토",
+      "url": "https://www.neoseeker.com/Articles/Hardware/Reviews/hyte-y50-rgb/",
+      "observedAt": "2026-12-08T21:18:04+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008935",
+    "expectedName": "HYTE Y50 RGB (피치 블랙)",
+    "summary": "Club386이 실내 23°C에서 팬 30%, 수랭 펌프 100%로 시험했습니다. 측면 흡기와 후면 배기 30cm에서 30dB(A) 이하, 시네벤치 10분 CPU 최고 80°C를 기록했습니다. 게임이나 팬 속도, 그래픽카드에 따라 달라질 수 있습니다.",
+    "thermalCriterionMet": true,
+    "source": {
+      "label": "Club386 · Y50 RGB 피치 블랙 냉각·소음 실측",
+      "url": "https://www.club386.com/hyte-y50-rgb-review/",
+      "observedAt": "2026-12-08T21:18:04+09:00",
+      "kind": "independent-review"
+    }
   }
 ]

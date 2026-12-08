@@ -1436,11 +1436,12 @@
     {
       "id": "distributor-seorin-1000008276",
       "expectedName": "AGI AI298 M.2 NVMe 서린 (1TB)",
-      "checkedOn": "2026-12-03",
-      "headline": "PCIe 3.0 x4를 지원하는 1TB M.2 2280 SSD입니다.",
-      "advantage": "M.2 2280 NVMe 슬롯이 있는 데스크톱이나 노트북의 저장장치로 사용할 수 있습니다.",
-      "caution": "제조사가 공개한 대표 순차 속도는 2TB 기준입니다. 1TB의 정확한 속도와 전용 DRAM·낸드 유형은 출고 모델 자료가 확인될 때 반영합니다.",
-      "source": "https://agi-gear.com/product/ai298-m-2-pcie-ssd/",
+      "checkedOn": "2026-12-08",
+      "headline": "AGI AI298 1TB는 PCIe 3.0 x4 규격의 M.2 2280 NVMe SSD입니다. 제조사 최대 순차 읽기 3,200MB/s, 쓰기 1,700MB/s를 표기합니다.",
+      "advantage": "PCIe 3.0을 지원하는 PC의 보조 저장장치로 쓰기 좋은 규격이며, 제조사 표기 내구성은 600TBW입니다.",
+      "caution": "M.2 단자가 NVMe를 지원하는지 확인하세요. 용량별 속도가 다르고 1TB의 포장 표기는 판매처에서 확인하세요.",
+      "source": "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI298_1029.pdf",
+      "manufacturerPartNumber": "AGI1T0GIMAI298",
       "facts": [
         {
           "key": "storageBus",
@@ -1459,6 +1460,48 @@
           "value": "3",
           "label": "제조사 보증 (년)",
           "source": "https://agi-gear.com/product/ai298-m-2-pcie-ssd/"
+        },
+        {
+          "key": "capacity",
+          "value": "1000",
+          "label": "제조사 표기 용량(GB)",
+          "source": "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI298_1029.pdf"
+        },
+        {
+          "key": "sequentialRead",
+          "value": "3200 MB/s",
+          "label": "제조사 표기 순차 읽기",
+          "source": "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI298_1029.pdf"
+        },
+        {
+          "key": "sequentialWrite",
+          "value": "1700 MB/s",
+          "label": "제조사 표기 순차 쓰기",
+          "source": "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI298_1029.pdf"
+        },
+        {
+          "key": "tbw",
+          "value": "600 TBW",
+          "label": "제조사 표기 쓰기 내구성",
+          "source": "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI298_1029.pdf"
+        },
+        {
+          "key": "flashTechnology",
+          "value": "3D NAND",
+          "label": "제조사 표기 플래시",
+          "source": "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI298_1029.pdf"
+        },
+        {
+          "key": "ean",
+          "value": "4718009611191",
+          "label": "공식 1TB EAN",
+          "source": "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI298_1029.pdf"
+        },
+        {
+          "key": "orderingCodes",
+          "value": "AGI1T0GIMAI298 / AGI1T0GIMAI298-CB",
+          "label": "공식 1TB 주문 코드",
+          "source": "https://agi-gear.com/wp-content/uploads/2023/09/Datasheet-AGI_NVMe_AI298_V1.1_20230831.pdf"
         }
       ]
     },
@@ -5681,11 +5724,12 @@
     {
       "id": "distributor-seorin-1000008253",
       "expectedName": "HYTE Y70 토키도키 X 홀로라이브 어드벤트 에디션 (케이스)",
-      "checkedOn": "2026-12-07",
-      "headline": "HYTE Y70 토키도키 × 홀로라이브 어드벤트 에디션은 듀얼 챔버 구조의 ATX 미들타워입니다.",
-      "advantage": "그래픽카드 수직 장착용 PCIe 4.0 x16 라이저가 포함됩니다. 상단과 측면에 각각 최대 360 mm 라디에이터를 설치할 수 있습니다.",
-      "caution": "상단 라디에이터 두께는 최대 68 mm, 측면은 최대 125 mm로 표기됩니다. 기본 팬 수량과 국내 보증 조건은 판매 구성에서 확인하세요.",
+      "checkedOn": "2026-12-08",
+      "headline": "토키도키와 홀로라이브 어드벤트가 협업한 HYTE Y70 케이스입니다. PCIe 4.0 x16 라이저가 포함돼 그래픽카드를 세로로 장착할 수 있습니다.",
+      "advantage": "길이 422mm, 두께 105mm까지 지원하고 하단 흡기로 그래픽카드 쪽에 공기를 보낼 수 있습니다.",
+      "caution": "하단 140mm 팬을 고르면 두께 32mm 한도를 확인하세요. 기본 팬과 별매 키캡의 국내 판매 구성은 판매처에서 확인하세요.",
       "source": "https://hyte.com/store/tokidoki-hololive-y70/cs-hyte-y70-toki",
+      "manufacturerPartNumber": "CS-HYTE-Y70-TOKI",
       "facts": [
         {
           "key": "caseModel",
@@ -5741,6 +5785,24 @@
           "key": "warrantyYears",
           "label": "제조사 표기 보증 기간",
           "value": "3년"
+        },
+        {
+          "key": "bottomFanSupport",
+          "value": "120 mm 3개 또는 140 mm 2개 · 최대 두께 32 mm",
+          "label": "하단 팬 장착",
+          "source": "https://hyte.com/store/tokidoki-hololive-y70/cs-hyte-y70-toki"
+        },
+        {
+          "key": "volume",
+          "value": "70.7 L",
+          "label": "케이스 용적",
+          "source": "https://hyte.com/store/tokidoki-hololive-y70/cs-hyte-y70-toki"
+        },
+        {
+          "key": "frontUsb",
+          "value": "USB-C 10Gbps 1개 · USB-A 5Gbps 2개",
+          "label": "전면 USB",
+          "source": "https://hyte.com/store/tokidoki-hololive-y70/cs-hyte-y70-toki"
         }
       ]
     },
@@ -5879,11 +5941,12 @@
     {
       "id": "distributor-seorin-1000008933",
       "expectedName": "HYTE Y50 RGB (블랙 체리)",
-      "checkedOn": "2026-12-07",
-      "headline": "HYTE Y50 RGB 블랙 체리는 파노라마 강화유리 패널의 듀얼 챔버 ATX 미들타워입니다.",
-      "advantage": "측면 360 mm 역방향 블레이드 팬과 후면 120 mm 팬이 기본 장착됩니다. ATX 후면 커넥터 보드를 지원합니다.",
-      "caution": "그래픽카드는 길이 360 mm·폭 170 mm, 공랭 쿨러는 높이 160 mm 이내인지 확인하세요. 후면 커넥터 보드를 쓰면 파워 최대 길이는 225 mm입니다.",
+      "checkedOn": "2026-12-08",
+      "headline": "HYTE Y50 RGB 블랙 체리는 3면 강화유리에 측면 흡기·후면 배기의 기본 ARGB 팬을 갖춘 듀얼 챔버 케이스입니다.",
+      "advantage": "후면 커넥터 ATX 보드와 최대 360mm 길이의 그래픽카드를 지원합니다. 측면 팬은 역방향 블레이드입니다.",
+      "caution": "측면 라디에이터를 달면 기본 흡기 팬 모듈과 교체할 수 있습니다. 상단 라디에이터 두께와 메인보드 전원선 간섭도 확인하세요.",
       "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-rb",
+      "manufacturerPartNumber": "CS-HYTE-Y50RGB-RB",
       "facts": [
         {
           "key": "color",
@@ -5944,17 +6007,48 @@
           "key": "includedFanLayout",
           "label": "기본 팬 구성",
           "value": "측면 360 mm 역방향 팬 모듈 1개 · 후면 120 mm 팬 1개"
+        },
+        {
+          "key": "meshIntake",
+          "value": "지원",
+          "label": "메시 흡기",
+          "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-rb"
+        },
+        {
+          "key": "airflowLayout",
+          "value": "측면 미세 메시 흡기 · 후면 배기 · 하단 120 mm 팬 2개까지",
+          "label": "흡기·배기 구성",
+          "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-rb"
+        },
+        {
+          "key": "fanSpeed",
+          "value": "200–1,500 RPM",
+          "label": "기본 팬 회전수",
+          "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-rb"
+        },
+        {
+          "key": "volume",
+          "value": "63.8 L",
+          "label": "케이스 용적",
+          "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-rb"
+        },
+        {
+          "key": "frontUsb",
+          "value": "USB-C 10Gbps 1개 · USB-A 5Gbps 2개",
+          "label": "전면 USB",
+          "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-rb"
         }
       ]
     },
     {
       "id": "distributor-seorin-1000008935",
       "expectedName": "HYTE Y50 RGB (피치 블랙)",
-      "checkedOn": "2026-12-07",
-      "headline": "HYTE Y50 RGB 피치 블랙는 파노라마 강화유리 패널의 듀얼 챔버 ATX 미들타워입니다.",
-      "advantage": "측면 360 mm 역방향 블레이드 팬과 후면 120 mm 팬이 기본 장착됩니다. ATX 후면 커넥터 보드를 지원합니다.",
-      "caution": "그래픽카드는 길이 360 mm·폭 170 mm, 공랭 쿨러는 높이 160 mm 이내인지 확인하세요. 후면 커넥터 보드를 쓰면 파워 최대 길이는 225 mm입니다.",
-      "source": "https://hyte.com/en-US/store/y50/cs-hyte-y50rgb-bb",
+      "checkedOn": "2026-12-08",
+      "headline": "HYTE Y50 RGB 피치 블랙는 3면 강화유리에 측면 흡기·후면 배기의 기본 ARGB 팬을 갖춘 듀얼 챔버 케이스입니다.",
+      "advantage": "후면 커넥터 ATX 보드와 최대 360mm 길이의 그래픽카드를 지원합니다. 측면 팬은 역방향 블레이드입니다.",
+      "caution": "측면 라디에이터를 달면 기본 흡기 팬 모듈과 교체할 수 있습니다. 상단 라디에이터 두께와 메인보드 전원선 간섭도 확인하세요.",
+      "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-bb",
+      "manufacturerPartNumber": "CS-HYTE-Y50RGB-BB",
       "facts": [
         {
           "key": "color",
@@ -6015,6 +6109,36 @@
           "key": "includedFanLayout",
           "label": "기본 팬 구성",
           "value": "측면 360 mm 역방향 팬 모듈 1개 · 후면 120 mm 팬 1개"
+        },
+        {
+          "key": "meshIntake",
+          "value": "지원",
+          "label": "메시 흡기",
+          "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-bb"
+        },
+        {
+          "key": "airflowLayout",
+          "value": "측면 미세 메시 흡기 · 후면 배기 · 하단 120 mm 팬 2개까지",
+          "label": "흡기·배기 구성",
+          "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-bb"
+        },
+        {
+          "key": "fanSpeed",
+          "value": "200–1,500 RPM",
+          "label": "기본 팬 회전수",
+          "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-bb"
+        },
+        {
+          "key": "volume",
+          "value": "63.8 L",
+          "label": "케이스 용적",
+          "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-bb"
+        },
+        {
+          "key": "frontUsb",
+          "value": "USB-C 10Gbps 1개 · USB-A 5Gbps 2개",
+          "label": "전면 USB",
+          "source": "https://hyte.com/en-gb/store/y50/cs-hyte-y50rgb-bb"
         }
       ]
     },
@@ -8170,6 +8294,174 @@
           "key": "warrantyYears",
           "value": "10년",
           "label": "제조사 보증"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008051",
+      "expectedName": "리안리 SP850 V2 80PLUS골드 블랙",
+      "checkedOn": "2026-12-08",
+      "headline": "리안리 SP850 V2 Gold 블랙는 깊이 100mm의 SFX 파워입니다. ATX 3.1과 12V-2×6을 지원합니다.",
+      "advantage": "풀모듈러라 필요한 케이블만 연결할 수 있고, 공식 자료는 일본산 전해 커패시터와 92mm FDB 팬을 명시합니다.",
+      "caution": "전용 케이블을 사용하고 GPU 단자와 케이스 패널 사이의 공간을 확인하세요. 국내 보증 접수 조건은 유통사 안내를 확인하세요.",
+      "source": "https://lian-li.com/product/sp-v2/",
+      "manufacturerPartNumber": "SP850G",
+      "facts": [
+        {
+          "key": "wattage",
+          "value": "850",
+          "label": "정격 출력",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "formFactor",
+          "value": "SFX",
+          "label": "전원 장착 규격",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "atx",
+          "value": "3.1",
+          "label": "전원 설계 규격",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "efficiency",
+          "value": "80 PLUS Gold",
+          "label": "효율 인증",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "modular",
+          "value": "풀모듈러",
+          "label": "케이블 방식",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "color",
+          "value": "블랙",
+          "label": "제품 색상",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "psuDepth",
+          "value": "100 mm",
+          "label": "파워 본체 길이",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "fanSpec",
+          "value": "92 mm FDB · 제로 RPM 모드",
+          "label": "팬 규격",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "gpuPowerCable",
+          "value": "12V-2×6",
+          "label": "GPU 기본 전원 케이블",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "capacitors",
+          "value": "일본산 전해 커패시터",
+          "label": "제조사 표기 커패시터",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "10년",
+          "label": "제조사 표기 보증 기간",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "manufacturerNoise",
+          "value": "40 dB(A) @ 25°C · 부하 조건 미표기",
+          "label": "제조사 표기 소음",
+          "source": "https://lian-li.com/product/sp-v2/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008052",
+      "expectedName": "리안리 SP750 V2 80PLUS골드 화이트",
+      "checkedOn": "2026-12-08",
+      "headline": "리안리 SP750 V2 Gold 화이트는 깊이 100mm의 SFX 파워입니다. ATX 3.1과 12V-2×6을 지원합니다.",
+      "advantage": "풀모듈러라 필요한 케이블만 연결할 수 있고, 공식 자료는 일본산 전해 커패시터와 92mm FDB 팬을 명시합니다.",
+      "caution": "전용 케이블을 사용하고 GPU 단자와 케이스 패널 사이의 공간을 확인하세요. 국내 보증 접수 조건은 유통사 안내를 확인하세요.",
+      "source": "https://lian-li.com/product/sp-v2/",
+      "manufacturerPartNumber": "SP750G",
+      "facts": [
+        {
+          "key": "wattage",
+          "value": "750",
+          "label": "정격 출력",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "formFactor",
+          "value": "SFX",
+          "label": "전원 장착 규격",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "atx",
+          "value": "3.1",
+          "label": "전원 설계 규격",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "efficiency",
+          "value": "80 PLUS Gold",
+          "label": "효율 인증",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "modular",
+          "value": "풀모듈러",
+          "label": "케이블 방식",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "color",
+          "value": "화이트",
+          "label": "제품 색상",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "psuDepth",
+          "value": "100 mm",
+          "label": "파워 본체 길이",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "fanSpec",
+          "value": "92 mm FDB · 제로 RPM 모드",
+          "label": "팬 규격",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "gpuPowerCable",
+          "value": "12V-2×6",
+          "label": "GPU 기본 전원 케이블",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "capacitors",
+          "value": "일본산 전해 커패시터",
+          "label": "제조사 표기 커패시터",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "10년",
+          "label": "제조사 표기 보증 기간",
+          "source": "https://lian-li.com/product/sp-v2/"
+        },
+        {
+          "key": "manufacturerNoise",
+          "value": "32.5 dB(A) @ 25°C · 부하 조건 미표기",
+          "label": "제조사 표기 소음",
+          "source": "https://lian-li.com/product/sp-v2/"
         }
       ]
     }

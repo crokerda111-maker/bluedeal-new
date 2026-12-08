@@ -22,11 +22,14 @@ export function enrichCatalogProducts(products: readonly CatalogProduct[], revie
         reviewSummary: [product.reviewSummary, componentReview.summary].filter(Boolean).join(" "),
         reviewSources: [...new Map([...product.reviewSources, componentReview.source].map(source => [source.url, source])).values()],
         issues: [...product.issues, ...(componentReview.issues ?? [])],
-        facts: [...(product.facts ?? []), {
-          key: "psuNoiseTest",
-          value: componentReview.noiseCriterionMet ? "지원" : "미지원",
+        facts: [...(product.facts ?? []), ...Object.entries({
+          psuNoiseTest: componentReview.noiseCriterionMet,
+          caseThermals: componentReview.thermalCriterionMet,
+        }).flatMap(([key, met]) => typeof met === "boolean" ? [{
+          key,
+          value: met ? "지원" : "미지원",
           source: componentReview.source,
-        }],
+        }] : [])],
       };
     }
     const entry = byId.get(product.id);
