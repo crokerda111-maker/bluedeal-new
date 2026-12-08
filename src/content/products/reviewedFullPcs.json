@@ -4203,5 +4203,150 @@
       }
     ],
     "referenceCode": "BD-87C7B4C8DF"
+  },
+  {
+    "id": "reviewed-fullpc-himart-0049450777",
+    "name": "퍼플랩 ARR5-R76A6 · 7500F · RX 7600 · 16GB · 500GB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "퍼플랩",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "Ryzen 5 7500F · RX 7600 8GB",
+      "DDR5-5600 16GB 한 장 · PCIe 4.0 NVMe 500GB",
+      "메시 케이스 기본 팬 6개 · Windows 미포함"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 7500F"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "ASRock Radeon RX 7600 Challenger OC 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "ASRock A620AM-HVS"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "ESSENCORE KLEVV DDR5-5600 16GB (16GB × 1)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "GIGABYTE Gen4 4000E M.2 NVMe 500GB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "Zalman DecaMax 600W 80 PLUS Standard"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "Zalman CNPS9X OPTIMA2 ARGB"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "ABKO G20 EPIC 블랙"
+      },
+      {
+        "label": "판매처 부품표 · 운영체제",
+        "value": "Windows 미포함"
+      },
+      {
+        "label": "판매처 공통 보증",
+        "value": "퍼플랩 공식 서비스센터 하드웨어 1년 무상 A/S · 접수 후 제품 수거, 일부 도서·산간 제한"
+      }
+    ],
+    "description": "퍼플랩의 FHD 게임용 조립 PC입니다. 라이젠 5 7500F와 ASRock RX 7600 8GB를 쓰고, 기본 메모리는 16GB 1장입니다. 500GB NVMe를 장착하며 Windows는 따로 준비해야 합니다.",
+    "notes": [
+      "기본 램은 16GB 한 장입니다. 게임과 방송·브라우저를 같이 켜면 용량이 부족할 수 있어 여유 슬롯에 메모리를 더 넣는 비용을 함께 보세요.",
+      "SSD용 M.2 슬롯은 두 개입니다. 두 번째 슬롯에 SSD를 더 달 수 있으며, 이 슬롯의 NVMe 속도는 PCIe 3.0 ×4까지입니다.",
+      "Windows 미설치로 라이선스와 설치 비용이 별도입니다. 판매처는 부품 공급에 따라 구성 변경 가능성을 안내합니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "ARR5-R76A6",
+    "sources": [
+      {
+        "label": "하이마트 배송 포함 기본가·혜택",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0049450777",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-09T03:15:08+09:00"
+      },
+      {
+        "label": "퍼플랩 ARR5-R76A6 11월 10일자 부품표와 보증 안내",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0049450777",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-09T03:15:08+09:00"
+      },
+      {
+        "label": "ASRock A620AM-HVS 슬롯과 네트워크",
+        "url": "https://www.asrock.com/MB/AMD/A620AM-HVS/index.us.asp",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-09T03:15:08+09:00"
+      },
+      {
+        "label": "ABKO G20 EPIC 공식 제품 정보",
+        "url": "https://www.abko.co.kr/brand/detail.php?it_id=1704155513",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-09T03:15:08+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-09T03:15:08+09:00",
+    "strengths": [
+      {
+        "title": "기본 팬 6개가 달린 메시 케이스",
+        "detail": "앞쪽에서 공기가 들어오고 후면과 상단으로 빠지는 구조입니다.",
+        "conditions": "판매 상세 11월 10일자 G20 EPIC 기본 구성",
+        "sources": [
+          {
+            "label": "퍼플랩 ARR5-R76A6 11월 10일자 부품표와 보증 안내",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0049450777",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-09T03:15:08+09:00"
+          },
+          {
+            "label": "ABKO G20 EPIC 공식 제품 정보",
+            "url": "https://www.abko.co.kr/brand/detail.php?it_id=1704155513",
+            "kind": "manufacturer-specification",
+            "observedAt": "2026-12-09T03:15:08+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "메모리 한 장과 저장공간 500GB",
+        "summary": "기본 램은 16GB 한 장입니다. 게임과 방송·브라우저를 같이 켜면 용량이 부족할 수 있어 여유 슬롯에 메모리를 더 넣는 비용을 함께 보세요.",
+        "conditions": "기본 16GB·500GB 출고 구성",
+        "action": "SSD용 M.2 슬롯은 두 개입니다. 두 번째 슬롯에 SSD를 더 달 수 있으며, 이 슬롯의 NVMe 속도는 PCIe 3.0 ×4까지입니다.",
+        "sources": [
+          {
+            "label": "퍼플랩 ARR5-R76A6 11월 10일자 부품표와 보증 안내",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0049450777",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-09T03:15:08+09:00"
+          },
+          {
+            "label": "ASRock A620AM-HVS 슬롯과 네트워크",
+            "url": "https://www.asrock.com/MB/AMD/A620AM-HVS/index.us.asp",
+            "kind": "manufacturer-specification",
+            "observedAt": "2026-12-09T03:15:08+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-himart-0049450777-offer",
+        "merchant": "롯데하이마트",
+        "seller": "퍼플랩",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0049450777-offer"
+      }
+    ],
+    "referenceCode": "BD-0CAFB0DD33"
   }
 ]

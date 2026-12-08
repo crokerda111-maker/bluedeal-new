@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-08",
+  "checkedOn": "2026-12-09",
   "parts": [
     {
       "slot": "storage",
@@ -5833,7 +5833,7 @@
           "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp"
         ],
         "냉각·전원": [
-          "8핀 보조전원 1개, 권장 파워 550W입니다. 기본 파워 표기 600W가 출력 요건을 넘습니다.",
+          "8핀 보조전원 1개를 사용합니다. ASRock 권장 파워는 550W입니다.",
           "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp"
         ]
       },
@@ -5848,7 +5848,7 @@
         ]
       },
       "gpuCardGrade": "하급",
-      "attention": "FHD 중심의 8GB 카드입니다. 판매처가 그래픽카드를 본체와 별도 포장할 수 있어 장착 발송 여부를 확인하세요."
+      "attention": "FHD 중심의 8GB 카드입니다. 고해상도 텍스처를 높일 때는 해상도와 옵션별 VRAM 사용량을 살펴보세요."
     },
     {
       "slot": "board",
@@ -6757,6 +6757,102 @@
         ]
       },
       "attention": "기본형 Bronze 파워입니다. 그래픽카드를 교체할 때 새 카드의 권장 출력과 필요한 단자를 먼저 보세요."
+    },
+    {
+      "slot": "ram",
+      "names": [
+        "ESSENCORE KLEVV DDR5-5600 16GB (16GB × 1)"
+      ],
+      "facts": {
+        "A/S": [
+          "표준 UDIMM의 제조사 정책은 제한적 평생 보증입니다. 출고 부품의 유통·단품 접수 조건은 완본체 판매처에 확인하세요.",
+          "https://klevv.com/kko/products_details/memory/D5_UDIMM"
+        ],
+        "IC·다이": [
+          "국내 유통사 파인인포는 DDR5-5600 CL46 혼용 다이 출고를 공지했습니다. 실제 모듈의 IC와 단면 여부를 확인해야 합니다.",
+          "https://pineinfo.co.kr/contact/?board_page=22&order_by=fn_title&order_type=asc&vid=2063"
+        ]
+      },
+      "attention": "16GB 모듈 한 장을 사용합니다. 게임에 방송·영상 편집을 병행한다면 같은 규격의 모듈을 추가하는 비용과 호환성을 확인하세요.",
+      "rating": {
+        "warranty": [
+          "lifetime",
+          "https://klevv.com/kko/products_details/memory/D5_UDIMM"
+        ]
+      }
+    },
+    {
+      "slot": "board",
+      "names": [
+        "ASRock A620AM-HVS"
+      ],
+      "facts": {
+        "메모리·확장": [
+          "DDR5 두 슬롯, SSD용 M.2 두 개입니다. 첫 슬롯은 PCIe 4.0 ×4, 둘째는 PCIe 3.0 ×4 또는 SATA입니다.",
+          "https://www.asrock.com/MB/AMD/A620AM-HVS/index.us.asp"
+        ],
+        "네트워크": [
+          "1GbE 유선랜. Wi-Fi 모듈은 보드 기본 제공품에 포함되지 않습니다.",
+          "https://www.asrock.com/MB/AMD/A620AM-HVS/index.us.asp"
+        ]
+      },
+      "attention": "기본 SSD는 첫 M.2 슬롯에 장착하는 구성을 권장합니다. 두 번째 슬롯에 NVMe를 달면 PCIe 3.0 ×4까지 지원합니다."
+    },
+    {
+      "slot": "storage",
+      "names": [
+        "GIGABYTE Gen4 4000E M.2 NVMe 500GB"
+      ],
+      "facts": {
+        "규격·속도": [
+          "500GB, PCIe 4.0 ×4, 제조사 최대 순차 읽기 3,600MB/s·쓰기 3,000MB/s입니다.",
+          "https://www.gigabyte.com/SSD/GIGABYTE-Gen4-4000E-SSD-500GB"
+        ],
+        "내구성·보증": [
+          "제조사 500GB 모델 기준 3년 또는 300TBW 제한 보증입니다. 본체 A/S와 적용 범위를 확인하세요.",
+          "https://www.gigabyte.com/SSD/GIGABYTE-Gen4-4000E-SSD-500GB"
+        ]
+      },
+      "attention": "500GB에는 대용량 게임을 여러 개 설치할 때 여유가 적습니다."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "Zalman DecaMax 600W 80 PLUS Standard"
+      ],
+      "facts": {
+        "정격·등급": [
+          "잘만 DecaMax 600W의 공식 모델 표기는 ZM600-LX3이며 효율 등급은 80 PLUS Standard입니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1566&searchWord=ZM600-LX3"
+        ]
+      },
+      "attention": "RX 7600의 권장 출력을 넘습니다. 상위 GPU로 교체할 때는 출력과 전원 단자를 함께 확인하세요."
+    },
+    {
+      "slot": "cooler",
+      "names": [
+        "Zalman CNPS9X OPTIMA2 ARGB"
+      ],
+      "facts": {
+        "냉각방식": [
+          "CNPS9X OPTIMA2 ARGB는 120mm PWM 팬 한 개를 쓰는 높이 155mm 싱글타워 공랭입니다.",
+          "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1595"
+        ]
+      },
+      "attention": "7500F 기본 구성에서는 장착이 확인된 공랭입니다. 방열판이나 높은 메모리로 바꿀 때는 간섭을 확인하세요."
+    },
+    {
+      "slot": "case",
+      "names": [
+        "ABKO G20 EPIC 블랙"
+      ],
+      "facts": {
+        "확인 사양": [
+          "ABKO G20 EPIC 블랙입니다. 이 판매 구성은 전면 메시와 기본 팬 6개를 안내합니다.",
+          "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0049450777"
+        ]
+      },
+      "attention": "전면 메시로 공기를 들이며 팬 속도 설정에 따라 체감 소음이 달라질 수 있습니다."
     }
   ]
 }
