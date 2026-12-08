@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-08T13:14:05+09:00",
-  "generatedAt": "2026-12-08T04:20:42.676Z",
+  "updatedAt": "2026-12-08T15:19:11+09:00",
+  "generatedAt": "2026-12-08T06:19:11.000Z",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4577318097-offer",
@@ -2150,6 +2150,33 @@
       "couponPrice": 1248000,
       "shippingNote": "로젠택배 기본 무료 · 제주·도서산간 각각 5,000원 추가 표시",
       "couponNote": "상품 상세에 4% 쿠폰 적용가가 표시됩니다. 주문 단계에서 쿠폰 발급·적용 여부를 확인하세요."
+    },
+    {
+      "id": "reviewed-fullpc-himart-0060228363-offer",
+      "name": "아싸컴 9800X3D · RX 9070 16GB · 32GB · 1TB 블랙 완본체",
+      "spec": "기본 블랙 · ASRock RX 9070 Challenger 16GB · CORSAIR DDR5-5600 CL40 16GB × 2 · Kingston NV3 1TB · Windows 미포함",
+      "source": "롯데하이마트",
+      "seller": "아싸컴",
+      "goCode": "gPXi_KJKwyoD9BZo",
+      "price": 2978120,
+      "shippingFee": 0,
+      "officialUrl": null,
+      "checkedAt": "2026-12-08T15:19:11+09:00",
+      "updatedAt": "2026-12-08T15:19:11+09:00",
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-08T15:19:11+09:00",
+      "shippingNote": "기본 일반배송 무료 · 제주 및 도서산간 추가비는 주문에서 확인 · 판매처는 영업일 기준 7일 이내 출고 예정으로 안내",
+      "priceNote": "할인 전 표시가입니다. 조립비 포함, Windows 미포함, 본체 1년 무상 A/S인 기본 블랙 1대 기준입니다.",
+      "couponPrice": 2888780,
+      "couponStartsOn": "2026-11-30",
+      "couponEndsOn": "2026-12-31",
+      "couponNote": "데스크탑 AMD 3% 다운로드 쿠폰 89,340원 적용 표시가입니다. 주문 단계에서 발급·적용 여부를 확인하세요.",
+      "cardPrice": 2599900,
+      "cardRequiresCoupon": true,
+      "cardNote": "AMD 3% 쿠폰 적용 후 대상 삼성·롯데 카드 즉시할인 288,880원을 선택할 때 판매처에 표시되는 가격입니다. 간편결제는 이 카드 할인과 별도이며 주문서에서 적용 조건을 확인하세요.",
+      "low7d": null,
+      "low30d": null,
+      "change24hPct": null
     }
   ]
 }

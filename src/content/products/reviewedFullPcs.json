@@ -1602,9 +1602,21 @@
         "url": "https://www.11st.co.kr/products/8993708096",
         "kind": "retailer-listing",
         "observedAt": "2026-12-02T15:16:00+09:00"
+      },
+      {
+        "label": "아싸컴 · 롯데하이마트 판매 상세와 쿠폰·카드 조건",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0060228363",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-08T15:19:11+09:00"
+      },
+      {
+        "label": "아싸컴 · 롯데하이마트 기본 부품표와 조립·보증",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0060228363",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-08T15:19:11+09:00"
       }
     ],
-    "listObservedAt": "2026-12-02T15:16:00+09:00",
+    "listObservedAt": "2026-12-08T15:19:11+09:00",
     "strengths": [
       {
         "title": "32GB 두 장과 RX 9070 16GB",
@@ -1664,6 +1676,12 @@
         "merchant": "11번가",
         "seller": "아싸컴",
         "pricePage": "/prices/fullpc#reviewed-fullpc-11st-8993708096-offer"
+      },
+      {
+        "id": "reviewed-fullpc-himart-0060228363-offer",
+        "merchant": "롯데하이마트",
+        "seller": "아싸컴",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0060228363-offer"
       }
     ],
     "referenceCode": "BD-B5ADFCDF0B"
