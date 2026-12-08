@@ -1,7 +1,7 @@
 {
   "category": "motherboard",
-  "updatedAt": "2026-12-07T13:19:31+09:00",
-  "generatedAt": "2026-12-07T04:24:28.912Z",
+  "updatedAt": "2026-12-08T09:23:36+09:00",
+  "generatedAt": "2026-12-08T00:29:36.933Z",
   "items": [
     {
       "id": "motherboard-ssg-1000884757174",
@@ -379,13 +379,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "일반 택배 기본 표시 2,500원(1박스). 주문 금액과 회원 등급에 따른 배송 혜택은 판매처에서 확인하세요.",
-      "priceNote": "일반 공개 주문 수량 1 기준. 회원·쿠폰·카드 혜택은 별도 조건입니다.",
+      "shippingNote": "기본 택배 한 박스 2,500원입니다.",
+      "priceNote": "동일 판매번호·유통 옵션의 수량 1 일반 판매가입니다. 회원 쿠폰은 로그인 후 대상 여부를 확인하세요. 토스페이 농협·삼성카드 5%는 80만원 이상 결제 조건입니다.",
       "officialUrl": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/TUF_GAMING_X870E-PLUS_WIFI7/E26142_TUF_GAMING_X870E-PLUS_WIFI7_EM_WEB.pdf",
-      "checkedAt": "2026-12-06T21:17:50+09:00",
-      "updatedAt": "2026-12-06T21:17:50+09:00",
+      "checkedAt": "2026-12-08T09:23:33+09:00",
+      "updatedAt": "2026-12-08T09:23:33+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-06T21:17:50+09:00"
+      "availabilityCheckedAt": "2026-12-08T09:23:33+09:00"
     },
     {
       "id": "asus-tuf-x870e-plus-wifi7-gm4816037105",
@@ -489,21 +489,21 @@
       "id": "asus-rog-maximus-z890-apex-cz1344432",
       "name": "ASUS ROG MAXIMUS Z890 APEX · 인텍앤컴퍼니",
       "spec": "Z890 APEX 인텍앤컴퍼니 · ENCORE 표기 없음 · 단일 보드",
-      "price": 676800,
+      "price": 690780,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
       "goCode": "8_vEoZJRbj4hNSSz",
       "source": "컴퓨존",
       "seller": "컴퓨존",
-      "shippingFee": 2500,
-      "shippingNote": "일반 택배 기본 표시 2,500원(1박스). 주문 금액과 회원 등급에 따른 배송 혜택은 판매처에서 확인하세요.",
-      "priceNote": "일반 공개 주문 수량 1 기준. 회원·쿠폰·카드 혜택은 별도 조건입니다.",
+      "shippingFee": 0,
+      "shippingNote": "비회원·일반 60만원 이상 무료 정책이 수량 1에 적용됩니다. 도서산간 추가비는 판매처에서 확인하세요.",
+      "priceNote": "동일 판매번호·유통 옵션의 수량 1 일반 판매가입니다. 토스페이 농협·삼성카드 5%는 80만원 이상 결제 조건입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-06T21:17:53+09:00",
-      "updatedAt": "2026-12-06T21:17:53+09:00",
+      "checkedAt": "2026-12-08T09:23:36+09:00",
+      "updatedAt": "2026-12-08T09:23:36+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-06T21:17:53+09:00"
+      "availabilityCheckedAt": "2026-12-08T09:23:36+09:00"
     },
     {
       "id": "asus-rog-crosshair-x870e-apex-gm4654032883",

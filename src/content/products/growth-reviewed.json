@@ -7074,6 +7074,446 @@
           "value": "전면 3개·후면 1개 PA2 120mm PWM ARGB"
         }
       ]
+    },
+    {
+      "id": "reviewed-phanteks-ex5-black-retailer",
+      "expectedName": "PHANTEKS EX5 블랙",
+      "checkedOn": "2026-12-08",
+      "headline": "독립 흡기 구조와 120mm 팬 1개가 기본인 EX5 블랙",
+      "advantage": "그래픽카드 지지대가 기본이며 측면에 360mm 라디에이터를 장착할 수 있습니다.",
+      "caution": "기본형은 CPU 수랭쿨러를 별도로 준비해야 합니다. 공랭 쿨러는 72mm 높이 제한과 그래픽카드 슬롯별 두께 한도를 확인하세요.",
+      "source": "https://www.phanteks.com.tw/EX5.html",
+      "manufacturerPartNumber": "PH-EX526_DBK01",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "1개",
+          "source": "https://phanteks.com/product-release-ex5/"
+        },
+        {
+          "key": "caseFanModel",
+          "label": "기본 팬 모델·장착 위치",
+          "value": "S25-120 mm · 메인보드 후면",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "radiatorSupport",
+          "label": "측면 라디에이터 지원",
+          "value": "최대 360 mm",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "coolerClearance",
+          "label": "CPU 공랭 쿨러 최대 높이",
+          "value": "72 mm",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "gpuClearance",
+          "label": "그래픽카드 최대 길이",
+          "value": "358 mm",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "gpuSlotClearance",
+          "label": "그래픽카드 슬롯별 최대 두께",
+          "value": "슬롯 1 93 mm · 슬롯 2 73 mm · 슬롯 3 53 mm",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "psuClearance",
+          "label": "파워 최대 길이",
+          "value": "210 mm",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "boardFormFactor",
+          "label": "메인보드 지원",
+          "value": "ATX · Micro-ATX · Mini-ITX",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "rearConnectorBoard",
+          "label": "후면 커넥터 메인보드",
+          "value": "미지원",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "airflowLayout",
+          "label": "흡기 구조",
+          "value": "구획별 외부 공기 흡기",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "frontUsb",
+          "label": "전면 USB",
+          "value": "USB-C 3.2 Gen 2x2 1개 · USB-A 3.0 2개",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 제한적 보증 표기",
+          "value": "5년",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        },
+        {
+          "key": "upc",
+          "label": "공식 UPC",
+          "value": "886523304722",
+          "source": "https://www.phanteks.com.tw/EX5.html"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-tcomas-neox-360-argb-white-retailer",
+      "expectedName": "TCOMAS NEOX 360 ARGB 화이트",
+      "checkedOn": "2026-12-08",
+      "headline": "360mm 라디에이터에 120mm 팬 3개가 조립된 화이트 수랭",
+      "advantage": "자석식 6.67인치 화면 모듈의 높이를 조절할 수 있어 케이스 안에서 화면 위치를 맞추기 편합니다.",
+      "caution": "라디에이터와 팬의 합산 두께는 54.2mm입니다. 메인보드 방열판과 메모리 간섭, 화면용 내부 USB 2.0 연결을 확인하세요. 공식 보증은 본체 6년·화면 2년이며 구입 지역과 유통 경로의 적용 조건을 확인하세요.",
+      "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview",
+      "facts": [
+        {
+          "key": "radiatorSize",
+          "label": "라디에이터 규격",
+          "value": "360 mm",
+          "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview"
+        },
+        {
+          "key": "radiatorDimensions",
+          "label": "제조사 라디에이터 치수",
+          "value": "397 × 119.2 × 29.2 mm",
+          "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview"
+        },
+        {
+          "key": "coolerAssemblyDepth",
+          "label": "라디에이터·팬 합산 두께",
+          "value": "54.2 mm",
+          "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "3개",
+          "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 규격",
+          "value": "TCOMAS M-ONE 120 mm · PWM",
+          "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview"
+        },
+        {
+          "key": "fanSpeed",
+          "label": "제조사 팬 회전 속도",
+          "value": "600~3,000 RPM",
+          "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview"
+        },
+        {
+          "key": "pumpModel",
+          "label": "펌프 모델",
+          "value": "X6M-P",
+          "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview"
+        },
+        {
+          "key": "coolerSocket",
+          "label": "소켓 지원",
+          "value": "LGA1851 · LGA1700 · AM5 · AM4",
+          "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview"
+        },
+        {
+          "key": "displaySize",
+          "label": "곡면 화면 크기",
+          "value": "6.67인치",
+          "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview"
+        },
+        {
+          "key": "displayInterface",
+          "label": "화면 연결",
+          "value": "메인보드 내부 USB 2.0",
+          "source": "https://www.tcomastech.com/news-blog/neox-360-all-in-one-liquid-cooler-performance-overview"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 냉각장치 제한 보증",
+          "value": "6년",
+          "source": "https://www.tcomastech.com/warranty-policy.html"
+        },
+        {
+          "key": "displayWarrantyYears",
+          "label": "제조사 화면 제한 보증",
+          "value": "2년",
+          "source": "https://www.tcomastech.com/warranty-policy.html"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000001682",
+      "expectedName": "써멀라이트 AXP90-X47 서린 (그레이)",
+      "checkedOn": "2026-12-08",
+      "headline": "팬 포함 높이 47mm인 AXP90-X47 그레이 상향식 공랭",
+      "advantage": "92mm PWM 팬과 히트파이프 4개를 갖춘 구조로, 높이 제한이 있는 소형 케이스를 비교할 때 참고하기 좋습니다.",
+      "caution": "케이스가 47mm보다 높은 쿨러 장착 여유를 제공하는지 확인하세요. 메모리·전원부 방열판 간섭과 구매 옵션에 포함된 소켓 브래킷은 실제 부품 조합에 따라 확인이 필요합니다.",
+      "source": "https://www.thermalright.com/product/axp90-x47/",
+      "facts": [
+        {
+          "key": "coolerType",
+          "label": "냉각 방식",
+          "value": "상향식 공랭",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "팬 포함 높이",
+          "value": "47 mm",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "heatsinkHeight",
+          "label": "방열판 높이",
+          "value": "32 mm",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "1개",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "fanModel",
+          "label": "기본 팬 모델",
+          "value": "TL-9015",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "fanSize",
+          "label": "기본 팬 크기·두께",
+          "value": "92 mm · 두께 15 mm",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프",
+          "value": "직경 6 mm × 4개",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "pwm",
+          "label": "속도 제어",
+          "value": "4핀 PWM",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "bearing",
+          "label": "베어링",
+          "value": "유압 베어링",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "fanSpeed",
+          "label": "제조사 최대 팬 회전수",
+          "value": "2,700 RPM",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "ratedFanNoise",
+          "label": "제조사 표기 팬 소음",
+          "value": "22.4 dBA",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "staticPressure",
+          "label": "제조사 최대 정압",
+          "value": "1.33 mmH₂O",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "coolerSocket",
+          "label": "제조사 소켓 지원",
+          "value": "LGA115x · LGA1200 · LGA1700 · LGA1851 · AM4 · AM5",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000001685",
+      "expectedName": "써멀라이트 AXP90-X53 서린 (그레이)",
+      "checkedOn": "2026-12-08",
+      "headline": "팬 포함 높이 53mm인 AXP90-X53 그레이 상향식 공랭",
+      "advantage": "92mm PWM 팬과 히트파이프 4개를 갖춘 구조로, 높이 제한이 있는 소형 케이스를 비교할 때 참고하기 좋습니다.",
+      "caution": "케이스가 53mm보다 높은 쿨러 장착 여유를 제공하는지 확인하세요. 메모리·전원부 방열판 간섭과 구매 옵션에 포함된 소켓 브래킷은 실제 부품 조합에 따라 확인이 필요합니다.",
+      "source": "https://www.thermalright.com/product/axp90-x53/",
+      "facts": [
+        {
+          "key": "coolerType",
+          "label": "냉각 방식",
+          "value": "상향식 공랭",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "팬 포함 높이",
+          "value": "53 mm",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "heatsinkHeight",
+          "label": "방열판 높이",
+          "value": "38 mm",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "1개",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "fanModel",
+          "label": "기본 팬 모델",
+          "value": "TL-9015",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "fanSize",
+          "label": "기본 팬 크기·두께",
+          "value": "92 mm · 두께 15 mm",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프",
+          "value": "직경 6 mm × 4개",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "pwm",
+          "label": "속도 제어",
+          "value": "4핀 PWM",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "bearing",
+          "label": "베어링",
+          "value": "유압 베어링",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "fanSpeed",
+          "label": "제조사 최대 팬 회전수",
+          "value": "2,700 RPM",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "ratedFanNoise",
+          "label": "제조사 표기 팬 소음",
+          "value": "22.4 dBA",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "staticPressure",
+          "label": "제조사 최대 정압",
+          "value": "1.33 mmH₂O",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "coolerSocket",
+          "label": "제조사 소켓 지원",
+          "value": "LGA115x · LGA1200 · LGA1700 · LGA1851 · AM4 · AM5",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000004219",
+      "expectedName": "써멀라이트 SI-100 그레이",
+      "checkedOn": "2026-12-08",
+      "headline": "팬 포함 높이 99.8mm인 SI-100 그레이 상향식 공랭",
+      "advantage": "120mm PWM 팬과 히트파이프 6개를 갖춘 구조로, 높이 제한이 있는 소형 케이스를 비교할 때 참고하기 좋습니다.",
+      "caution": "케이스가 99.8mm보다 높은 쿨러 장착 여유를 제공하는지 확인하세요. 메모리·전원부 방열판 간섭과 구매 옵션에 포함된 소켓 브래킷은 실제 부품 조합에 따라 확인이 필요합니다.",
+      "source": "https://www.thermalright.com/product/si-100/",
+      "facts": [
+        {
+          "key": "coolerType",
+          "label": "냉각 방식",
+          "value": "상향식 공랭",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "팬 포함 높이",
+          "value": "99.8 mm",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "heatsinkHeight",
+          "label": "방열판 높이",
+          "value": "74.8 mm",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "1개",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "fanModel",
+          "label": "기본 팬 모델",
+          "value": "TL-E12",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "fanSize",
+          "label": "기본 팬 크기·두께",
+          "value": "120 mm · 두께 25 mm",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프",
+          "value": "직경 6 mm × 6개",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "pwm",
+          "label": "속도 제어",
+          "value": "4핀 PWM",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "bearing",
+          "label": "베어링",
+          "value": "S-FDB V2",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "fanSpeed",
+          "label": "제조사 최대 팬 회전수",
+          "value": "2,000 RPM",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "ratedFanNoise",
+          "label": "제조사 표기 팬 소음",
+          "value": "27.7 dBA",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "staticPressure",
+          "label": "제조사 최대 정압",
+          "value": "2.87 mmH₂O",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "coolerSocket",
+          "label": "제조사 소켓 지원",
+          "value": "LGA115x · LGA1200 · LGA1700 · LGA1851 · LGA2011 · LGA2066 · AM4 · AM5",
+          "source": "https://www.thermalright.com/product/si-100/"
+        }
+      ]
     }
   ]
 }

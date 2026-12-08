@@ -253,6 +253,17 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     announceOn: "2026-12-07",
   },
   {
+    id: "11st-evening-digital-timedeal-2026-12-08",
+    store: "11번가",
+    title: "11번가 저녁 가전·디지털 타임딜",
+    description: "오후 7시에 노비타 BD-H710H0 비데, 이글루캠 S3+ 홈카메라 1+1, 필립스 S5881/12 면도기, 보스 스포츠 오픈 이어버드가 편성됐습니다. 상품별 옵션·배송비·할인 조건은 타임딜 시작 후 판매 페이지에서 확인하세요.",
+    officialUrl: "https://m.11st.co.kr/display-view/deal/timeDeal",
+    startsOn: "2026-12-08",
+    endsOn: "2026-12-08",
+    startsAt: "2026-12-08T19:00:00+09:00",
+    announceOn: "2026-12-08",
+  },
+  {
     id: "lge-hydrotower-live-2026-12-09",
     store: "LG전자",
     title: "LG전자 하이드로타워 Max 라이브",
