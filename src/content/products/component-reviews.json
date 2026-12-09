@@ -230,5 +230,27 @@
       "observedAt": "2026-12-09T13:15:33+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "maker-thermalright-cooler-35548a435e631dc5",
+    "expectedName": "Assassin X 120 Refined SE ARGB",
+    "summary": "Cybenetics가 2025년 11월 16~19일에 같은 ARGB 모델을 시험해 AMD AM5와 Intel LGA1851 모두 THETA Silver로 평가했습니다. 팬 속도 60%에서 20.6dB(A), 100%에서 30.0dB(A)였습니다. Ryzen 9 7900X 시험에서는 소음을 25dB(A)로 맞췄을 때 평균 178.4W와 95.1°C를 기록했습니다. 이 수치는 시험 조건에 따른 결과입니다.",
+    "source": {
+      "label": "Cybenetics Assassin X 120 Refined SE ARGB 시험",
+      "url": "https://www.cybenetics.com/evaluations/coolers/110/cert/",
+      "observedAt": "2026-12-09T17:24:13+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "maker-thermalright-cooler-3caffc05c7f0e290",
+    "expectedName": "Peerless Assassin 120 SE ARGB",
+    "summary": "모가라보의 일본 판매 시료(PA120SE-D1-JP) 시험에선 i5-14600KF를 181W로 제한하고 실내 약 20°C에서 Cinebench 2024를 10분 실행했을 때 평균 약 78°C, 최고 약 85°C였습니다. 20cm에서 팬 최대 회전 소음은 42dBA였고, Kingston FURY Renegade DDR5 RGB에 전면 팬이 닿아 팬을 올려 장착했습니다. 국내 판매 구성의 보증과 브래킷은 구매처 기준을 확인하세요.",
+    "source": {
+      "label": "모가라보 Peerless Assassin 120 SE ARGB 시험",
+      "url": "https://mogalabo-gaming.jp/thermalright-peerless-assassin-120-se-argb/",
+      "observedAt": "2026-12-09T17:24:13+09:00",
+      "kind": "independent-review"
+    }
   }
 ]

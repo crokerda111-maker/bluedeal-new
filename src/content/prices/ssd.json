@@ -1,14 +1,14 @@
 {
   "category": "ssd",
   "updatedAt": "2026-12-09T00:20:59.306491+00:00",
-  "generatedAt": "2026-12-09T00:27:26.941Z",
+  "generatedAt": "2026-12-09T08:24:49.575Z",
   "items": [
     {
       "id": "retail-seorin-1000001188",
       "name": "팀그룹 MS30 M.2 SATA 256GB",
       "spec": "팀그룹 MS30 M.2 SATA 256GB · 수량1 · 추가 선택 없음",
       "price": 114000,
-      "low7d": 114000,
+      "low7d": null,
       "low30d": null,
       "change24hPct": null,
       "goCode": "qsar5r5ZO8jDjLXs",
@@ -96,7 +96,7 @@
       "name": "팀그룹 MS30 M.2 SATA 512GB",
       "spec": "팀그룹 MS30 M.2 SATA 512GB · 수량1 · 추가 선택 없음",
       "price": 156000,
-      "low7d": 156000,
+      "low7d": null,
       "low30d": null,
       "change24hPct": null,
       "goCode": "qtyNAjPSm5owy3B8",

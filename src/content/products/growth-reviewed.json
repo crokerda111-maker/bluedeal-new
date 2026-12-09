@@ -9123,6 +9123,244 @@
           "source": "https://www.thermalright.com/warranty/"
         }
       ]
+    },
+    {
+      "id": "maker-thermalright-cooler-2d5b95fe919779c4",
+      "expectedName": "Assassin X 120 Refined SE PLUS",
+      "checkedOn": "2026-12-09",
+      "headline": "듀얼 팬을 쓰는 높이 148mm 싱글타워 공랭입니다. 전면과 후면 팬의 날개 방향이 다릅니다.",
+      "advantage": "팬 두 개를 사용하는 싱글타워 구성이며 두 팬 모두 4핀 PWM으로 제어합니다.",
+      "caution": "케이스 쿨러 한도가 148mm보다 넉넉한지 확인하세요. 방열판 깊이 46mm에 팬 두께가 더해지므로 램과 메인보드 주변 공간도 확인하세요. 서린 공식몰의 이 옵션은 A/S 3년으로 표기됩니다.",
+      "source": "https://www.thermalright.com/product/assassin-x-120-refined-se-plus/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "쿨러 높이",
+          "value": "148mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "싱글타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "4개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-C12C 120×25mm · 역방향 TL-C12RB V2 120×25mm"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-35548a435e631dc5",
+      "expectedName": "Assassin X 120 Refined SE ARGB",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 148mm의 싱글타워 공랭입니다. 120mm 팬 한 개를 쓰며 5V ARGB 조명을 지원합니다.",
+      "advantage": "높이 148mm에 선호하는 ARGB 색상을 설정할 수 있습니다.",
+      "caution": "조명을 연결하려면 5V 3핀 헤더가 필요합니다. 측판과 높은 램의 여유 공간을 확인하세요. 마운트 구성이 다른 별도 버전이 있으니 구매 옵션의 소켓 표기를 확인하세요.",
+      "source": "https://www.thermalright.com/product/assassin-x-120-refined-se-argb/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "쿨러 높이",
+          "value": "148mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "싱글타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "4개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-C12C-S 120×25mm 1개"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        },
+        {
+          "key": "argbVoltage",
+          "label": "조명 연결",
+          "value": "5V 3핀 ARGB"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-39edd6529d30bf34",
+      "expectedName": "Assassin X 90 SE V2",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 118mm의 싱글타워 공랭입니다. 92mm 팬과 6mm 히트파이프 네 개를 사용합니다.",
+      "advantage": "높이 120mm 안팎의 장착 공간에서 검토할 수 있는 타워형입니다.",
+      "caution": "높이 제한이 있는 케이스에서는 118mm보다 여유가 있는지 보세요. 서린 공식몰의 이 옵션은 A/S 3년으로 표기됩니다. 1851을 쓸 경우 동봉 브래킷을 판매처에서 확인하세요.",
+      "source": "https://www.thermalright.com/product/assassin-x-90-se-v2/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "쿨러 높이",
+          "value": "118mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "싱글타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "4개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-P9 92×25mm 1개"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-3caffc05c7f0e290",
+      "expectedName": "Peerless Assassin 120 SE ARGB",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 155mm의 듀얼타워 공랭입니다. 6mm 히트파이프 여섯 개에 120mm ARGB 팬 두 개를 사용합니다.",
+      "advantage": "듀얼타워와 6mm 히트파이프 여섯 개를 쓰며 두 팬에 5V ARGB가 달립니다.",
+      "caution": "높은 램을 사용할 때 전면 팬 위치와 측판 여유를 함께 확인하세요. 조명은 5V 3핀 연결을 사용합니다.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-120-se-argb/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "쿨러 높이",
+          "value": "155mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "듀얼타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "6개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-C12C-S 120×25mm 2개"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "3년 이상 (Peerless Assassin 제품군 3~6년 제한 보증)",
+          "source": "https://www.thermalright.com/warranty/"
+        },
+        {
+          "key": "argbVoltage",
+          "label": "조명 연결",
+          "value": "5V 3핀 ARGB"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-440a5f172610e2fc",
+      "expectedName": "Peerless Assassin 140 WHITE",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 158mm의 화이트 듀얼타워 공랭입니다. 120mm와 140mm PWM 팬을 조합합니다.",
+      "advantage": "LGA2011과 LGA2066도 제조사 호환 목록에 포함됩니다.",
+      "caution": "전면 팬을 램 위로 올리면 설치 높이도 올라갑니다. 서린 공식몰의 화이트 옵션은 A/S 6년으로 표기됩니다.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-140-white/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "쿨러 높이",
+          "value": "158mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "듀얼타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "6개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-C12W V2 120×25mm · TL-D14CW 140×27mm"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851/2011/2066 · AMD AM4/AM5"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "3년 이상 (Peerless Assassin 제품군 3~6년 제한 보증)",
+          "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-4e14f5a91eda2b28",
+      "expectedName": "Assassin X 120 R Digital BLACK",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 151mm의 블랙 싱글타워 공랭입니다. 상단 디지털 표시부와 120mm PWM 팬이 달립니다.",
+      "advantage": "타워 높이 151mm 안에 상태 표시부가 포함됩니다.",
+      "caution": "측판과 높은 램의 여유를 재고, 디지털 표시부의 보드 연결 조건을 매뉴얼에서 확인하세요. 팬 소음을 비교할 때는 팬 속도와 측정 환경을 함께 보세요.",
+      "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "쿨러 높이",
+          "value": "151mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "싱글타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "4개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-P12 120×25mm 1개"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        },
+        {
+          "key": "ratedFanSpeed",
+          "label": "제조사 표기 최고 팬 회전수",
+          "value": "2000 RPM (±10%)"
+        }
+      ]
     }
   ]
 }
