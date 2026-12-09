@@ -1,14 +1,14 @@
 {
   "category": "ssd",
-  "updatedAt": "2026-12-09T09:02:14+09:00",
-  "generatedAt": "2026-12-09T00:08:31.537Z",
+  "updatedAt": "2026-12-09T00:20:59.306491+00:00",
+  "generatedAt": "2026-12-09T00:27:26.941Z",
   "items": [
     {
       "id": "retail-seorin-1000001188",
       "name": "팀그룹 MS30 M.2 SATA 256GB",
       "spec": "팀그룹 MS30 M.2 SATA 256GB · 수량1 · 추가 선택 없음",
       "price": 114000,
-      "low7d": null,
+      "low7d": 114000,
       "low30d": null,
       "change24hPct": null,
       "goCode": "qsar5r5ZO8jDjLXs",
@@ -18,12 +18,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-07T00:23:16.014828+00:00",
-      "updatedAt": "2026-12-07T00:23:16.014828+00:00",
+      "checkedAt": "2026-12-09T00:19:14.367532+00:00",
+      "updatedAt": "2026-12-09T00:19:14.367532+00:00",
       "capacityGB": 256,
       "ssdDram": "absent",
-      "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-08T00:22:25.198556+00:00"
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-09T00:19:14.367532+00:00"
     },
     {
       "id": "retail-seorin-1000007934",
@@ -40,12 +40,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:22:22.104815+00:00",
-      "updatedAt": "2026-12-08T00:22:22.104815+00:00",
+      "checkedAt": "2026-12-09T00:20:59.306491+00:00",
+      "updatedAt": "2026-12-09T00:20:59.306491+00:00",
       "capacityGB": 512,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:22:22.104815+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:20:59.306491+00:00"
     },
     {
       "id": "retail-seorin-1000008277",
@@ -62,12 +62,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:21:07.214575+00:00",
-      "updatedAt": "2026-12-08T00:21:07.214575+00:00",
+      "checkedAt": "2026-12-09T00:19:44.347549+00:00",
+      "updatedAt": "2026-12-09T00:19:44.347549+00:00",
       "capacityGB": 512,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:21:07.214575+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:19:44.347549+00:00"
     },
     {
       "id": "retail-seorin-1000007933",
@@ -84,19 +84,19 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:21:58.128944+00:00",
-      "updatedAt": "2026-12-08T00:21:58.128944+00:00",
+      "checkedAt": "2026-12-09T00:20:35.316064+00:00",
+      "updatedAt": "2026-12-09T00:20:35.316064+00:00",
       "capacityGB": 512,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:21:58.128944+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:20:35.316064+00:00"
     },
     {
       "id": "retail-seorin-1000001187",
       "name": "팀그룹 MS30 M.2 SATA 512GB",
       "spec": "팀그룹 MS30 M.2 SATA 512GB · 수량1 · 추가 선택 없음",
       "price": 156000,
-      "low7d": null,
+      "low7d": 156000,
       "low30d": null,
       "change24hPct": null,
       "goCode": "qtyNAjPSm5owy3B8",
@@ -106,12 +106,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-07T00:23:18.981723+00:00",
-      "updatedAt": "2026-12-07T00:23:18.981723+00:00",
+      "checkedAt": "2026-12-09T00:19:17.393581+00:00",
+      "updatedAt": "2026-12-09T00:19:17.393581+00:00",
       "capacityGB": 512,
       "ssdDram": "absent",
-      "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-08T00:22:28.197815+00:00"
+      "availability": "in-stock",
+      "availabilityCheckedAt": "2026-12-09T00:19:17.393581+00:00"
     },
     {
       "id": "retail-seorin-1000008062",
@@ -128,12 +128,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:22:16.144353+00:00",
-      "updatedAt": "2026-12-08T00:22:16.144353+00:00",
+      "checkedAt": "2026-12-09T00:20:53.400971+00:00",
+      "updatedAt": "2026-12-09T00:20:53.400971+00:00",
       "capacityGB": 512,
       "ssdDram": "absent",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:22:16.144353+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:20:53.400971+00:00"
     },
     {
       "id": "retail-seorin-1000007931",
@@ -150,12 +150,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:22:01.090821+00:00",
-      "updatedAt": "2026-12-08T00:22:01.090821+00:00",
+      "checkedAt": "2026-12-09T00:20:38.323348+00:00",
+      "updatedAt": "2026-12-09T00:20:38.323348+00:00",
       "capacityGB": 512,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:22:01.090821+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:20:38.323348+00:00"
     },
     {
       "id": "retail-seorin-1000008770",
@@ -172,12 +172,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:21:46.192646+00:00",
-      "updatedAt": "2026-12-08T00:21:46.192646+00:00",
+      "checkedAt": "2026-12-09T00:20:23.374434+00:00",
+      "updatedAt": "2026-12-09T00:20:23.374434+00:00",
       "capacityGB": 512,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:21:46.192646+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:20:23.374434+00:00"
     },
     {
       "id": "retail-seorin-1000004207",
@@ -194,12 +194,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:20:58.157871+00:00",
-      "updatedAt": "2026-12-08T00:20:58.157871+00:00",
+      "checkedAt": "2026-12-09T00:19:35.358840+00:00",
+      "updatedAt": "2026-12-09T00:19:35.358840+00:00",
       "capacityGB": 500,
       "ssdDram": "absent",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:20:58.157871+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:19:35.358840+00:00"
     },
     {
       "id": "retail-seorin-1000008276",
@@ -216,12 +216,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:21:04.230316+00:00",
-      "updatedAt": "2026-12-08T00:21:04.230316+00:00",
+      "checkedAt": "2026-12-09T00:19:41.357224+00:00",
+      "updatedAt": "2026-12-09T00:19:41.357224+00:00",
       "capacityGB": 1000,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:21:04.230316+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:19:41.357224+00:00"
     },
     {
       "id": "retail-seorin-1000007932",
@@ -238,12 +238,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:21:55.156975+00:00",
-      "updatedAt": "2026-12-08T00:21:55.156975+00:00",
+      "checkedAt": "2026-12-09T00:20:32.329897+00:00",
+      "updatedAt": "2026-12-09T00:20:32.329897+00:00",
       "capacityGB": 1000,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:21:55.156975+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:20:32.329897+00:00"
     },
     {
       "id": "retail-seorin-1000009113",
@@ -260,12 +260,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:21:49.190339+00:00",
-      "updatedAt": "2026-12-08T00:21:49.190339+00:00",
+      "checkedAt": "2026-12-09T00:20:26.403487+00:00",
+      "updatedAt": "2026-12-09T00:20:26.403487+00:00",
       "capacityGB": 1000,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:21:49.190339+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:20:26.403487+00:00"
     },
     {
       "id": "retail-seorin-1000008771",
@@ -304,12 +304,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:22:19.162262+00:00",
-      "updatedAt": "2026-12-08T00:22:19.162262+00:00",
+      "checkedAt": "2026-12-09T00:20:56.345972+00:00",
+      "updatedAt": "2026-12-09T00:20:56.345972+00:00",
       "capacityGB": 1000,
       "ssdDram": "absent",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:22:19.162262+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:20:56.345972+00:00"
     },
     {
       "id": "retail-seorin-1000004208",
@@ -326,12 +326,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:21:01.203509+00:00",
-      "updatedAt": "2026-12-08T00:21:01.203509+00:00",
+      "checkedAt": "2026-12-09T00:19:38.369677+00:00",
+      "updatedAt": "2026-12-09T00:19:38.369677+00:00",
       "capacityGB": 1000,
       "ssdDram": "absent",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:21:01.203509+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:19:38.369677+00:00"
     },
     {
       "id": "retail-seorin-1000008275",
@@ -348,12 +348,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:21:10.185143+00:00",
-      "updatedAt": "2026-12-08T00:21:10.185143+00:00",
+      "checkedAt": "2026-12-09T00:19:47.353095+00:00",
+      "updatedAt": "2026-12-09T00:19:47.353095+00:00",
       "capacityGB": 1000,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:21:10.185143+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:19:47.353095+00:00"
     },
     {
       "id": "retail-seorin-1000008542",
@@ -370,12 +370,12 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T00:21:52.173342+00:00",
-      "updatedAt": "2026-12-08T00:21:52.173342+00:00",
+      "checkedAt": "2026-12-09T00:20:29.392239+00:00",
+      "updatedAt": "2026-12-09T00:20:29.392239+00:00",
       "capacityGB": 1000,
       "ssdDram": "unknown",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T00:21:52.173342+00:00"
+      "availabilityCheckedAt": "2026-12-09T00:20:29.392239+00:00"
     },
     {
       "id": "samsung-990-evo-plus-1tb",

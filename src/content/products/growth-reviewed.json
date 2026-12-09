@@ -8464,6 +8464,396 @@
           "source": "https://lian-li.com/product/sp-v2/"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000009043",
+      "expectedName": "리안리 EDGE 1200W 80PLUS플래티넘 V2 (화이트)",
+      "checkedOn": "2026-12-09",
+      "headline": "리안리 EDGE Platinum V2 1200W 화이트. 듀얼 챔버 케이스의 배선을 고려한 ㄱ자 단자 배치의 ATX 3.1 파워입니다.",
+      "advantage": "듀얼 챔버에서 ㄱ자 단자에 접근하기 쉽고, 동봉된 EDGE Hub V2로 케이스 팬·USB 배선을 모을 수 있어요.",
+      "caution": "길이 182mm에 ㄱ자 단자 앞 케이블 공간까지 필요합니다. 케이스 장착 방향과 국내 유통 제품의 보증 조건을 확인하세요.",
+      "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/",
+      "facts": [
+        {
+          "key": "psuModelCode",
+          "label": "제조사 모델 코드",
+          "value": "EG1200P",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "wattage",
+          "label": "정격 출력",
+          "value": "1200",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "efficiency",
+          "label": "80 PLUS 등급",
+          "value": "PLATINUM",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "atx",
+          "label": "ATX 규격",
+          "value": "3.1",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "modular",
+          "label": "케이블 방식",
+          "value": "풀모듈러",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuDepth",
+          "label": "파워 깊이",
+          "value": "182mm",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuFan",
+          "label": "냉각 팬",
+          "value": "120mm FDB",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuHub",
+          "label": "허브 구성",
+          "value": "EDGE Hub V2 동봉",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "10년",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009045",
+      "expectedName": "리안리 EDGE 1000W 80PLUS플래티넘 V2 (화이트)",
+      "checkedOn": "2026-12-09",
+      "headline": "리안리 EDGE Platinum V2 1000W 화이트. 듀얼 챔버 케이스의 배선을 고려한 ㄱ자 단자 배치의 ATX 3.1 파워입니다.",
+      "advantage": "듀얼 챔버에서 ㄱ자 단자에 접근하기 쉽고, 동봉된 EDGE Hub V2로 케이스 팬·USB 배선을 모을 수 있어요.",
+      "caution": "길이 182mm에 ㄱ자 단자 앞 케이블 공간까지 필요합니다. 케이스 장착 방향과 국내 유통 제품의 보증 조건을 확인하세요.",
+      "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/",
+      "facts": [
+        {
+          "key": "psuModelCode",
+          "label": "제조사 모델 코드",
+          "value": "EG1000P",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "wattage",
+          "label": "정격 출력",
+          "value": "1000",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "efficiency",
+          "label": "80 PLUS 등급",
+          "value": "PLATINUM",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "atx",
+          "label": "ATX 규격",
+          "value": "3.1",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "modular",
+          "label": "케이블 방식",
+          "value": "풀모듈러",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuDepth",
+          "label": "파워 깊이",
+          "value": "182mm",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuFan",
+          "label": "냉각 팬",
+          "value": "120mm FDB",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuHub",
+          "label": "허브 구성",
+          "value": "EDGE Hub V2 동봉",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "10년",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009046",
+      "expectedName": "리안리 EDGE 1000W 80PLUS플래티넘 V2 (블랙)",
+      "checkedOn": "2026-12-09",
+      "headline": "리안리 EDGE Platinum V2 1000W 블랙. 듀얼 챔버 케이스의 배선을 고려한 ㄱ자 단자 배치의 ATX 3.1 파워입니다.",
+      "advantage": "듀얼 챔버에서 ㄱ자 단자에 접근하기 쉽고, 동봉된 EDGE Hub V2로 케이스 팬·USB 배선을 모을 수 있어요.",
+      "caution": "길이 182mm에 ㄱ자 단자 앞 케이블 공간까지 필요합니다. 케이스 장착 방향과 국내 유통 제품의 보증 조건을 확인하세요.",
+      "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/",
+      "facts": [
+        {
+          "key": "psuModelCode",
+          "label": "제조사 모델 코드",
+          "value": "EG1000P",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "wattage",
+          "label": "정격 출력",
+          "value": "1000",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "efficiency",
+          "label": "80 PLUS 등급",
+          "value": "PLATINUM",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "atx",
+          "label": "ATX 규격",
+          "value": "3.1",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "modular",
+          "label": "케이블 방식",
+          "value": "풀모듈러",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuDepth",
+          "label": "파워 깊이",
+          "value": "182mm",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuFan",
+          "label": "냉각 팬",
+          "value": "120mm FDB",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuHub",
+          "label": "허브 구성",
+          "value": "EDGE Hub V2 동봉",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "10년",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009053",
+      "expectedName": "리안리 EDGE 1000W 80PLUS골드 V2 화이트",
+      "checkedOn": "2026-12-09",
+      "headline": "리안리 EDGE Gold V2 1000W 화이트. 듀얼 챔버 케이스의 배선을 고려한 ㄱ자 단자 배치의 ATX 3.1 파워입니다.",
+      "advantage": "듀얼 챔버에서 ㄱ자 단자에 접근하기 쉽고, 동봉된 EDGE Hub V2로 케이스 팬·USB 배선을 모을 수 있어요.",
+      "caution": "길이 182mm에 ㄱ자 단자 앞 케이블 공간까지 필요합니다. 케이스 장착 방향과 국내 유통 제품의 보증 조건을 확인하세요.",
+      "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/",
+      "facts": [
+        {
+          "key": "psuModelCode",
+          "label": "제조사 모델 코드",
+          "value": "EG1000C",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "wattage",
+          "label": "정격 출력",
+          "value": "1000",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "efficiency",
+          "label": "80 PLUS 등급",
+          "value": "GOLD",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "atx",
+          "label": "ATX 규격",
+          "value": "3.1",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "modular",
+          "label": "케이블 방식",
+          "value": "풀모듈러",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuDepth",
+          "label": "파워 깊이",
+          "value": "182mm",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuFan",
+          "label": "냉각 팬",
+          "value": "120mm FDB",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuHub",
+          "label": "허브 구성",
+          "value": "EDGE Hub V2 동봉",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "10년",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009110",
+      "expectedName": "리안리 EDGE 850W 80PLUS골드 V2 블랙",
+      "checkedOn": "2026-12-09",
+      "headline": "리안리 EDGE Gold V2 850W 블랙. 듀얼 챔버 케이스의 배선을 고려한 ㄱ자 단자 배치의 ATX 3.1 파워입니다.",
+      "advantage": "850W 풀모듈러 구성으로 필요한 케이블만 연결할 수 있어요. 저부하에서 팬을 멈추는 모드를 지원합니다.",
+      "caution": "길이 182mm에 ㄱ자 단자 앞 케이블 공간까지 필요합니다. 케이스 장착 방향과 국내 유통 제품의 보증 조건을 확인하세요. 팬·USB 허브가 필요하면 별도 구성을 확인하세요.",
+      "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/",
+      "facts": [
+        {
+          "key": "psuModelCode",
+          "label": "제조사 모델 코드",
+          "value": "EG0850C",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "wattage",
+          "label": "정격 출력",
+          "value": "850",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "efficiency",
+          "label": "80 PLUS 등급",
+          "value": "GOLD",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "atx",
+          "label": "ATX 규격",
+          "value": "3.1",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "modular",
+          "label": "케이블 방식",
+          "value": "풀모듈러",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuDepth",
+          "label": "파워 깊이",
+          "value": "182mm",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuFan",
+          "label": "냉각 팬",
+          "value": "120mm FDB",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuHub",
+          "label": "허브 구성",
+          "value": "기본 미동봉",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "10년",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009111",
+      "expectedName": "리안리 EDGE 1350W 80PLUS플래티넘 V2 화이트",
+      "checkedOn": "2026-12-09",
+      "headline": "리안리 EDGE Platinum V2 1350W 화이트. 듀얼 챔버 케이스의 배선을 고려한 ㄱ자 단자 배치의 ATX 3.1 파워입니다.",
+      "advantage": "동봉된 EDGE Hub ADV를 사용해 호환되는 GPU 전원 케이블의 온도를 확인할 수 있어요. 허브에 팬과 USB를 연결할 수 있습니다.",
+      "caution": "길이 182mm에 ㄱ자 단자 앞 케이블 공간까지 필요합니다. 케이스 장착 방향과 국내 유통 제품의 보증 조건을 확인하세요. 케이블 온도 모니터링은 호환 케이블과 허브 연결 조건을 확인하세요.",
+      "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/",
+      "facts": [
+        {
+          "key": "psuModelCode",
+          "label": "제조사 모델 코드",
+          "value": "EG1350P",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "wattage",
+          "label": "정격 출력",
+          "value": "1350",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "efficiency",
+          "label": "80 PLUS 등급",
+          "value": "PLATINUM",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "atx",
+          "label": "ATX 규격",
+          "value": "3.1",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "modular",
+          "label": "케이블 방식",
+          "value": "풀모듈러",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuDepth",
+          "label": "파워 깊이",
+          "value": "182mm",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuFan",
+          "label": "냉각 팬",
+          "value": "120mm FDB",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "psuHub",
+          "label": "허브 구성",
+          "value": "EDGE Hub ADV 동봉",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "10년",
+          "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        }
+      ]
     }
   ]
 }

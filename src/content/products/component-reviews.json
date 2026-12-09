@@ -97,5 +97,93 @@
       "observedAt": "2026-12-08T21:18:04+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "distributor-seorin-1000009043",
+    "expectedName": "리안리 EDGE 1200W 80PLUS플래티넘 V2 (화이트)",
+    "summary": "Cybenetics의 전기 모델 EG1200Pv2 시험에서 230V, 1,450개 이상 부하 조합 평균 27.45dB(A)로 LAMBDA A-입니다. 흡기 약 45~46°C의 정격 100% 부하에서는 41.9dB(A)였습니다. 색상별 개별 수치가 공개된 시험은 아닙니다.",
+    "noiseCriterionMet": true,
+    "source": {
+      "label": "Cybenetics EG1200Pv2 독립 소음 실측",
+      "url": "https://www.cybenetics.com/evaluations/psus/3481/cert/en/",
+      "observedAt": "2026-12-09T09:22:05+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000009045",
+    "expectedName": "리안리 EDGE 1000W 80PLUS플래티넘 V2 (화이트)",
+    "summary": "Cybenetics의 전기 모델 EG1000Pv2 시험에서 230V, 1,450개 이상 부하 조합 평균 22.69dB(A)로 LAMBDA A입니다. 흡기 약 45~46°C의 정격 100% 부하에서는 37.7dB(A)였습니다. 색상별 개별 수치가 공개된 시험은 아닙니다.",
+    "noiseCriterionMet": true,
+    "source": {
+      "label": "Cybenetics EG1000Pv2 독립 소음 실측",
+      "url": "https://www.cybenetics.com/evaluations/psus/3427/cert/en/",
+      "observedAt": "2026-12-09T09:22:05+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000009046",
+    "expectedName": "리안리 EDGE 1000W 80PLUS플래티넘 V2 (블랙)",
+    "summary": "Cybenetics의 전기 모델 EG1000Pv2 시험에서 230V, 1,450개 이상 부하 조합 평균 22.69dB(A)로 LAMBDA A입니다. 흡기 약 45~46°C의 정격 100% 부하에서는 37.7dB(A)였습니다. 색상별 개별 수치가 공개된 시험은 아닙니다.",
+    "noiseCriterionMet": true,
+    "source": {
+      "label": "Cybenetics EG1000Pv2 독립 소음 실측",
+      "url": "https://www.cybenetics.com/evaluations/psus/3427/cert/en/",
+      "observedAt": "2026-12-09T09:22:05+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000009053",
+    "expectedName": "리안리 EDGE 1000W 80PLUS골드 V2 화이트",
+    "summary": "Cybenetics의 전기 모델 EG1000Gv2 시험에서 230V, 1,450개 이상 부하 조합 평균 25.99dB(A)로 LAMBDA A-입니다. 흡기 약 45~46°C의 정격 100% 부하에서는 39.2dB(A)였습니다. 색상별 개별 수치가 공개된 시험은 아닙니다.",
+    "noiseCriterionMet": true,
+    "source": {
+      "label": "Cybenetics EG1000Gv2 독립 소음 실측",
+      "url": "https://www.cybenetics.com/evaluations/psus/3422/cert/en/",
+      "observedAt": "2026-12-09T09:22:05+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000009110",
+    "expectedName": "리안리 EDGE 850W 80PLUS골드 V2 블랙",
+    "summary": "Cybenetics의 전기 모델 EG0850Gv2 시험에서 230V, 1,450개 이상 부하 조합 평균 19.25dB(A)로 LAMBDA A+입니다. 흡기 약 45~46°C의 정격 100% 부하에서는 36.5dB(A)였습니다.",
+    "noiseCriterionMet": true,
+    "source": {
+      "label": "Cybenetics EG0850Gv2 독립 소음 실측",
+      "url": "https://www.cybenetics.com/evaluations/psus/3423/cert/en/",
+      "observedAt": "2026-12-09T09:22:05+09:00",
+      "kind": "independent-review"
+    },
+    "issues": [
+      {
+        "title": "시험 시료의 그래픽카드 전원 케이블 변경",
+        "summary": "Cybenetics 시험에서 첫 시료의 450W 12V-2x6 케이블 전력선이 18AWG로 확인됐습니다. 제조사는 16AWG 수정 케이블을 다시 제출했고 양산에도 반영하겠다고 밝혔습니다.",
+        "conditions": "EDGE Gold V2 850W 초기 시험 시료 기준. 국내 판매분의 개별 케이블 변경 여부는 판매처 확인이 필요합니다.",
+        "action": "구매 전 서린 정품 유통처에 동봉 12V-2x6 케이블 사양을 확인하세요.",
+        "sources": [
+          {
+            "label": "Cybenetics EG0850Gv2 독립 소음 실측",
+            "url": "https://www.cybenetics.com/evaluations/psus/3423/cert/en/",
+            "observedAt": "2026-12-09T09:22:05+09:00",
+            "kind": "independent-review"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "distributor-seorin-1000009111",
+    "expectedName": "리안리 EDGE 1350W 80PLUS플래티넘 V2 화이트",
+    "summary": "Cybenetics의 전기 모델 EG1350Pv2 시험에서 230V, 1,450개 이상 부하 조합 평균 28.21dB(A)로 LAMBDA A-입니다. 흡기 약 45~46°C의 정격 100% 부하에서는 41.9dB(A)였습니다. 색상별 개별 수치가 공개된 시험은 아닙니다.",
+    "noiseCriterionMet": true,
+    "source": {
+      "label": "Cybenetics EG1350Pv2 독립 소음 실측",
+      "url": "https://www.cybenetics.com/evaluations/psus/3482/cert/en/",
+      "observedAt": "2026-12-09T09:22:05+09:00",
+      "kind": "independent-review"
+    }
   }
 ]
