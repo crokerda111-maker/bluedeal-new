@@ -8854,6 +8854,275 @@
           "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
         }
       ]
+    },
+    {
+      "id": "distributor-seorin-1000007431",
+      "expectedName": "리안리 LANCOOL 217 (화이트)",
+      "checkedOn": "2026-12-09",
+      "headline": "자작나무 프레임, 전면 메시, 기본 팬 5개를 갖춘 화이트 미들타워 케이스입니다.",
+      "advantage": "전면 팬의 높이를 조정해 CPU 쪽이나 그래픽카드 쪽으로 바람을 보낼 수 있습니다.",
+      "caution": "전면 170mm 팬을 120mm 또는 140mm로 교체할 때는 동봉 브래킷이 필요합니다. 파워를 90도 돌려 달면 길이 180mm 미만 조건을 확인하세요.",
+      "source": "https://lian-li.com/product/lancool-217/",
+      "manufacturerPartNumber": "LAN217W",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "5개"
+        },
+        {
+          "key": "caseFanLayout",
+          "label": "기본 팬 배치",
+          "value": "전면 170mm 2개 · 하단 120mm 2개 · 후면 140mm 1개"
+        },
+        {
+          "key": "meshIntake",
+          "label": "메시 흡기",
+          "value": "지원"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 쿨러 높이",
+          "value": "180mm"
+        },
+        {
+          "key": "gpuLength",
+          "label": "제조사 표기 최대 GPU 길이",
+          "value": "380mm"
+        },
+        {
+          "key": "caseRadiator",
+          "label": "상단 라디에이터",
+          "value": "360 / 280 / 240mm"
+        },
+        {
+          "key": "casePsuLength",
+          "label": "파워 길이",
+          "value": "표준 220mm 미만 · 90도 회전 180mm 미만"
+        },
+        {
+          "key": "casePanel",
+          "label": "화이트 전면 소재",
+          "value": "자작나무 프레임 및 타공 메시"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009112",
+      "expectedName": "리안리 EDGE 1350W 80PLUS플래티넘 V2 블랙",
+      "checkedOn": "2026-12-09",
+      "headline": "리안리 EDGE Platinum V2 1350W 블랙. ㄱ자 모듈러 단자와 GPU 전원 케이블 온도 확인용 허브가 있는 ATX 3.1 파워입니다.",
+      "advantage": "동봉 EDGE Hub ADV에 호환 센서 케이블을 연결하면 커넥터 온도를 확인할 수 있습니다.",
+      "caution": "길이 182mm에 케이블 공간까지 필요합니다. 모니터링은 동봉 센서 케이블과 허브의 연결 조건을 확인하세요.",
+      "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/",
+      "facts": [
+        {
+          "key": "psuModelCode",
+          "label": "제조사 모델 코드",
+          "value": "EG1350P"
+        },
+        {
+          "key": "wattage",
+          "label": "정격 출력",
+          "value": "1350W"
+        },
+        {
+          "key": "efficiency",
+          "label": "80 PLUS 등급",
+          "value": "PLATINUM"
+        },
+        {
+          "key": "atx",
+          "label": "ATX 규격",
+          "value": "3.1"
+        },
+        {
+          "key": "modular",
+          "label": "케이블 방식",
+          "value": "풀모듈러"
+        },
+        {
+          "key": "psuDepth",
+          "label": "파워 깊이",
+          "value": "182mm"
+        },
+        {
+          "key": "psuFan",
+          "label": "냉각 팬",
+          "value": "120mm FDB"
+        },
+        {
+          "key": "psuHub",
+          "label": "허브 구성",
+          "value": "EDGE Hub ADV 동봉"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "10년"
+        },
+        {
+          "key": "psuConnector",
+          "label": "동봉 센서 케이블",
+          "value": "온도 센서가 있는 650mm 12V-2x6 케이블"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-0ba92489d7919fdc",
+      "expectedName": "Royal Knight 120 SE",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 155mm의 듀얼타워 공랭으로, 25mm와 15mm 두께의 120mm 팬을 조합합니다.",
+      "advantage": "전면 팬이 얇고 방열판이 뒤쪽으로 치우쳐 높은 램을 쓰는 조립에서 공간을 확보하기 쉽습니다.",
+      "caution": "팬을 올려 장착할 때는 케이스 측판과 여유를 재고, 소음을 중시한다면 낮은 소음에서의 냉각 실측을 함께 보세요.",
+      "source": "https://www.thermalright.com/product/royal-knight-120-se/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "쿨러 높이",
+          "value": "155mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "듀얼타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "6개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-C12B V2 120×25mm · TL-C12015B 120×15mm"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-10acb87b3040f4e1",
+      "expectedName": "AXP90-X47 WHITE",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 47mm의 화이트 다운플로 공랭입니다. 방열판 32mm와 92×15mm 팬으로 구성됩니다.",
+      "advantage": "키가 낮아 일반 타워형 공랭이 들어가기 어려운 소형 케이스에서 검토할 수 있습니다.",
+      "caution": "팬과 통풍 패널이 너무 가까우면 바람 소음이 달라질 수 있습니다. 장착 공간과 백플레이트 주변 간섭을 확인하세요.",
+      "source": "https://www.thermalright.com/product/axp90-x47-white/",
+      "manufacturerPartNumber": "AXP90-X47 WHITE",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "쿨러 높이",
+          "value": "47mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "로우프로파일 다운플로"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "4개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-9015W 92×15mm"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-1fc2789c839ba5e3",
+      "expectedName": "Assassin King 120 SE",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 148mm에 120mm PWM 팬 한 개를 쓰는 싱글타워 공랭입니다.",
+      "advantage": "비교적 낮은 타워에 6mm 히트파이프 다섯 개를 사용합니다.",
+      "caution": "148mm보다 여유 있는 측판 공간과 램 높이를 확인하세요. 팬 최고 회전수와 소음은 실제 팬 설정에 따라 달라집니다.",
+      "source": "https://www.thermalright.com/product/assassin-king-120-se/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "쿨러 높이",
+          "value": "148mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "싱글타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "5개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-C12C V1.0 120×25mm"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-2802cc17a0febda0",
+      "expectedName": "Peerless Assassin 120 Vision MAX ARGB BLACK",
+      "checkedOn": "2026-12-09",
+      "headline": "5인치 LCD와 120mm PWM ARGB 팬을 쓰는 높이 164mm 듀얼타워 공랭입니다.",
+      "advantage": "공랭을 유지하면서 시스템 정보를 상단 LCD에 띄울 수 있습니다.",
+      "caution": "측판의 164mm 초과 여유와 램 높이, LCD에 연결할 메인보드 내부 USB 2.0 9핀 헤더를 확인하세요.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-120-vision-max-argb-black/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "쿨러 높이",
+          "value": "164mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "듀얼타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프 수",
+          "value": "6개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-K12 120×25mm 2개"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        },
+        {
+          "key": "lcd",
+          "label": "상단 LCD",
+          "value": "5인치 · 480×854 · 내부 USB 2.0 9핀"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "3년 이상 (Peerless Assassin 제품군 3~6년 제한 보증)",
+          "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
     }
   ]
 }

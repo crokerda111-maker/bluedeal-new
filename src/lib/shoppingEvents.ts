@@ -253,17 +253,6 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     announceOn: "2026-12-06",
   },
   {
-    id: "11st-lg-live-2026-12-09",
-    store: "11번가",
-    title: "11번가 월간 십일절 LG전자 라이브",
-    description: "12월 월간 십일절 공식 공지에 오후 6시 편성됐습니다. 대상 옵션과 방송 중 결제 조건은 판매 화면에서 확인하세요.",
-    officialUrl: "https://www.11stcorp.com/pr/detail?contentId=1859",
-    startsOn: "2026-12-09",
-    endsOn: "2026-12-09",
-    startsAt: "2026-12-09T18:00:00+09:00",
-    announceOn: "2026-12-06",
-  },
-  {
     id: "11st-winix-heater-timedeal-2026-12-08",
     store: "11번가",
     title: "11번가 위닉스 멀티 온풍기 타임딜",

@@ -158,6 +158,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "asus-rog-maximus-z890-apex-cz1344432",
+      "checkedAt": "2026-12-09T13:15:46+09:00",
+      "price": 690780,
+      "shippingFee": 0
+    },
+    {
       "offerId": "asus-rog-strix-b860-g-wifi-gm4456654479",
       "checkedAt": "2026-11-21T03:27:25.091000Z",
       "price": 261330,
@@ -226,6 +232,12 @@
     {
       "offerId": "asus-tuf-x870e-plus-wifi7-cz1292012",
       "checkedAt": "2026-12-08T09:23:33+09:00",
+      "price": 379290,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "asus-tuf-x870e-plus-wifi7-cz1292012",
+      "checkedAt": "2026-12-09T13:15:43+09:00",
       "price": 379290,
       "shippingFee": 2500
     },
@@ -9542,6 +9554,12 @@
       "shippingFee": 3000
     },
     {
+      "offerId": "reviewed-darkflash-perfectmost-750-white-darkflash-785",
+      "checkedAt": "2026-12-09T13:15:40+09:00",
+      "price": 115000,
+      "shippingFee": 3000
+    },
+    {
       "offerId": "reviewed-darkflash-upmost-1250-white-darkflash-591",
       "checkedAt": "2026-11-21T05:47:46.183000Z",
       "price": 205000,
@@ -9574,6 +9592,12 @@
     {
       "offerId": "reviewed-darkflash-upmost-1250-white-darkflash-591",
       "checkedAt": "2026-12-08T09:23:36+09:00",
+      "price": 205000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-darkflash-upmost-1250-white-darkflash-591",
+      "checkedAt": "2026-12-09T13:15:43+09:00",
       "price": 205000,
       "shippingFee": 3000
     },

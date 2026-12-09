@@ -1,7 +1,7 @@
 {
   "category": "motherboard",
-  "updatedAt": "2026-12-08T21:15:43+09:00",
-  "generatedAt": "2026-12-08T12:20:47.371Z",
+  "updatedAt": "2026-12-09T13:15:46+09:00",
+  "generatedAt": "2026-12-09T04:18:20.561Z",
   "items": [
     {
       "id": "motherboard-ssg-1000884757174",
@@ -382,10 +382,12 @@
       "shippingNote": "기본 택배 한 박스 2,500원입니다.",
       "priceNote": "동일 판매번호·유통 옵션의 수량 1 일반 판매가입니다. 회원 쿠폰은 로그인 후 대상 여부를 확인하세요. 토스페이 농협·삼성카드 5%는 80만원 이상 결제 조건입니다.",
       "officialUrl": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/TUF_GAMING_X870E-PLUS_WIFI7/E26142_TUF_GAMING_X870E-PLUS_WIFI7_EM_WEB.pdf",
-      "checkedAt": "2026-12-08T09:23:33+09:00",
-      "updatedAt": "2026-12-08T09:23:33+09:00",
+      "checkedAt": "2026-12-09T13:15:43+09:00",
+      "updatedAt": "2026-12-09T13:15:43+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T09:23:33+09:00"
+      "availabilityCheckedAt": "2026-12-09T13:15:43+09:00",
+      "couponPrice": 339290,
+      "couponNote": "12월 9일 판매처 표시 기준, 컴퓨존 회원 쿠폰 40,000원 적용 시 상품가 339,290원입니다. 기본 택배 2,500원 포함 341,790원이며 쿠폰 지급 기간과 최종 적용은 주문에서 확인하세요."
     },
     {
       "id": "asus-tuf-x870e-plus-wifi7-gm4816037105",
@@ -500,10 +502,10 @@
       "shippingNote": "비회원·일반 60만원 이상 무료 정책이 수량 1에 적용됩니다. 도서산간 추가비는 판매처에서 확인하세요.",
       "priceNote": "동일 판매번호·유통 옵션의 수량 1 일반 판매가입니다. 토스페이 농협·삼성카드 5%는 80만원 이상 결제 조건입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-08T09:23:36+09:00",
-      "updatedAt": "2026-12-08T09:23:36+09:00",
+      "checkedAt": "2026-12-09T13:15:46+09:00",
+      "updatedAt": "2026-12-09T13:15:46+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-08T09:23:36+09:00"
+      "availabilityCheckedAt": "2026-12-09T13:15:46+09:00"
     },
     {
       "id": "asus-rog-crosshair-x870e-apex-gm4654032883",

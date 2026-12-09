@@ -185,5 +185,50 @@
       "observedAt": "2026-12-09T09:22:05+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "distributor-seorin-1000007431",
+    "expectedName": "리안리 LANCOOL 217 (화이트)",
+    "summary": "GamersNexus의 LANCOOL 217 기본 5팬 시험에서 소음을 27dBA로 맞췄을 때 CPU 평균 온도는 두 팬 위치 모두 실내 온도보다 41°C 높았습니다. GPU에 바람을 더 보내는 모드에서 GPU 평균은 실내 온도 대비 42°C로, CPU 우선 모드보다 2°C 낮았습니다. 다섯 팬을 모두 최대로 돌리면 GPU 우선 모드의 소음은 44.8dBA였습니다. 화이트 옵션만 따로 측정한 결과는 아닙니다.",
+    "source": {
+      "label": "GamersNexus LANCOOL 217 기본 팬 냉각·소음 시험",
+      "url": "https://gamersnexus.net/cases/lian-li-lancool-217-case-review-thermal-benchmarks-noise-cable-management",
+      "observedAt": "2026-12-09T13:15:33+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000009112",
+    "expectedName": "리안리 EDGE 1350W 80PLUS플래티넘 V2 블랙",
+    "summary": "Cybenetics의 EG1350Pv2 시험에서 230V 부하 조합 평균 소음은 28.21dB(A)로 LAMBDA A−입니다. 흡기 45.8°C의 정격 100% 부하에서는 41.9dB(A)였습니다. 분해한 시료에서 1차측 TDK EPCOS 680μF 커패시터 두 개, 2차측 Nippon Chemi-Con과 Rubycon 커패시터를 확인했습니다.",
+    "source": {
+      "label": "Cybenetics EG1350Pv2 소음·내부 부품 시험",
+      "url": "https://www.cybenetics.com/evaluations/psus/3482/",
+      "observedAt": "2026-12-09T13:15:33+09:00",
+      "kind": "independent-review"
+    },
+    "noiseCriterionMet": true
+  },
+  {
+    "id": "maker-thermalright-cooler-0ba92489d7919fdc",
+    "expectedName": "Royal Knight 120 SE",
+    "summary": "Tom’s Hardware가 Ryzen 9 9950X3D의 소비전력을 200W로 제한해 시험한 결과 CPU 평균 79.2°C, 평균 소음 42.9dBA였습니다. 같은 소음으로 맞춘 시험에서는 일부 비교 제품보다 처리한 전력이 낮았습니다.",
+    "source": {
+      "label": "Tom’s Hardware Royal Knight 120 SE 온도·소음 실측",
+      "url": "https://www.tomshardware.com/pc-components/air-cooling/thermalright-royal-knight-120-se-review/2",
+      "observedAt": "2026-12-09T13:15:33+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "maker-thermalright-cooler-1fc2789c839ba5e3",
+    "expectedName": "Assassin King 120 SE",
+    "summary": "일본의 한 독립 실사용 비교에서 실내 26°C, Cinebench R23 10분간 기본 팬의 최고 온도는 저소음 설정 63°C, 최고 회전 설정 57°C였습니다. 같은 환경의 AK400은 각각 60°C, 52°C였습니다. 소음은 청감 비교이며 dBA 수치는 제시되지 않았습니다.",
+    "source": {
+      "label": "Assassin King 120 SE와 AK400 실사용 비교",
+      "url": "https://www.plz-reference.com/2023/06/tr-ak120se.html",
+      "observedAt": "2026-12-09T13:15:33+09:00",
+      "kind": "independent-review"
+    }
   }
 ]

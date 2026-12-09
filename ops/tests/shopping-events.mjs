@@ -11,6 +11,10 @@ const { SHOPPING_EVENTS, shoppingEventDates, shoppingEventStatus } = await impor
 const event = id => SHOPPING_EVENTS.find(entry => entry.id === id);
 const status = (entry, instant) => shoppingEventStatus(entry, Date.parse(instant));
 
+test("행사 카드 식별자는 중복되지 않는다", () => {
+  assert.equal(new Set(SHOPPING_EVENTS.map(entry => entry.id)).size, SHOPPING_EVENTS.length);
+});
+
 test("한국시간 자정에 블랙프라이데이를 종료하고 월첫세일을 시작한다", () => {
   const blackFriday = event("gmarket-black-friday");
   const firstSale = event("gmarket-december-first-sale");
