@@ -863,5 +863,667 @@
         "pricePage": "/prices/cpu#reviewed-amd-epyc-4585px-multipack-gmarket-4627803246"
       }
     ]
+  },
+  {
+    "id": "reviewed-amd-ryzen-9-9950x3d2-dual-edition",
+    "name": "AMD Ryzen 9 9950X3D2 Dual Edition",
+    "category": "cpu",
+    "subtype": "cpu",
+    "brand": "AMD",
+    "kind": "source-reviewed-model",
+    "features": [
+      "16코어 32스레드",
+      "L3 192 MB",
+      "AMD Radeon Graphics"
+    ],
+    "specifications": [
+      {
+        "label": "CPU 소켓",
+        "value": "AM5"
+      },
+      {
+        "label": "지원 메모리",
+        "value": "DDR5"
+      },
+      {
+        "label": "제조사 표기 기본 메모리 속도 상한",
+        "value": "DDR5-5600 MT/s"
+      },
+      {
+        "label": "아키텍처",
+        "value": "Zen 5"
+      },
+      {
+        "label": "코어 수",
+        "value": "16코어"
+      },
+      {
+        "label": "스레드 수",
+        "value": "32스레드"
+      },
+      {
+        "label": "기본 클럭",
+        "value": "4.3 GHz"
+      },
+      {
+        "label": "최대 부스트 클럭",
+        "value": "5.6 GHz"
+      },
+      {
+        "label": "L2 캐시",
+        "value": "16 MB"
+      },
+      {
+        "label": "L3 캐시",
+        "value": "192 MB"
+      },
+      {
+        "label": "기본 TDP",
+        "value": "200W"
+      },
+      {
+        "label": "내장그래픽",
+        "value": "AMD Radeon Graphics · 2코어 · 2.2 GHz"
+      }
+    ],
+    "description": "두 CPU 칩렛에 3D V-Cache를 탑재한 AM5 데스크탑 CPU입니다. 16코어 32스레드, L3 캐시 192 MB입니다.",
+    "notes": [
+      "기본 TDP 200W이고 정품 박스에 쿨러가 포함되지 않습니다. AMD는 최적 성능을 위해 수랭 쿨러를 권장합니다.",
+      "구매 전에 메인보드의 9950X3D2 지원 여부와 최소 BIOS 버전을 확인하세요.",
+      "AMD 표기 기본 속도는 DDR5 두 장 사용 시 최대 5600 MT/s, 네 장 사용 시 최대 3600 MT/s입니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "unverified",
+    "manufacturerPartNumber": "100-100001978WOF",
+    "sources": [
+      {
+        "label": "AMD 모델 공식 사양",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+        "observedAt": "2026-12-06T00:00:00+09:00",
+        "kind": "manufacturer-specifications"
+      }
+    ],
+    "listObservedAt": null,
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [],
+    "facts": [
+      {
+        "key": "socket",
+        "value": "AM5",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "memory",
+        "value": "DDR5",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "memorySpeed",
+        "value": "5600",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "architecture",
+        "value": "Zen 5",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "cores",
+        "value": "16",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "threads",
+        "value": "32",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "baseClock",
+        "value": "4.3 GHz",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "boostClock",
+        "value": "5.6 GHz",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "l2Cache",
+        "value": "16 MB",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "l3Cache",
+        "value": "192 MB",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "basePower",
+        "value": "200",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "graphics",
+        "value": "present",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-9-9950x3d2-dual-edition.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reviewed-amd-ryzen-5-9500f",
+    "name": "AMD Ryzen 5 9500F",
+    "category": "cpu",
+    "subtype": "cpu",
+    "brand": "AMD",
+    "kind": "source-reviewed-model",
+    "features": [
+      "6코어 12스레드",
+      "L3 32 MB",
+      "외장 그래픽카드 필요"
+    ],
+    "specifications": [
+      {
+        "label": "CPU 소켓",
+        "value": "AM5"
+      },
+      {
+        "label": "지원 메모리",
+        "value": "DDR5"
+      },
+      {
+        "label": "제조사 표기 기본 메모리 속도 상한",
+        "value": "DDR5-5600 MT/s"
+      },
+      {
+        "label": "아키텍처",
+        "value": "Zen 5"
+      },
+      {
+        "label": "코어 수",
+        "value": "6코어"
+      },
+      {
+        "label": "스레드 수",
+        "value": "12스레드"
+      },
+      {
+        "label": "기본 클럭",
+        "value": "3.8 GHz"
+      },
+      {
+        "label": "최대 부스트 클럭",
+        "value": "5.0 GHz"
+      },
+      {
+        "label": "L2 캐시",
+        "value": "6 MB"
+      },
+      {
+        "label": "L3 캐시",
+        "value": "32 MB"
+      },
+      {
+        "label": "기본 TDP",
+        "value": "65W"
+      },
+      {
+        "label": "내장그래픽",
+        "value": "외장 그래픽카드 필요"
+      }
+    ],
+    "description": "AM5 소켓의 Zen 5 6코어 CPU입니다. 화면을 출력하려면 외장 그래픽카드가 필요합니다.",
+    "notes": [
+      "박스·트레이 품번과 쿨러 동봉 여부는 판매 옵션에서 확인하세요. 메인보드의 CPU 지원표에서 필요한 BIOS 버전을 확인하세요.",
+      "AMD 표기 기본 속도는 DDR5 두 장 사용 시 최대 5600 MT/s, 네 장 사용 시 최대 3600 MT/s입니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "unverified",
+    "manufacturerPartNumber": null,
+    "sources": [
+      {
+        "label": "AMD 모델 공식 사양",
+        "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+        "observedAt": "2026-12-06T00:00:00+09:00",
+        "kind": "manufacturer-specifications"
+      }
+    ],
+    "listObservedAt": null,
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [],
+    "facts": [
+      {
+        "key": "socket",
+        "value": "AM5",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "memory",
+        "value": "DDR5",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "memorySpeed",
+        "value": "5600",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "architecture",
+        "value": "Zen 5",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "cores",
+        "value": "6",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "threads",
+        "value": "12",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "baseClock",
+        "value": "3.8 GHz",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "boostClock",
+        "value": "5.0 GHz",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "l2Cache",
+        "value": "6 MB",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "l3Cache",
+        "value": "32 MB",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "basePower",
+        "value": "65",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "graphics",
+        "value": "absent",
+        "source": {
+          "label": "AMD 모델 공식 사양",
+          "url": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9500f.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      }
+    ]
+  },
+  {
+    "id": "reviewed-intel-core-ultra-5-250kf-plus",
+    "name": "Intel Core Ultra 5 250KF Plus",
+    "category": "cpu",
+    "subtype": "cpu",
+    "brand": "Intel",
+    "kind": "source-reviewed-model",
+    "features": [
+      "P코어 6개 · E코어 12개",
+      "DDR5-7200 MT/s"
+    ],
+    "specifications": [
+      {
+        "label": "CPU 소켓",
+        "value": "LGA1851"
+      },
+      {
+        "label": "지원 메모리",
+        "value": "DDR5"
+      },
+      {
+        "label": "제조사 표기 기본 메모리 속도 상한",
+        "value": "DDR5-7200 MT/s"
+      },
+      {
+        "label": "코어 수",
+        "value": "18코어"
+      },
+      {
+        "label": "스레드 수",
+        "value": "18스레드"
+      },
+      {
+        "label": "최대 부스트 클럭",
+        "value": "5.3 GHz"
+      },
+      {
+        "label": "P코어 수",
+        "value": "6코어"
+      },
+      {
+        "label": "E코어 수",
+        "value": "12코어"
+      },
+      {
+        "label": "P코어 최대 터보",
+        "value": "5.3 GHz"
+      },
+      {
+        "label": "E코어 최대 터보",
+        "value": "4.6 GHz"
+      },
+      {
+        "label": "L2 캐시",
+        "value": "30 MB"
+      },
+      {
+        "label": "인텔 스마트 캐시",
+        "value": "30 MB"
+      },
+      {
+        "label": "프로세서 기본 전력",
+        "value": "125W"
+      },
+      {
+        "label": "최대 터보 전력",
+        "value": "159W"
+      },
+      {
+        "label": "내장그래픽",
+        "value": "외장 그래픽카드 필요"
+      }
+    ],
+    "description": "LGA1851 소켓의 18코어 18스레드 CPU입니다. 화면을 출력하려면 외장 그래픽카드가 필요합니다.",
+    "notes": [
+      "메인보드의 CPU 지원표와 최소 BIOS 버전을 확인하세요. 메모리의 실제 동작 속도는 보드와 모듈 구성에 따라 달라집니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "unverified",
+    "manufacturerPartNumber": null,
+    "sources": [
+      {
+        "label": "Intel 모델 공식 사양",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+        "observedAt": "2026-12-06T00:00:00+09:00",
+        "kind": "manufacturer-specifications"
+      }
+    ],
+    "listObservedAt": null,
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [],
+    "facts": [
+      {
+        "key": "socket",
+        "value": "LGA1851",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "memory",
+        "value": "DDR5",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "memorySpeed",
+        "value": "7200",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "cores",
+        "value": "18",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "threads",
+        "value": "18",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "boostClock",
+        "value": "5.3 GHz",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "performanceCores",
+        "value": "6",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "efficientCores",
+        "value": "12",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "performanceBoost",
+        "value": "5.3 GHz",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "efficientBoost",
+        "value": "4.6 GHz",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "l2Cache",
+        "value": "30 MB",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "l3Cache",
+        "value": "30 MB",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "basePower",
+        "value": "125",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "turboPower",
+        "value": "159",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      },
+      {
+        "key": "graphics",
+        "value": "absent",
+        "source": {
+          "label": "Intel 모델 공식 사양",
+          "url": "https://www.intel.com/content/www/us/en/products/sku/245689/intel-core-ultra-5-processor-250kf-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+          "observedAt": "2026-12-06T00:00:00+09:00",
+          "kind": "manufacturer-specifications"
+        }
+      }
+    ]
   }
 ]
