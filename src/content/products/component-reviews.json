@@ -252,5 +252,16 @@
       "observedAt": "2026-12-09T17:24:13+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "maker-thermalright-cooler-a31b00d9c6a5bc7f",
+    "expectedName": "Royal Pretor 130 BLACK",
+    "summary": "톰스 하드웨어가 기본 120mm·130mm 팬을 장착한 블랙 제품을 시험했습니다. Ryzen 9 9950X3D에 전력 제한 140W를 적용한 CPU 단독 부하에서는 평균 60.9°C와 40.3dBA였고, 최대 팬 소음 시험에서는 45.4dBA였습니다. 동일한 팬을 쓰더라도 케이스, 실내 온도와 부하에 따라 결과가 달라집니다.",
+    "source": {
+      "label": "톰스 하드웨어 Royal Pretor 130 블랙 실측",
+      "url": "https://www.tomshardware.com/pc-components/air-cooling/thermalright-royal-pretor-130-review/2",
+      "observedAt": "2026-12-09T21:21:59+09:00",
+      "kind": "independent-review"
+    }
   }
 ]

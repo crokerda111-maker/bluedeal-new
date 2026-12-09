@@ -9361,6 +9361,284 @@
           "value": "2000 RPM (±10%)"
         }
       ]
+    },
+    {
+      "id": "maker-thermalright-cooler-651cd13517828fec",
+      "expectedName": "Assassin X 120 R Digital ARGB WHITE",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 151mm의 화이트 싱글타워 공랭입니다. 120mm 팬에 5V ARGB 조명이 달립니다.",
+      "advantage": "깊이 46mm인 방열판에 4핀 PWM 팬을 사용하며 조명은 5V ARGB로 따로 연결합니다.",
+      "caution": "케이스의 쿨러 높이 한계와 램 높이를 함께 대조하세요. 조명을 쓸 때는 보드의 5V 3핀 ARGB 단자를 확인하세요.",
+      "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-argb-white/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "높이",
+          "value": "151mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "싱글타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "6mm 히트파이프",
+          "value": "4개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-P12W-S 120×25mm 1개"
+        },
+        {
+          "key": "ratedFanSpeed",
+          "label": "제조사 표기 최고 팬 회전수",
+          "value": "2000 RPM (±10%)"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        },
+        {
+          "key": "argbVoltage",
+          "label": "조명 연결",
+          "value": "5V 3핀 ARGB"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-6a287a1078c0482b",
+      "expectedName": "Peerless Assassin 120 Digital ARGB BLACK",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 162mm의 블랙 듀얼타워입니다. 메인보드 USB 헤더에 연결하는 표시부와 5V ARGB 팬을 씁니다.",
+      "advantage": "120mm 팬과 6mm 히트파이프 여섯 개를 조합합니다.",
+      "caution": "높은 램 때문에 전면 팬을 위로 옮기면 케이스에 필요한 높이가 늘어납니다. 표시부와 팬 조명에 필요한 헤더를 확인하세요.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-black/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "높이",
+          "value": "162mm (제조사 방열판 표기)"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "듀얼타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "6mm 히트파이프",
+          "value": "6개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-C12C-X28-S V2 120×28mm"
+        },
+        {
+          "key": "ratedFanSpeed",
+          "label": "제조사 표기 최고 팬 회전수",
+          "value": "1850 RPM (±10%)"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        },
+        {
+          "key": "argbVoltage",
+          "label": "조명 연결",
+          "value": "5V 3핀 ARGB"
+        },
+        {
+          "key": "displayHeader",
+          "label": "디지털 표시부 연결",
+          "value": "메인보드 내부 9핀 USB"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 제한 보증",
+          "value": "Peerless Assassin 제품군 3~6년",
+          "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-7db926c9ac2fbebe",
+      "expectedName": "SI-100 BLACK",
+      "checkedOn": "2026-12-09",
+      "headline": "120mm 팬을 방열판 위에 얹는 검정색 로우프로파일 공랭입니다.",
+      "advantage": "상단 팬이 메인보드 방향으로 바람을 보내는 구조입니다.",
+      "caution": "방열판 높이는 74.8mm이며 기본 팬 두께는 25mm입니다. 장착 전 케이스 측판과 램·보드 방열판까지의 공간을 확인하세요.",
+      "source": "https://www.thermalright.com/product/si-100-black/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "높이",
+          "value": "74.8mm (방열판) · 25mm (기본 팬)"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "로우프로파일"
+        },
+        {
+          "key": "heatpipes",
+          "label": "6mm 히트파이프",
+          "value": "6개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-E12B 120×25mm 1개"
+        },
+        {
+          "key": "ratedFanSpeed",
+          "label": "제조사 표기 최고 팬 회전수",
+          "value": "2000 RPM (±10%)"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851/2011/2066 · AMD AM4/AM5"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-7fc8b20b4ec56c75",
+      "expectedName": "Peerless Assassin 120 Digital WHITE",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 162mm로 표기된 화이트 듀얼타워 공랭입니다. 전용 표시부는 보드의 내부 USB 헤더에 연결합니다.",
+      "advantage": "두 방열판과 6mm 히트파이프 여섯 개를 조합합니다.",
+      "caution": "기본 팬 모델을 확인하세요. 앞쪽 팬을 높은 램 위로 올리면 필요한 케이스 높이가 늘어납니다.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-white/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "높이",
+          "value": "162mm (제조사 방열판 표기)"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "듀얼타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "6mm 히트파이프",
+          "value": "6개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-C12CW-X28 V2 120×28mm"
+        },
+        {
+          "key": "ratedFanSpeed",
+          "label": "제조사 표기 최고 팬 회전수",
+          "value": "1850 RPM (±10%)"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        },
+        {
+          "key": "displayHeader",
+          "label": "디지털 표시부 연결",
+          "value": "메인보드 내부 9핀 USB"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 제한 보증",
+          "value": "Peerless Assassin 제품군 3~6년",
+          "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-8f61d3cbcafb6953",
+      "expectedName": "Assassin X 120 R Digital WHITE",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 151mm의 화이트 싱글타워 공랭입니다. TL-P12W PWM 팬과 디지털 표시부를 갖췄습니다.",
+      "advantage": "깊이 46mm의 방열판과 120mm 팬 한 개로 구성됩니다.",
+      "caution": "케이스의 쿨러 높이 한계와 램 높이를 함께 대조하세요. 표시부의 내부 USB 연결 조건도 보드 매뉴얼과 대조하세요.",
+      "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-white/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "높이",
+          "value": "151mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "싱글타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "6mm 히트파이프",
+          "value": "4개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-P12W 120×25mm 1개"
+        },
+        {
+          "key": "ratedFanSpeed",
+          "label": "제조사 표기 최고 팬 회전수",
+          "value": "2000 RPM (±10%)"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851 · AMD AM4/AM5"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-a31b00d9c6a5bc7f",
+      "expectedName": "Royal Pretor 130 BLACK",
+      "checkedOn": "2026-12-09",
+      "headline": "높이 158mm의 블랙 듀얼타워 공랭입니다. 120mm와 130mm PWM 팬을 각각 한 개 사용합니다.",
+      "advantage": "제조사 사양상 6mm 히트파이프 여섯 개와 두께 28mm 팬 두 개를 사용합니다.",
+      "caution": "높은 램에 맞춰 전면 팬을 올리면 설치 높이가 늘어납니다. 소음에 민감하면 실제 부하에서 팬 설정을 조절해 보세요.",
+      "source": "https://www.thermalright.com/product/royal-pretor-130-black/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "높이",
+          "value": "158mm"
+        },
+        {
+          "key": "coolerShape",
+          "label": "방열판 구성",
+          "value": "듀얼타워"
+        },
+        {
+          "key": "heatpipes",
+          "label": "6mm 히트파이프",
+          "value": "6개"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "TL-H12-X28 120×28mm · TL-HD13-X28 130×28mm"
+        },
+        {
+          "key": "ratedFanSpeed",
+          "label": "제조사 표기 최고 팬 회전수",
+          "value": "120mm 2150 RPM (±10%) · 130mm 1750 RPM (±10%)"
+        },
+        {
+          "key": "coolerSocketList",
+          "label": "제조사 표기 지원 소켓",
+          "value": "Intel LGA115x/1200/1700/1851/2011/2066 · AMD AM4/AM5"
+        }
+      ]
     }
   ]
 }
