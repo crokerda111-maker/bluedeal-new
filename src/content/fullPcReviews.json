@@ -3743,13 +3743,10 @@
     },
     "notes": [
       "판매처 부품표의 메모리 총용량은 24GB입니다. 출고 모듈 수는 주문 전 확인하세요.",
-      "출고 시 그래픽카드가 별도로 포장되는지 확인하세요."
+      "출고 시 그래픽카드가 별도로 포장되는지 확인하세요.",
+      "기본 구성은 FreeDOS로 Windows가 포함되지 않습니다.",
+      "퍼플랩의 자사몰·쿠팡 보증 안내와 별도로, 구매할 마켓에서 이 판매 건의 무상 A/S 기간과 접수 방법을 확인하세요."
     ],
-    "purchaseTerms": {
-      "os": "FreeDOS · Windows 미포함",
-      "warranty": "퍼플랩 공식 기준 신품은 구매일부터 하드웨어 무상 A/S 1년 · 사용자 과실·소프트웨어 등 제외",
-      "source": "https://perflab.co.kr/article/as-%EB%AC%B8%EC%9D%98/5/60/"
-    },
     "comparisonStatus": "동일 부품 8개의 당일 구매 비용과 같은 보증 조건의 조립비가 확보되면 절약률을 계산합니다.",
     "priceOption": "AX78-R97 기본 구성 · KLEVV DDR5-5600 CL46 24GB · ASRock B650M PG Lightning · CN700 Pro 1TB · Zalman MegaMax II 800W Bronze"
   },
@@ -3986,13 +3983,9 @@
     "notes": [
       "판매처 부품표 기준 DDR5 16GB 두 장이며 Windows는 판매 페이지의 추가 옵션입니다.",
       "그래픽카드는 파손 방지를 위해 본체에 장착하지 않은 상태로 별도 발송될 수 있습니다. 수령 후 장착 지원 여부를 확인하세요.",
-      "파워의 표기 정격은 850W로 Palit의 권장 750W를 충족합니다. 정확한 파워 품번과 모듈러 여부는 출고 구성을 확인하세요."
+      "파워의 표기 정격은 850W로 Palit의 권장 750W를 충족합니다. 정확한 파워 품번과 모듈러 여부는 출고 구성을 확인하세요.",
+      "퍼플랩의 자사몰·쿠팡 보증 안내와 별도로, 구매할 마켓에서 이 판매 건의 무상 A/S 기간과 접수 방법을 확인하세요."
     ],
-    "purchaseTerms": {
-      "os": "Windows 미포함 · 별도 구매 옵션",
-      "warranty": "퍼플랩 신품 기준 구매일부터 하드웨어 무상 A/S 1년 · 사용자 과실·소프트웨어 등 제외",
-      "source": "https://perflab.co.kr/article/as-%EB%AC%B8%EC%9D%98/5/60/"
-    },
     "priceOption": "AX78-FX570TA 기본 구성 · KLEVV DDR5-5600 CL46 32GB (16GB × 2) · Palit RTX 5070 Ti GamingPro-S 16GB · ADATA LEGEND 960 1TB",
     "comparisonStatus": "같은 부품의 당일 개별 구매가와 동일한 보증·조립 비용을 확인하면 절약률을 계산합니다.",
     "verdict": "7800X3D와 16GB 그래픽카드에 RAM 32GB 두 장, DRAM 탑재 LEGEND 960 1TB를 조합했습니다. 그래픽카드 별도 배송 여부와 Windows 추가 비용을 확인하세요."
