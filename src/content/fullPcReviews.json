@@ -5775,7 +5775,10 @@
       "source": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0067943678"
     },
     "comparisonStatus": "동일한 8개 부품의 배송 포함 가격과 동등한 조립·출장 보증 견적을 당일 확보한 뒤 가격 점수를 계산합니다.",
-    "verdict": "QHD 게임용으로 볼 만한 조합이에요. 7500X3D는 게임용 캐시가 강점이고, 게임과 CPU 인코딩을 동시에 돌린다면 8코어급보다 여유가 적어요. 32GB 두 장과 듀얼타워 공랭은 장점입니다. 그래픽카드 업그레이드를 염두에 두면 권장 출력에 맞춰 넣은 Bronze 파워부터 비교해 보세요."
+    "verdict": "QHD 게임용으로 볼 만한 조합이에요. 7500X3D는 게임용 캐시가 강점이고, 게임과 CPU 인코딩을 동시에 돌린다면 8코어급보다 여유가 적어요. 32GB 두 장과 듀얼타워 공랭은 장점입니다. 그래픽카드 업그레이드를 염두에 두면 권장 출력에 맞춰 넣은 Bronze 파워부터 비교해 보세요.",
+    "quantities": {
+      "ram": 2
+    }
   },
   {
     "productId": "reviewed-fullpc-himart-0049450777",
@@ -5943,7 +5946,10 @@
       "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0065021939"
     },
     "comparisonStatus": "동일 부품 8종의 당일 배송 포함 가격과 1년 출장 보증을 포함한 조립 견적을 확인하면 가격 점수를 계산합니다.",
-    "verdict": "7800X3D와 RTX 5070 12GB 조합이라 QHD 게임용으로 볼 만합니다. 두 모델 중 저장 공간이 크고 듀얼타워 공랭이라 수랭 펌프를 관리할 필요가 없습니다. 높은 램으로 바꿀 때는 공랭 높이 여유를 보세요."
+    "verdict": "7800X3D와 RTX 5070 12GB 조합이라 QHD 게임용으로 볼 만합니다. 두 모델 중 저장 공간이 크고 듀얼타워 공랭이라 수랭 펌프를 관리할 필요가 없습니다. 높은 램으로 바꿀 때는 공랭 높이 여유를 보세요.",
+    "quantities": {
+      "ram": 2
+    }
   },
   {
     "productId": "reviewed-fullpc-himart-0068409476",
@@ -6027,7 +6033,10 @@
       "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0068409476"
     },
     "comparisonStatus": "동일 부품 8종의 당일 배송 포함 가격과 1년 출장 보증을 포함한 조립 견적을 확인하면 가격 점수를 계산합니다.",
-    "verdict": "7800X3D와 RTX 5070 12GB는 2TB 모델과 같은 조합입니다. 1TB SSD로 시작하고 360mm급 수랭과 후면 140mm 팬 케이스를 원하는 쪽에 맞습니다. 대용량 게임을 많이 설치한다면 SSD를 추가할 비용까지 비교하세요."
+    "verdict": "7800X3D와 RTX 5070 12GB는 2TB 모델과 같은 조합입니다. 1TB SSD로 시작하고 360mm급 수랭과 후면 140mm 팬 케이스를 원하는 쪽에 맞습니다. 대용량 게임을 많이 설치한다면 SSD를 추가할 비용까지 비교하세요.",
+    "quantities": {
+      "ram": 2
+    }
   },
   {
     "productId": "reviewed-fullpc-himart-0062356942",
@@ -6111,6 +6120,9 @@
       "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0062356942"
     },
     "comparisonStatus": "동일 부품 8종의 당일 배송 포함 가격과 1년 출장 보증을 포함한 조립 견적을 확인하면 가격 점수를 계산합니다.",
-    "verdict": "9800X3D와 RX 9070 XT 16GB 조합입니다. QHD 고사양 게임에서 쓸 만하고, SSD 세 번째 슬롯은 PCIe 4.0 ×2이며 유선랜은 1GbE입니다. 출고 BIOS 버전과 같은 게임의 그래픽 설정에서 기대할 프레임을 함께 확인하세요."
+    "verdict": "9800X3D와 RX 9070 XT 16GB 조합입니다. QHD 고사양 게임에서 쓸 만하고, SSD 세 번째 슬롯은 PCIe 4.0 ×2이며 유선랜은 1GbE입니다. 출고 BIOS 버전과 같은 게임의 그래픽 설정에서 기대할 프레임을 함께 확인하세요.",
+    "quantities": {
+      "ram": 2
+    }
   }
 ]

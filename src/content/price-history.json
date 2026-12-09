@@ -1148,6 +1148,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000002168",
+      "checkedAt": "2026-12-09T09:00:19+09:00",
+      "price": 45900,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000002170",
       "checkedAt": "2026-11-22T03:17:33.565045Z",
       "price": 39900,
@@ -2578,6 +2584,12 @@
     {
       "offerId": "retail-seorin-1000006831",
       "checkedAt": "2026-12-08T09:07:39+09:00",
+      "price": 109000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006831",
+      "checkedAt": "2026-12-09T09:00:16+09:00",
       "price": 109000,
       "shippingFee": 2500
     },
@@ -9706,6 +9718,12 @@
     {
       "offerId": "reviewed-kioxia-exceria-plus-g4-2tb-retailer-icoda-1601142",
       "checkedAt": "2026-12-08T13:15:05+09:00",
+      "price": 578400,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-kioxia-exceria-plus-g4-2tb-retailer-icoda-1601142",
+      "checkedAt": "2026-12-09T09:02:14+09:00",
       "price": 578400,
       "shippingFee": 2500
     },
