@@ -11114,6 +11114,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-fullpc-himart-0032783176-offer",
+      "checkedAt": "2026-12-11T07:12:37+09:00",
+      "price": 1189000,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-fullpc-himart-0040275192-offer",
       "checkedAt": "2026-12-07T15:17:59+09:00",
       "price": 3392000,
@@ -11128,6 +11134,12 @@
     {
       "offerId": "reviewed-fullpc-himart-0040275192-offer",
       "checkedAt": "2026-12-10T19:15:39+09:00",
+      "price": 3392000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-himart-0040275192-offer",
+      "checkedAt": "2026-12-11T07:12:34+09:00",
       "price": 3392000,
       "shippingFee": 0
     },
@@ -11182,6 +11194,12 @@
     {
       "offerId": "reviewed-fullpc-himart-0044776488-offer",
       "checkedAt": "2026-12-10T19:15:42+09:00",
+      "price": 1729000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-himart-0044776488-offer",
+      "checkedAt": "2026-12-11T07:12:43+09:00",
       "price": 1729000,
       "shippingFee": 0
     },
@@ -11278,6 +11296,12 @@
     {
       "offerId": "reviewed-fullpc-himart-0065802794-offer",
       "checkedAt": "2026-12-10T19:15:46+09:00",
+      "price": 2248000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-himart-0065802794-offer",
+      "checkedAt": "2026-12-11T07:12:40+09:00",
       "price": 2248000,
       "shippingFee": 0
     },
