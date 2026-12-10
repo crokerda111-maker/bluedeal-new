@@ -1906,102 +1906,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000005522",
-      "expectedName": "리안리 PC-O11D EVO RGB 블랙",
-      "checkedOn": "2026-12-03",
-      "headline": "리안리 O11 Dynamic EVO RGB 블랙",
-      "advantage": "전면·측면 강화유리와 상단·하단 조명 스트립을 갖췄습니다. 측면과 하단에 최대 360mm 라디에이터를 배치할 수 있습니다.",
-      "caution": "상단 420mm 라디에이터에는 별도 브래킷이 필요합니다. 팬 구성은 판매 옵션에 따라 확인하세요. 전면 메시 킷은 별매입니다.",
-      "source": "https://lian-li.com/product/o11d-evo-rgb/",
-      "manufacturerPartNumber": "O11DERGBX",
-      "facts": [
-        {
-          "key": "caseType",
-          "value": "듀얼 챔버 타워",
-          "label": "케이스 종류",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "frontPanel",
-          "value": "전면·측면 강화유리",
-          "label": "패널 재질",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "gpuLength",
-          "value": "455.7 mm",
-          "label": "제조사 표기 최대 GPU 길이",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "167 mm",
-          "label": "최대 CPU 쿨러 높이",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "radiatorLayout",
-          "value": "상단 최대 420mm(별도 브래킷) · 측면·하단 최대 360mm",
-          "label": "라디에이터 장착",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "dimensions",
-          "value": "깊이 478 × 너비 290 × 높이 471 mm",
-          "label": "케이스 크기",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000005523",
-      "expectedName": "리안리 PC-O11D EVO RGB 화이트",
-      "checkedOn": "2026-12-03",
-      "headline": "리안리 O11 Dynamic EVO RGB 화이트",
-      "advantage": "전면·측면 강화유리와 상단·하단 조명 스트립을 갖췄습니다. 측면과 하단에 최대 360mm 라디에이터를 배치할 수 있습니다.",
-      "caution": "상단 420mm 라디에이터에는 별도 브래킷이 필요합니다. 팬 구성은 판매 옵션에 따라 확인하세요. 전면 메시 킷은 별매입니다.",
-      "source": "https://lian-li.com/product/o11d-evo-rgb/",
-      "manufacturerPartNumber": "O11DERGBW",
-      "facts": [
-        {
-          "key": "caseType",
-          "value": "듀얼 챔버 타워",
-          "label": "케이스 종류",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "frontPanel",
-          "value": "전면·측면 강화유리",
-          "label": "패널 재질",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "gpuLength",
-          "value": "455.7 mm",
-          "label": "제조사 표기 최대 GPU 길이",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "167 mm",
-          "label": "최대 CPU 쿨러 높이",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "radiatorLayout",
-          "value": "상단 최대 420mm(별도 브래킷) · 측면·하단 최대 360mm",
-          "label": "라디에이터 장착",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "dimensions",
-          "value": "깊이 478 × 너비 290 × 높이 471 mm",
-          "label": "케이스 크기",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000006830",
       "expectedName": "LIAN LI LANCOOL 207 (화이트)",
       "checkedOn": "2026-12-03",
@@ -9841,6 +9745,362 @@
           "label": "제조사 제한적 보증 표기",
           "value": "Peerless Assassin 제품군 3~6년",
           "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000005522",
+      "expectedName": "리안리 PC-O11D EVO RGB 블랙",
+      "checkedOn": "2026-12-10",
+      "headline": "리안리 O11D EVO RGB 블랙 · 보드 장착 높이를 고르는 듀얼 챔버",
+      "advantage": "보드 위치를 두 높이 중에서 고를 수 있습니다. 상단 420mm 또는 측면·하단 360mm 라디에이터를 선택해 쓸 수 있습니다.",
+      "caution": "기본 전면은 유리입니다. 전면 흡기를 추가하려면 O11DERGB-4X 메시 키트를 별도로 준비하세요. 420mm 라디에이터를 고를 때 보드 높이별 상단 여유를 확인하세요.",
+      "source": "https://lian-li.com/product/o11d-evo-rgb/",
+      "manufacturerPartNumber": "O11DERGBX",
+      "facts": [
+        {
+          "key": "caseType",
+          "value": "듀얼 챔버 타워",
+          "label": "케이스 종류",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "frontPanel",
+          "value": "전면·측면 강화유리",
+          "label": "패널 재질",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "455.7 mm",
+          "label": "제조사 표기 최대 GPU 길이",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "167 mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "radiatorLayout",
+          "value": "상단 최대 420mm(별도 브래킷) · 측면·하단 최대 360mm",
+          "label": "라디에이터 장착",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "dimensions",
+          "value": "깊이 478 × 너비 290 × 높이 471 mm",
+          "label": "케이스 크기",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "top420Clearance",
+          "label": "상단 420mm 장착 공간",
+          "value": "보드 상단 위치 63.1mm · 하단 위치 83.4mm",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "sideComboThickness",
+          "label": "측면 라디에이터·팬 두께",
+          "value": "메인 챔버 방향 최대 83.2mm",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "frontMeshAccessory",
+          "label": "별매 전면 메시",
+          "value": "알루미늄 미세 메시 O11DERGB-4X",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "powerSupplyLength",
+          "label": "ATX 파워 길이",
+          "value": "220mm 미만",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "sideExpansionSupport",
+          "label": "메인보드",
+          "value": "E-ATX 폭 280mm 미만 · ATX · microATX · Mini-ITX",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000005523",
+      "expectedName": "리안리 PC-O11D EVO RGB 화이트",
+      "checkedOn": "2026-12-10",
+      "headline": "리안리 O11D EVO RGB 화이트 · 보드 장착 높이를 고르는 듀얼 챔버",
+      "advantage": "보드 위치를 두 높이 중에서 고를 수 있습니다. 상단 420mm 또는 측면·하단 360mm 라디에이터를 선택해 쓸 수 있습니다.",
+      "caution": "기본 전면은 유리입니다. 전면 흡기를 추가하려면 O11DERGB-4W 메시 키트를 별도로 준비하세요. 420mm 라디에이터를 고를 때 보드 높이별 상단 여유를 확인하세요.",
+      "source": "https://lian-li.com/product/o11d-evo-rgb/",
+      "manufacturerPartNumber": "O11DERGBW",
+      "facts": [
+        {
+          "key": "caseType",
+          "value": "듀얼 챔버 타워",
+          "label": "케이스 종류",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "frontPanel",
+          "value": "전면·측면 강화유리",
+          "label": "패널 재질",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "455.7 mm",
+          "label": "제조사 표기 최대 GPU 길이",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "167 mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "radiatorLayout",
+          "value": "상단 최대 420mm(별도 브래킷) · 측면·하단 최대 360mm",
+          "label": "라디에이터 장착",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "dimensions",
+          "value": "깊이 478 × 너비 290 × 높이 471 mm",
+          "label": "케이스 크기",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "top420Clearance",
+          "label": "상단 420mm 장착 공간",
+          "value": "보드 상단 위치 63.1mm · 하단 위치 83.4mm",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "sideComboThickness",
+          "label": "측면 라디에이터·팬 두께",
+          "value": "메인 챔버 방향 최대 83.2mm",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "frontMeshAccessory",
+          "label": "별매 전면 메시",
+          "value": "알루미늄 미세 메시 O11DERGB-4W",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "powerSupplyLength",
+          "label": "ATX 파워 길이",
+          "value": "220mm 미만",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "sideExpansionSupport",
+          "label": "메인보드",
+          "value": "E-ATX 폭 280mm 미만 · ATX · microATX · Mini-ITX",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009059",
+      "expectedName": "포뮬라 브이라인 Crystal Z7 PA2 (화이트)",
+      "checkedOn": "2026-12-10",
+      "headline": "Crystal Z7 PA2 화이트 · 그래픽카드 방향으로 기울어진 측면 팬 브래킷",
+      "advantage": "국내 PA2는 측면 리버스 팬 3개를 포함한 기본 팬 5개 구성입니다. 파워와 배선은 메인 챔버 뒤쪽에 따로 배치합니다.",
+      "caution": "그래픽카드 길이 435mm와 공랭 높이 175mm 제한을 확인하세요. 하단 수랭을 추가하면 그래픽카드와 전원 케이블의 간격도 재보세요.",
+      "source": "https://www.formulav-line.com/production/crystal-z7/",
+      "facts": [
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "435mm",
+          "source": "https://www.formulav-line.com/production/crystal-z7/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 쿨러 높이",
+          "value": "175mm",
+          "source": "https://www.formulav-line.com/production/crystal-z7/"
+        },
+        {
+          "key": "sideFanBracket",
+          "label": "측면 팬 브래킷",
+          "value": "그래픽카드 방향으로 기울어진 장착 구조",
+          "source": "https://www.formulav-line.com/production/crystal-z7/"
+        },
+        {
+          "key": "casePanelRemoval",
+          "label": "측면 패널",
+          "value": "유리·강철 측면 패널 공구 없이 분리",
+          "source": "https://www.formulav-line.com/production/crystal-z7/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009060",
+      "expectedName": "포뮬라 브이라인 Crystal Z7 PA2 (블랙)",
+      "checkedOn": "2026-12-10",
+      "headline": "Crystal Z7 PA2 블랙 · 그래픽카드 방향으로 기울어진 측면 팬 브래킷",
+      "advantage": "국내 PA2는 측면 리버스 팬 3개를 포함한 기본 팬 5개 구성입니다. 파워와 배선은 메인 챔버 뒤쪽에 따로 배치합니다.",
+      "caution": "그래픽카드 길이 435mm와 공랭 높이 175mm 제한을 확인하세요. 하단 수랭을 추가하면 그래픽카드와 전원 케이블의 간격도 재보세요.",
+      "source": "https://www.formulav-line.com/production/crystal-z7/",
+      "facts": [
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "435mm",
+          "source": "https://www.formulav-line.com/production/crystal-z7/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 쿨러 높이",
+          "value": "175mm",
+          "source": "https://www.formulav-line.com/production/crystal-z7/"
+        },
+        {
+          "key": "sideFanBracket",
+          "label": "측면 팬 브래킷",
+          "value": "그래픽카드 방향으로 기울어진 장착 구조",
+          "source": "https://www.formulav-line.com/production/crystal-z7/"
+        },
+        {
+          "key": "casePanelRemoval",
+          "label": "측면 패널",
+          "value": "유리·강철 측면 패널 공구 없이 분리",
+          "source": "https://www.formulav-line.com/production/crystal-z7/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-a78270048a8e1c37",
+      "expectedName": "Phantom Spirit 120 Vision SNOW",
+      "checkedOn": "2026-12-10",
+      "headline": "3.95인치 LCD와 히트파이프 7개를 갖춘 듀얼 타워",
+      "advantage": "7개의 6mm 히트파이프, 니켈 도금 구리 베이스와 480×480 화면을 사용합니다. LCD는 보드의 내부 USB 2.0 헤더에 연결합니다.",
+      "caution": "방열판 높이는 160mm입니다. 높은 메모리 때문에 전면 팬을 올려야 하면 완성 높이가 늘어날 수 있어 케이스 여유를 확인하세요.",
+      "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "듀얼 타워",
+          "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판 높이",
+          "value": "160mm",
+          "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 7개",
+          "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/"
+        },
+        {
+          "key": "coldPlate",
+          "label": "베이스",
+          "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/"
+        },
+        {
+          "key": "lcdDisplay",
+          "label": "LCD",
+          "value": "3.95인치 · 480×480 · 내부 USB 2.0 9핀",
+          "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-K12W-X28-R9 · 120×120×28mm",
+          "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "최대 2,150RPM(±10%) · 92CFM · 3.0mmH₂O",
+          "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "36dBA · 부하 실측과 별도",
+          "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬·조명 연결",
+          "value": "4핀 PWM · 5V 3핀 ARGB",
+          "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/"
+        },
+        {
+          "key": "warranty",
+          "label": "제조사 제품군 보증",
+          "value": "Phantom Spirit 제품군 3~6년 제한 보증 · 국내 적용 기간은 유통사 기준",
+          "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-c28c7d9c611c8253",
+      "expectedName": "Assassin X 120 R Digital ARGB BLACK",
+      "checkedOn": "2026-12-10",
+      "headline": "151mm 싱글 타워 · TL-P12-S ARGB 팬",
+      "advantage": "6mm 히트파이프 4개와 25mm 두께의 120mm 팬을 사용합니다. 팬 회전과 조명은 4핀 PWM과 5V 3핀 ARGB로 각각 연결합니다.",
+      "caution": "방열판 높이는 151mm입니다. 높은 램 방열판을 사용하면 공식 도면에서 슬롯과 앞쪽 팬의 여유를 확인하세요.",
+      "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "싱글 타워",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판 높이",
+          "value": "151mm",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 4개",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-P12-S · 120×120×25mm",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "최대 2,000RPM(±10%) · 70.84CFM · 2.63mmH₂O",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "29.8dBA · 부하 실측과 별도",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬·조명 연결",
+          "value": "4핀 PWM · 5V 3핀 ARGB",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "cpuSocket",
+          "label": "지원 소켓",
+          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
         }
       ]
     }
