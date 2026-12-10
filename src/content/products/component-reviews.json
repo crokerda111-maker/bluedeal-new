@@ -263,5 +263,38 @@
       "observedAt": "2026-12-09T21:21:59+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "curated-amd-ryzen-7-7800x3d-multipack",
+    "expectedName": "AMD Ryzen 7 7800X3D 멀티팩 정품",
+    "summary": "TechSpot이 RTX 4090과 1080p 조건에서 45종을 비교했습니다. 9800X3D가 7800X3D보다 평균 프레임이 8% 높았고, 19종은 차이가 5% 이하였습니다. 실제 차이는 게임과 그래픽카드 부하에 따라 달라집니다.",
+    "source": {
+      "label": "TechSpot 45개 게임 CPU 비교",
+      "url": "https://www.techspot.com/review/2917-amd-ryzen-9800x3d-vs-7800x3d/",
+      "observedAt": "2026-12-10T17:43:20+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "curated-amd-ryzen-7-9800x3d-multipack",
+    "expectedName": "AMD Ryzen 7 9800X3D 멀티팩 정품",
+    "summary": "TechSpot의 RTX 4090·1080p 비교에서 9800X3D는 7800X3D보다 45종 평균 프레임이 8% 높았습니다. 라스트 오브 어스 파트 I의 평균은 20% 높았고, 19종에서는 차이가 5% 이하였습니다.",
+    "source": {
+      "label": "TechSpot 45개 게임 CPU 비교",
+      "url": "https://www.techspot.com/review/2917-amd-ryzen-9800x3d-vs-7800x3d/",
+      "observedAt": "2026-12-10T17:43:20+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "maker-thermalright-cooler-dc57c1fc055e30ee",
+    "expectedName": "Peerless Assassin 120 SE",
+    "summary": "톰스 하드웨어가 TL-C12C 팬 두 개가 포함된 시료를 i9-12900K로 시험했습니다. 200W 전력 제한에서 CPU 평균 온도는 실내 온도보다 61°C 높았습니다. 측정값은 같은 팬 구성과 당시 시험 조건에 해당합니다.",
+    "source": {
+      "label": "톰스 하드웨어 Peerless Assassin 120 SE 실측",
+      "url": "https://www.tomshardware.com/reviews/thermalright-peerless-assassin-120-se/2",
+      "observedAt": "2026-12-10T17:43:20+09:00",
+      "kind": "independent-review"
+    }
   }
 ]

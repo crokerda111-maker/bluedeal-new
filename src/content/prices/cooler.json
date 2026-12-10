@@ -1,7 +1,7 @@
 {
   "category": "cooler",
-  "updatedAt": "2026-12-09T21:17:49+09:00",
-  "generatedAt": "2026-12-09T12:25:03.310Z",
+  "updatedAt": "2026-12-10T08:53:21.033750+00:00",
+  "generatedAt": "2026-12-10T10:18:02.144Z",
   "items": [
     {
       "id": "reviewed-antec-nova-120-pwm-black-1pack-controller-retailer-compuzone-1252712",
@@ -30,7 +30,7 @@
       "price": 13900,
       "low7d": 13900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "FcASAXim6w3uEYUL",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -38,10 +38,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:19:56.387394+00:00",
-      "updatedAt": "2026-12-09T00:19:56.387394+00:00",
+      "checkedAt": "2026-12-10T08:41:10.830914+00:00",
+      "updatedAt": "2026-12-10T08:41:10.830914+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:19:56.387394+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:41:10.830914+00:00"
     },
     {
       "id": "retail-seorin-1000004832",
@@ -61,7 +61,7 @@
       "checkedAt": "2026-11-22T03:17:03.520672Z",
       "updatedAt": "2026-11-22T03:17:03.520672Z",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-09T00:18:56.369496+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:40:07.860747+00:00"
     },
     {
       "id": "retail-seorin-1000002225",
@@ -70,7 +70,7 @@
       "price": 23900,
       "low7d": 23900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "QNoVS2KIrsqC8xSk",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -78,10 +78,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:19:59.363841+00:00",
-      "updatedAt": "2026-12-09T00:19:59.363841+00:00",
+      "checkedAt": "2026-12-10T08:41:13.834166+00:00",
+      "updatedAt": "2026-12-10T08:41:13.834166+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:19:59.363841+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:41:13.834166+00:00"
     },
     {
       "id": "retail-seorin-1000006412",
@@ -90,7 +90,7 @@
       "price": 25900,
       "low7d": 25900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "6THt31rGI5SrreEz",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -98,10 +98,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:20:02.491140+00:00",
-      "updatedAt": "2026-12-09T00:20:02.491140+00:00",
+      "checkedAt": "2026-12-10T08:41:16.857959+00:00",
+      "updatedAt": "2026-12-10T08:41:16.857959+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:20:02.491140+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:41:16.857959+00:00"
     },
     {
       "id": "retail-seorin-1000002532",
@@ -121,7 +121,7 @@
       "checkedAt": "2026-12-04T00:22:28.250043+00:00",
       "updatedAt": "2026-12-04T00:22:28.250043+00:00",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-09T00:19:08.368714+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:40:19.829582+00:00"
     },
     {
       "id": "retail-seorin-1000005486",
@@ -130,7 +130,7 @@
       "price": 29900,
       "low7d": 29900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "OMej2S432nC82TaC",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -138,19 +138,19 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:20:05.375835+00:00",
-      "updatedAt": "2026-12-09T00:20:05.375835+00:00",
+      "checkedAt": "2026-12-10T08:41:19.855041+00:00",
+      "updatedAt": "2026-12-10T08:41:19.855041+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:20:05.375835+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:41:19.855041+00:00"
     },
     {
       "id": "retail-seorin-1000002587",
       "name": "써멀라이트 Assassin King 120 SE 서린",
       "spec": "써멀라이트 Assassin King 120 SE 서린 · 수량1 · 추가 선택 없음",
       "price": 29900,
-      "low7d": 29900,
+      "low7d": null,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "4B9w93ptB7MY9x8B",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -160,8 +160,8 @@
       "officialUrl": null,
       "checkedAt": "2026-12-09T00:25:53.398870+00:00",
       "updatedAt": "2026-12-09T00:25:53.398870+00:00",
-      "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:53.398870+00:00"
+      "availability": "out-of-stock",
+      "availabilityCheckedAt": "2026-12-10T08:52:50.979638+00:00"
     },
     {
       "id": "retail-seorin-1000004890",
@@ -170,7 +170,7 @@
       "price": 29900,
       "low7d": 29900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "aZPPmL3CwM8gyPv8",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -178,10 +178,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:41.402084+00:00",
-      "updatedAt": "2026-12-09T00:25:41.402084+00:00",
+      "checkedAt": "2026-12-10T08:52:38.993382+00:00",
+      "updatedAt": "2026-12-10T08:52:38.993382+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:41.402084+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:38.993382+00:00"
     },
     {
       "id": "retail-seorin-1000007401",
@@ -190,7 +190,7 @@
       "price": 35900,
       "low7d": 35900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "tQmJWQr2cxeFivul",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -198,10 +198,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:17.386147+00:00",
-      "updatedAt": "2026-12-09T00:25:17.386147+00:00",
+      "checkedAt": "2026-12-10T08:52:15.023368+00:00",
+      "updatedAt": "2026-12-10T08:52:15.023368+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:17.386147+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:15.023368+00:00"
     },
     {
       "id": "retail-seorin-1000007400",
@@ -210,7 +210,7 @@
       "price": 35900,
       "low7d": 35900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "l1nnZV_wBw5OfKML",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -218,10 +218,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:20.415357+00:00",
-      "updatedAt": "2026-12-09T00:25:20.415357+00:00",
+      "checkedAt": "2026-12-10T08:52:17.994034+00:00",
+      "updatedAt": "2026-12-10T08:52:17.994034+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:20.415357+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:17.994034+00:00"
     },
     {
       "id": "retail-seorin-1000007399",
@@ -230,7 +230,7 @@
       "price": 37900,
       "low7d": 37900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "H6oJy0oC1wKDBSJo",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -238,10 +238,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:23.419301+00:00",
-      "updatedAt": "2026-12-09T00:25:23.419301+00:00",
+      "checkedAt": "2026-12-10T08:52:20.960394+00:00",
+      "updatedAt": "2026-12-10T08:52:20.960394+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:23.419301+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:20.960394+00:00"
     },
     {
       "id": "retail-seorin-1000007398",
@@ -250,7 +250,7 @@
       "price": 37900,
       "low7d": 37900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "-LhVBeycEajelap0",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -258,10 +258,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:26.387422+00:00",
-      "updatedAt": "2026-12-09T00:25:26.387422+00:00",
+      "checkedAt": "2026-12-10T08:52:23.999332+00:00",
+      "updatedAt": "2026-12-10T08:52:23.999332+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:26.387422+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:23.999332+00:00"
     },
     {
       "id": "retail-seorin-1000002170",
@@ -270,7 +270,7 @@
       "price": 39900,
       "low7d": 39900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "ztpPbkfu9M1ZZJ7O",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -278,19 +278,19 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:26:02.482444+00:00",
-      "updatedAt": "2026-12-09T00:26:02.482444+00:00",
+      "checkedAt": "2026-12-10T08:53:00.002515+00:00",
+      "updatedAt": "2026-12-10T08:53:00.002515+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:26:02.482444+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:53:00.002515+00:00"
     },
     {
       "id": "retail-seorin-1000007561",
       "name": "써멀라이트 Assassin King 90 V2 서린",
       "spec": "써멀라이트 Assassin King 90 V2 서린 · 수량1 · 추가 선택 없음",
       "price": 43500,
-      "low7d": 43500,
+      "low7d": null,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "Gg7_r_a2GglT8g2y",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -300,8 +300,8 @@
       "officialUrl": null,
       "checkedAt": "2026-12-09T00:25:05.450715+00:00",
       "updatedAt": "2026-12-09T00:25:05.450715+00:00",
-      "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:05.450715+00:00"
+      "availability": "out-of-stock",
+      "availabilityCheckedAt": "2026-12-10T08:52:03.000190+00:00"
     },
     {
       "id": "retail-seorin-1000002168",
@@ -310,7 +310,7 @@
       "price": 45900,
       "low7d": 45900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "Ds9VEbfHIT7t4tCs",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -318,10 +318,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T09:00:19+09:00",
-      "updatedAt": "2026-12-09T09:00:19+09:00",
+      "checkedAt": "2026-12-10T08:53:21.033750+00:00",
+      "updatedAt": "2026-12-10T08:53:21.033750+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T09:00:19+09:00"
+      "availabilityCheckedAt": "2026-12-10T08:53:21.033750+00:00"
     },
     {
       "id": "retail-seorin-1000001682",
@@ -330,7 +330,7 @@
       "price": 48900,
       "low7d": 48900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "J6aNKvcAdqU3muPW",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -338,10 +338,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:26:08.419085+00:00",
-      "updatedAt": "2026-12-09T00:26:08.419085+00:00",
+      "checkedAt": "2026-12-10T08:53:06.018661+00:00",
+      "updatedAt": "2026-12-10T08:53:06.018661+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:26:08.419085+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:53:06.018661+00:00"
     },
     {
       "id": "retail-seorin-1000008141",
@@ -361,7 +361,7 @@
       "checkedAt": "2026-11-22T03:15:54.508592Z",
       "updatedAt": "2026-11-22T03:15:54.508592Z",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-09T00:18:50.369210+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:40:01.860898+00:00"
     },
     {
       "id": "retail-seorin-1000002356",
@@ -370,7 +370,7 @@
       "price": 49900,
       "low7d": 49900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "YPyXyY4zD9TX4NLG",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -378,10 +378,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:56.383856+00:00",
-      "updatedAt": "2026-12-09T00:25:56.383856+00:00",
+      "checkedAt": "2026-12-10T08:52:54.001301+00:00",
+      "updatedAt": "2026-12-10T08:52:54.001301+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:56.383856+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:54.001301+00:00"
     },
     {
       "id": "retail-seorin-1000004219",
@@ -390,7 +390,7 @@
       "price": 52900,
       "low7d": 52900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "ziICvVpyDWhaPqxX",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -398,10 +398,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:47.402121+00:00",
-      "updatedAt": "2026-12-09T00:25:47.402121+00:00",
+      "checkedAt": "2026-12-10T08:52:45.017186+00:00",
+      "updatedAt": "2026-12-10T08:52:45.017186+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:47.402121+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:45.017186+00:00"
     },
     {
       "id": "retail-seorin-1000001685",
@@ -410,7 +410,7 @@
       "price": 57900,
       "low7d": 57900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "dwDpfuZJyrGWgHRa",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -418,10 +418,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:26:05.462653+00:00",
-      "updatedAt": "2026-12-09T00:26:05.462653+00:00",
+      "checkedAt": "2026-12-10T08:53:03.009458+00:00",
+      "updatedAt": "2026-12-10T08:53:03.009458+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:26:05.462653+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:53:03.009458+00:00"
     },
     {
       "id": "retail-seorin-1000001681",
@@ -430,7 +430,7 @@
       "price": 59000,
       "low7d": 59000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "5hpQCruxg5RU0jXJ",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -438,10 +438,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:26:11.444401+00:00",
-      "updatedAt": "2026-12-09T00:26:11.444401+00:00",
+      "checkedAt": "2026-12-10T08:53:09.028323+00:00",
+      "updatedAt": "2026-12-10T08:53:09.028323+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:26:11.444401+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:53:09.028323+00:00"
     },
     {
       "id": "retail-seorin-1000007009",
@@ -450,7 +450,7 @@
       "price": 63000,
       "low7d": 63000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "qbzZkTDQTX9WUX-0",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -458,10 +458,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:32.388526+00:00",
-      "updatedAt": "2026-12-09T00:25:32.388526+00:00",
+      "checkedAt": "2026-12-10T08:52:30.012162+00:00",
+      "updatedAt": "2026-12-10T08:52:30.012162+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:32.388526+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:30.012162+00:00"
     },
     {
       "id": "retail-seorin-1000002336",
@@ -470,7 +470,7 @@
       "price": 66000,
       "low7d": 66000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "5jc4EkXVWNcpORZe",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -478,10 +478,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:59.386384+00:00",
-      "updatedAt": "2026-12-09T00:25:59.386384+00:00",
+      "checkedAt": "2026-12-10T08:52:56.979232+00:00",
+      "updatedAt": "2026-12-10T08:52:56.979232+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:59.386384+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:56.979232+00:00"
     },
     {
       "id": "retail-seorin-1000004226",
@@ -490,7 +490,7 @@
       "price": 67000,
       "low7d": 67000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "Y16VyyNY9DQa7Lc4",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -498,10 +498,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:44.388483+00:00",
-      "updatedAt": "2026-12-09T00:25:44.388483+00:00",
+      "checkedAt": "2026-12-10T08:52:41.983761+00:00",
+      "updatedAt": "2026-12-10T08:52:41.983761+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:44.388483+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:41.983761+00:00"
     },
     {
       "id": "retail-seorin-1000007008",
@@ -521,7 +521,7 @@
       "checkedAt": "2026-12-04T00:28:25.297698+00:00",
       "updatedAt": "2026-12-04T00:28:25.297698+00:00",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-09T00:19:11.390268+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:40:22.822095+00:00"
     },
     {
       "id": "retail-seorin-1000007404",
@@ -530,7 +530,7 @@
       "price": 73000,
       "low7d": 73000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "OOapR9YHT7iUWQ15",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -538,10 +538,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:08.423727+00:00",
-      "updatedAt": "2026-12-09T00:25:08.423727+00:00",
+      "checkedAt": "2026-12-10T08:52:06.004078+00:00",
+      "updatedAt": "2026-12-10T08:52:06.004078+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:08.423727+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:06.004078+00:00"
     },
     {
       "id": "reviewed-coolermaster-pl360-flux-black-retailer-compuzone-870947",
@@ -581,7 +581,7 @@
       "checkedAt": "2026-11-22T03:17:12.516810Z",
       "updatedAt": "2026-11-22T03:17:12.516810Z",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-09T00:18:59.386760+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:40:10.843011+00:00"
     },
     {
       "id": "retail-seorin-1000002588",
@@ -590,7 +590,7 @@
       "price": 79000,
       "low7d": 79000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "1aSwLRCdJKZ6RJo3",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -598,10 +598,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:50.380834+00:00",
-      "updatedAt": "2026-12-09T00:25:50.380834+00:00",
+      "checkedAt": "2026-12-10T08:52:47.987212+00:00",
+      "updatedAt": "2026-12-10T08:52:47.987212+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:50.380834+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:47.987212+00:00"
     },
     {
       "id": "retail-seorin-1000007403",
@@ -610,7 +610,7 @@
       "price": 79000,
       "low7d": 79000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "1cseHB8w1BPr03eP",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -618,10 +618,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:11.462414+00:00",
-      "updatedAt": "2026-12-09T00:25:11.462414+00:00",
+      "checkedAt": "2026-12-10T08:52:08.996028+00:00",
+      "updatedAt": "2026-12-10T08:52:08.996028+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:11.462414+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:08.996028+00:00"
     },
     {
       "id": "retail-seorin-1000007402",
@@ -630,7 +630,7 @@
       "price": 79000,
       "low7d": 79000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "CjRCBpkQwx70lw3U",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -638,10 +638,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:14.402122+00:00",
-      "updatedAt": "2026-12-09T00:25:14.402122+00:00",
+      "checkedAt": "2026-12-10T08:52:11.995421+00:00",
+      "updatedAt": "2026-12-10T08:52:11.995421+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:14.402122+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:11.995421+00:00"
     },
     {
       "id": "retail-seorin-1000006852",
@@ -661,7 +661,7 @@
       "checkedAt": "2026-11-22T03:16:45.763243Z",
       "updatedAt": "2026-11-22T03:16:45.763243Z",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-09T00:18:53.364466+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:40:04.833518+00:00"
     },
     {
       "id": "retail-seorin-1000006851",
@@ -670,7 +670,7 @@
       "price": 79000,
       "low7d": 79000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "TBQkHyWDyyIZOX6K",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -678,10 +678,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:35.390268+00:00",
-      "updatedAt": "2026-12-09T00:25:35.390268+00:00",
+      "checkedAt": "2026-12-10T08:52:33.011630+00:00",
+      "updatedAt": "2026-12-10T08:52:33.011630+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:35.390268+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:33.011630+00:00"
     },
     {
       "id": "retail-seorin-1000005519",
@@ -690,7 +690,7 @@
       "price": 87900,
       "low7d": 87900,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "TuuQRnmDPGyCXKvm",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -698,10 +698,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:38.424734+00:00",
-      "updatedAt": "2026-12-09T00:25:38.424734+00:00",
+      "checkedAt": "2026-12-10T08:52:36.008694+00:00",
+      "updatedAt": "2026-12-10T08:52:36.008694+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:38.424734+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:36.008694+00:00"
     },
     {
       "id": "retail-seorin-1000007788",
@@ -710,7 +710,7 @@
       "price": 89000,
       "low7d": 89000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "1GQ8mHAQCB5aO-SY",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -718,10 +718,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:24:59.339037+00:00",
-      "updatedAt": "2026-12-09T00:24:59.339037+00:00",
+      "checkedAt": "2026-12-10T08:51:56.922417+00:00",
+      "updatedAt": "2026-12-10T08:51:56.922417+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:24:59.339037+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:51:56.922417+00:00"
     },
     {
       "id": "retail-seorin-1000007787",
@@ -730,7 +730,7 @@
       "price": 89000,
       "low7d": 89000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "1KieDSV2_rQgGi4j",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -738,10 +738,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:02.404919+00:00",
-      "updatedAt": "2026-12-09T00:25:02.404919+00:00",
+      "checkedAt": "2026-12-10T08:52:00.028462+00:00",
+      "updatedAt": "2026-12-10T08:52:00.028462+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:02.404919+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:00.028462+00:00"
     },
     {
       "id": "retail-seorin-1000007028",
@@ -750,7 +750,7 @@
       "price": 93000,
       "low7d": 93000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "PH1rwo3aCFLScNMX",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -758,10 +758,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:25:29.404025+00:00",
-      "updatedAt": "2026-12-09T00:25:29.404025+00:00",
+      "checkedAt": "2026-12-10T08:52:27.033193+00:00",
+      "updatedAt": "2026-12-10T08:52:27.033193+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:25:29.404025+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:52:27.033193+00:00"
     },
     {
       "id": "retail-seorin-1000007027",
@@ -781,7 +781,7 @@
       "checkedAt": "2026-12-07T00:28:04.035370+00:00",
       "updatedAt": "2026-12-07T00:28:04.035370+00:00",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-09T00:19:32.358504+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:40:37.847418+00:00"
     },
     {
       "id": "reviewed-msi-mpg-coreliquid-p22-360-black-retailer-compuzone-1384874",
@@ -810,7 +810,7 @@
       "price": 139000,
       "low7d": 139000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "IQDLWVempoDHTjnk",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -818,10 +818,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:24:53.443703+00:00",
-      "updatedAt": "2026-12-09T00:24:53.443703+00:00",
+      "checkedAt": "2026-12-10T08:51:50.980954+00:00",
+      "updatedAt": "2026-12-10T08:51:50.980954+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:24:53.443703+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:51:50.980954+00:00"
     },
     {
       "id": "retail-seorin-1000008019",
@@ -830,7 +830,7 @@
       "price": 139000,
       "low7d": 139000,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "pt6ukIsLnJ_AuUGU",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
@@ -838,10 +838,10 @@
       "shippingNote": "기본 배송비 2500원. 할인·쿠폰 적용 후 상품금액 50만원 이상 무료배송, 미만 2500원. 추가 주문·쿠폰 적용 시 배송비 재계산. 제주·도서산간 추가비 별도 확인.",
       "priceNote": "수량1·추가 선택 없음 기준의 공개 판매가. 쿠폰·회원·카드 할인과 적립은 미적용. 쿠폰 세부 조건은 로그인 후 판매처 확인 필요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T00:24:56.396771+00:00",
-      "updatedAt": "2026-12-09T00:24:56.396771+00:00",
+      "checkedAt": "2026-12-10T08:51:53.993981+00:00",
+      "updatedAt": "2026-12-10T08:51:53.993981+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T00:24:56.396771+00:00"
+      "availabilityCheckedAt": "2026-12-10T08:51:53.993981+00:00"
     },
     {
       "id": "reviewed-deepcool-lt360-vision-argb-black-retailer-compuzone-1332721",

@@ -287,55 +287,6 @@
       ]
     },
     {
-      "id": "curated-amd-ryzen-7-9800x3d-multipack",
-      "headline": "96MB L3 캐시를 갖춘 AM5·DDR5 기반 8코어 16스레드 CPU입니다.",
-      "advantage": "Zen 5 기반 8코어 16스레드에 96MB L3 캐시를 갖췄습니다. 게임별 CPU 성능을 비교할 때 함께 볼 사양이며, 실제 성능은 독립 벤치마크의 게임·설정 조건을 별도로 확인해야 합니다.",
-      "caution": "기본 TDP는 120W이며 공식 박스 제품에도 쿨러가 포함되지 않습니다. 메인보드의 정확한 CPU 지원 BIOS, 쿨러 높이·라디에이터 장착과 메모리 조건을 확인하세요. 멀티팩의 국내 보증은 판매 상품 기준입니다.",
-      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html",
-      "facts": [
-        {
-          "key": "socket",
-          "value": "AM5",
-          "label": "CPU 소켓"
-        },
-        {
-          "key": "memory",
-          "value": "DDR5",
-          "label": "지원 메모리"
-        },
-        {
-          "key": "cores",
-          "value": "8",
-          "label": "코어 수"
-        },
-        {
-          "key": "threads",
-          "value": "16",
-          "label": "스레드 수"
-        },
-        {
-          "key": "graphics",
-          "value": "present",
-          "label": "내장그래픽"
-        },
-        {
-          "key": "tdp",
-          "value": "120 W",
-          "label": "기본 TDP"
-        },
-        {
-          "key": "boostClock",
-          "value": "최대 5.2 GHz",
-          "label": "최대 부스트 클럭"
-        },
-        {
-          "key": "l3Cache",
-          "value": "96 MB",
-          "label": "L3 캐시"
-        }
-      ]
-    },
-    {
       "id": "reviewed-asrock-b850m-pro-a-wifi",
       "headline": "DDR5 슬롯 4개와 NVMe M.2 슬롯 3개를 갖춘 AM5 메인보드입니다.",
       "advantage": "AM5 CPU용 DDR5 보드로 메모리 슬롯 4개, 저장 장치용 M.2 슬롯 3개와 2.5GbE 유선랜·Wi-Fi 6E를 제공합니다. 저장 장치와 메모리 증설 계획을 구체적으로 비교할 수 있습니다.",
@@ -1218,53 +1169,6 @@
           "key": "hubWarranty",
           "label": "제조사 표기 허브 보증",
           "value": "2년"
-        }
-      ]
-    },
-    {
-      "id": "maker-thermalright-cooler-dc57c1fc055e30ee",
-      "expectedName": "Peerless Assassin 120 SE",
-      "checkedOn": "2026-12-02",
-      "headline": "155mm 듀얼 타워 공랭 · 120mm PWM 팬 2개",
-      "advantage": "듀얼 타워 방열판, 지름 6mm 히트파이프 6개와 TL-C12C 팬 2개 구성입니다. AM5와 인텔 LGA1851을 지원합니다.",
-      "caution": "높은 방열판을 단 RAM은 앞팬과 간섭할 수 있습니다. 팬을 위로 올리면 기본 높이 155mm보다 더 여유가 필요합니다. 국내 보증은 판매 옵션의 유통사에 확인하세요.",
-      "source": "https://www.thermalright.com/product/peerless-assassin-120-se/",
-      "facts": [
-        {
-          "key": "towerType",
-          "label": "제조사 표기 방열판 구조",
-          "value": "듀얼 타워"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "제조사 표기 방열판 높이",
-          "value": "155 mm"
-        },
-        {
-          "key": "heatpipes",
-          "label": "제조사 표기 히트파이프 수",
-          "value": "6개"
-        },
-        {
-          "key": "heatpipeDiameter",
-          "label": "제조사 표기 히트파이프 지름",
-          "value": "6 mm"
-        },
-        {
-          "key": "fans",
-          "label": "제조사 표기 기본 팬",
-          "value": "TL-C12C 120 mm PWM × 2개"
-        },
-        {
-          "key": "sockets",
-          "label": "제조사 표기 지원 소켓",
-          "value": "AM4 · AM5 · LGA115x · LGA1200 · LGA1700 · LGA1851"
-        },
-        {
-          "key": "manufacturerWarrantyRange",
-          "label": "제조사 제품군 제한 보증",
-          "value": "3~6년",
-          "source": "https://www.thermalright.com/warranty/"
         }
       ]
     },
@@ -9637,6 +9541,306 @@
           "key": "coolerSocketList",
           "label": "제조사 표기 지원 소켓",
           "value": "Intel LGA115x/1200/1700/1851/2011/2066 · AMD AM4/AM5"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-deepcool-lt360-vision-argb-black-retailer",
+      "expectedName": "DEEPCOOL LT360 VISION ARGB 블랙",
+      "checkedOn": "2026-12-10",
+      "headline": "4.5인치 IPS 화면과 120mm ARGB 팬 세 개를 갖춘 360mm 일체형 수랭입니다.",
+      "advantage": "화면 각도를 최대 90° 조절할 수 있습니다. 6세대 펌프는 4핀 PWM으로 제어합니다.",
+      "caution": "라디에이터 길이 402mm와 팬을 더한 두께 52mm를 케이스 장착 공간과 대조하세요. 화면 연결과 국내 보증 접수 조건도 확인하세요.",
+      "source": "https://deepcool.com/products/Cooling/cpuliquidcoolers/LT360-VISION-ARGB-4.5-Ultrawide-LCD-Liquid-Cooler-with-Adjustable-Viewing-Angle/2026/22717.shtml",
+      "manufacturerPartNumber": "R-LT360VISION-BKAMMC-G-1",
+      "facts": [
+        {
+          "key": "coolerShape",
+          "label": "냉각 방식",
+          "value": "360mm 일체형 수랭"
+        },
+        {
+          "key": "radiatorDimensions",
+          "label": "라디에이터 크기",
+          "value": "402 × 120 × 27 mm"
+        },
+        {
+          "key": "coolerFans",
+          "label": "기본 PWM 팬",
+          "value": "120 × 120 × 25 mm 팬 3개"
+        },
+        {
+          "key": "ratedFanSpeed",
+          "label": "제조사 표기 팬 회전수",
+          "value": "500~2500 RPM (±10%)"
+        },
+        {
+          "key": "pumpSpeed",
+          "label": "제조사 표기 최대 펌프 회전수",
+          "value": "3400 RPM (±10%)"
+        },
+        {
+          "key": "display",
+          "label": "디스플레이",
+          "value": "4.5인치 IPS · 각도 최대 90° 조절"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "5년",
+          "source": "https://global.deepcool.com/company/pressroom/newsrelease/2026/22984.shtml"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-gigabyte-b850m-aorus-elite-wifi6e-ice",
+      "expectedName": "GIGABYTE B850M AORUS ELITE WIFI6E ICE",
+      "checkedOn": "2026-12-10",
+      "headline": "DDR5 슬롯 4개와 2.5GbE 유선랜을 갖춘 AM5 mATX 보드입니다.",
+      "advantage": "라이젠 7000·9000 시리즈 사용 시 CPU 연결 M.2 두 곳이 각각 PCIe 5.0 x4와 4.0 x4를 지원합니다.",
+      "caution": "라이젠 8000 시리즈는 상세 CPU에 따라 그래픽카드와 두 번째 M.2의 대역폭이 달라집니다. 보드에 인쇄된 리비전과 지원 BIOS부터 확인하세요.",
+      "source": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp",
+      "facts": [
+        {
+          "key": "formFactor",
+          "label": "폼팩터",
+          "value": "Micro ATX · 24.4 × 24.4 cm"
+        },
+        {
+          "key": "memorySlots",
+          "label": "DDR5 슬롯",
+          "value": "4개"
+        },
+        {
+          "key": "ethernetGbps",
+          "label": "유선 네트워크",
+          "value": "2.5GbE Realtek"
+        },
+        {
+          "key": "m2Slots",
+          "label": "NVMe M.2 슬롯",
+          "value": "2개 · M2A_CPU / M2B_CPU"
+        },
+        {
+          "key": "m2LinkModes",
+          "label": "라이젠 7000·9000 기준 M.2",
+          "value": "M2A_CPU PCIe 5.0 x4 · M2B_CPU PCIe 4.0 x4"
+        },
+        {
+          "key": "primaryGpuLink",
+          "label": "CPU 연결 그래픽카드 슬롯",
+          "value": "7000·9000 PCIe 5.0 x16 · 8000 Phoenix 1 PCIe 4.0 x8 · Phoenix 2 PCIe 4.0 x4"
+        }
+      ]
+    },
+    {
+      "id": "curated-amd-ryzen-7-7800x3d-multipack",
+      "expectedName": "AMD Ryzen 7 7800X3D 멀티팩 정품",
+      "checkedOn": "2026-12-10",
+      "headline": "Zen 4 8코어 16스레드, 96MB L3 캐시를 갖춘 AM5·DDR5 CPU입니다.",
+      "advantage": "기본 TDP 120W, 제조사 표기 최대 부스트 5.0 GHz입니다.",
+      "caution": "국내 멀티팩의 실제 포장 품번, 유통사 보증과 기본 쿨러 포함 여부를 구매 전에 확인하세요. 메인보드의 지원 BIOS도 대조하세요.",
+      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800X3d.html",
+      "facts": [
+        {
+          "key": "socket",
+          "label": "CPU 소켓",
+          "value": "AM5"
+        },
+        {
+          "key": "memory",
+          "label": "지원 메모리",
+          "value": "DDR5"
+        },
+        {
+          "key": "cores",
+          "label": "코어 수",
+          "value": "8"
+        },
+        {
+          "key": "threads",
+          "label": "스레드 수",
+          "value": "16"
+        },
+        {
+          "key": "graphics",
+          "label": "내장그래픽",
+          "value": "present"
+        },
+        {
+          "key": "l3Cache",
+          "label": "L3 캐시",
+          "value": "96 MB"
+        },
+        {
+          "key": "tdp",
+          "label": "기본 TDP",
+          "value": "120 W"
+        },
+        {
+          "key": "boostClock",
+          "label": "최대 부스트 클럭",
+          "value": "최대 5.0 GHz"
+        },
+        {
+          "key": "amdBoxedId",
+          "label": "AMD 공식 박스 제품 번호",
+          "value": "100-100000910WOF"
+        },
+        {
+          "key": "amdTrayId",
+          "label": "AMD 공식 트레이 제품 번호",
+          "value": "100-000000910"
+        }
+      ]
+    },
+    {
+      "id": "curated-amd-ryzen-7-9800x3d-multipack",
+      "expectedName": "AMD Ryzen 7 9800X3D 멀티팩 정품",
+      "checkedOn": "2026-12-10",
+      "headline": "Zen 5 8코어 16스레드, 96MB L3 캐시를 갖춘 AM5·DDR5 CPU입니다.",
+      "advantage": "기본 TDP 120W, 제조사 표기 최대 부스트 5.2 GHz입니다.",
+      "caution": "국내 멀티팩의 실제 포장 품번, 유통사 보증과 기본 쿨러 포함 여부를 구매 전에 확인하세요. 메인보드의 지원 BIOS도 대조하세요.",
+      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html",
+      "facts": [
+        {
+          "key": "socket",
+          "label": "CPU 소켓",
+          "value": "AM5"
+        },
+        {
+          "key": "memory",
+          "label": "지원 메모리",
+          "value": "DDR5"
+        },
+        {
+          "key": "cores",
+          "label": "코어 수",
+          "value": "8"
+        },
+        {
+          "key": "threads",
+          "label": "스레드 수",
+          "value": "16"
+        },
+        {
+          "key": "graphics",
+          "label": "내장그래픽",
+          "value": "present"
+        },
+        {
+          "key": "tdp",
+          "label": "기본 TDP",
+          "value": "120 W"
+        },
+        {
+          "key": "boostClock",
+          "label": "최대 부스트 클럭",
+          "value": "최대 5.2 GHz"
+        },
+        {
+          "key": "l3Cache",
+          "label": "L3 캐시",
+          "value": "96 MB"
+        },
+        {
+          "key": "amdBoxedId",
+          "label": "AMD 공식 박스 제품 번호",
+          "value": "100-100001084WOF"
+        },
+        {
+          "key": "amdTrayId",
+          "label": "AMD 공식 트레이 제품 번호",
+          "value": "100-000001084"
+        }
+      ]
+    },
+    {
+      "id": "curated-colorful-rtx-5060-ti-gaming-duo-16gb",
+      "expectedName": "COLORFUL GeForce RTX 5060 Ti GAMING DUO 16GB",
+      "checkedOn": "2026-12-10",
+      "headline": "GDDR7 16GB 구성의 GeForce RTX 5060 Ti입니다.",
+      "advantage": "RTX 5060 Ti 공통 사양으로 CUDA 코어 4,608개와 128비트 메모리 버스가 명시됩니다.",
+      "caution": "컬러풀 GAMING DUO 제품 구매 전 판매처의 전체 품번과 출고 리비전, 국내 유통사를 확인하세요. 카드 길이와 소음은 정확한 버전에 따라 확인해야 합니다.",
+      "source": "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5060-family/",
+      "facts": [
+        {
+          "key": "gpuVram",
+          "label": "그래픽 메모리",
+          "value": "16GB GDDR7"
+        },
+        {
+          "key": "memoryBus",
+          "label": "메모리 버스",
+          "value": "128비트"
+        },
+        {
+          "key": "cudaCores",
+          "label": "CUDA 코어",
+          "value": "4,608개"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-dc57c1fc055e30ee",
+      "expectedName": "Peerless Assassin 120 SE",
+      "checkedOn": "2026-12-10",
+      "headline": "155mm 듀얼 타워 공랭 · 120mm PWM 팬 2개",
+      "advantage": "듀얼 타워 방열판, 지름 6mm 히트파이프 6개와 TL-C12C 팬 2개 구성입니다. AM5와 인텔 LGA1851을 지원합니다.",
+      "caution": "높은 방열판을 단 RAM은 앞팬과 간섭할 수 있습니다. 팬을 위로 올리면 기본 높이 155mm보다 더 여유가 필요합니다. 국내 보증은 판매 옵션의 유통사에 확인하세요.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-120-se/",
+      "facts": [
+        {
+          "key": "towerType",
+          "label": "제조사 표기 방열판 구조",
+          "value": "듀얼 타워"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "제조사 표기 방열판 높이",
+          "value": "155 mm"
+        },
+        {
+          "key": "heatpipes",
+          "label": "제조사 표기 히트파이프 수",
+          "value": "6개"
+        },
+        {
+          "key": "heatpipeDiameter",
+          "label": "제조사 표기 히트파이프 지름",
+          "value": "6 mm"
+        },
+        {
+          "key": "fans",
+          "label": "제조사 표기 기본 팬",
+          "value": "TL-C12C 120 mm PWM × 2개"
+        },
+        {
+          "key": "sockets",
+          "label": "제조사 표기 지원 소켓",
+          "value": "AM4 · AM5 · LGA115x · LGA1200 · LGA1700 · LGA1851"
+        },
+        {
+          "key": "manufacturerWarrantyRange",
+          "label": "제조사 제품군 제한 보증",
+          "value": "3~6년",
+          "source": "https://www.thermalright.com/warranty/"
+        },
+        {
+          "key": "ratedFanSpeed",
+          "label": "제조사 표기 최대 팬 회전수",
+          "value": "1550 RPM (±10%)"
+        },
+        {
+          "key": "manufacturerFanNoise",
+          "label": "제조사 표기 팬 소음",
+          "value": "25.6 dBA"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 제한적 보증 표기",
+          "value": "Peerless Assassin 제품군 3~6년",
+          "source": "https://www.thermalright.com/warranty/"
         }
       ]
     }
