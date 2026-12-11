@@ -3679,7 +3679,7 @@
           "https://www.thermalright.com/product/peerless-assassin-120-se/"
         ],
         "장착·간섭": [
-          "AM5 지원. 높은 램 방열판과 앞팬 간섭을 확인하세요.",
+          "AM5와 LGA1851을 지원합니다. 램 방열판이 높다면 앞팬과 케이스 측판 사이 여유를 확인하세요.",
           "https://www.thermalright.com/product/peerless-assassin-120-se/"
         ]
       },
@@ -6913,11 +6913,11 @@
         "KIOXIA EXCERIA PLUS G4 M.2 NVMe 1TB"
       ],
       "facts": {
-        "낸드·HMB": [
+        "DRAM·낸드": [
           "BiCS FLASH TLC, PCIe 5.0 ×4와 HMB 지원입니다.",
           "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-plus-g4-nvme-ssd.html"
         ],
-        "속도·내구성": [
+        "순차 읽기·쓰기": [
           "최대 순차 읽기 10,000MB/s, 쓰기 7,900MB/s, 내구성 600TBW.",
           "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-plus-g4-nvme-ssd.html"
         ]
@@ -7014,11 +7014,11 @@
         "AONE 시그니처 850W 80PLUS Gold 풀모듈러 ATX 3.1 블랙"
       ],
       "facts": {
-        "전원·모듈러": [
+        "모듈러": [
           "850W · 80 PLUS Gold · ATX 3.1 · 풀모듈러.",
           "https://aoneint77.cafe24.com/product/list.html?cate_no=61"
         ],
-        "부하 소음": [
+        "소음": [
           "퀘이사존의 850W 제품 실측에서는 50% 부하보다 100% 부하에서 팬 소음이 컸습니다.",
           "https://quasarzone.com/perf/power/detail/5199"
         ]
@@ -7035,12 +7035,8 @@
           "제조사 표기 6+2+1페이즈, 50A Dr.MOS입니다.",
           "https://www.maxsun.com.cn/2025/0106/6371.html"
         ],
-        "램·저장장치": [
+        "PCIe·레인 공유": [
           "DDR5 두 슬롯, NVMe M.2 Gen5와 Gen4 각 한 개입니다.",
-          "https://www.maxsun.com.cn/2025/0106/6371.html"
-        ],
-        "네트워크": [
-          "1GbE와 Wi-Fi 6을 지원합니다.",
           "https://www.maxsun.com.cn/2025/0106/6371.html"
         ]
       },
@@ -7052,16 +7048,29 @@
         "MSI PRO B860M-A WIFI"
       ],
       "facts": {
-        "램·저장장치": [
+        "PCIe·레인 공유": [
           "DDR5 슬롯 4개, NVMe M.2 3개. 세 번째는 PCIe 4.0 x2입니다.",
-          "https://www.msi.com/Motherboard/PRO-B860M-A-WIFI/Specification"
-        ],
-        "네트워크": [
-          "유선 5GbE와 Wi-Fi 7을 지원합니다.",
           "https://www.msi.com/Motherboard/PRO-B860M-A-WIFI/Specification"
         ]
       },
       "attention": "250KF Plus에는 내장그래픽이 없어 케이스 뒤 영상 케이블을 그래픽카드에 연결하세요."
+    },
+    {
+      "slot": "case",
+      "names": [
+        "투민시스템 TA300 RGB 블랙"
+      ],
+      "facts": {
+        "흡기·팬": [
+          "전면 유리와 내부 측면 흡기 구조입니다. 국내 단품 표기는 측면 리버스 팬 3개와 후면 팬 1개입니다.",
+          "https://oversystem.co.kr/stuff/stuff_view/16799"
+        ],
+        "장착 한도": [
+          "판매 상품 사양 기준 CPU 쿨러 높이 최대 165mm, 그래픽카드 길이 최대 400mm입니다.",
+          "https://oversystem.co.kr/stuff/stuff_view/16799"
+        ]
+      },
+      "attention": "유리 전면의 어항형입니다. 측면 흡기가 막히지 않도록 책상 벽과 간격을 두세요."
     }
   ]
 }
