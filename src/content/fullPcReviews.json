@@ -6275,7 +6275,8 @@
     "notes": [
       "게임에 브라우저와 메신저를 같이 띄운다면 기본 16GB의 여유가 줄 수 있어요. 구매 전에 RAM 장수와 32GB 변경 비용을 확인하세요.",
       "M.2 NVMe 1TB의 모델과 출고 그래픽카드 제조사, 전원공급장치 리비전은 기본 주문표에 명시되지 않았습니다.",
-      "메인보드는 B850M Pro-A입니다. 무선랜이 필요하면 WiFi 모델이나 별도 장착 옵션인지 확인하세요."
+      "메인보드는 B850M Pro-A입니다. 무선랜이 필요하면 WiFi 모델이나 별도 장착 옵션인지 확인하세요.",
+      "ASRock은 Ryzen 9000과 자사 AM5 보드 관련 사례를 검토 중이라고 공지했습니다. B850M Pro-A의 BIOS 기록에는 일부 CPU 부팅 문제 대응이 있으며, 출고 BIOS와 문제 발생 시 교환 범위를 확인하기 전에는 다른 보드 구성을 권합니다."
     ],
     "priceOption": "G236 · DDR5-5600 16GB (총량, 출고 장수 판매처 확인) · M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기) · Windows 별매",
     "purchaseTerms": {
@@ -6359,7 +6360,8 @@
     "notes": [
       "게임에 브라우저와 메신저를 같이 띄운다면 기본 16GB의 여유가 줄 수 있어요. 구매 전에 RAM 장수와 32GB 변경 비용을 확인하세요.",
       "M.2 NVMe 1TB의 모델과 출고 그래픽카드 제조사, 전원공급장치 리비전은 기본 주문표에 명시되지 않았습니다.",
-      "메인보드는 B850M Pro-A입니다. 무선랜이 필요하면 WiFi 모델이나 별도 장착 옵션인지 확인하세요."
+      "메인보드는 B850M Pro-A입니다. 무선랜이 필요하면 WiFi 모델이나 별도 장착 옵션인지 확인하세요.",
+      "ASRock은 Ryzen 9000과 자사 AM5 보드 관련 사례를 검토 중이라고 공지했습니다. B850M Pro-A의 BIOS 기록에는 일부 CPU 부팅 문제 대응이 있으며, 출고 BIOS와 문제 발생 시 교환 범위를 확인하기 전에는 다른 보드 구성을 권합니다."
     ],
     "priceOption": "G237 · DDR5-5600 16GB (총량, 출고 장수 판매처 확인) · M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기) · Windows 별매",
     "purchaseTerms": {
@@ -6453,6 +6455,356 @@
     },
     "comparisonStatus": "동일 기본 부품 8종의 당일 배송 포함 가격과 동일 조건의 조립·출장 보증 비용을 확인해야 절약률을 계산할 수 있습니다.",
     "verdict": "메모리 32GB를 두 장으로 구성하고 TLC SSD를 넣은 점이 장점이에요. 기본 메모리는 DDR5-5600 CL46이며 파워는 브론즈 등급입니다. Windows와 증설 비용을 함께 비교하세요.",
+    "quantities": {
+      "ram": 2
+    }
+  },
+  {
+    "productId": "reviewed-fullpc-nexpc-3710974",
+    "condition": "넥스피씨 G238 기본 구성 · 수량 1대",
+    "checkedOn": "2026-12-12",
+    "sellerUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710974",
+    "partsUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710974",
+    "gpuSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "gpu": "AMD Radeon RX 9070 16GB (카드 제조사 판매처 확인)",
+      "board": "ASRock B850M Pro-A",
+      "ram": "DDR5-5600 16GB (총량, 출고 장수 판매처 확인)",
+      "storage": "M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기)",
+      "psu": "Segotep GM850W 80PLUS Gold 블랙 850W",
+      "cooler": "Thermalright Peerless Assassin 120 SE",
+      "case": "잘만 N30 백사십 PLUS 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "DDR5 DIMM 4개 · NVMe M.2 3개 · 2.5GbE. M2_3 사용 시 두 번째 PCIe 슬롯이 꺼집니다.",
+        "url": "https://www.asrock.com/MB/AMD/B850M%20Pro-A/index.us.asp"
+      },
+      "ram": {
+        "results": [
+          false,
+          null,
+          false
+        ],
+        "fact": "판매처는 DDR5-5600 16GB 총량을 표시합니다. 모듈 장수는 주문 전 확인하세요.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710974"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "판매처 기본 주문표에 NVMe 1TB 무료 업그레이드가 포함됩니다. SSD 모델과 PCIe 세대는 미표기입니다.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710974"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          true
+        ],
+        "fact": "판매처는 850W Gold로 표시합니다. RX 9070의 AMD 권장값은 650W입니다. 출고 파워의 ATX 리비전은 확인이 필요합니다.",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 · 듀얼타워 · 6mm 히트파이프 6개",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se/"
+      },
+      "case": {
+        "results": [
+          null,
+          false
+        ],
+        "fact": "전면 강화유리 어항형 · 본체 출고 팬 수는 판매처 확인",
+        "url": "https://www.zalman.com/KO/Board/NewsDetail.do?seq=711"
+      }
+    },
+    "notes": [
+      "램 16GB는 게임과 브라우저·작업 앱을 함께 띄울 때 부족할 수 있습니다. 32GB 구성도 비교해 보세요.",
+      "GPU 카드 제조사, 1TB SSD 모델·낸드, 파워 ATX 리비전은 출고 전에 판매처에 확인하세요.",
+      "일반 배송은 무료로 표시됩니다. 지역별 추가 운임과 Windows 구매 비용을 따로 확인하세요.",
+      "ASRock은 Ryzen 9000과 자사 AM5 보드 관련 사례를 검토 중이라고 공지했습니다. B850M Pro-A의 BIOS 기록에는 일부 CPU 부팅 문제 대응이 있으며, 출고 BIOS와 문제 발생 시 교환 범위를 확인하기 전에는 다른 보드 구성을 권합니다.",
+      "ASRock은 Ryzen 9000과 자사 AM5 보드 관련 사례를 검토 중이라고 공지했습니다. B850M Pro-A의 BIOS 기록에는 일부 CPU 부팅 문제 대응이 있으며, 출고 BIOS와 문제 발생 시 교환 범위를 확인하기 전에는 다른 보드 구성을 권합니다."
+    ],
+    "priceOption": "G238 · DDR5-5600 16GB (총량, 출고 장수 판매처 확인) · M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기) · Windows 별매",
+    "purchaseTerms": {
+      "os": "Windows 별매",
+      "warranty": "정상 사용의 하드웨어 1년 무상 입고 A/S",
+      "source": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710974"
+    },
+    "comparisonStatus": "그래픽카드·SSD 모델과 동일 부품 8종의 당일 배송·조립·보증 비용을 확인한 뒤 가격 점수를 계산합니다.",
+    "verdict": "8코어·L3 96MB의 9800X3D라 CPU 성능에 민감한 게임을 비교할 만해요. 램 16GB는 게임과 브라우저·작업 앱을 함께 띄울 때 부족할 수 있습니다. 32GB 구성도 비교해 보세요. SSD와 그래픽카드 정확한 모델을 확인한 뒤 개별 구매 비용과 비교하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-nexpc-3711129",
+    "condition": "넥스피씨 G351 기본 구성 · 수량 1대",
+    "checkedOn": "2026-12-12",
+    "sellerUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711129",
+    "partsUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711129",
+    "gpuSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "gpu": "AMD Radeon RX 9070 16GB (카드 제조사 판매처 확인)",
+      "board": "MSI PRO B650M-A WIFI",
+      "ram": "DDR5-5600 32GB (16GB × 2)",
+      "storage": "M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기)",
+      "psu": "Segotep GM750W 80PLUS Gold 블랙 750W",
+      "cooler": "Thermalright Peerless Assassin 120 SE",
+      "case": "잘만 N30 백사십 PLUS 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개 · PCIe 4.0 x4 M.2 2개 · 2.5GbE · Wi-Fi 6E.",
+        "url": "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "판매처 기본 옵션에 DDR5-5600 16GB 모듈 2개가 명시돼 있습니다. 제조사와 다이는 확인이 필요합니다.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711129"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "판매처 기본 주문표에 NVMe 1TB 무료 업그레이드가 포함됩니다. SSD 모델과 PCIe 세대는 미표기입니다.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711129"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          true
+        ],
+        "fact": "판매처는 750W Gold로 표시합니다. RX 9070의 AMD 권장값은 650W입니다. 출고 파워의 ATX 리비전은 확인이 필요합니다.",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 · 듀얼타워 · 6mm 히트파이프 6개",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se/"
+      },
+      "case": {
+        "results": [
+          null,
+          false
+        ],
+        "fact": "전면 강화유리 어항형 · 본체 출고 팬 수는 판매처 확인",
+        "url": "https://www.zalman.com/KO/Board/NewsDetail.do?seq=711"
+      }
+    },
+    "notes": [
+      "32GB 두 장이라 게임과 브라우저, 디스코드를 같이 띄울 때 용량 여유가 있어요.",
+      "GPU 카드 제조사, 1TB SSD 모델·낸드, 파워 ATX 리비전은 출고 전에 판매처에 확인하세요.",
+      "일반 배송은 무료로 표시됩니다. 지역별 추가 운임과 Windows 구매 비용을 따로 확인하세요.",
+      "NVMe 증설용 M.2는 총 2개입니다. Wi-Fi 6E가 필요하면 Windows 설치 및 6GHz를 지원하는 공유기도 확인하세요."
+    ],
+    "priceOption": "G351 · DDR5-5600 32GB (16GB × 2) · M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기) · Windows 별매",
+    "purchaseTerms": {
+      "os": "Windows 별매",
+      "warranty": "정상 사용의 하드웨어 1년 무상 입고 A/S",
+      "source": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711129"
+    },
+    "comparisonStatus": "그래픽카드·SSD 모델과 동일 부품 8종의 당일 배송·조립·보증 비용을 확인한 뒤 가격 점수를 계산합니다.",
+    "verdict": "8코어·L3 96MB의 9800X3D라 CPU 성능에 민감한 게임을 비교할 만해요. 32GB 두 장이라 게임과 브라우저, 디스코드를 같이 띄울 때 용량 여유가 있어요. SSD와 그래픽카드 정확한 모델을 확인한 뒤 개별 구매 비용과 비교하세요.",
+    "quantities": {
+      "ram": 2
+    }
+  },
+  {
+    "productId": "reviewed-fullpc-nexpc-3711125",
+    "condition": "넥스피씨 G347 기본 구성 · 수량 1대",
+    "checkedOn": "2026-12-12",
+    "sellerUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711125",
+    "partsUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711125",
+    "gpuSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+    "parts": {
+      "cpu": "AMD Ryzen 7 9700X",
+      "gpu": "AMD Radeon RX 9070 16GB (카드 제조사 판매처 확인)",
+      "board": "MSI PRO B650M-A WIFI",
+      "ram": "DDR5-5600 32GB (16GB × 2)",
+      "storage": "M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기)",
+      "psu": "Segotep GM750W 80PLUS Gold 블랙 750W",
+      "cooler": "Thermalright Peerless Assassin 120 SE",
+      "case": "잘만 N30 백사십 PLUS 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개 · PCIe 4.0 x4 M.2 2개 · 2.5GbE · Wi-Fi 6E.",
+        "url": "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "판매처 기본 옵션에 DDR5-5600 16GB 모듈 2개가 명시돼 있습니다. 제조사와 다이는 확인이 필요합니다.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711125"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "판매처 기본 주문표에 NVMe 1TB 무료 업그레이드가 포함됩니다. SSD 모델과 PCIe 세대는 미표기입니다.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711125"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          true
+        ],
+        "fact": "판매처는 750W Gold로 표시합니다. RX 9070의 AMD 권장값은 650W입니다. 출고 파워의 ATX 리비전은 확인이 필요합니다.",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 · 듀얼타워 · 6mm 히트파이프 6개",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se/"
+      },
+      "case": {
+        "results": [
+          null,
+          false
+        ],
+        "fact": "전면 강화유리 어항형 · 본체 출고 팬 수는 판매처 확인",
+        "url": "https://www.zalman.com/KO/Board/NewsDetail.do?seq=711"
+      }
+    },
+    "notes": [
+      "32GB 두 장이라 게임과 브라우저, 디스코드를 같이 띄울 때 용량 여유가 있어요.",
+      "GPU 카드 제조사, 1TB SSD 모델·낸드, 파워 ATX 리비전은 출고 전에 판매처에 확인하세요.",
+      "일반 배송은 무료로 표시됩니다. 지역별 추가 운임과 Windows 구매 비용을 따로 확인하세요.",
+      "NVMe 증설용 M.2는 총 2개입니다. Wi-Fi 6E가 필요하면 Windows 설치 및 6GHz를 지원하는 공유기도 확인하세요."
+    ],
+    "priceOption": "G347 · DDR5-5600 32GB (16GB × 2) · M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기) · Windows 별매",
+    "purchaseTerms": {
+      "os": "Windows 별매",
+      "warranty": "정상 사용의 하드웨어 1년 무상 입고 A/S",
+      "source": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711125"
+    },
+    "comparisonStatus": "그래픽카드·SSD 모델과 동일 부품 8종의 당일 배송·조립·보증 비용을 확인한 뒤 가격 점수를 계산합니다.",
+    "verdict": "8코어 9700X로 게임과 CPU 작업을 병행할 때 6코어 구성보다 코어 여유가 있어요. 32GB 두 장이라 게임과 브라우저, 디스코드를 같이 띄울 때 용량 여유가 있어요. SSD와 그래픽카드 정확한 모델을 확인한 뒤 개별 구매 비용과 비교하세요.",
+    "quantities": {
+      "ram": 2
+    }
+  },
+  {
+    "productId": "reviewed-fullpc-nexpc-3711121",
+    "condition": "넥스피씨 G343 기본 구성 · 수량 1대",
+    "checkedOn": "2026-12-12",
+    "sellerUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711121",
+    "partsUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711121",
+    "gpuSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+    "parts": {
+      "cpu": "AMD Ryzen 5 9600X",
+      "gpu": "AMD Radeon RX 9070 16GB (카드 제조사 판매처 확인)",
+      "board": "MSI PRO B650M-A WIFI",
+      "ram": "DDR5-5600 32GB (16GB × 2)",
+      "storage": "M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기)",
+      "psu": "Segotep GM750W 80PLUS Gold 블랙 750W",
+      "cooler": "Thermalright Peerless Assassin 120 SE",
+      "case": "잘만 N30 백사십 PLUS 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개 · PCIe 4.0 x4 M.2 2개 · 2.5GbE · Wi-Fi 6E.",
+        "url": "https://www.msi.com/Motherboard/PRO-B650M-A-WIFI/Specification"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "판매처 기본 옵션에 DDR5-5600 16GB 모듈 2개가 명시돼 있습니다. 제조사와 다이는 확인이 필요합니다.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711121"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "판매처 기본 주문표에 NVMe 1TB 무료 업그레이드가 포함됩니다. SSD 모델과 PCIe 세대는 미표기입니다.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711121"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          true
+        ],
+        "fact": "판매처는 750W Gold로 표시합니다. RX 9070의 AMD 권장값은 650W입니다. 출고 파워의 ATX 리비전은 확인이 필요합니다.",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 · 듀얼타워 · 6mm 히트파이프 6개",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se/"
+      },
+      "case": {
+        "results": [
+          null,
+          false
+        ],
+        "fact": "전면 강화유리 어항형 · 본체 출고 팬 수는 판매처 확인",
+        "url": "https://www.zalman.com/KO/Board/NewsDetail.do?seq=711"
+      }
+    },
+    "notes": [
+      "32GB 두 장이라 게임과 브라우저, 디스코드를 같이 띄울 때 용량 여유가 있어요.",
+      "GPU 카드 제조사, 1TB SSD 모델·낸드, 파워 ATX 리비전은 출고 전에 판매처에 확인하세요.",
+      "일반 배송은 무료로 표시됩니다. 지역별 추가 운임과 Windows 구매 비용을 따로 확인하세요.",
+      "NVMe 증설용 M.2는 총 2개입니다. Wi-Fi 6E가 필요하면 Windows 설치 및 6GHz를 지원하는 공유기도 확인하세요."
+    ],
+    "priceOption": "G343 · DDR5-5600 32GB (16GB × 2) · M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기) · Windows 별매",
+    "purchaseTerms": {
+      "os": "Windows 별매",
+      "warranty": "정상 사용의 하드웨어 1년 무상 입고 A/S",
+      "source": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711121"
+    },
+    "comparisonStatus": "그래픽카드·SSD 모델과 동일 부품 8종의 당일 배송·조립·보증 비용을 확인한 뒤 가격 점수를 계산합니다.",
+    "verdict": "6코어 9600X로 게임 중심 구성에 맞췄어요. 32GB 두 장이라 게임과 브라우저, 디스코드를 같이 띄울 때 용량 여유가 있어요. SSD와 그래픽카드 정확한 모델을 확인한 뒤 개별 구매 비용과 비교하세요.",
     "quantities": {
       "ram": 2
     }
