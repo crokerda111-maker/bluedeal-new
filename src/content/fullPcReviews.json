@@ -6117,5 +6117,89 @@
     "quantities": {
       "ram": 2
     }
+  },
+  {
+    "productId": "reviewed-fullpc-himart-0046816280",
+    "condition": "하이마트 퍼플랩 ARR5-R76 · 수량 1대 · 11월 10일자 기본 부품표",
+    "checkedOn": "2026-12-11",
+    "sellerUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0046816280",
+    "partsUrl": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0046816280",
+    "gpuSource": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500F",
+      "gpu": "ASRock Radeon RX 7600 Challenger OC 8GB",
+      "board": "GIGABYTE B650M K",
+      "ram": "ESSENCORE KLEVV DDR5-5600 32GB (16GB × 2)",
+      "storage": "COLORFUL CN700 Pro PCIe 4.0 NVMe 1TB",
+      "psu": "Zalman DecaMax 600W 80 PLUS Standard",
+      "cooler": "Zalman CNPS9X OPTIMA2 ARGB",
+      "case": "ABKO G20 EPIC 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          false,
+          true
+        ],
+        "fact": "공식 Rev. 1.0 및 1.1 공통 DDR5 슬롯 4개, NVMe M.2 두 개, 2.5GbE 유선랜. 출고 리비전은 미표기입니다.",
+        "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-10/sp"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "KLEVV DDR5-5600 16GB 두 장입니다. 다이와 세부 품번은 출고 부품을 확인하세요.",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0046816280"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "COLORFUL CN700 Pro 1TB PCIe 4.0 NVMe가 기본입니다.",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0046816280"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          false
+        ],
+        "fact": "600W 80 PLUS Standard입니다. RX 7600 제조사 권장 550W를 충족하며 GPU를 교체할 때는 권장 출력을 다시 확인하세요.",
+        "url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "7500F에 장착하는 싱글타워 공랭입니다. 렌더링 등 장시간 부하에 쓰려면 케이스와 팬 설정을 포함한 온도·소음을 확인하세요.",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1595"
+      },
+      "case": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "전면 메시 케이스에 기본 팬 6개를 안내합니다.",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0046816280"
+      }
+    },
+    "notes": [
+      "판매처 부품표에서 KLEVV 16GB 두 장을 확인했습니다.",
+      "B650M K 리비전, SSD의 출고 리비전과 메모리 세부 품번은 구매 전에 확인하세요.",
+      "Windows 라이선스와 설치 비용은 별도입니다. 판매처는 부품 수급에 따른 변경 가능성을 안내합니다."
+    ],
+    "priceOption": "ARR5-R76 · DDR5-5600 16GB × 2 · COLORFUL CN700 Pro 1TB · Windows 미포함",
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "퍼플랩 1년 무상 A/S · 택배 회수 방식 · 일부 도서·산간 제한",
+      "source": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0046816280"
+    },
+    "comparisonStatus": "동일한 개별 부품 8종의 당일 실구매가 및 조립·보증 비용 확인이 필요합니다.",
+    "verdict": "FHD 게임과 브라우저나 메신저를 같이 쓰기 편한 32GB 구성입니다. 6코어 7500F로 무거운 작업을 병행할 때나 8GB RX 7600으로 QHD 고화질 텍스처를 사용할 때는 여유가 줄어요. Windows 비용이 별도라 함께 비교하세요."
   }
 ]

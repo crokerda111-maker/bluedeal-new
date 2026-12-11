@@ -4743,5 +4743,156 @@
       }
     ],
     "referenceCode": "BD-976C155C73"
+  },
+  {
+    "id": "reviewed-fullpc-himart-0046816280",
+    "name": "퍼플랩 ARR5-R76 · 7500F · RX 7600 · 32GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "퍼플랩",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "Ryzen 5 7500F · RX 7600 8GB",
+      "KLEVV DDR5-5600 16GB 두 장 · PCIe 4.0 NVMe 1TB",
+      "메시 케이스 기본 팬 6개 · FreeDOS"
+    ],
+    "specifications": [
+      {
+        "label": "판매처 부품표 · CPU",
+        "value": "AMD Ryzen 5 7500F"
+      },
+      {
+        "label": "판매처 부품표 · 그래픽카드",
+        "value": "ASRock Radeon RX 7600 Challenger OC 8GB"
+      },
+      {
+        "label": "판매처 부품표 · 메인보드",
+        "value": "GIGABYTE B650M K"
+      },
+      {
+        "label": "판매처 부품표 · 메모리",
+        "value": "ESSENCORE KLEVV DDR5-5600 32GB (16GB × 2)"
+      },
+      {
+        "label": "판매처 부품표 · SSD",
+        "value": "COLORFUL CN700 Pro PCIe 4.0 NVMe 1TB"
+      },
+      {
+        "label": "판매처 부품표 · 파워",
+        "value": "Zalman DecaMax 600W 80 PLUS Standard"
+      },
+      {
+        "label": "판매처 부품표 · 쿨러",
+        "value": "Zalman CNPS9X OPTIMA2 ARGB"
+      },
+      {
+        "label": "판매처 부품표 · 케이스",
+        "value": "ABKO G20 EPIC 블랙"
+      },
+      {
+        "label": "운영체제",
+        "value": "FreeDOS · Windows 미포함"
+      },
+      {
+        "label": "판매처 보증",
+        "value": "퍼플랩 1년 무상 A/S · 택배 회수 방식 · 일부 도서·산간 제한"
+      }
+    ],
+    "description": "FHD 게임용 7500F·RX 7600을 기반으로 램 16GB 두 장과 NVMe SSD 1TB를 갖춘 구성입니다. 대형 게임을 여러 개 설치하거나 게임과 브라우저를 함께 쓸 때 16GB·500GB 구성보다 여유가 있습니다.",
+    "notes": [
+      "판매처 부품표에서 KLEVV 16GB 두 장을 확인했습니다.",
+      "B650M K 리비전, SSD의 출고 리비전과 메모리 세부 품번은 구매 전에 확인하세요.",
+      "Windows 라이선스와 설치 비용은 별도입니다. 판매처는 부품 수급에 따른 변경 가능성을 안내합니다."
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "ARR5-R76",
+    "sources": [
+      {
+        "label": "하이마트 수량 1대 기본가·구매 조건",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0046816280",
+        "kind": "retailer-listing",
+        "observedAt": "2026-12-11T11:14:04+09:00"
+      },
+      {
+        "label": "퍼플랩 ARR5-R76 기본 부품표·FreeDOS·1년 보증",
+        "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0046816280",
+        "kind": "retailer-component-table",
+        "observedAt": "2026-12-11T11:14:04+09:00"
+      },
+      {
+        "label": "GIGABYTE B650M K Rev. 1.0 공식 사양",
+        "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-10/sp",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-11T11:14:04+09:00"
+      },
+      {
+        "label": "GIGABYTE B650M K Rev. 1.1 공식 사양",
+        "url": "https://www.gigabyte.com/Motherboard/B650M-K-rev-11/sp",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-11T11:14:04+09:00"
+      },
+      {
+        "label": "COLORFUL CN700 1TB PRO 공식 제품 정보",
+        "url": "https://www.colorful.cn/home/product?id=102&mid=122",
+        "kind": "manufacturer-specification",
+        "observedAt": "2026-12-11T11:14:04+09:00"
+      }
+    ],
+    "listObservedAt": "2026-12-11T11:14:04+09:00",
+    "strengths": [
+      {
+        "title": "DDR5 32GB와 SSD 1TB 기본 구성",
+        "detail": "16GB 모듈 두 장과 1TB PCIe 4.0 NVMe를 탑재합니다.",
+        "conditions": "판매처의 기본 ARR5-R76 구성",
+        "sources": [
+          {
+            "label": "퍼플랩 ARR5-R76 기본 부품표·FreeDOS·1년 보증",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0046816280",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-11T11:14:04+09:00"
+          },
+          {
+            "label": "COLORFUL CN700 1TB PRO 공식 제품 정보",
+            "url": "https://www.colorful.cn/home/product?id=102&mid=122",
+            "kind": "manufacturer-specification",
+            "observedAt": "2026-12-11T11:14:04+09:00"
+          }
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "title": "고해상도 텍스처와 GPU 업그레이드",
+        "summary": "RX 7600은 8GB 모델입니다. QHD 고해상도 텍스처에서 용량 제약이 생길 수 있습니다.",
+        "conditions": "높은 그래픽 설정을 쓰거나 상위 그래픽카드로 교체하는 경우",
+        "action": "해상도와 게임별 텍스처 설정을 조절하고, 카드 교체 시 파워와 보조전원을 확인하세요.",
+        "sources": [
+          {
+            "label": "퍼플랩 ARR5-R76 기본 부품표·FreeDOS·1년 보증",
+            "url": "https://www.e-himart.co.kr/app/goods/getGoodsDescContMob?goodsNo=0046816280",
+            "kind": "retailer-component-table",
+            "observedAt": "2026-12-11T11:14:04+09:00"
+          },
+          {
+            "label": "ASRock RX 7600 Challenger OC 공식 사양",
+            "url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%207600%20Challenger%208GB%20OC/index.us.asp",
+            "kind": "manufacturer-specification",
+            "observedAt": "2026-12-11T11:14:04+09:00"
+          }
+        ]
+      }
+    ],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-himart-0046816280-offer",
+        "merchant": "롯데하이마트",
+        "seller": "퍼플랩",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0046816280-offer"
+      }
+    ],
+    "referenceCode": "BD-E8AC6BB029"
   }
 ]
