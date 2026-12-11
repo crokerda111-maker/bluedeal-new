@@ -75,6 +75,14 @@ class CollectorSmokeTests(unittest.TestCase):
             with self.subTest(url=invalid), self.assertRaises(ValueError):
                 collector.normalize_url(invalid)
 
+    def test_nexpc_uses_only_the_canonical_product_page(self):
+        url = "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710972"
+        self.assertEqual(collector.normalize_url(url), (url, "nexpc"))
+        for invalid in (url + "&gid=3710973", url.replace("detail.php", "list.php"),
+                        url.replace("www.nexpc.co.kr", "store.nexpc.co.kr")):
+            with self.subTest(url=invalid), self.assertRaises(ValueError):
+                collector.normalize_url(invalid)
+
     def test_dry_run_writes_no_output(self):
         self.write_input(self.rows)
         self.assertEqual(self.build(dry_run=True), 0)

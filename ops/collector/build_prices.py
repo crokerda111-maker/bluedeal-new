@@ -63,6 +63,8 @@ def detect_merchant(host: str) -> str | None:
     host = host.lower().rstrip(".")
     if host == "www.e-himart.co.kr":
         return "himart"
+    if host == "www.nexpc.co.kr":
+        return "nexpc"
     for merchant, allowed_hosts in MERCHANT_HOSTS.items():
         if any(host_matches(host, allowed) for allowed in allowed_hosts):
             return merchant
@@ -85,6 +87,9 @@ def normalize_url(raw: Any) -> tuple[str, str]:
         raise ValueError(f"지원하지 않는 판매처 주소입니다: {value}")
     if merchant == "himart" and (parsed.path != "/app/goods/goodsDetail" or not re.fullmatch(r"goodsNo=[0-9]{10}", parsed.query)):
         raise ValueError("롯데하이마트 공식 상품 상세 주소를 확인하세요.")
+
+    if merchant == "nexpc" and (parsed.path != "/renewal/goods_main/detail.php" or not re.fullmatch(r"gid=[0-9]{7}", parsed.query)):
+        raise ValueError("넥스피씨 공식 상품 상세 주소를 확인하세요.")
 
     default_port = 443 if parsed.scheme.lower() == "https" else 80
     if parsed.port is not None and parsed.port != default_port:

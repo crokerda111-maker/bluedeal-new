@@ -12,6 +12,15 @@ test('Hi-Mart accepts only official numbered product links and resolves them dir
   assert.equal(normalizeOutboundUrl(url.replace('www.e-himart.co.kr', 'secure.e-himart.co.kr')), null);
 });
 
+test('NexPC resolves only numbered storefront product links', () => {
+  const url = 'https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710972';
+  assert.deepEqual(resolveAffiliateUrl({ code: 'nexpc-product', merchant: 'nexpc', originalUrl: url }),
+    { merchant: 'nexpc', url, mode: 'passthrough' });
+  assert.equal(normalizeOutboundUrl(url + '&gid=3710973'), null);
+  assert.equal(normalizeOutboundUrl(url.replace('detail.php', 'list.php')), null);
+  assert.equal(normalizeOutboundUrl(url.replace('www.nexpc.co.kr', 'store.nexpc.co.kr')), null);
+});
+
 test('allowed merchant domains never accept deceptive boundaries, credentials or ports', () => {
   for (const url of ['https://www.coupang.com.evil.invalid/p', 'https://evilcoupang.com/p',
     'https://user:password@www.coupang.com/p', 'https://www.coupang.com:8443/p',

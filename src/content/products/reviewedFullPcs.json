@@ -4894,5 +4894,371 @@
       }
     ],
     "referenceCode": "BD-E8AC6BB029"
+  },
+  {
+    "id": "reviewed-fullpc-nexpc-3710972",
+    "name": "넥스피씨 G236 · 9600X · RX 9070 · 16GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "넥스피씨",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "9600X · RX 9070 16GB",
+      "DDR5-5600 16GB · NVMe 1TB 무료 업그레이드 표기",
+      "N30 백사십 PLUS 블랙 · 1년 무상 입고 A/S"
+    ],
+    "description": "6코어 9600X로 게임 중심 구성에 맞췄습니다. Radeon RX 9070 16GB와 1TB SSD로 QHD 게임용 구성을 비교할 만합니다.",
+    "notes": [
+      "게임에 브라우저와 메신저를 같이 띄운다면 기본 16GB의 여유가 줄 수 있어요. 구매 전에 RAM 장수와 32GB 변경 비용을 확인하세요.",
+      "M.2 NVMe 1TB의 모델과 출고 그래픽카드 제조사, 전원공급장치 리비전은 기본 주문표에 명시되지 않았습니다.",
+      "메인보드는 B850M Pro-A입니다. 무선랜이 필요하면 WiFi 모델이나 별도 장착 옵션인지 확인하세요."
+    ],
+    "specifications": [
+      {
+        "label": "판매처 기본 부품표 · CPU",
+        "value": "AMD Ryzen 5 9600X"
+      },
+      {
+        "label": "판매처 기본 부품표 · 그래픽카드",
+        "value": "AMD Radeon RX 9070 16GB (카드 제조사 판매처 확인)"
+      },
+      {
+        "label": "판매처 기본 부품표 · 메인보드",
+        "value": "ASRock B850M Pro-A"
+      },
+      {
+        "label": "판매처 기본 부품표 · 메모리",
+        "value": "DDR5-5600 16GB (총량, 출고 장수 판매처 확인)"
+      },
+      {
+        "label": "판매처 기본 부품표 · SSD",
+        "value": "M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기)"
+      },
+      {
+        "label": "판매처 기본 부품표 · 파워",
+        "value": "Segotep GM850W 80PLUS Gold 블랙 850W"
+      },
+      {
+        "label": "판매처 기본 부품표 · 쿨러",
+        "value": "Thermalright Peerless Assassin 120 SE"
+      },
+      {
+        "label": "판매처 기본 부품표 · 케이스",
+        "value": "잘만 N30 백사십 PLUS 블랙"
+      },
+      {
+        "label": "운영체제",
+        "value": "Windows 별매"
+      },
+      {
+        "label": "판매처 보증",
+        "value": "정상 사용의 하드웨어 1년 무상 입고 A/S"
+      }
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "G236",
+    "sources": [
+      {
+        "label": "넥스피씨 기본 옵션 수량 1대 판매 상세",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710972",
+        "observedAt": "2026-12-11T23:16:00+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "넥스피씨 기본 부품표와 판매 조건",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710972",
+        "observedAt": "2026-12-11T23:16:00+09:00",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "CPU AMD Zen 5 공식 사양",
+        "url": "https://www.amd.com/en/partner/articles/ryzen-9000-series-processors.html",
+        "observedAt": "2026-12-11T23:16:00+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "그래픽 AMD RX 9070 공식 사양",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+        "observedAt": "2026-12-11T23:16:00+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "메인보드 ASRock B850M Pro-A 공식 사양",
+        "url": "https://www.asrock.com/MB/AMD/B850M%20Pro-A/index.us.asp",
+        "observedAt": "2026-12-11T23:16:00+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "쿨러 Thermalright 공식 사양",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se/",
+        "observedAt": "2026-12-11T23:16:00+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "케이스 잘만 N30 백사십 PLUS 공식 안내",
+        "url": "https://www.zalman.com/KO/Board/NewsDetail.do?seq=711",
+        "observedAt": "2026-12-11T23:16:00+09:00",
+        "kind": "manufacturer-specification"
+      }
+    ],
+    "listObservedAt": "2026-12-11T23:16:00+09:00",
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-nexpc-3710972-offer",
+        "merchant": "넥스피씨",
+        "seller": "넥스피씨",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-nexpc-3710972-offer"
+      }
+    ],
+    "referenceCode": "BD-06E086C495"
+  },
+  {
+    "id": "reviewed-fullpc-nexpc-3710973",
+    "name": "넥스피씨 G237 · 9700X · RX 9070 · 16GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "넥스피씨",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "9700X · RX 9070 16GB",
+      "DDR5-5600 16GB · NVMe 1TB 무료 업그레이드 표기",
+      "N30 백사십 PLUS 블랙 · 1년 무상 입고 A/S"
+    ],
+    "description": "8코어 9700X를 써 게임과 CPU 작업을 함께 돌릴 때 코어 여유가 있습니다. Radeon RX 9070 16GB와 1TB SSD로 QHD 게임용 구성을 비교할 만합니다.",
+    "notes": [
+      "게임에 브라우저와 메신저를 같이 띄운다면 기본 16GB의 여유가 줄 수 있어요. 구매 전에 RAM 장수와 32GB 변경 비용을 확인하세요.",
+      "M.2 NVMe 1TB의 모델과 출고 그래픽카드 제조사, 전원공급장치 리비전은 기본 주문표에 명시되지 않았습니다.",
+      "메인보드는 B850M Pro-A입니다. 무선랜이 필요하면 WiFi 모델이나 별도 장착 옵션인지 확인하세요."
+    ],
+    "specifications": [
+      {
+        "label": "판매처 기본 부품표 · CPU",
+        "value": "AMD Ryzen 7 9700X"
+      },
+      {
+        "label": "판매처 기본 부품표 · 그래픽카드",
+        "value": "AMD Radeon RX 9070 16GB (카드 제조사 판매처 확인)"
+      },
+      {
+        "label": "판매처 기본 부품표 · 메인보드",
+        "value": "ASRock B850M Pro-A"
+      },
+      {
+        "label": "판매처 기본 부품표 · 메모리",
+        "value": "DDR5-5600 16GB (총량, 출고 장수 판매처 확인)"
+      },
+      {
+        "label": "판매처 기본 부품표 · SSD",
+        "value": "M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기)"
+      },
+      {
+        "label": "판매처 기본 부품표 · 파워",
+        "value": "Segotep GM850W 80PLUS Gold 블랙 850W"
+      },
+      {
+        "label": "판매처 기본 부품표 · 쿨러",
+        "value": "Thermalright Peerless Assassin 120 SE"
+      },
+      {
+        "label": "판매처 기본 부품표 · 케이스",
+        "value": "잘만 N30 백사십 PLUS 블랙"
+      },
+      {
+        "label": "운영체제",
+        "value": "Windows 별매"
+      },
+      {
+        "label": "판매처 보증",
+        "value": "정상 사용의 하드웨어 1년 무상 입고 A/S"
+      }
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "G237",
+    "sources": [
+      {
+        "label": "넥스피씨 기본 옵션 수량 1대 판매 상세",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710973",
+        "observedAt": "2026-12-11T23:16:03+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "넥스피씨 기본 부품표와 판매 조건",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3710973",
+        "observedAt": "2026-12-11T23:16:03+09:00",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "CPU AMD Zen 5 공식 사양",
+        "url": "https://www.amd.com/en/partner/articles/ryzen-9000-series-processors.html",
+        "observedAt": "2026-12-11T23:16:03+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "그래픽 AMD RX 9070 공식 사양",
+        "url": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+        "observedAt": "2026-12-11T23:16:03+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "메인보드 ASRock B850M Pro-A 공식 사양",
+        "url": "https://www.asrock.com/MB/AMD/B850M%20Pro-A/index.us.asp",
+        "observedAt": "2026-12-11T23:16:03+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "쿨러 Thermalright 공식 사양",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se/",
+        "observedAt": "2026-12-11T23:16:03+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "케이스 잘만 N30 백사십 PLUS 공식 안내",
+        "url": "https://www.zalman.com/KO/Board/NewsDetail.do?seq=711",
+        "observedAt": "2026-12-11T23:16:03+09:00",
+        "kind": "manufacturer-specification"
+      }
+    ],
+    "listObservedAt": "2026-12-11T23:16:03+09:00",
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-nexpc-3710973-offer",
+        "merchant": "넥스피씨",
+        "seller": "넥스피씨",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-nexpc-3710973-offer"
+      }
+    ],
+    "referenceCode": "BD-6BF621BCCC"
+  },
+  {
+    "id": "reviewed-fullpc-himart-0062357163",
+    "name": "PLUX 1031 · 7800X3D · RX 9070 XT · 32GB · 1TB 완본체",
+    "category": "fullpc",
+    "subtype": "assembled-pc",
+    "brand": "PLUX",
+    "kind": "retailer-reviewed-model",
+    "features": [
+      "7800X3D · ASRock RX 9070 XT Challenger 16GB",
+      "16GB 두 장 · 키오시아 PCIe 5.0 TLC SSD 1TB",
+      "출장 A/S 1년 · Windows 별도"
+    ],
+    "description": "7800X3D와 RX 9070 XT 16GB에 DDR5 32GB를 구성했습니다. QHD 게임과 브라우저를 함께 쓸 때 램 16GB 본체보다 용량 여유가 있습니다.",
+    "notes": [
+      "하이마트의 조립PC 부품 구성 정보에 ASRock Challenger가 표시됩니다. 주문 시 그래픽카드 모델과 부품 교체 조건을 다시 확인하세요.",
+      "보드는 M.2 슬롯 3개를 제공하고 유선랜은 1GbE입니다.",
+      "850W는 그래픽카드 권장 출력을 충족합니다. 무거운 부하에서의 소음이나 출고 ATX 세부 버전은 확인이 필요합니다."
+    ],
+    "specifications": [
+      {
+        "label": "판매처 기본 부품표 · CPU",
+        "value": "AMD Ryzen 7 7800X3D"
+      },
+      {
+        "label": "판매처 기본 부품표 · 그래픽카드",
+        "value": "ASRock Radeon RX 9070 XT Challenger 16GB"
+      },
+      {
+        "label": "판매처 기본 부품표 · 메인보드",
+        "value": "ASUS B850M MAX GAMING WIFI"
+      },
+      {
+        "label": "판매처 기본 부품표 · 메모리",
+        "value": "GeIL PRISTINE V DDR5-5600 CL46 32GB (16GB × 2)"
+      },
+      {
+        "label": "판매처 기본 부품표 · SSD",
+        "value": "KIOXIA EXCERIA PLUS G4 PCIe 5.0 NVMe 1TB"
+      },
+      {
+        "label": "판매처 기본 부품표 · 파워",
+        "value": "Zalman GigaMax III 850W"
+      },
+      {
+        "label": "판매처 기본 부품표 · 쿨러",
+        "value": "Zalman CNPS15X BP ARGB 블랙"
+      },
+      {
+        "label": "판매처 기본 부품표 · 케이스",
+        "value": "darkFlash DS500 RGB 블랙"
+      },
+      {
+        "label": "운영체제",
+        "value": "Windows 미포함"
+      },
+      {
+        "label": "판매처 보증",
+        "value": "구매일 기준 1년 출장 A/S 안내"
+      }
+    ],
+    "lifecycle": "unknown",
+    "domesticState": "listing-observed",
+    "manufacturerPartNumber": "PLX-ASSONG_1031(32G)",
+    "sources": [
+      {
+        "label": "롯데하이마트 기본 옵션 수량 1대 판매 상세",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0062357163",
+        "observedAt": "2026-12-11T23:16:01+09:00",
+        "kind": "retailer-listing"
+      },
+      {
+        "label": "PLUX 기본 부품표와 판매 조건",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0062357163",
+        "observedAt": "2026-12-11T23:16:01+09:00",
+        "kind": "retailer-component-table"
+      },
+      {
+        "label": "그래픽 ASRock Challenger 공식 사양",
+        "url": "https://www.asrock.com/Graphics-Card/AMD/Radeon%20RX%209070%20XT%20Challenger%2016GB/",
+        "observedAt": "2026-12-11T23:16:01+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "메인보드 ASUS 공식 사양",
+        "url": "https://www.asus.com/motherboards-components/motherboards/others/b850m-max-gaming-wifi/techspec/",
+        "observedAt": "2026-12-11T23:16:01+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "SSD KIOXIA 공식 사양",
+        "url": "https://europe.kioxia.com/en-europe/personal/ssd/exceria-plus-g4-nvme-ssd.html",
+        "observedAt": "2026-12-11T23:16:01+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "파워 잘만 ZM850-GV3 사양",
+        "url": "https://www.zalman.com/US/Product/ProductDetail.do?productSeq=1492",
+        "observedAt": "2026-12-11T23:16:01+09:00",
+        "kind": "manufacturer-specification"
+      },
+      {
+        "label": "쿨러 잘만 CNPS15X BP ARGB 공식 사양",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1814",
+        "observedAt": "2026-12-11T23:16:01+09:00",
+        "kind": "manufacturer-specification"
+      }
+    ],
+    "listObservedAt": "2026-12-11T23:16:01+09:00",
+    "strengths": [],
+    "issues": [],
+    "reviewSummary": null,
+    "reviewSources": [],
+    "listings": [
+      {
+        "id": "reviewed-fullpc-himart-0062357163-offer",
+        "merchant": "롯데하이마트",
+        "seller": "롯데하이마트",
+        "pricePage": "/prices/fullpc#reviewed-fullpc-himart-0062357163-offer"
+      }
+    ],
+    "referenceCode": "BD-D048EF30EC"
   }
 ]
