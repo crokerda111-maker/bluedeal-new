@@ -164,6 +164,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "asus-rog-maximus-z890-apex-cz1344432",
+      "checkedAt": "2026-12-11T13:20:39+09:00",
+      "price": 690780,
+      "shippingFee": 0
+    },
+    {
       "offerId": "asus-rog-strix-b860-g-wifi-gm4456654479",
       "checkedAt": "2026-11-21T03:27:25.091000Z",
       "price": 261330,
@@ -238,6 +244,12 @@
     {
       "offerId": "asus-tuf-x870e-plus-wifi7-cz1292012",
       "checkedAt": "2026-12-09T13:15:43+09:00",
+      "price": 379290,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "asus-tuf-x870e-plus-wifi7-cz1292012",
+      "checkedAt": "2026-12-11T13:20:36+09:00",
       "price": 379290,
       "shippingFee": 2500
     },
@@ -10904,6 +10916,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-amd-5800x3d-anniversary-retailer-compuzone-1359462",
+      "checkedAt": "2026-12-11T13:20:42+09:00",
+      "price": 568840,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-amd-7500x3d-multipack-ssg-1000781303690",
       "checkedAt": "2026-11-21T05:18:05.337000Z",
       "price": 320420,
@@ -11266,6 +11284,12 @@
     {
       "offerId": "reviewed-darkflash-upmost-1250-white-darkflash-591",
       "checkedAt": "2026-12-09T13:15:43+09:00",
+      "price": 205000,
+      "shippingFee": 3000
+    },
+    {
+      "offerId": "reviewed-darkflash-upmost-1250-white-darkflash-591",
+      "checkedAt": "2026-12-11T13:20:36+09:00",
       "price": 205000,
       "shippingFee": 3000
     },
@@ -12362,6 +12386,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb-compuzone-1275775",
+      "checkedAt": "2026-12-11T13:20:48+09:00",
+      "price": 993610,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb-compuzone-1296171",
       "checkedAt": "2026-11-21T06:13:44.892000Z",
       "price": 953000,
@@ -12394,6 +12424,12 @@
     {
       "offerId": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb-compuzone-1296171",
       "checkedAt": "2026-12-09T17:19:12+09:00",
+      "price": 750000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb-compuzone-1296171",
+      "checkedAt": "2026-12-11T13:20:45+09:00",
       "price": 750000,
       "shippingFee": 2500
     },

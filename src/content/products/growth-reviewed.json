@@ -10541,6 +10541,274 @@
           "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
         }
       ]
+    },
+    {
+      "id": "reviewed-coolermaster-pl360-flux-black-retailer",
+      "expectedName": "쿨러마스터 MasterLiquid PL360 FLUX 블랙",
+      "checkedOn": "2026-12-11",
+      "headline": "PL360 FLUX 블랙 · 360mm 수랭과 제조사 5년 제한 보증",
+      "advantage": "120mm PWM 팬 3개와 개별 제어가 가능한 2세대 ARGB 컨트롤러를 제공합니다.",
+      "caution": "라디에이터 길이는 394mm입니다. 상단 설치 시 팬을 포함한 두께와 RAM·메인보드 방열판 여유를 확인하세요. 국내 누수 보상 범위는 구매 조건을 확인하세요.",
+      "source": "https://www.coolermaster.com/en-us/products/masterliquid-pl360-flux.html",
+      "manufacturerPartNumber": "MLY-D36M-A23PZ-R1",
+      "facts": [
+        {
+          "key": "radiatorDimensions",
+          "label": "라디에이터 실제 치수",
+          "value": "394 × 119.6 × 27.2 mm",
+          "source": "https://www.coolermaster.com/en-us/products/masterliquid-pl360-flux.html"
+        },
+        {
+          "key": "fanSpec",
+          "label": "라디에이터 팬",
+          "value": "120 × 120 × 25 mm 3개 · 4핀 PWM · 최대 2,300 RPM",
+          "source": "https://www.coolermaster.com/en-us/products/masterliquid-pl360-flux.html"
+        },
+        {
+          "key": "pumpDimensions",
+          "label": "펌프 치수와 연결",
+          "value": "89 × 75 × 40 mm · 4핀 · 12V",
+          "source": "https://www.coolermaster.com/en-us/products/masterliquid-pl360-flux.html"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 팬 소음 표기",
+          "value": "최대 32 dBA · 팬 정격",
+          "source": "https://www.coolermaster.com/en-us/products/masterliquid-pl360-flux.html"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 보증",
+          "value": "5",
+          "source": "https://www.coolermaster.com/en-us/products/masterliquid-pl360-flux.html"
+        },
+        {
+          "key": "warrantyScope",
+          "label": "제조사 보증 적용 조건",
+          "value": "PL-FLUX 5년 제한 보증. 세부 조건은 제조사 정책과 국내 유통처를 확인",
+          "source": "https://legacy.coolermaster.com/en-global/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-evga-rtx3070-ftw3-ultra-3767-refurb-bulk",
+      "expectedName": "EVGA RTX 3070 FTW3 ULTRA (3767) (EV0143-1) · 리퍼·벌크·AS3개월",
+      "checkedOn": "2026-12-11",
+      "headline": "EVGA RTX 3070 FTW3 ULTRA · 리퍼 구매 전 장착 공간 확인",
+      "advantage": "EVGA가 공개한 FTW3 ULTRA의 08G-P5-3767-KR 사양을 장착 공간과 전원 확인에 참고할 수 있습니다.",
+      "caution": "리퍼·벌크 판매번호의 실제 라벨 전체 품번과 동봉품을 주문 전에 확인하세요. 확인한 판매자 보증은 3개월입니다.",
+      "source": "https://www.jarcomputers.com/images/custom/docs/1896bb0e82e2e68bd115bf6947c465e656e2513c_625ecfe6_6b30_47fe_b0c5_1b273da0dea2-169828628814.pdf",
+      "facts": [
+        {
+          "key": "referenceMpn",
+          "label": "EVGA 공개 사양서 기준 품번",
+          "value": "08G-P5-3767-KR",
+          "source": "https://www.jarcomputers.com/images/custom/docs/1896bb0e82e2e68bd115bf6947c465e656e2513c_625ecfe6_6b30_47fe_b0c5_1b273da0dea2-169828628814.pdf"
+        },
+        {
+          "key": "referenceDimensions",
+          "label": "KR 사양서 카드 치수",
+          "value": "길이 300 mm · 높이 136.75 mm · 2.75 슬롯",
+          "source": "https://www.jarcomputers.com/images/custom/docs/1896bb0e82e2e68bd115bf6947c465e656e2513c_625ecfe6_6b30_47fe_b0c5_1b273da0dea2-169828628814.pdf"
+        },
+        {
+          "key": "referencePower",
+          "label": "KR 사양서 전원 조건",
+          "value": "8핀(6+2핀) 2개 · 권장 파워 650W 이상",
+          "source": "https://www.jarcomputers.com/images/custom/docs/1896bb0e82e2e68bd115bf6947c465e656e2513c_625ecfe6_6b30_47fe_b0c5_1b273da0dea2-169828628814.pdf"
+        },
+        {
+          "key": "referenceBoost",
+          "label": "KR 사양서 부스트 클럭",
+          "value": "1,815 MHz",
+          "source": "https://www.jarcomputers.com/images/custom/docs/1896bb0e82e2e68bd115bf6947c465e656e2513c_625ecfe6_6b30_47fe_b0c5_1b273da0dea2-169828628814.pdf"
+        },
+        {
+          "key": "referenceOutputs",
+          "label": "KR 사양서 화면 출력",
+          "value": "DisplayPort 1.4a 3개 · HDMI 2.1 1개",
+          "source": "https://www.jarcomputers.com/images/custom/docs/1896bb0e82e2e68bd115bf6947c465e656e2513c_625ecfe6_6b30_47fe_b0c5_1b273da0dea2-169828628814.pdf"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-evga-rtx3070-xc3-ultra-gaming-3755-refurb-bulk",
+      "expectedName": "EVGA RTX 3070 XC3 ULTRA GAMING (3755) (EV0145-1) · 리퍼·벌크·AS3개월",
+      "checkedOn": "2026-12-11",
+      "headline": "EVGA RTX 3070 XC3 ULTRA · 리퍼 구매 전 장착 공간 확인",
+      "advantage": "EVGA가 공개한 XC3 ULTRA의 08G-P5-3755-KR 사양을 장착 공간과 전원 확인에 참고할 수 있습니다.",
+      "caution": "리퍼·벌크 판매번호의 실제 라벨 전체 품번과 동봉품을 주문 전에 확인하세요. 확인한 판매자 보증은 3개월입니다.",
+      "source": "https://cdn-reichelt.de/documents/datenblatt/E810/EVGA_3070-1_DB-EN.pdf",
+      "facts": [
+        {
+          "key": "referenceMpn",
+          "label": "EVGA 공개 사양서 기준 품번",
+          "value": "08G-P5-3755-KR",
+          "source": "https://cdn-reichelt.de/documents/datenblatt/E810/EVGA_3070-1_DB-EN.pdf"
+        },
+        {
+          "key": "referenceDimensions",
+          "label": "KR 사양서 카드 치수",
+          "value": "길이 285.37 mm · 높이 111.15 mm · 2.2 슬롯",
+          "source": "https://cdn-reichelt.de/documents/datenblatt/E810/EVGA_3070-1_DB-EN.pdf"
+        },
+        {
+          "key": "referencePower",
+          "label": "KR 사양서 전원 조건",
+          "value": "8핀(6+2핀) 2개 · 권장 파워 650W 이상",
+          "source": "https://cdn-reichelt.de/documents/datenblatt/E810/EVGA_3070-1_DB-EN.pdf"
+        },
+        {
+          "key": "referenceBoost",
+          "label": "KR 사양서 부스트 클럭",
+          "value": "1,770 MHz",
+          "source": "https://cdn-reichelt.de/documents/datenblatt/E810/EVGA_3070-1_DB-EN.pdf"
+        },
+        {
+          "key": "referenceOutputs",
+          "label": "KR 사양서 화면 출력",
+          "value": "DisplayPort 1.4a 3개 · HDMI 2.1 1개",
+          "source": "https://cdn-reichelt.de/documents/datenblatt/E810/EVGA_3070-1_DB-EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-lianli-sp1000-white",
+      "expectedName": "LIAN LI SP1000 White",
+      "checkedOn": "2026-12-11",
+      "headline": "리안리 SP1000 화이트 · 100mm SFX와 보증 10년",
+      "advantage": "125 × 63.5 × 100mm SFX 본체와 SFX-to-ATX 브래킷을 제공하며 600W 정격 12V-2×6 케이블을 동봉합니다.",
+      "caution": "소형 케이스의 PSU 공간과 그래픽카드 커넥터 앞 케이블 여유를 확인하세요. 높은 부하에서는 팬 회전이 늘어날 수 있습니다.",
+      "source": "https://lian-li.com/product/sp-platinum/",
+      "manufacturerPartNumber": "SP1000P",
+      "facts": [
+        {
+          "key": "psuDimensions",
+          "label": "파워 외형",
+          "value": "125 × 63.5 × 100 mm · SFX",
+          "source": "https://lian-li.com/product/sp-platinum/"
+        },
+        {
+          "key": "nativeGpuCable",
+          "label": "그래픽카드 전원 케이블",
+          "value": "12V-2×6 · 제조사 표기 600W",
+          "source": "https://lian-li.com/product/sp-platinum/"
+        },
+        {
+          "key": "fanSize",
+          "label": "냉각 팬",
+          "value": "92 mm FDB 팬 · 제조사 최대 2,900 RPM",
+          "source": "https://lian-li.com/product/sp-platinum/"
+        },
+        {
+          "key": "capacitors",
+          "label": "캐패시터",
+          "value": "제조사 표기 일본 Rubycon 105°C",
+          "source": "https://lian-li.com/product/sp-platinum/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 보증",
+          "value": "10",
+          "source": "https://lian-li.com/warranty-policy/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-lianli-sx1200-black",
+      "expectedName": "LIAN LI SX1200 Black",
+      "checkedOn": "2026-12-11",
+      "headline": "리안리 SX1200 블랙 · 140mm ATX와 보증 10년",
+      "advantage": "깊이 140mm의 ATX 본체에 후면 팬 제어 스위치와 12V-2×6 케이블을 갖췄습니다.",
+      "caution": "파워 본체 뒤에 모듈러 케이블이 꺾일 공간도 확보하세요. 높은 부하에서의 소음은 저부하 팬 정지 조건과 구분해 보세요.",
+      "source": "https://lian-li.com/product/sx-platinum/",
+      "manufacturerPartNumber": "SX1200P",
+      "facts": [
+        {
+          "key": "psuDimensions",
+          "label": "파워 외형",
+          "value": "150 × 86 × 140 mm · ATX",
+          "source": "https://lian-li.com/product/sx-platinum/"
+        },
+        {
+          "key": "nativeGpuCable",
+          "label": "그래픽카드 전원 형식",
+          "value": "12V-2×6",
+          "source": "https://lian-li.com/product/sx-platinum/"
+        },
+        {
+          "key": "fanSize",
+          "label": "냉각 팬",
+          "value": "120 mm FDB 팬 · 최대 2,000 RPM",
+          "source": "https://lian-li.com/product/sx-platinum/"
+        },
+        {
+          "key": "fanControl",
+          "label": "저부하 팬 제어",
+          "value": "제조사 표기 부하 40% 이하 팬 정지 모드 · 후면 스위치 전환",
+          "source": "https://lian-li.com/product/sx-platinum/"
+        },
+        {
+          "key": "capacitors",
+          "label": "캐패시터",
+          "value": "제조사 표기 일본 Rubycon·Nippon Chemi-Con·Nichicon 105°C",
+          "source": "https://lian-li.com/product/sx-platinum/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 보증",
+          "value": "10",
+          "source": "https://lian-li.com/warranty-policy/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-lianli-sx1200-white",
+      "expectedName": "LIAN LI SX1200 White",
+      "checkedOn": "2026-12-11",
+      "headline": "리안리 SX1200 화이트 · 140mm ATX와 보증 10년",
+      "advantage": "깊이 140mm의 ATX 본체에 후면 팬 제어 스위치와 12V-2×6 케이블을 갖췄습니다.",
+      "caution": "파워 본체 뒤에 모듈러 케이블이 꺾일 공간도 확보하세요. 높은 부하에서의 소음은 저부하 팬 정지 조건과 구분해 보세요.",
+      "source": "https://lian-li.com/product/sx-platinum/",
+      "manufacturerPartNumber": "SX1200P",
+      "facts": [
+        {
+          "key": "psuDimensions",
+          "label": "파워 외형",
+          "value": "150 × 86 × 140 mm · ATX",
+          "source": "https://lian-li.com/product/sx-platinum/"
+        },
+        {
+          "key": "nativeGpuCable",
+          "label": "그래픽카드 전원 형식",
+          "value": "12V-2×6",
+          "source": "https://lian-li.com/product/sx-platinum/"
+        },
+        {
+          "key": "fanSize",
+          "label": "냉각 팬",
+          "value": "120 mm FDB 팬 · 최대 2,000 RPM",
+          "source": "https://lian-li.com/product/sx-platinum/"
+        },
+        {
+          "key": "fanControl",
+          "label": "저부하 팬 제어",
+          "value": "제조사 표기 부하 40% 이하 팬 정지 모드 · 후면 스위치 전환",
+          "source": "https://lian-li.com/product/sx-platinum/"
+        },
+        {
+          "key": "capacitors",
+          "label": "캐패시터",
+          "value": "제조사 표기 일본 Rubycon·Nippon Chemi-Con·Nichicon 105°C",
+          "source": "https://lian-li.com/product/sx-platinum/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 보증",
+          "value": "10",
+          "source": "https://lian-li.com/warranty-policy/"
+        }
+      ]
     }
   ]
 }

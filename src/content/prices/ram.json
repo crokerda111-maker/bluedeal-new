@@ -1,7 +1,7 @@
 {
   "category": "ram",
-  "updatedAt": "2026-12-09T17:19:18+09:00",
-  "generatedAt": "2026-12-09T12:25:03.310Z",
+  "updatedAt": "2026-12-11T13:20:48+09:00",
+  "generatedAt": "2026-12-11T06:12:22.169Z",
   "items": [
     {
       "id": "reviewed-samsung-ddr5-5600-24gb-retailer-gmarket-4763093282",
@@ -499,16 +499,16 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "판매 상세의 택배 기본요금은 1박스 2,500원입니다. 비회원·일반 60만원 이상 주문 시 1박스 무료 안내가 있으며 실제 적용 여부와 지역 추가비는 결제 단계에서 확인하세요.",
-      "priceNote": "컴퓨존 동일 유통·모델의 수량 1 일반 판매가입니다. 표시된 토스페이 대상 카드 할인은 80만원 이상 결제 조건입니다.",
+      "priceNote": "동일 판매번호·유통 옵션의 수량 1 일반 판매가입니다. 토스페이 삼성카드 80만원 이상, 토스페이 계좌이체 70만원 이상 5% 할인 안내가 있습니다. 적용 대상과 한도는 주문 단계에서 확인하세요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T17:19:12+09:00",
-      "updatedAt": "2026-12-09T17:19:12+09:00",
+      "checkedAt": "2026-12-11T13:20:45+09:00",
+      "updatedAt": "2026-12-11T13:20:45+09:00",
       "capacityGB": 32,
       "moduleCapacityGB": 32,
       "moduleCount": 1,
       "memoryType": "DDR5",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T17:19:12+09:00"
+      "availabilityCheckedAt": "2026-12-11T13:20:45+09:00"
     },
     {
       "id": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb-compuzone-1275775",
@@ -523,16 +523,16 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "판매 상세의 택배 기본요금은 1박스 2,500원입니다. 비회원·일반 60만원 이상 주문 시 1박스 무료 안내가 있으며 실제 적용 여부와 지역 추가비는 결제 단계에서 확인하세요.",
-      "priceNote": "컴퓨존 동일 유통·모델의 수량 1 일반 판매가입니다. 12월 4~31일 토스페이 대상 NH농협·삼성카드 80만원 이상 5%, 주문당 최대 5만원, 기간 최대 3회 조건은 결제 단계에서 확인하세요.",
+      "priceNote": "동일 판매번호·유통 옵션의 수량 1 일반 판매가입니다. 토스페이 삼성카드 80만원 이상, 토스페이 계좌이체 70만원 이상 5% 할인 안내가 있습니다. 적용 대상과 한도는 주문 단계에서 확인하세요.",
       "officialUrl": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf",
-      "checkedAt": "2026-12-09T17:19:15+09:00",
-      "updatedAt": "2026-12-09T17:19:15+09:00",
+      "checkedAt": "2026-12-11T13:20:48+09:00",
+      "updatedAt": "2026-12-11T13:20:48+09:00",
       "capacityGB": 32,
       "moduleCapacityGB": 16,
       "moduleCount": 2,
       "memoryType": "DDR5",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T17:19:15+09:00"
+      "availabilityCheckedAt": "2026-12-11T13:20:48+09:00"
     },
     {
       "id": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb-seorinexpress-1000002375",
