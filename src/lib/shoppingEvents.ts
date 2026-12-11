@@ -491,6 +491,16 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     endsAt: "2027-01-05T03:00:00+09:00",
   },
   {
+    id: "gmarket-stcom-december-pc-festa-2026",
+    store: "G마켓",
+    title: "G마켓 디지털·가전 세일 페스타 · STCOM 조립PC",
+    description: "STCOM은 대상 완본체의 행사 혜택가를 12월 5일부터 15일까지 안내합니다. 7500F·9600X와 RTX 5060 Ti·RX 9060 XT 등 일부 구성이 행사에 포함됩니다. 상품별 쿠폰, 결제 수단과 재고는 구매 전에 확인하세요.",
+    officialUrl: "https://stcom.co.kr/archives/94273",
+    startsOn: "2026-12-05",
+    endsOn: "2026-12-15",
+    announceOn: "2026-12-04",
+  },
+  {
     id: "gmarket-december-perflab-live",
     store: "G마켓",
     title: "G마켓 G라이브 AMD × 퍼플랩 조립PC",

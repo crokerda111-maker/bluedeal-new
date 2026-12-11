@@ -386,61 +386,6 @@
       ]
     },
     {
-      "id": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb",
-      "manufacturerPartNumber": "KF560C30BBEAK2-32",
-      "headline": "16GB 두 개로 구성된 DDR5-6000 CL30 EXPO·XMP 프로필 메모리 키트입니다.",
-      "advantage": "총 32GB(16GB×2)이며 AMD EXPO 1.1과 Intel XMP 3.0 프로필을 지원합니다. 이 품번의 프로필 값은 DDR5-6000 CL30-36-36, 1.4V로, 총용량과 모듈 수를 분리해 비교할 수 있습니다.",
-      "caution": "JEDEC 기본값은 DDR5-4800 CL40-39-39, 1.1V입니다. 6000MT/s는 프로필 설정값이므로 CPU·보드·BIOS·장착 개수에 따른 동작을 확인하세요. 높이 42.23mm와 CPU 쿨러 간섭도 점검하고 판매 옵션의 전체 품번을 대조하세요.",
-      "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf",
-      "facts": [
-        {
-          "key": "memory",
-          "value": "DDR5",
-          "label": "메모리 규격"
-        },
-        {
-          "key": "capacity",
-          "value": "32",
-          "label": "키트 총용량(GB)"
-        },
-        {
-          "key": "modules",
-          "value": "2",
-          "label": "모듈 수"
-        },
-        {
-          "key": "speed",
-          "value": "6000",
-          "label": "프로필 전송률(MT/s)"
-        },
-        {
-          "key": "latency",
-          "value": "30",
-          "label": "프로필 CAS 지연(CL)"
-        },
-        {
-          "key": "memoryRank",
-          "value": "1Rx8",
-          "label": "모듈 랭크"
-        },
-        {
-          "key": "jedecSpeed",
-          "value": "4800 MT/s",
-          "label": "JEDEC 기본 전송률"
-        },
-        {
-          "key": "profileVoltage",
-          "value": "1.4 V",
-          "label": "6000MT/s 프로필 전압"
-        },
-        {
-          "key": "moduleHeight",
-          "value": "42.23 mm",
-          "label": "방열판 포함 모듈 높이"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000009054",
       "headline": "ATX 3.1·풀모듈러 설계의 EDGE GOLD V2 1000W 블랙 모델입니다.",
       "advantage": "제조사 1000W 모델은 ATX 3.1과 80 PLUS Gold를 명시하며 풀모듈러 케이블을 사용합니다. L자 배치로 커넥터가 바깥쪽에 있어 이중 챔버 케이스의 배선 동선과 함께 검토할 수 있습니다.",
@@ -10807,6 +10752,256 @@
           "label": "제조사 보증",
           "value": "10",
           "source": "https://lian-li.com/warranty-policy/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-amd-5800x3d-anniversary-retailer",
+      "expectedName": "AMD 5800X3D 10주년 에디션 (판매 표기)",
+      "checkedOn": "2026-12-11",
+      "headline": "Ryzen 7 5800X3D 10주년판 · AM4와 DDR4에 맞춘 8코어 CPU",
+      "advantage": "96MB L3 캐시를 갖췄고, AMD는 10주년판에 Carbice Ice Pad를 동봉한다고 명시합니다. 지원 BIOS가 있는 AM4 시스템이라면 보드와 DDR4를 재사용할 수 있습니다.",
+      "caution": "내장그래픽과 기본 쿨러가 없어 외장 그래픽카드와 별도 쿨러가 필요합니다. 보드의 CPU 지원 목록과 BIOS 버전, 판매처가 제공하는 밀봉 정품 보증 조건을 확인하세요.",
+      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-7-5800x3d.html",
+      "facts": [
+        {
+          "key": "thermalInterface",
+          "label": "10주년판 동봉 열전달재",
+          "value": "Carbice Ice Pad",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-7-5800x3d.html"
+        },
+        {
+          "key": "l3Cache",
+          "label": "L3 캐시",
+          "value": "96MB",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-7-5800x3d.html"
+        },
+        {
+          "key": "graphics",
+          "label": "화면 출력",
+          "value": "외장 그래픽카드 필요",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/5000-series/amd-ryzen-7-5800x3d.html"
+        },
+        {
+          "key": "boxedWarranty",
+          "label": "AMD 밀봉 박스 조건",
+          "value": "AMD 확인 일련번호의 밀봉 박스 최초 구매자 대상 3년 제한 보증",
+          "source": "https://www.amd.com/content/dam/amd/en/documents/products/processors/general/processor-warranty-update.pdf"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-asus-rog-maximus-z890-apex",
+      "expectedName": "ASUS ROG MAXIMUS Z890 APEX",
+      "checkedOn": "2026-12-11",
+      "headline": "ROG MAXIMUS Z890 APEX · 5GbE와 DDR5 슬롯 2개",
+      "advantage": "5GbE 유선랜과 후면 Thunderbolt 4 두 개를 제공합니다. 기본 보드 4곳과 동봉 DIMM.2 카드 2곳에 M.2를 연결할 수 있습니다.",
+      "caution": "그래픽카드를 x16으로 쓰려면 M.2_3과 M.2_4를 비우고 M.2_1·M.2_2 또는 DIMM.2를 살펴보세요. DDR5 슬롯은 두 개입니다.",
+      "source": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z890-apex/spec/",
+      "facts": [
+        {
+          "key": "ethernetGbps",
+          "label": "유선 네트워크",
+          "value": "5 GbE",
+          "source": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z890-apex/spec/"
+        },
+        {
+          "key": "memorySlots",
+          "label": "메모리 슬롯",
+          "value": "2",
+          "source": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z890-apex/spec/"
+        },
+        {
+          "key": "nvmeSlots",
+          "label": "NVMe 슬롯 수",
+          "value": "6",
+          "source": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z890-apex/spec/"
+        },
+        {
+          "key": "pcieLaneNotes",
+          "label": "그래픽카드·M.2 레인 공유",
+          "value": "M.2_3 사용 시 첫 GPU 슬롯 x8, 두 번째 슬롯 x4. M.2_3·M.2_4 동시 사용 시 첫 슬롯 x8, 두 번째 슬롯 비활성화",
+          "source": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z890-apex/spec/"
+        },
+        {
+          "key": "networkPorts",
+          "label": "후면 확장",
+          "value": "Thunderbolt 4 USB-C 2개 · Wi-Fi 7",
+          "source": "https://rog.asus.com/motherboards/rog-maximus/rog-maximus-z890-apex/spec/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-asus-tuf-x870e-plus-wifi7",
+      "expectedName": "ASUS TUF GAMING X870E-PLUS WIFI7",
+      "checkedOn": "2026-12-11",
+      "headline": "TUF GAMING X870E-PLUS WIFI7 · 2.5GbE와 NVMe 4개",
+      "advantage": "2.5GbE 유선랜, 후면 USB4 두 개, M.2 슬롯 네 개를 제공합니다. Ryzen 7000·9000 시스템에서 M.2_1과 칩셋 쪽 M.2_3 또는 M.2_4를 먼저 쓰면 GPU와 공유하는 M.2_2를 비울 수 있습니다.",
+      "caution": "Ryzen 7000·9000에서 M.2_2를 PCIe 5.0 x4로 쓰면 기본 GPU 슬롯은 x8로 동작합니다. Ryzen 8000은 M.2_2를 지원하지 않습니다.",
+      "source": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870e-plus-wifi7/techspec/",
+      "facts": [
+        {
+          "key": "ethernetGbps",
+          "label": "유선 네트워크",
+          "value": "2.5 GbE",
+          "source": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870e-plus-wifi7/techspec/"
+        },
+        {
+          "key": "pcieLaneNotes",
+          "label": "그래픽카드·M.2 레인 공유",
+          "value": "Ryzen 7000·9000 기준 M.2_2 x4 사용 시 GPU 슬롯 x8. Ryzen 8000에서 M.2_2 미지원",
+          "source": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/TUF_GAMING_X870E-PLUS_WIFI7/E26142_TUF_GAMING_X870E-PLUS_WIFI7_EM_WEB.pdf#page=25"
+        },
+        {
+          "key": "networkPorts",
+          "label": "후면 확장",
+          "value": "USB4 USB-C 2개 · Wi-Fi 7",
+          "source": "https://www.asus.com/us/motherboards-components/motherboards/tuf-gaming/tuf-gaming-x870e-plus-wifi7/techspec/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-darkflash-upmost-1250-white",
+      "expectedName": "darkFlash UPMOST 1250W ATX3.0 White",
+      "checkedOn": "2026-12-11",
+      "headline": "darkFlash UPMOST 1250W 화이트 · ATX 3.0 풀모듈러",
+      "advantage": "1250W 정격, 80 PLUS Gold, 모듈러 케이블을 제공하는 ATX 3.0 모델입니다.",
+      "caution": "그래픽카드의 전원 입력과 케이블 꺾임 여유를 확인하세요. 공식 안내의 무상 보증 기간은 10년이며 세부 조건은 국내 유통처에 확인하세요.",
+      "source": "https://www.darkflash.co.kr/product/detail2.html?cate_no=1&display_group=4&product_no=591",
+      "facts": [
+        {
+          "key": "psuStandard",
+          "label": "전원 규격",
+          "value": "ATX 3.0",
+          "source": "https://www.darkflash.co.kr/product/detail2.html?cate_no=1&display_group=4&product_no=591"
+        },
+        {
+          "key": "modular",
+          "label": "케이블 방식",
+          "value": "풀모듈러",
+          "source": "https://www.darkflash.co.kr/product/detail2.html?cate_no=1&display_group=4&product_no=591"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "공식 국내 유통사 안내 보증",
+          "value": "10",
+          "source": "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/25863/"
+        },
+        {
+          "key": "gpuCableRating",
+          "label": "고용량 GPU 케이블",
+          "value": "공식 출시 자료 표기 최대 600W",
+          "source": "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/25863/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb",
+      "expectedName": "Kingston FURY Beast RGB 블랙 DDR5-6000 CL30 32GB(16GB×2) 코잇",
+      "checkedOn": "2026-12-11",
+      "headline": "Kingston FURY Beast RGB · 16GB 두 장과 XMP·EXPO 프로필",
+      "advantage": "KF560C30BBEAK2-32는 16GB 1Rx8 모듈 두 장입니다. Kingston은 FURY 메모리에 제품 수명 기간 제한 보증을 안내합니다.",
+      "caution": "이 키트의 인증 자료에는 SK하이닉스 A 스테핑 시료가 기록돼 있습니다. 실제 출고 IC는 모듈 리비전이나 라벨로 확인하세요. 보증 접수 시 두 모듈과 국내 유통 라벨을 함께 확인하세요.",
+      "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf",
+      "manufacturerPartNumber": "KF560C30BBEAK2-32",
+      "facts": [
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격"
+        },
+        {
+          "key": "capacity",
+          "value": "32",
+          "label": "키트 총용량(GB)"
+        },
+        {
+          "key": "modules",
+          "value": "2",
+          "label": "모듈 수"
+        },
+        {
+          "key": "speed",
+          "value": "6000",
+          "label": "프로필 전송률(MT/s)"
+        },
+        {
+          "key": "latency",
+          "value": "30",
+          "label": "프로필 CAS 지연(CL)"
+        },
+        {
+          "key": "memoryRank",
+          "value": "1Rx8",
+          "label": "모듈 랭크"
+        },
+        {
+          "key": "jedecSpeed",
+          "value": "4800 MT/s",
+          "label": "JEDEC 기본 전송률"
+        },
+        {
+          "key": "profileVoltage",
+          "value": "1.4 V",
+          "label": "6000MT/s 프로필 전압"
+        },
+        {
+          "key": "moduleHeight",
+          "value": "42.23 mm",
+          "label": "방열판 포함 모듈 높이"
+        },
+        {
+          "key": "moduleRevisionReference",
+          "label": "공식 EXPO 인증 시료",
+          "value": "리비전 1 · SK hynix A 스테핑 · 국내 판매 재고의 고정 다이 근거는 없음",
+          "source": "https://media.kingston.com/pdfs/memory/self-certifications/KF560C30BBEAK2-32.pdf"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 보증",
+          "value": "제품 수명 기간 제한적 평생 보증",
+          "source": "https://www.kingston.com/en/company/warranty"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-msi-mpg-coreliquid-p22-360-black-retailer",
+      "expectedName": "MSI MPG 코어리퀴드 P22 360 블랙",
+      "checkedOn": "2026-12-11",
+      "headline": "MSI MPG 코어리퀴드 P22 360 · 394mm 라디에이터와 IPS 표시창",
+      "advantage": "사전 장착된 120mm 팬 세 개와 2.1인치 540×540 IPS 화면이 있습니다. 인텔 LGA1700·1851과 AMD AM4·AM5에 설치할 수 있습니다.",
+      "caution": "라디에이터와 팬 합계 두께가 약 52.2mm입니다. 상단 장착 시 메모리와 보드 방열판 여유를 확인하세요. 31.1dBA는 제조사가 기재한 팬 소음입니다.",
+      "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification",
+      "facts": [
+        {
+          "key": "radiatorDimensions",
+          "label": "라디에이터 실제 치수",
+          "value": "394 × 119.2 × 27.2 mm",
+          "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification"
+        },
+        {
+          "key": "tubeLength",
+          "label": "튜브 길이",
+          "value": "390 mm",
+          "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification"
+        },
+        {
+          "key": "display",
+          "label": "워터블록 표시창",
+          "value": "2.1인치 IPS · 540×540",
+          "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification"
+        },
+        {
+          "key": "fanSpec",
+          "label": "팬 사양",
+          "value": "120×120×25 mm 3개 · 리플 베어링 · 500~2,000±200 RPM",
+          "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 팬 소음 표기",
+          "value": "31.1 dBA",
+          "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification"
         }
       ]
     }

@@ -1,13 +1,13 @@
 {
   "category": "case",
-  "updatedAt": "2026-12-11T00:21:28.768232+00:00",
-  "generatedAt": "2026-12-11T00:22:58.240Z",
+  "updatedAt": "2026-12-11T17:16:12+09:00",
+  "generatedAt": "2026-12-11T08:18:18.132Z",
   "items": [
     {
       "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer-compuzone-1377849",
       "name": "1STPlayer 와칠 WA7-K RGB 블랙",
       "spec": "케이스 단품 · [1STPlayer] 와칠 WA7-K RGB [미들타워] [블랙] · 수량1 · PSU·PC 부품 미포함 여부와 기본팬·구성품·보증 확인",
-      "price": 43270,
+      "price": 43140,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -16,12 +16,12 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
-      "priceNote": "컴퓨존 와칠 WA7-K RGB 블랙 수량 1의 일반 주문 표시가입니다. 수량 1 주문은 토스페이 대상 카드 할인 기준인 80만원 미만입니다.",
+      "priceNote": "동일 판매번호 기본 구성 1개의 일반가입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T21:17:52+09:00",
-      "updatedAt": "2026-12-09T21:17:52+09:00",
+      "checkedAt": "2026-12-11T17:16:09+09:00",
+      "updatedAt": "2026-12-11T17:16:09+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T21:17:52+09:00"
+      "availabilityCheckedAt": "2026-12-11T17:16:09+09:00"
     },
     {
       "id": "retail-seorin-1000009072",
@@ -716,12 +716,12 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
-      "priceNote": "컴퓨존 PHANTEKS EX5 블랙 수량 1의 일반 주문 표시가입니다. 수량 1 주문은 토스페이 대상 카드 할인 기준인 80만원 미만입니다.",
+      "priceNote": "동일 판매번호 기본 구성 1개의 일반가입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T21:17:55+09:00",
-      "updatedAt": "2026-12-09T21:17:55+09:00",
+      "checkedAt": "2026-12-11T17:16:12+09:00",
+      "updatedAt": "2026-12-11T17:16:12+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T21:17:55+09:00"
+      "availabilityCheckedAt": "2026-12-11T17:16:12+09:00"
     },
     {
       "id": "retail-seorin-1000008066",

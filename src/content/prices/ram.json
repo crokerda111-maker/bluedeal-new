@@ -1,7 +1,7 @@
 {
   "category": "ram",
-  "updatedAt": "2026-12-11T13:20:48+09:00",
-  "generatedAt": "2026-12-11T06:12:22.169Z",
+  "updatedAt": "2026-12-11T17:16:00+09:00",
+  "generatedAt": "2026-12-11T08:18:18.132Z",
   "items": [
     {
       "id": "reviewed-samsung-ddr5-5600-24gb-retailer-gmarket-4763093282",
@@ -571,12 +571,12 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "판매 상세의 택배 기본요금은 1박스 2,500원입니다. 비회원·일반 60만원 이상 주문 시 1박스 무료 안내가 있으며 실제 적용 여부와 지역 추가비는 결제 단계에서 확인하세요.",
-      "priceNote": "컴퓨존 동일 유통·모델의 수량 1 일반 판매가입니다. 12월 4~31일 토스페이 대상 NH농협·삼성카드 80만원 이상 5%, 주문당 최대 5만원, 기간 최대 3회 조건은 결제 단계에서 확인하세요.",
+      "priceNote": "동일 판매번호 기본 구성 1개의 일반가입니다. 토스페이 삼성카드 80만원 이상 또는 토스페이 계좌이체 70만원 이상 5% 할인 안내가 있으며 대상과 한도는 주문에서 확인하세요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-09T17:19:18+09:00",
-      "updatedAt": "2026-12-09T17:19:18+09:00",
+      "checkedAt": "2026-12-11T17:16:00+09:00",
+      "updatedAt": "2026-12-11T17:16:00+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-09T17:19:18+09:00"
+      "availabilityCheckedAt": "2026-12-11T17:16:00+09:00"
     },
     {
       "id": "agi-turbojet-ud858-rgb-black-6000-cl30-48gb",
@@ -958,7 +958,7 @@
       "moduleCount": 4,
       "memoryType": "DDR5",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-09T21:17:46+09:00"
+      "availabilityCheckedAt": "2026-12-11T17:16:03+09:00"
     }
   ]
 }

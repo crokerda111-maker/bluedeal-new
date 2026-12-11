@@ -344,6 +344,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "curated-biwin-dw100-rgb-white-6000-cl28-48gb-compuzone-1270920",
+      "checkedAt": "2026-12-11T17:16:00+09:00",
+      "price": 990000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "curated-klevv-fit-v-white-6000-cl30-32gb-11st-8323227821",
       "checkedAt": "2026-11-21T06:22:09.547000Z",
       "price": 799000,
@@ -10862,6 +10868,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-1stplayer-wa7-k-rgb-black-retailer-compuzone-1377849",
+      "checkedAt": "2026-12-11T17:16:09+09:00",
+      "price": 43140,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-acer-predator-gm9000-2tb-retailer-gmarket-4691332268",
       "checkedAt": "2026-11-21T06:36:02.312000Z",
       "price": 721690,
@@ -11333,6 +11345,12 @@
       "offerId": "reviewed-deepcool-lt360-vision-argb-black-retailer-compuzone-1332721",
       "checkedAt": "2026-12-09T21:17:49+09:00",
       "price": 148500,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-deepcool-lt360-vision-argb-black-retailer-compuzone-1332721",
+      "checkedAt": "2026-12-11T17:16:06+09:00",
+      "price": 147380,
       "shippingFee": 2500
     },
     {
@@ -12092,6 +12110,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-fullpc-himart-0060228363-offer",
+      "checkedAt": "2026-12-11T17:16:01+09:00",
+      "price": 2978120,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-fullpc-himart-0062356942-offer",
       "checkedAt": "2026-12-09T07:15:20+09:00",
       "price": 3451000,
@@ -12748,6 +12772,12 @@
     {
       "offerId": "reviewed-phanteks-ex5-black-retailer-compuzone-1384367",
       "checkedAt": "2026-12-09T21:17:55+09:00",
+      "price": 176830,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-phanteks-ex5-black-retailer-compuzone-1384367",
+      "checkedAt": "2026-12-11T17:16:12+09:00",
       "price": 176830,
       "shippingFee": 2500
     },

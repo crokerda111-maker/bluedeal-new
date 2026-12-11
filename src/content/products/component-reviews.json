@@ -378,5 +378,38 @@
         ]
       }
     ]
+  },
+  {
+    "id": "reviewed-amd-5800x3d-anniversary-retailer",
+    "expectedName": "AMD 5800X3D 10주년 에디션 (판매 표기)",
+    "summary": "TechSpot은 Assetto Corsa Competizione 중간 설정에서 226fps를 기록했습니다. Mafia: The Old Country에서는 Ryzen 5 7500F가 이 시험 시료보다 8% 빨랐습니다. 게임에 따라 3D 캐시 효과와 DDR4 플랫폼의 한계가 다릅니다.",
+    "source": {
+      "label": "TechSpot 5800X3D 10주년판 게임 실측",
+      "url": "https://www.techspot.com/review/3149-amd-ryzen-5800x3d-anniversary-edition/",
+      "kind": "independent-review",
+      "observedAt": "2026-12-11T17:20:11+09:00"
+    }
+  },
+  {
+    "id": "reviewed-asus-rog-maximus-z890-apex",
+    "expectedName": "ASUS ROG MAXIMUS Z890 APEX",
+    "summary": "TweakTown은 Cinebench를 20분 반복해 전원부 온도를 비교했고, 같은 매체의 비교군에서 메모리 오버클럭 성능을 장점으로 꼽았습니다. 두 슬롯 구성은 메모리 증설 계획에 영향을 줍니다.",
+    "source": {
+      "label": "TweakTown Z890 APEX 리뷰",
+      "url": "https://www.tweaktown.com/reviews/10899/asus-rog-maximus-z890-apex-motherboard-memory-monster/index.html",
+      "kind": "independent-review",
+      "observedAt": "2026-12-11T17:20:11+09:00"
+    }
+  },
+  {
+    "id": "reviewed-asus-tuf-x870e-plus-wifi7",
+    "expectedName": "ASUS TUF GAMING X870E-PLUS WIFI7",
+    "summary": "TechSpot의 동일 모델 비교에서 전원부 측정 결과는 66°C였습니다. 후면 연결은 풍부하지만, 기판에 별도의 전원·리셋 버튼과 POST 코드 숫자 표시창이 없다는 점도 짚었습니다.",
+    "source": {
+      "label": "TechSpot X870 계열 53개 보드 비교",
+      "url": "https://www.techspot.com/review/3143-amd-x870-motherboards-full/",
+      "kind": "independent-review",
+      "observedAt": "2026-12-11T17:20:11+09:00"
+    }
   }
 ]
