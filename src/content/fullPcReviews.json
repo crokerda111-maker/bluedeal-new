@@ -6808,5 +6808,260 @@
     "quantities": {
       "ram": 2
     }
+  },
+  {
+    "productId": "reviewed-fullpc-nexpc-3711512",
+    "condition": "넥스피씨 Q229 기본 구성 · 수량 1대",
+    "checkedOn": "2026-12-12",
+    "sellerUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711512",
+    "partsUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711512",
+    "gpuSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+    "parts": {
+      "cpu": "AMD Ryzen 7 7800X3D",
+      "gpu": "AMD Radeon RX 9070 16GB (카드 제조사 판매처 확인)",
+      "board": "MAXSUN e스포츠 B850M WIFI ICE",
+      "ram": "DDR5-5600 16GB (총량, 출고 장수 판매처 확인)",
+      "storage": "M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기)",
+      "psu": "AONE 시그니처 850W 80PLUS Gold 풀모듈러 ATX 3.1 블랙",
+      "cooler": "Thermalright Peerless Assassin 120 SE",
+      "case": "투민시스템 TA300 RGB 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          false,
+          false,
+          false
+        ],
+        "fact": "DDR5 슬롯 2개 · M.2 두 개(Gen5·Gen4) · Wi-Fi 6 · 유선 1GbE. 제조사 표기는 6+2+1페이즈 50A Dr.MOS입니다.",
+        "url": "https://www.maxsun.com.cn/2025/0106/6371.html"
+      },
+      "ram": {
+        "results": [
+          false,
+          null,
+          false
+        ],
+        "fact": "판매처 기준 DDR5-5600 16GB입니다. 출고 장수와 제조사를 확인하세요.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711512"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "판매처 기본 주문표에 NVMe 1TB 무료 업그레이드가 포함됩니다. SSD 모델과 PCIe 세대는 미표기입니다.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711512"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "정격 850W · Gold · ATX 3.1 · 풀모듈러. RX 9070의 AMD 권장 출력은 650W입니다.",
+        "url": "https://aoneint77.cafe24.com/product/list.html?cate_no=61"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "AM5 지원 · 듀얼타워 · 6mm 히트파이프 6개",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se/"
+      },
+      "case": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "전면 유리, 내부 측면 리버스 흡기 3개와 후면 팬 1개를 쓰는 어항형입니다.",
+        "url": "https://oversystem.co.kr/stuff/stuff_view/16799"
+      }
+    },
+    "notes": [
+      "램 16GB는 게임과 브라우저·작업 앱을 함께 쓰면 여유가 줄 수 있어요. RAM 장수와 32GB 변경 비용을 확인하세요.",
+      "기본 NVMe는 1TB 무료 업그레이드 표기가 있습니다. SSD 모델·낸드와 그래픽카드 제조사는 출고 전에 확인하세요.",
+      "DDR5 슬롯 2개 · M.2 두 개(Gen5·Gen4) · Wi-Fi 6 · 유선 1GbE. 제조사 표기는 6+2+1페이즈 50A Dr.MOS입니다."
+    ],
+    "priceOption": "Q229 · DDR5-5600 16GB (총량, 출고 장수 판매처 확인) · M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기) · Windows 별매",
+    "purchaseTerms": {
+      "os": "Windows 별매",
+      "warranty": "정상 사용의 하드웨어 1년 무상 입고 A/S",
+      "source": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711512"
+    },
+    "comparisonStatus": "GPU·RAM·SSD 정확한 모델과 같은 조건의 당일 별도 구매비·보증을 확인한 뒤 가격 점수를 계산합니다.",
+    "verdict": "7800X3D는 8코어와 L3 96MB를 갖춘 게임용 CPU입니다. 기본 16GB RAM의 장수와 SSD 모델, Windows·램 증설 비용을 함께 확인하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-nexpc-3711492",
+    "condition": "넥스피씨 Q209 기본 구성 · 수량 1대",
+    "checkedOn": "2026-12-12",
+    "sellerUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711492",
+    "partsUrl": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711492",
+    "gpuSource": "https://www.amd.com/en/products/graphics/desktops/radeon/9000-series/amd-radeon-rx-9070.html",
+    "parts": {
+      "cpu": "Intel Core Ultra 5 250KF Plus",
+      "gpu": "AMD Radeon RX 9070 16GB (카드 제조사 판매처 확인)",
+      "board": "MSI PRO B860M-A WIFI",
+      "ram": "DDR5-5600 16GB (총량, 출고 장수 판매처 확인)",
+      "storage": "M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기)",
+      "psu": "AONE 시그니처 850W 80PLUS Gold 풀모듈러 ATX 3.1 블랙",
+      "cooler": "Thermalright Peerless Assassin 120 SE",
+      "case": "투민시스템 TA300 RGB 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "DDR5 슬롯 4개 · M.2 3개 · 유선 5GbE · Wi-Fi 7. 세 번째 M.2는 PCIe 4.0 x2입니다.",
+        "url": "https://www.msi.com/Motherboard/PRO-B860M-A-WIFI/Specification"
+      },
+      "ram": {
+        "results": [
+          false,
+          null,
+          false
+        ],
+        "fact": "판매처 기준 DDR5-5600 16GB입니다. 출고 장수와 제조사를 확인하세요.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711492"
+      },
+      "storage": {
+        "results": [
+          true,
+          null
+        ],
+        "fact": "판매처 기본 주문표에 NVMe 1TB 무료 업그레이드가 포함됩니다. SSD 모델과 PCIe 세대는 미표기입니다.",
+        "url": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711492"
+      },
+      "psu": {
+        "results": [
+          true,
+          true,
+          true
+        ],
+        "fact": "정격 850W · Gold · ATX 3.1 · 풀모듈러. RX 9070의 AMD 권장 출력은 650W입니다.",
+        "url": "https://aoneint77.cafe24.com/product/list.html?cate_no=61"
+      },
+      "cooler": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "LGA1851에 장착되는 듀얼 타워 공랭으로, 6개 히트파이프와 120mm 팬 2개입니다.",
+        "url": "https://www.thermalright.com/product/peerless-assassin-120-se/"
+      },
+      "case": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "전면 유리, 내부 측면 리버스 흡기 3개와 후면 팬 1개를 쓰는 어항형입니다.",
+        "url": "https://oversystem.co.kr/stuff/stuff_view/16799"
+      }
+    },
+    "notes": [
+      "램 16GB는 게임과 브라우저·작업 앱을 함께 쓰면 여유가 줄 수 있어요. RAM 장수와 32GB 변경 비용을 확인하세요.",
+      "기본 NVMe는 1TB 무료 업그레이드 표기가 있습니다. SSD 모델·낸드와 그래픽카드 제조사는 출고 전에 확인하세요.",
+      "DDR5 슬롯 4개 · M.2 3개 · 유선 5GbE · Wi-Fi 7. 세 번째 M.2는 PCIe 4.0 x2입니다."
+    ],
+    "priceOption": "Q209 · DDR5-5600 16GB (총량, 출고 장수 판매처 확인) · M.2 NVMe 1TB (512GB에서 무료 업그레이드 표기) · Windows 별매",
+    "purchaseTerms": {
+      "os": "Windows 별매",
+      "warranty": "정상 사용의 하드웨어 1년 무상 입고 A/S",
+      "source": "https://www.nexpc.co.kr/renewal/goods_main/detail.php?gid=3711492"
+    },
+    "comparisonStatus": "GPU·RAM·SSD 정확한 모델과 같은 조건의 당일 별도 구매비·보증을 확인한 뒤 가격 점수를 계산합니다.",
+    "verdict": "250KF Plus는 P코어 6개와 E코어 12개를 갖추고 있어요. 내장그래픽이 없어 영상 출력에는 외장 카드가 필요합니다. 기본 16GB RAM의 장수와 SSD 모델, Windows·램 증설 비용을 함께 확인하세요."
+  },
+  {
+    "productId": "reviewed-fullpc-himart-0069709665",
+    "condition": "롯데하이마트 PLX-ASSONG_1046(32G) 기본 구성 · 수량 1대",
+    "checkedOn": "2026-12-12",
+    "sellerUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069709665",
+    "partsUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069709665",
+    "gpuSource": "https://www.gigabyte.com/us/Graphics-Card/GV-R9060XTGAMING-OC-16GD/sp",
+    "parts": {
+      "cpu": "AMD Ryzen 5 7500X3D",
+      "gpu": "GIGABYTE Radeon RX 9060 XT Gaming OC 16GB",
+      "board": "MSI PRO B650M-B",
+      "ram": "GeIL PRISTINE V DDR5-5600 CL46 32GB (16GB × 2)",
+      "storage": "KIOXIA EXCERIA PLUS G4 M.2 NVMe 1TB",
+      "psu": "잘만 MegaMax 700W (출고 버전 판매처 확인)",
+      "cooler": "잘만 CNPS9X OPTIMA2 RGB",
+      "case": "darkFlash DS500 RGB 블랙"
+    },
+    "tested": {
+      "board": {
+        "results": [
+          false,
+          false,
+          true
+        ],
+        "fact": "램 슬롯 2개, Gen4 M.2 한 개, 2.5GbE입니다. 기본 램 두 장과 SSD로 확장 슬롯이 찹니다.",
+        "url": "https://storage-asset.msi.com/datasheet/mb/kr/PRO-B650M-B.pdf"
+      },
+      "ram": {
+        "results": [
+          true,
+          true,
+          false
+        ],
+        "fact": "DDR5-5600 CL46 16GB 모듈 두 장입니다.",
+        "url": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069709665"
+      },
+      "storage": {
+        "results": [
+          true,
+          true
+        ],
+        "fact": "1TB TLC·HMB, 제품 규격은 PCIe 5.0 x4입니다. 이 완본체 보드의 M.2는 PCIe 4.0 x4로 동작합니다.",
+        "url": "https://kr.kioxia.com/ko-kr/personal/ssd/exceria-plus-g4-nvme-ssd.html"
+      },
+      "psu": {
+        "results": [
+          true,
+          null,
+          null
+        ],
+        "fact": "판매처 표기 정격 700W입니다. GIGABYTE의 해당 그래픽카드 권장은 450W이고, ATX 세부 버전과 효율 등급은 확인이 필요합니다.",
+        "url": "https://www.gigabyte.com/us/Graphics-Card/GV-R9060XTGAMING-OC-16GD/sp"
+      },
+      "cooler": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "AM5 지원, 히트파이프 4개와 120mm 팬 한 개를 쓰는 높이 155mm 싱글 타워입니다.",
+        "url": "https://www.zalman.com/EN/Product/ProductDetail.do?productSeq=1595"
+      },
+      "case": {
+        "results": [
+          true,
+          false
+        ],
+        "fact": "DS500 RGB 블랙의 국내 단품 기준은 후면 1개와 내부 측면 2개 팬입니다. 전면은 강화유리입니다.",
+        "url": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1225457&opt_chk=Y"
+      }
+    },
+    "notes": [
+      "현재 기본 부품표는 GIGABYTE Gaming OC 16GB입니다. 판매 페이지의 이전 이미지·검색 표기와 달라 주문 전 구성표를 다시 확인하세요.",
+      "메모리 슬롯 두 개와 M.2 슬롯 한 개가 기본 구성으로 찹니다. 증설하려면 램 교체나 SATA 저장장치를 고려하세요.",
+      "SSD 자체는 PCIe 5.0 모델이며 이 보드에서 PCIe 4.0 속도로 사용합니다. MegaMax 700W의 출고 모델 코드는 주문 전 확인하세요."
+    ],
+    "priceOption": "PLX-ASSONG_1046(32G) · GeIL PRISTINE V DDR5-5600 CL46 32GB (16GB × 2) · KIOXIA EXCERIA PLUS G4 M.2 NVMe 1TB · Windows 미포함",
+    "purchaseTerms": {
+      "os": "Windows 미포함",
+      "warranty": "구매일 기준 1년 출장 A/S 안내",
+      "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069709665"
+    },
+    "comparisonStatus": "출고 파워 버전과 동일 부품 8종의 당일 개별 배송비·조립·출장 보증 비용 확인 후 가격 점수를 계산합니다.",
+    "verdict": "32GB 두 장과 TLC SSD는 장점이에요. M.2 한 개와 RAM 두 슬롯이 차 있어 증설 비용, Windows 비용, 출고 파워 모델을 함께 비교하세요.",
+    "quantities": {
+      "ram": 2
+    }
   }
 ]

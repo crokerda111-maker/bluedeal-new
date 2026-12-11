@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-09",
+  "checkedOn": "2026-12-12",
   "parts": [
     {
       "slot": "storage",
@@ -7007,6 +7007,61 @@
         ]
       },
       "attention": "장시간 작업 소음은 팬 설정과 펌프 속도에 따라 달라집니다."
+    },
+    {
+      "slot": "psu",
+      "names": [
+        "AONE 시그니처 850W 80PLUS Gold 풀모듈러 ATX 3.1 블랙"
+      ],
+      "facts": {
+        "전원·모듈러": [
+          "850W · 80 PLUS Gold · ATX 3.1 · 풀모듈러.",
+          "https://aoneint77.cafe24.com/product/list.html?cate_no=61"
+        ],
+        "부하 소음": [
+          "퀘이사존의 850W 제품 실측에서는 50% 부하보다 100% 부하에서 팬 소음이 컸습니다.",
+          "https://quasarzone.com/perf/power/detail/5199"
+        ]
+      },
+      "attention": "높은 부하를 오래 유지하는 작업은 정격과 부하별 실측을 함께 보세요. 완본체 판매처의 보증 범위는 단품 보증과 다릅니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "MAXSUN e스포츠 B850M WIFI ICE"
+      ],
+      "facts": {
+        "전원부": [
+          "제조사 표기 6+2+1페이즈, 50A Dr.MOS입니다.",
+          "https://www.maxsun.com.cn/2025/0106/6371.html"
+        ],
+        "램·저장장치": [
+          "DDR5 두 슬롯, NVMe M.2 Gen5와 Gen4 각 한 개입니다.",
+          "https://www.maxsun.com.cn/2025/0106/6371.html"
+        ],
+        "네트워크": [
+          "1GbE와 Wi-Fi 6을 지원합니다.",
+          "https://www.maxsun.com.cn/2025/0106/6371.html"
+        ]
+      },
+      "attention": "램 증설을 계획한다면 기본 16GB의 모듈 장수를 확인하세요. 유선 2.5GbE가 필요한 환경에서는 별도 어댑터가 필요합니다."
+    },
+    {
+      "slot": "board",
+      "names": [
+        "MSI PRO B860M-A WIFI"
+      ],
+      "facts": {
+        "램·저장장치": [
+          "DDR5 슬롯 4개, NVMe M.2 3개. 세 번째는 PCIe 4.0 x2입니다.",
+          "https://www.msi.com/Motherboard/PRO-B860M-A-WIFI/Specification"
+        ],
+        "네트워크": [
+          "유선 5GbE와 Wi-Fi 7을 지원합니다.",
+          "https://www.msi.com/Motherboard/PRO-B860M-A-WIFI/Specification"
+        ]
+      },
+      "attention": "250KF Plus에는 내장그래픽이 없어 케이스 뒤 영상 케이블을 그래픽카드에 연결하세요."
     }
   ]
 }

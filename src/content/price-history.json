@@ -12650,6 +12650,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-fullpc-himart-0069709665-offer",
+      "checkedAt": "2026-12-12T07:14:13+09:00",
+      "price": 2311000,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-fullpc-lotteon-lo2782542885-offer",
       "checkedAt": "2026-11-21T08:37:34.940000Z",
       "price": 2040000,
@@ -12695,6 +12701,18 @@
       "offerId": "reviewed-fullpc-nexpc-3711129-offer",
       "checkedAt": "2026-12-12T03:17:24+09:00",
       "price": 2979000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-nexpc-3711492-offer",
+      "checkedAt": "2026-12-12T07:14:15+09:00",
+      "price": 2419000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-nexpc-3711512-offer",
+      "checkedAt": "2026-12-12T07:14:12+09:00",
+      "price": 2429000,
       "shippingFee": 0
     },
     {
