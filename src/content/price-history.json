@@ -1292,6 +1292,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000002168",
+      "checkedAt": "2026-12-11T09:00:18+09:00",
+      "price": 45900,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000002170",
       "checkedAt": "2026-11-22T03:17:33.565045Z",
       "price": 39900,
@@ -3028,6 +3034,12 @@
     {
       "offerId": "retail-seorin-1000006831",
       "checkedAt": "2026-12-10T08:53:18.026149+00:00",
+      "price": 109000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006831",
+      "checkedAt": "2026-12-11T09:00:15+09:00",
       "price": 109000,
       "shippingFee": 2500
     },
@@ -9998,6 +10010,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000009113",
+      "checkedAt": "2026-12-11T09:00:12+09:00",
+      "price": 245000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-1stplayer-wa7-k-rgb-black-retailer-compuzone-1377849",
       "checkedAt": "2026-11-21T08:17:52.508000Z",
       "price": 39000,
@@ -11246,6 +11264,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-fullpc-himart-0062356942-offer",
+      "checkedAt": "2026-12-11T09:00:37+09:00",
+      "price": 3451000,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-fullpc-himart-0063646809-offer",
       "checkedAt": "2026-12-07T23:18:04+09:00",
       "price": 1744340,
@@ -11278,6 +11302,12 @@
     {
       "offerId": "reviewed-fullpc-himart-0065021939-offer",
       "checkedAt": "2026-12-10T19:15:24+09:00",
+      "price": 3322000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-fullpc-himart-0065021939-offer",
+      "checkedAt": "2026-12-11T09:00:40+09:00",
       "price": 3322000,
       "shippingFee": 0
     },

@@ -1910,5 +1910,230 @@
     "availabilityCheckedAt": "2026-12-09T09:00:13+09:00",
     "availability": "out-of-stock",
     "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000008771"
+  },
+  {
+    "slot": "gpu",
+    "model": "ASRock Radeon RX 9070 XT Challenger D6 16GB",
+    "quantity": 1,
+    "price": 1623930,
+    "shipping": 3000,
+    "checkedAt": "2026-12-11T09:00:22+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:22+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0063253705",
+    "orderBenefits": {
+      "instantPrice": 1607690,
+      "instantApplied": true,
+      "instantStartsOn": "2026-11-30",
+      "instantEndsOn": "2026-12-31",
+      "instantNote": "일반 구매 요약에 16,240원 즉시할인이 자동 반영됩니다.",
+      "cardPrice": 1446920,
+      "cardNote": "주문 단계에서 삼성·롯데 대상 카드로 직접 결제해 즉시할인을 선택한 표시가입니다. 대상 카드 및 할인 한도를 확인하세요."
+    }
+  },
+  {
+    "slot": "board",
+    "model": "ASUS B850M MAX GAMING WIFI",
+    "quantity": 1,
+    "price": 185000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-11T09:00:06+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:06+09:00",
+    "availability": "in-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1309696"
+  },
+  {
+    "slot": "ram",
+    "model": "GeIL PRISTINE V DDR5-5600 CL46 32GB (16GB × 2)",
+    "quantity": 2,
+    "price": 337000,
+    "shipping": 0,
+    "checkedAt": "2026-12-11T09:00:06+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:06+09:00",
+    "availability": "in-stock",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000004850"
+  },
+  {
+    "slot": "storage",
+    "model": "KIOXIA EXCERIA PLUS G4 M.2 NVMe 1TB",
+    "quantity": 1,
+    "price": 289000,
+    "shipping": 0,
+    "checkedAt": "2026-12-11T09:00:09+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:09+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0057512163"
+  },
+  {
+    "slot": "psu",
+    "model": "ZALMAN GigaMax III 850W 80 PLUS Bronze",
+    "quantity": 1,
+    "price": 100000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-11T09:00:13+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:13+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0056183410",
+    "orderBenefits": {
+      "instantPrice": 99000,
+      "instantApplied": true,
+      "instantStartsOn": "2026-11-30",
+      "instantEndsOn": "2026-12-31",
+      "instantNote": "일반 구매 요약에 1,000원 즉시할인이 자동 반영됩니다.",
+      "cardPrice": 89100,
+      "cardNote": "주문 단계에서 삼성·롯데 대상 카드로 직접 결제해 즉시할인을 선택한 표시가입니다. 대상 카드 및 할인 한도를 확인하세요."
+    }
+  },
+  {
+    "slot": "cooler",
+    "model": "ZALMAN CNPS15X BP ARGB (블랙)",
+    "quantity": 1,
+    "price": 49900,
+    "shipping": 0,
+    "checkedAt": "2026-12-11T09:00:15+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:15+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069029808"
+  },
+  {
+    "slot": "case",
+    "model": "darkFlash DS500 RGB (블랙)",
+    "quantity": 1,
+    "price": 44000,
+    "shipping": 0,
+    "checkedAt": "2026-12-11T09:00:18+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:18+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0048683339"
+  },
+  {
+    "slot": "gpu",
+    "model": "ASUS PRIME GeForce RTX 5070 OC D7 12GB",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-12-11T09:00:25+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:25+09:00",
+    "availability": "out-of-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0049400953"
+  },
+  {
+    "slot": "gpu",
+    "model": "ASUS PRIME GeForce RTX 5070 OC D7 12GB",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-12-11T09:00:09+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:09+09:00",
+    "availability": "out-of-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1219651"
+  },
+  {
+    "slot": "board",
+    "model": "ASUS PRIME B650EM-A",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-12-11T09:00:27+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:27+09:00",
+    "availability": "out-of-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0064999754"
+  },
+  {
+    "slot": "board",
+    "model": "ASUS PRIME B650EM-A",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-12-11T09:00:12+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:12+09:00",
+    "availability": "out-of-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1303883"
+  },
+  {
+    "slot": "storage",
+    "model": "KIOXIA EXCERIA PLUS G4 M.2 NVMe 2TB",
+    "quantity": 1,
+    "price": 429000,
+    "shipping": 0,
+    "checkedAt": "2026-12-11T09:00:31+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:31+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0073774681"
+  },
+  {
+    "slot": "psu",
+    "model": "ZALMAN GigaMax III 750W 80 PLUS Bronze",
+    "quantity": 1,
+    "price": 85000,
+    "shipping": 3000,
+    "checkedAt": "2026-12-11T09:00:34+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:34+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0052343282",
+    "orderBenefits": {
+      "instantPrice": 84150,
+      "instantApplied": true,
+      "instantStartsOn": "2026-11-30",
+      "instantEndsOn": "2026-12-31",
+      "instantNote": "일반 구매 요약에 850원 즉시할인이 자동 반영됩니다.",
+      "cardPrice": 75730,
+      "cardNote": "주문 단계에서 삼성·롯데 대상 카드로 직접 결제해 즉시할인을 선택한 표시가입니다. 대상 카드 및 할인 한도를 확인하세요."
+    }
+  },
+  {
+    "slot": "cooler",
+    "model": "ZALMAN ALPHA2 V2 A36 (블랙)",
+    "quantity": 1,
+    "price": null,
+    "shipping": null,
+    "checkedAt": "2026-12-11T09:00:15+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:15+09:00",
+    "availability": "out-of-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1306398"
+  },
+  {
+    "slot": "ram",
+    "model": "Apacer DDR5-5600 CL46 32GB (16GB × 2)",
+    "quantity": 2,
+    "price": 360000,
+    "shipping": 0,
+    "checkedAt": "2026-12-11T09:00:09+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:09+09:00",
+    "availability": "in-stock",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000007941"
+  },
+  {
+    "slot": "storage",
+    "model": "AGI AI828G4L M.2 NVMe 1TB",
+    "quantity": 1,
+    "price": 245000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-11T09:00:12+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:12+09:00",
+    "availability": "in-stock",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000009113"
+  },
+  {
+    "slot": "case",
+    "model": "LIAN LI LANCOOL 207 블랙",
+    "quantity": 1,
+    "price": 109000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-11T09:00:15+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:15+09:00",
+    "availability": "in-stock",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000006831"
+  },
+  {
+    "slot": "cooler",
+    "model": "Thermalright Peerless Assassin 120 SE ARGB 서린",
+    "quantity": 1,
+    "price": 45900,
+    "shipping": 2500,
+    "checkedAt": "2026-12-11T09:00:18+09:00",
+    "availabilityCheckedAt": "2026-12-11T09:00:18+09:00",
+    "availability": "in-stock",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000002168"
   }
 ]
