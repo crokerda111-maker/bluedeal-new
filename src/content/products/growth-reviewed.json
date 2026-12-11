@@ -10103,6 +10103,444 @@
           "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
         }
       ]
+    },
+    {
+      "id": "maker-thermalright-cooler-c2fee3f0d5577fe1",
+      "expectedName": "Peerless Assassin 140 Digital WHITE",
+      "checkedOn": "2026-12-11",
+      "headline": "Peerless Assassin 140 Digital 화이트 · 120mm와 140mm 팬 구성",
+      "advantage": "120mm 팬과 140mm 팬을 조합한 듀얼 타워입니다. 상단 디지털 표시부의 연결은 메인보드 내부 USB 9핀을 사용합니다.",
+      "caution": "방열판 표기 높이는 165mm입니다. 전면 팬을 높여 장착해야 하는 메모리를 쓰면 케이스 안쪽 실제 여유를 함께 확인하세요.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "듀얼 타워",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판 높이",
+          "value": "165mm",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "heatsinkDimensions",
+          "label": "방열판 크기",
+          "value": "140 × 132 × 165mm",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 6개",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "coldPlate",
+          "label": "베이스",
+          "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "digitalConnector",
+          "label": "디지털 표시부 연결",
+          "value": "메인보드 내부 USB 9핀",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-C12CW-X28 V2 120mm · TL-D14CW 140mm",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "120mm 최대 1,850RPM·82CFM / 140mm 최대 1,500RPM·77.8CFM",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "120mm 29.6dBA / 140mm 25.6dBA · 시스템 실측과 별도",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬 연결",
+          "value": "두 팬 모두 4핀 PWM",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "cpuSocket",
+          "label": "지원 소켓",
+          "value": "Intel LGA115x·1200·1700·1851·2011·2066 / AMD AM4·AM5",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
+        },
+        {
+          "key": "manufacturerWarrantyPolicy",
+          "label": "제조사 제품군 보증 안내",
+          "value": "Peerless Assassin 제품군 3~6년 제한 보증. 국내 적용 기간은 서린 판매 조건 확인",
+          "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-f9e3ebbfd1b8975f",
+      "expectedName": "Peerless Assassin 140 Digital BLACK",
+      "checkedOn": "2026-12-11",
+      "headline": "Peerless Assassin 140 Digital 블랙 · 120mm와 140mm 팬 구성",
+      "advantage": "120mm 팬과 140mm 팬을 조합한 듀얼 타워입니다. 상단 디지털 표시부의 연결은 메인보드 내부 USB 9핀을 사용합니다.",
+      "caution": "방열판 표기 높이는 165mm입니다. 전면 팬을 높여 장착해야 하는 메모리를 쓰면 케이스 안쪽 실제 여유를 함께 확인하세요.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "듀얼 타워",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판 높이",
+          "value": "165mm",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "heatsinkDimensions",
+          "label": "방열판 크기",
+          "value": "140 × 132 × 165mm",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 6개",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "coldPlate",
+          "label": "베이스",
+          "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "digitalConnector",
+          "label": "디지털 표시부 연결",
+          "value": "메인보드 내부 USB 9핀",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-C12C-X28 V2 120mm · TL-D14CB 140mm",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "120mm 최대 1,850RPM·82CFM / 140mm 최대 1,500RPM·77.8CFM",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "120mm 29.6dBA / 140mm 25.6dBA · 시스템 실측과 별도",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬 연결",
+          "value": "두 팬 모두 4핀 PWM",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "cpuSocket",
+          "label": "지원 소켓",
+          "value": "Intel LGA115x·1200·1700·1851·2011·2066 / AMD AM4·AM5",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-black/"
+        },
+        {
+          "key": "manufacturerWarrantyPolicy",
+          "label": "제조사 제품군 보증 안내",
+          "value": "Peerless Assassin 제품군 3~6년 제한 보증. 국내 적용 기간은 서린 판매 조건 확인",
+          "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-d2bb22a0bcf2cd07",
+      "expectedName": "Peerless Assassin 120 Digital ARGB WHITE",
+      "checkedOn": "2026-12-11",
+      "headline": "Peerless Assassin 120 Digital ARGB 화이트 · 디지털 표시와 조명",
+      "advantage": "듀얼 타워에 6mm 히트파이프 6개와 28mm 두께의 120mm 팬을 사용합니다. 디지털 표시와 ARGB 조명은 각기 다른 헤더를 사용합니다.",
+      "caution": "팬을 뺀 방열판이 162mm입니다. 높은 메모리를 쓰면 전면 팬 장착 위치와 조립 후 전체 높이를 확인하세요.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "듀얼 타워",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판 높이",
+          "value": "162mm · 팬 제외",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 6개",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
+        },
+        {
+          "key": "coldPlate",
+          "label": "베이스",
+          "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
+        },
+        {
+          "key": "digitalConnector",
+          "label": "디지털 표시부 연결",
+          "value": "메인보드 내부 USB 9핀",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-C12CW-X28-S V2 · 120 × 120 × 28mm",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "최대 1,850RPM·88.89CFM·2.21mmH₂O",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "25.6dBA · 시스템 실측과 별도",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬·조명 연결",
+          "value": "4핀 PWM · 5V 3핀 ARGB",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
+        },
+        {
+          "key": "cpuSocket",
+          "label": "지원 소켓",
+          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
+        },
+        {
+          "key": "manufacturerWarrantyPolicy",
+          "label": "제조사 제품군 보증 안내",
+          "value": "Peerless Assassin 제품군 3~6년 제한 보증. 국내 적용 기간은 서린 판매 조건 확인",
+          "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-d5c4f67a138cbcbc",
+      "expectedName": "Peerless Assassin 120 SE WHITE ARGB",
+      "checkedOn": "2026-12-11",
+      "headline": "Peerless Assassin 120 SE 화이트 ARGB · 155mm 듀얼 타워",
+      "advantage": "155mm 듀얼 타워에 6mm 히트파이프 6개를 적용했습니다. 흰색 PWM 팬의 조명은 5V ARGB 헤더로 연결합니다.",
+      "caution": "화이트 ARGB의 팬 모델을 일반형이나 다른 리비전과 구분하세요. 램 방열판 때문에 전면 팬을 올리면 케이스에 추가 높이가 필요합니다.",
+      "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "듀얼 타워",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판 높이",
+          "value": "155mm",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 6개",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-C12CW-S · 120 × 120 × 25mm",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "최대 1,550RPM·66.17CFM·1.53mmH₂O",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "25.6dBA · 시스템 실측과 별도",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬·조명 연결",
+          "value": "4핀 PWM · 5V 3핀 ARGB",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
+        },
+        {
+          "key": "cpuSocket",
+          "label": "지원 소켓",
+          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
+        },
+        {
+          "key": "manufacturerWarrantyPolicy",
+          "label": "제조사 제품군 보증 안내",
+          "value": "Peerless Assassin 제품군 3~6년 제한 보증. 국내 적용 기간은 서린 판매 조건 확인",
+          "source": "https://www.thermalright.com/warranty/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-ecb2c5cd363bd77c",
+      "expectedName": "AXP90-X53 BLACK",
+      "checkedOn": "2026-12-11",
+      "headline": "AXP90-X53 블랙 · 소형 케이스용 53mm 하향식 공랭",
+      "advantage": "38mm 방열판과 15mm 두께의 92mm 팬을 조합한 하향식 쿨러입니다. 세로 공간이 좁은 Mini-ITX 케이스에서 장착 여부를 비교하기 쉽습니다.",
+      "caution": "블랙 모델과 Full Black은 제품 구성을 구분하세요. 케이스 옆판과 팬 사이 여유, 메모리와 메인보드 방열판 간격을 공식 도면으로 확인하세요.",
+      "source": "https://www.thermalright.com/product/axp90-x53-black/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "로우프로파일 하향식",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판과 팬 높이",
+          "value": "방열판 38mm · 팬 15mm",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 4개",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "coldPlate",
+          "label": "베이스",
+          "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-9015B · 92 × 92 × 15mm",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "최대 2,700RPM·42.58CFM·1.33mmH₂O",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "22.4dBA · 시스템 실측과 별도",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬 연결",
+          "value": "4핀 PWM",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "cpuSocket",
+          "label": "지원 소켓",
+          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-ee763a42d50fbbe9",
+      "expectedName": "Assassin King 120 MINI V2",
+      "checkedOn": "2026-12-11",
+      "headline": "Assassin King 120 MINI V2 · 135mm 싱글 타워",
+      "advantage": "135mm 방열판에 6mm 히트파이프 5개와 120mm 팬을 사용합니다. 150mm를 넘는 타워가 들어가기 어려운 케이스에서 장착을 검토할 만합니다.",
+      "caution": "케이스 쿨러 높이와 RAM 위쪽 여유를 도면으로 확인하세요. CPU 부하에서의 소음은 팬 제품 사양과 구분해야 합니다.",
+      "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "싱글 타워",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판 높이",
+          "value": "135mm",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 5개",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "coldPlate",
+          "label": "베이스",
+          "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-D12B · 120 × 120 × 25mm",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "최대 1,500RPM·64.87CFM·1.53mmH₂O",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "25.6dBA · 시스템 실측과 별도",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬 연결",
+          "value": "4핀 PWM",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "cpuSocket",
+          "label": "지원 소켓",
+          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        }
+      ]
     }
   ]
 }
