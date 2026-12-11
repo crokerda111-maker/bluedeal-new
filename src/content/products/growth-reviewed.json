@@ -1414,74 +1414,6 @@
       ]
     },
     {
-      "id": "curated-biwin-dw100-rgb-white-6000-cl28-48gb",
-      "expectedName": "BIWIN DW100 RGB 화이트 DDR5-6000 CL28 48GB(24GB×2)",
-      "checkedOn": "2026-12-03",
-      "headline": "화이트 RGB 방열판을 쓴 DDR5-6000 CL28 48GB 키트예요. 24GB 모듈 두 장으로 구성됩니다.",
-      "advantage": "32GB가 부족한 편집·개발 작업에 48GB를 확보하면서 보드의 DIMM 슬롯 두 개만 사용해요. 제조사 화이트 사양의 표준 프로필은 CL28-36-36-72, 1.40V입니다.",
-      "caution": "6000 MT/s는 메모리 프로필 적용값이에요. CPU와 보드의 QVL, BIOS, 높이 50.24mm 방열판과 공랭 쿨러 간섭을 확인하세요. 국내 판매분의 실제 품번을 본 뒤 제조사 문서에 나온 랭크·다이와 대조하세요.",
-      "source": "https://cn.biwintech.com/wp-content/uploads/2025/02/BLACK-OPAL%E9%BB%91%E8%80%80%E7%B3%BB%E5%88%97-DW100%E5%86%85%E5%AD%98%E8%A7%84%E6%A0%BC%E4%B9%A6-RGB%E7%89%88%E6%9C%AC.pdf#page=3",
-      "facts": [
-        {
-          "key": "memory",
-          "value": "DDR5",
-          "label": "메모리 규격"
-        },
-        {
-          "key": "capacity",
-          "value": "48",
-          "label": "키트 총용량(GB)"
-        },
-        {
-          "key": "modules",
-          "value": "2",
-          "label": "모듈 수"
-        },
-        {
-          "key": "speed",
-          "value": "6000",
-          "label": "메모리 속도(MT/s)"
-        },
-        {
-          "key": "latency",
-          "value": "28",
-          "label": "CAS 지연(CL)"
-        },
-        {
-          "key": "color",
-          "value": "화이트",
-          "label": "색상"
-        },
-        {
-          "key": "warrantyYears",
-          "value": "제한적 평생 보증",
-          "label": "제조사 제한적 보증 표기",
-          "source": "https://www.biwintech.com/product/black-opal-dw100-ddr5-rgb-memory/"
-        },
-        {
-          "key": "timing",
-          "value": "CL28-36-36-72",
-          "label": "메모리 타이밍"
-        },
-        {
-          "key": "profileVoltage",
-          "value": "1.40 V",
-          "label": "프로필 전압"
-        },
-        {
-          "key": "memoryProfile",
-          "value": "Intel XMP 3.0 / AMD EXPO",
-          "label": "메모리 프로필"
-        },
-        {
-          "key": "moduleHeight",
-          "value": "50.24 mm",
-          "label": "모듈 높이",
-          "source": "https://www.biwintech.com/product/black-opal-dw100-ddr5-rgb-memory/"
-        }
-      ]
-    },
-    {
       "id": "reviewed-biwin-origin-code-vortex-rgb-6000-cl26-192gb",
       "expectedName": "BIWIN Origin Code VORTEX RGB DDR5-6000 CL26 192GB(48GB×4)",
       "checkedOn": "2026-12-03",
@@ -1615,52 +1547,6 @@
           "key": "spdVoltage",
           "value": "1.10 V",
           "label": "SPD 기본 전압"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000000877",
-      "expectedName": "프렉탈디자인 Define 7 Compact 블랙",
-      "checkedOn": "2026-12-03",
-      "headline": "전면 패널 측면으로 공기를 들이는 컴팩트 ATX 케이스예요. 전면 140mm와 후면 120mm 팬이 기본입니다.",
-      "advantage": "기본 팬 두 개와 전면·상단·하단 먼지 필터를 갖췄어요. 최대 169mm 공랭 쿨러를 지원합니다.",
-      "caution": "전면 팬이 장착된 상태에서 그래픽카드는 최대 341mm입니다. 전면 라디에이터를 달 때는 여유 길이를 다시 계산하고, 전면 흡기구를 가구로 가리지 않도록 공간을 남겨 두세요.",
-      "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/9469a1a218e61563c36ec487d1401fc21f583103.pdf",
-      "facts": [
-        {
-          "key": "includedFans",
-          "value": "2",
-          "label": "기본 팬 수"
-        },
-        {
-          "key": "fanPlacement",
-          "value": "전면 140mm 1개 · 후면 120mm 1개",
-          "label": "기본 팬 구성"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "169",
-          "label": "최대 CPU 쿨러 높이(mm)"
-        },
-        {
-          "key": "meshIntake",
-          "value": "없음",
-          "label": "전면 풀메시 흡기"
-        },
-        {
-          "key": "radiatorCompatibility",
-          "value": "전면 최대 360 mm · 상단 최대 240 mm",
-          "label": "라디에이터 장착"
-        },
-        {
-          "key": "filters",
-          "value": "전면 · 상단 · 하단",
-          "label": "먼지 필터"
-        },
-        {
-          "key": "warrantyYears",
-          "value": "2",
-          "label": "제조사 보증 (년)"
         }
       ]
     },
@@ -1913,47 +1799,6 @@
           "value": "1년",
           "label": "제조사 표기 보증 기간",
           "source": "https://lian-li.com/product/lancool-207/"
-        }
-      ]
-    },
-    {
-      "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer",
-      "expectedName": "1STPlayer 와칠 WA7-K RGB 블랙",
-      "checkedOn": "2026-12-04",
-      "headline": "기본 팬 4개가 제공되는 WA7-K 블랙 국내 RGB 구성",
-      "advantage": "전면 140mm 팬 3개와 후면 120mm 팬 1개를 기본으로 쓰는 구성입니다. 제조사는 CPU 공랭 쿨러 높이 170mm까지 지원한다고 안내합니다.",
-      "caution": "그래픽카드 길이 한도는 310mm이며 상단 수랭 라디에이터는 240mm까지 지원합니다. 해외 유통판에는 팬이 빠진 별도 품번도 있습니다.",
-      "source": "https://1stplayer.com/product/pc-case-wa7-k/",
-      "facts": [
-        {
-          "key": "includedFans",
-          "value": "4개",
-          "label": "기본 팬 수",
-          "source": "https://www.maxelite.co.kr/goods/list.php?M2_IDX=30564"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "170mm",
-          "label": "최대 CPU 쿨러 높이",
-          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
-        },
-        {
-          "key": "gpuLength",
-          "value": "310mm",
-          "label": "최대 그래픽카드 길이",
-          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
-        },
-        {
-          "key": "radiatorTop",
-          "value": "240mm",
-          "label": "상단 라디에이터 한도",
-          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
-        },
-        {
-          "key": "boardSize",
-          "value": "ATX / Micro-ATX / Mini-ITX",
-          "label": "메인보드 규격",
-          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
         }
       ]
     },
@@ -4778,62 +4623,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000002588",
-      "expectedName": "써멀라이트 AXP120-X67 ARGB 서린 (화이트)",
-      "checkedOn": "2026-12-06",
-      "headline": "120mm 저상형 팬과 6mm 히트파이프 6개를 사용하는 화이트 ARGB 공랭 쿨러입니다.",
-      "advantage": "슬림형 120mm PWM 팬과 하향 송풍 구조를 사용합니다. 제조사 지원 목록에 AM5·LGA1851이 포함됩니다.",
-      "caution": "ITX 조립 전 케이스의 쿨러 높이 제한, RAM 방열판 높이와 보드 전원부 간섭을 확인하세요. 조명에는 5V 3핀 ARGB 단자를 사용합니다.",
-      "source": "https://www.thermalright.com/product/axp120-x67-white-argb/",
-      "facts": [
-        {
-          "key": "heatpipes",
-          "value": "6개",
-          "label": "히트파이프 수"
-        },
-        {
-          "key": "heatpipeDiameter",
-          "value": "6 mm",
-          "label": "히트파이프 지름"
-        },
-        {
-          "key": "heatsinkSize",
-          "value": "123.5 × 120 × 52 mm",
-          "label": "방열판 크기"
-        },
-        {
-          "key": "fanModel",
-          "value": "TL-C12015W-S",
-          "label": "기본 팬 모델"
-        },
-        {
-          "key": "fanSize",
-          "value": "120 × 120 × 15 mm",
-          "label": "팬 크기"
-        },
-        {
-          "key": "fanSpeed",
-          "value": "최대 1,800 RPM ±10%",
-          "label": "팬 속도"
-        },
-        {
-          "key": "fanNoise",
-          "value": "26.1 dBA",
-          "label": "제조사 표기 팬 소음"
-        },
-        {
-          "key": "fanConnector",
-          "value": "4핀 PWM, 5V 3핀 ARGB",
-          "label": "팬·조명 연결"
-        },
-        {
-          "key": "socketSupport",
-          "value": "AMD AM4·AM5 / Intel LGA115x·1200·1700·1851·2011(-3)·2066",
-          "label": "제조사 표기 지원 소켓"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000003726",
       "expectedName": "프렉탈디자인 North TG Clear Tint 초크 화이트",
       "checkedOn": "2026-12-06",
@@ -6913,184 +6702,6 @@
           "label": "제조사 화면 제한 보증",
           "value": "2년",
           "source": "https://www.tcomastech.com/warranty-policy.html"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000001682",
-      "expectedName": "써멀라이트 AXP90-X47 서린 (그레이)",
-      "checkedOn": "2026-12-08",
-      "headline": "팬 포함 높이 47mm인 AXP90-X47 그레이 상향식 공랭",
-      "advantage": "92mm PWM 팬과 히트파이프 4개를 갖춘 구조로, 높이 제한이 있는 소형 케이스를 비교할 때 참고하기 좋습니다.",
-      "caution": "케이스가 47mm보다 높은 쿨러 장착 여유를 제공하는지 확인하세요. 메모리·전원부 방열판 간섭과 구매 옵션에 포함된 소켓 브래킷은 실제 부품 조합에 따라 확인이 필요합니다.",
-      "source": "https://www.thermalright.com/product/axp90-x47/",
-      "facts": [
-        {
-          "key": "coolerType",
-          "label": "냉각 방식",
-          "value": "상향식 공랭",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "팬 포함 높이",
-          "value": "47 mm",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "heatsinkHeight",
-          "label": "방열판 높이",
-          "value": "32 mm",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "includedFans",
-          "label": "기본 팬 수",
-          "value": "1개",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "fanModel",
-          "label": "기본 팬 모델",
-          "value": "TL-9015",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "fanSize",
-          "label": "기본 팬 크기·두께",
-          "value": "92 mm · 두께 15 mm",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "heatpipes",
-          "label": "히트파이프",
-          "value": "직경 6 mm × 4개",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "pwm",
-          "label": "속도 제어",
-          "value": "4핀 PWM",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "bearing",
-          "label": "베어링",
-          "value": "유압 베어링",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "fanSpeed",
-          "label": "제조사 최대 팬 회전수",
-          "value": "2,700 RPM",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "ratedFanNoise",
-          "label": "제조사 표기 팬 소음",
-          "value": "22.4 dBA",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "staticPressure",
-          "label": "제조사 최대 정압",
-          "value": "1.33 mmH₂O",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        },
-        {
-          "key": "coolerSocket",
-          "label": "제조사 소켓 지원",
-          "value": "LGA115x · LGA1200 · LGA1700 · LGA1851 · AM4 · AM5",
-          "source": "https://www.thermalright.com/product/axp90-x47/"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000001685",
-      "expectedName": "써멀라이트 AXP90-X53 서린 (그레이)",
-      "checkedOn": "2026-12-08",
-      "headline": "팬 포함 높이 53mm인 AXP90-X53 그레이 상향식 공랭",
-      "advantage": "92mm PWM 팬과 히트파이프 4개를 갖춘 구조로, 높이 제한이 있는 소형 케이스를 비교할 때 참고하기 좋습니다.",
-      "caution": "케이스가 53mm보다 높은 쿨러 장착 여유를 제공하는지 확인하세요. 메모리·전원부 방열판 간섭과 구매 옵션에 포함된 소켓 브래킷은 실제 부품 조합에 따라 확인이 필요합니다.",
-      "source": "https://www.thermalright.com/product/axp90-x53/",
-      "facts": [
-        {
-          "key": "coolerType",
-          "label": "냉각 방식",
-          "value": "상향식 공랭",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "팬 포함 높이",
-          "value": "53 mm",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "heatsinkHeight",
-          "label": "방열판 높이",
-          "value": "38 mm",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "includedFans",
-          "label": "기본 팬 수",
-          "value": "1개",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "fanModel",
-          "label": "기본 팬 모델",
-          "value": "TL-9015",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "fanSize",
-          "label": "기본 팬 크기·두께",
-          "value": "92 mm · 두께 15 mm",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "heatpipes",
-          "label": "히트파이프",
-          "value": "직경 6 mm × 4개",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "pwm",
-          "label": "속도 제어",
-          "value": "4핀 PWM",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "bearing",
-          "label": "베어링",
-          "value": "유압 베어링",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "fanSpeed",
-          "label": "제조사 최대 팬 회전수",
-          "value": "2,700 RPM",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "ratedFanNoise",
-          "label": "제조사 표기 팬 소음",
-          "value": "22.4 dBA",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "staticPressure",
-          "label": "제조사 최대 정압",
-          "value": "1.33 mmH₂O",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
-        },
-        {
-          "key": "coolerSocket",
-          "label": "제조사 소켓 지원",
-          "value": "LGA115x · LGA1200 · LGA1700 · LGA1851 · AM4 · AM5",
-          "source": "https://www.thermalright.com/product/axp90-x53/"
         }
       ]
     },
@@ -11002,6 +10613,507 @@
           "label": "제조사 팬 소음 표기",
           "value": "31.1 dBA",
           "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer",
+      "expectedName": "1STPlayer 와칠 WA7-K RGB 블랙",
+      "checkedOn": "2026-12-11",
+      "headline": "기본 팬 4개가 제공되는 WA7-K 블랙 국내 RGB 구성",
+      "advantage": "제조사는 전면 140mm 팬 3개와 후면 팬 1개가 달린 블랙 구성을 안내합니다. 기본 그래픽카드 지지대가 있고 표준 ATX 보드를 장착할 수 있어요.",
+      "caution": "블랙 무팬 구성도 있으니 주문할 때 RGB 팬 4개 포함 여부를 확인하세요. 그래픽카드 310mm, CPU 쿨러 170mm, ATX 파워 길이 150mm가 제조사 장착 한도입니다.",
+      "source": "https://1stplayer.com/product/pc-case-wa7-k/",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "4개",
+          "label": "기본 팬 수",
+          "source": "https://www.maxelite.co.kr/goods/list.php?M2_IDX=30564"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "170mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "310mm",
+          "label": "최대 그래픽카드 길이",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "240mm",
+          "label": "상단 라디에이터 한도",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "boardSize",
+          "value": "ATX / Micro-ATX / Mini-ITX",
+          "label": "메인보드 규격",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "외형 치수(깊이 × 너비 × 높이)",
+          "value": "380 × 225 × 485 mm"
+        },
+        {
+          "key": "powerLength",
+          "label": "최대 ATX 파워 길이",
+          "value": "150 mm"
+        },
+        {
+          "key": "fanPlacement",
+          "label": "팬 포함 블랙판 기본 배치",
+          "value": "전면 140 mm 3개 · 후면 120 mm 1개"
+        },
+        {
+          "key": "fanPackage",
+          "label": "제조사 블랙 팬 패키지 표기",
+          "value": "WA7-K-BK-3FA4S-14-1FA4M. WA7-K-BK는 팬 미포함"
+        }
+      ]
+    },
+    {
+      "id": "curated-biwin-dw100-rgb-white-6000-cl28-48gb",
+      "expectedName": "BIWIN DW100 RGB 화이트 DDR5-6000 CL28 48GB(24GB×2)",
+      "checkedOn": "2026-12-11",
+      "headline": "화이트 RGB 방열판을 쓴 DDR5-6000 CL28 48GB 키트예요. 24GB 모듈 두 장으로 구성됩니다.",
+      "advantage": "32GB가 부족한 편집·개발 작업에 48GB를 확보하면서 보드의 DIMM 슬롯 두 개만 사용해요. 제조사 화이트 사양의 표준 프로필은 CL28-36-36-72, 1.40V입니다.",
+      "caution": "6000 MT/s는 XMP 또는 EXPO 적용값입니다. CPU·보드의 QVL과 BIOS, 50.24mm 방열판과 공랭 쿨러 간섭을 확인하세요. 랭크와 다이를 따져 구매한다면 판매처에 포장 라벨의 정확한 품번을 요청하세요.",
+      "source": "https://cn.biwintech.com/wp-content/uploads/2025/02/BLACK-OPAL%E9%BB%91%E8%80%80%E7%B3%BB%E5%88%97-DW100%E5%86%85%E5%AD%98%E8%A7%84%E6%A0%BC%E4%B9%A6-RGB%E7%89%88%E6%9C%AC.pdf#page=3",
+      "facts": [
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격"
+        },
+        {
+          "key": "capacity",
+          "value": "48",
+          "label": "키트 총용량(GB)"
+        },
+        {
+          "key": "modules",
+          "value": "2",
+          "label": "모듈 수"
+        },
+        {
+          "key": "speed",
+          "value": "6000",
+          "label": "메모리 속도(MT/s)"
+        },
+        {
+          "key": "latency",
+          "value": "28",
+          "label": "CAS 지연(CL)"
+        },
+        {
+          "key": "color",
+          "value": "화이트",
+          "label": "색상"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "제한적 평생 보증",
+          "label": "제조사 제한적 보증 표기",
+          "source": "https://www.biwintech.com/product/black-opal-dw100-ddr5-rgb-memory/"
+        },
+        {
+          "key": "timing",
+          "value": "CL28-36-36-72",
+          "label": "메모리 타이밍"
+        },
+        {
+          "key": "profileVoltage",
+          "value": "1.40 V",
+          "label": "프로필 전압"
+        },
+        {
+          "key": "memoryProfile",
+          "value": "Intel XMP 3.0 / AMD EXPO",
+          "label": "메모리 프로필"
+        },
+        {
+          "key": "moduleHeight",
+          "value": "50.24 mm",
+          "label": "모듈 높이",
+          "source": "https://www.biwintech.com/product/black-opal-dw100-ddr5-rgb-memory/"
+        },
+        {
+          "key": "referenceModule",
+          "label": "동일 색상·용량·타이밍의 제조사 문서 기준 품번",
+          "value": "BXL54860DW1-D28FW",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf#page=3"
+        },
+        {
+          "key": "referenceRank",
+          "label": "위 품번의 제조사 표기 랭크",
+          "value": "1R × 8",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf#page=3"
+        },
+        {
+          "key": "referenceChip",
+          "label": "위 품번의 중국어 제조사 사양서 표기",
+          "value": "SK hynix M 다이",
+          "source": "https://cn.biwintech.com/wp-content/uploads/2025/02/BLACK-OPAL%E9%BB%91%E8%80%80%E7%B3%BB%E5%88%97-DW100%E5%86%85%E5%AD%98%E8%A7%84%E6%A0%BC%E4%B9%A6-RGB%E7%89%88%E6%9C%AC.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000000877",
+      "expectedName": "프렉탈디자인 Define 7 Compact 블랙",
+      "checkedOn": "2026-12-11",
+      "headline": "전면 패널 측면으로 공기를 들이는 컴팩트 ATX 케이스예요. 전면 140mm와 후면 120mm 팬이 기본입니다.",
+      "advantage": "기본 팬 두 개와 전면·상단·하단 먼지 필터를 갖췄어요. 최대 169mm 공랭 쿨러를 지원합니다.",
+      "caution": "상단에 240mm 라디에이터를 달면 RAM·전원부 방열판 등 메인보드 부품 높이 한도가 40mm입니다. 전면에 30mm 라디에이터와 25mm 팬을 달면 그래픽카드 길이 한도는 311mm로 줄어듭니다.",
+      "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/9469a1a218e61563c36ec487d1401fc21f583103.pdf",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "2",
+          "label": "기본 팬 수"
+        },
+        {
+          "key": "fanPlacement",
+          "value": "전면 140mm 1개 · 후면 120mm 1개",
+          "label": "기본 팬 구성"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "169",
+          "label": "최대 CPU 쿨러 높이(mm)"
+        },
+        {
+          "key": "meshIntake",
+          "value": "없음",
+          "label": "전면 풀메시 흡기"
+        },
+        {
+          "key": "radiatorCompatibility",
+          "value": "전면 최대 360 mm · 상단 최대 240 mm",
+          "label": "라디에이터 장착"
+        },
+        {
+          "key": "filters",
+          "value": "전면 · 상단 · 하단",
+          "label": "먼지 필터"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "2",
+          "label": "제조사 보증 (년)"
+        },
+        {
+          "key": "gpuFrontFan",
+          "label": "기본 전면 팬 장착 시 GPU 길이",
+          "value": "341 mm",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000174752-define-7-compact"
+        },
+        {
+          "key": "gpuFrontRadiator",
+          "label": "전면 라디에이터 장착 예시",
+          "value": "30 mm 라디에이터 + 25 mm 팬 조합에서 GPU 최대 311 mm",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000174752-define-7-compact"
+        },
+        {
+          "key": "topRadiatorClearance",
+          "label": "상단 240 mm 라디에이터 사용 시 보드 부품 높이",
+          "value": "최대 40 mm",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000174752-define-7-compact"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000001682",
+      "expectedName": "써멀라이트 AXP90-X47 서린 (그레이)",
+      "checkedOn": "2026-12-11",
+      "headline": "팬 포함 높이 47mm인 AXP90-X47 그레이 상향식 공랭",
+      "advantage": "92mm PWM 팬과 히트파이프 4개를 갖춘 구조로, 높이 제한이 있는 소형 케이스를 비교할 때 참고하기 좋습니다.",
+      "caution": "케이스의 CPU 쿨러 여유 높이가 47mm를 넘는지 확인하세요. 히트파이프 4개와 TL-9015 기본 팬을 쓰며 풀구리 모델의 실측과 구분해 보세요. 키가 큰 RAM과 필요한 소켓 브래킷도 확인하세요.",
+      "source": "https://www.thermalright.com/product/axp90-x47/",
+      "facts": [
+        {
+          "key": "coolerType",
+          "label": "냉각 방식",
+          "value": "상향식 공랭",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "팬 포함 높이",
+          "value": "47 mm",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "heatsinkHeight",
+          "label": "방열판 높이",
+          "value": "32 mm",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "1개",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "fanModel",
+          "label": "기본 팬 모델",
+          "value": "TL-9015",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "fanSize",
+          "label": "기본 팬 크기·두께",
+          "value": "92 mm · 두께 15 mm",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프",
+          "value": "직경 6 mm × 4개",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "pwm",
+          "label": "속도 제어",
+          "value": "4핀 PWM",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "bearing",
+          "label": "베어링",
+          "value": "유압 베어링",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "fanSpeed",
+          "label": "제조사 최대 팬 회전수",
+          "value": "2,700 RPM",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "ratedFanNoise",
+          "label": "제조사 표기 팬 소음",
+          "value": "22.4 dBA",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "staticPressure",
+          "label": "제조사 최대 정압",
+          "value": "1.33 mmH₂O",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "coolerSocket",
+          "label": "제조사 소켓 지원",
+          "value": "LGA115x · LGA1200 · LGA1700 · LGA1851 · AM4 · AM5",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "coolerWeight",
+          "label": "기본 팬 포함 무게",
+          "value": "310 g",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "fanAirflow",
+          "label": "기본 팬 최대 풍량(제조사값)",
+          "value": "42.58 CFM",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "coldPlate",
+          "label": "베이스 재질",
+          "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000001685",
+      "expectedName": "써멀라이트 AXP90-X53 서린 (그레이)",
+      "checkedOn": "2026-12-11",
+      "headline": "팬 포함 높이 53mm인 AXP90-X53 그레이 상향식 공랭",
+      "advantage": "92mm PWM 팬과 히트파이프 4개를 갖춘 구조로, 높이 제한이 있는 소형 케이스를 비교할 때 참고하기 좋습니다.",
+      "caution": "케이스의 CPU 쿨러 여유 높이가 53mm를 넘는지 확인하세요. 히트파이프 4개와 TL-9015 기본 팬을 쓰며 풀구리 모델의 실측과 구분해 보세요. 키가 큰 RAM과 필요한 소켓 브래킷도 확인하세요.",
+      "source": "https://www.thermalright.com/product/axp90-x53/",
+      "facts": [
+        {
+          "key": "coolerType",
+          "label": "냉각 방식",
+          "value": "상향식 공랭",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "팬 포함 높이",
+          "value": "53 mm",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "heatsinkHeight",
+          "label": "방열판 높이",
+          "value": "38 mm",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "1개",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "fanModel",
+          "label": "기본 팬 모델",
+          "value": "TL-9015",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "fanSize",
+          "label": "기본 팬 크기·두께",
+          "value": "92 mm · 두께 15 mm",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "heatpipes",
+          "label": "히트파이프",
+          "value": "직경 6 mm × 4개",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "pwm",
+          "label": "속도 제어",
+          "value": "4핀 PWM",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "bearing",
+          "label": "베어링",
+          "value": "유압 베어링",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "fanSpeed",
+          "label": "제조사 최대 팬 회전수",
+          "value": "2,700 RPM",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "ratedFanNoise",
+          "label": "제조사 표기 팬 소음",
+          "value": "22.4 dBA",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "staticPressure",
+          "label": "제조사 최대 정압",
+          "value": "1.33 mmH₂O",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "coolerSocket",
+          "label": "제조사 소켓 지원",
+          "value": "LGA115x · LGA1200 · LGA1700 · LGA1851 · AM4 · AM5",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "coolerWeight",
+          "label": "기본 팬 포함 무게",
+          "value": "320 g",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "fanAirflow",
+          "label": "기본 팬 최대 풍량(제조사값)",
+          "value": "42.58 CFM",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "coldPlate",
+          "label": "베이스 재질",
+          "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000002588",
+      "expectedName": "써멀라이트 AXP120-X67 ARGB 서린 (화이트)",
+      "checkedOn": "2026-12-11",
+      "headline": "120mm 저상형 팬과 6mm 히트파이프 6개를 사용하는 화이트 ARGB 공랭 쿨러입니다.",
+      "advantage": "슬림형 120mm PWM 팬과 하향 송풍 구조를 사용합니다. 제조사 지원 목록에 AM5·LGA1851이 포함됩니다.",
+      "caution": "케이스의 CPU 쿨러 여유 높이가 67mm를 넘는지 확인하세요. 120mm 팬이 RAM과 메인보드 방열판 위로 걸치는 배치에서는 조립 도면을 대조하세요. 조명에는 5V 3핀 ARGB 헤더가 필요합니다.",
+      "source": "https://www.thermalright.com/product/axp120-x67-white-argb/",
+      "facts": [
+        {
+          "key": "heatpipes",
+          "value": "6개",
+          "label": "히트파이프 수"
+        },
+        {
+          "key": "heatpipeDiameter",
+          "value": "6 mm",
+          "label": "히트파이프 지름"
+        },
+        {
+          "key": "heatsinkSize",
+          "value": "123.5 × 120 × 52 mm",
+          "label": "방열판 크기"
+        },
+        {
+          "key": "fanModel",
+          "value": "TL-C12015W-S",
+          "label": "기본 팬 모델"
+        },
+        {
+          "key": "fanSize",
+          "value": "120 × 120 × 15 mm",
+          "label": "팬 크기"
+        },
+        {
+          "key": "fanSpeed",
+          "value": "최대 1,800 RPM ±10%",
+          "label": "팬 속도"
+        },
+        {
+          "key": "fanNoise",
+          "value": "26.1 dBA",
+          "label": "제조사 표기 팬 소음"
+        },
+        {
+          "key": "fanConnector",
+          "value": "4핀 PWM, 5V 3핀 ARGB",
+          "label": "팬·조명 연결"
+        },
+        {
+          "key": "socketSupport",
+          "value": "AMD AM4·AM5 / Intel LGA115x·1200·1700·1851·2011(-3)·2066",
+          "label": "제조사 표기 지원 소켓"
+        },
+        {
+          "key": "coolerWeight",
+          "label": "기본 팬 포함 무게",
+          "value": "490 g"
+        },
+        {
+          "key": "bearing",
+          "label": "기본 팬 베어링",
+          "value": "S-FDB"
+        },
+        {
+          "key": "fanAirflow",
+          "label": "기본 팬 최대 풍량(제조사값)",
+          "value": "59 CFM"
+        },
+        {
+          "key": "staticPressure",
+          "label": "기본 팬 최대 정압(제조사값)",
+          "value": "1.36 mmH₂O"
         }
       ]
     }

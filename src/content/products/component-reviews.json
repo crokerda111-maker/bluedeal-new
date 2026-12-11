@@ -411,5 +411,16 @@
       "kind": "independent-review",
       "observedAt": "2026-12-11T17:20:11+09:00"
     }
+  },
+  {
+    "id": "curated-biwin-dw100-rgb-white-6000-cl28-48gb",
+    "expectedName": "BIWIN DW100 RGB 화이트 DDR5-6000 CL28 48GB(24GB×2)",
+    "summary": "퀘이사존은 같은 48GB 화이트 키트를 Ryzen 7 9800X3D와 X870 Taichi Creator에서 확인했습니다. 기본 설정은 5,600 MT/s였고 EXPO를 적용해 6,000 MT/s로 동작했습니다. Core Ultra 9 285K와 Z890 Taichi OCF에서는 XMP 적용 후 부팅을 확인했습니다. 이 결과는 해당 보드와 BIOS 조합의 시험입니다.",
+    "source": {
+      "label": "퀘이사존 DW100 RGB 화이트 48GB 실측",
+      "url": "https://quasarzone.com/bbs/qc_qsz/views/2090462",
+      "observedAt": "2026-12-11T21:23:00+09:00",
+      "kind": "independent-review"
+    }
   }
 ]
