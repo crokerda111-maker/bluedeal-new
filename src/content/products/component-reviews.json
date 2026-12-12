@@ -433,5 +433,27 @@
       "observedAt": "2026-12-12T09:20:04+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "distributor-seorin-1000007538",
+    "expectedName": "프렉탈디자인 Meshify 3 RGB 강화유리 블랙",
+    "summary": "GamersNexus의 Meshify 3 Ambience Pro RGB 시험은 기본 RGB 팬 구성의 냉각 성능과 팬 최대 회전 시험 소음 37.5 dBA를 기록했습니다. 리뷰어는 stock thermal results가 RGB SKU에 대표성을 가진다고 설명했지만, 시험 시료는 이 판매번호와 동일한 제품이 아니므로 계열 참고값으로만 봐야 합니다.",
+    "source": {
+      "label": "GamersNexus Meshify 3 냉각·소음 시험 (RGB 계열 참고)",
+      "url": "https://gamersnexus.net/cases/new-best-fractal-meshify-3-case-review-thermal-benchmarks-noise",
+      "observedAt": "2026-12-12T17:15:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000007539",
+    "expectedName": "프렉탈디자인 Meshify 3 RGB 강화유리 화이트",
+    "summary": "GamersNexus의 Meshify 3 Ambience Pro RGB 시험은 기본 RGB 팬 구성의 냉각 성능과 팬 최대 회전 시험 소음 37.5 dBA를 기록했습니다. 리뷰어는 stock thermal results가 RGB SKU에 대표성을 가진다고 설명했지만, 시험 시료는 이 판매번호와 동일한 제품이 아니므로 계열 참고값으로만 봐야 합니다.",
+    "source": {
+      "label": "GamersNexus Meshify 3 냉각·소음 시험 (RGB 계열 참고)",
+      "url": "https://gamersnexus.net/cases/new-best-fractal-meshify-3-case-review-thermal-benchmarks-noise",
+      "observedAt": "2026-12-12T17:15:00+09:00",
+      "kind": "independent-review"
+    }
   }
 ]

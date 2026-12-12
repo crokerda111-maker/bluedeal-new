@@ -2060,10 +2060,10 @@
     {
       "id": "distributor-seorin-1000007536",
       "expectedName": "프렉탈디자인 Meshify 3 강화유리 화이트",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-12",
       "headline": "투명 강화유리와 전면 140mm 팬 3개를 갖춘 Meshify 3입니다.",
       "advantage": "전면 메시 뒤에 조명이 없는 Momentum 14 팬 3개가 기본으로 달려 있습니다.",
-      "caution": "전면에 라디에이터를 달 경우 그래픽카드 길이와 간섭을 매뉴얼에서 확인하세요.",
+      "caution": "기본 전면 팬 장착 시 그래픽카드 길이 한도는 349mm입니다. 전면 라디에이터를 달면 라디에이터 두께만큼 그래픽카드 여유가 더 줄어듭니다.",
       "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-white-tg-clear-tint/",
       "manufacturerPartNumber": "FD-C-MES3A-04",
       "facts": [
@@ -2120,10 +2120,10 @@
     {
       "id": "distributor-seorin-1000007538",
       "expectedName": "프렉탈디자인 Meshify 3 RGB 강화유리 블랙",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-12",
       "headline": "연한 틴트 강화유리와 전면 140mm 팬 3개를 갖춘 Meshify 3입니다.",
       "advantage": "기본 RGB 팬은 동봉 어댑터로 일반 PWM·5V RGB 헤더에 연결할 수 있습니다.",
-      "caution": "RGB 모델의 구성품에는 Ambience Pro RGB의 Adjust Pro 허브와 조명 스트립이 포함되지 않습니다.",
+      "caution": "기본 전면 팬 장착 시 그래픽카드 길이 한도는 349mm입니다. 전면 라디에이터를 달면 라디에이터 두께만큼 여유가 더 줄어듭니다. RGB 모델의 구성품에는 Ambience Pro RGB의 Adjust Pro 허브와 조명 스트립이 포함되지 않습니다.",
       "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-black-rgb-tg-light-tint/",
       "manufacturerPartNumber": "FD-C-MES3A-06",
       "facts": [
@@ -2180,10 +2180,10 @@
     {
       "id": "distributor-seorin-1000007539",
       "expectedName": "프렉탈디자인 Meshify 3 RGB 강화유리 화이트",
-      "checkedOn": "2026-12-04",
+      "checkedOn": "2026-12-12",
       "headline": "투명 강화유리와 전면 140mm 팬 3개를 갖춘 Meshify 3입니다.",
       "advantage": "기본 RGB 팬은 동봉 어댑터로 일반 PWM·5V RGB 헤더에 연결할 수 있습니다.",
-      "caution": "RGB 모델의 구성품에는 Ambience Pro RGB의 Adjust Pro 허브와 조명 스트립이 포함되지 않습니다.",
+      "caution": "기본 전면 팬 장착 시 그래픽카드 길이 한도는 349mm입니다. 전면 라디에이터를 달면 라디에이터 두께만큼 여유가 더 줄어듭니다. RGB 모델의 구성품에는 Ambience Pro RGB의 Adjust Pro 허브와 조명 스트립이 포함되지 않습니다.",
       "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-3/meshify-3-white-rgb-tg-clear-tint/",
       "manufacturerPartNumber": "FD-C-MES3A-07",
       "facts": [
