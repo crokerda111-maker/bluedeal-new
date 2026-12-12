@@ -4809,10 +4809,10 @@
     {
       "id": "distributor-seorin-1000005519",
       "expectedName": "ARCTIC Freezer 4U-M 서린",
-      "checkedOn": "2026-12-06",
+      "checkedOn": "2026-12-12",
       "headline": "120mm PWM 팬 2개를 쓰는 4U 이상 서버용 싱글타워 공랭 쿨러입니다.",
       "advantage": "CPU와 직접 닿는 6mm 히트파이프 8개와 53mm 메모리 여유를 제조사가 명시합니다.",
-      "caution": "구매 전에 보드의 서버·워크스테이션 소켓과 섀시 내부 높이 145mm 이상 확보 여부를 확인하세요.",
+      "caution": "일반 AM5·LGA1851 플랫폼용이 아닙니다. 제조사가 명시한 서버 소켓 보드와 4U 이상 섀시(쿨러 높이 145mm)를 확인하세요.",
       "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A",
       "manufacturerPartNumber": "ACFRE00133A",
       "facts": [
