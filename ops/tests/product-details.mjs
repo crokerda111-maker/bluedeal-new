@@ -53,7 +53,7 @@ test('per-product review dates preserve older evidence and exact identity', () =
 });
 test('review import rejects wrong models, future dates and manufacturer-backed test claims atomically', () => {
   const existing = read('src/content/products/growth-reviewed.json');
-  const entry = existing.products.find(entry => entry.expectedName);
+  const entry = { ...existing.products.find(entry => entry.expectedName), checkedOn: new Date(now).toISOString().slice(0, 10) };
   const before = JSON.stringify(existing);
   for (const invalid of [{ ...entry, expectedName: 'wrong' }, { ...entry, checkedOn: '2099-01-01' }, { ...entry, facts: [{ key: 'vrmThermalTest', value: '지원', label: '실측', source: entry.source }] }]) {
     assert.throws(() => applyDetailReview(products, existing, { products: [entry, invalid] }, now));

@@ -422,5 +422,16 @@
       "observedAt": "2026-12-11T21:23:00+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "distributor-seorin-1000004208",
+    "expectedName": "팀그룹 MP44L M.2 NVMe 서린 (1TB)",
+    "summary": "PCWorld가 시험한 MP44L 1TB 시료는 단면 기판에 176단 TLC를 사용했습니다. 48GB 전송에서는 비교 제품과 큰 차이를 보이지 않았지만, 450GB 연속 쓰기에서는 속도가 떨어졌습니다. 분해 결과는 시험 시료 기준이며 현재 유통분의 낸드와 보증은 제조사 사양과 구매처 기준으로 확인하세요.",
+    "source": {
+      "label": "PCWorld MP44L 1TB 분해·전송 실측",
+      "url": "https://www.pcworld.com/article/1341419/teamgroup-mp44l-nvme-ssd-review.html",
+      "observedAt": "2026-12-12T09:20:04+09:00",
+      "kind": "independent-review"
+    }
   }
 ]

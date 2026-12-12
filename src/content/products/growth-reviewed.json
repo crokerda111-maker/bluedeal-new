@@ -139,11 +139,13 @@
     },
     {
       "id": "distributor-seorin-1000004207",
-      "manufacturerPartNumber": "TM8FPK500G0C101",
+      "expectedName": "팀그룹 MP44L M.2 NVMe 500GB",
+      "checkedOn": "2026-12-12",
       "headline": "전용 DRAM이 없는 PCIe 4.0 x4 방식의 MP44L 500GB 모델입니다.",
       "advantage": "제조사 500GB 모델의 최대 순차 읽기 5,000MB/s, 쓰기 2,500MB/s를 확인했습니다. 같은 MP44L이라도 용량별 성능과 기록량 한도가 달라 이를 구분해 구매할 수 있습니다.",
-      "caution": "제조사 표기는 DRAM Cache NO입니다. 500GB 모델은 160TBW로 안내되며 1TB·2TB 모델의 쓰기 성능이나 내구 수치를 적용하면 안 됩니다. 5년 제한 보증의 구체적인 적용과 국내 유통 보증은 판매처에서 확인하세요. 제조사 제한 보증은 5년과 해당 TBW 중 먼저 도달하는 조건입니다.",
+      "caution": "제조사 표기는 DRAM Cache NO입니다. 500GB 모델은 160TBW로 안내되며 1TB·2TB 모델의 쓰기 성능이나 내구 수치를 적용하면 안 됩니다. 5년 제한 보증의 구체적인 적용과 국내 유통 보증은 판매처에서 확인하세요. 제조사 제한 보증은 5년과 해당 TBW 중 먼저 도달하는 조건입니다. 임의 읽기·쓰기 표기는 제조사가 새 드라이브로 측정한 최대값입니다.",
       "source": "https://images.teamgroupinc.com/products/ssd/m2/mp44l/spec-sheet/mp44l-en.pdf",
+      "manufacturerPartNumber": "TM8FPK500G0C101",
       "facts": [
         {
           "key": "capacity",
@@ -184,16 +186,36 @@
           "key": "tbw",
           "value": "160 TBW",
           "label": "기록량 보증 한도"
+        },
+        {
+          "key": "ssdDimensions",
+          "value": "80 × 22 × 2.25 mm",
+          "label": "제조사 제품 치수",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/mp44l/mp44l-TM8FPK500G0C101/"
+        },
+        {
+          "key": "randomReadIops",
+          "value": "440,000 IOPS",
+          "label": "최대 임의 읽기",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/mp44l/mp44l-TM8FPK500G0C101/"
+        },
+        {
+          "key": "randomWriteIops",
+          "value": "545,000 IOPS",
+          "label": "최대 임의 쓰기",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/mp44l/mp44l-TM8FPK500G0C101/"
         }
       ]
     },
     {
       "id": "distributor-seorin-1000004208",
-      "manufacturerPartNumber": "TM8FPK001T0C101",
+      "expectedName": "팀그룹 MP44L M.2 NVMe 서린 (1TB)",
+      "checkedOn": "2026-12-12",
       "headline": "전용 DRAM이 없는 PCIe 4.0 x4 방식의 MP44L 1TB 모델입니다.",
       "advantage": "제조사 1TB 모델의 최대 순차 읽기 5,000MB/s, 쓰기 4,500MB/s를 확인했습니다. 저장 공간과 제조사 용량별 사양을 함께 비교할 수 있습니다.",
-      "caution": "DRAM Cache NO로 안내됩니다. 1TB 모델의 기록량 한도는 320TBW입니다. 표기 최대 속도를 장시간 쓰기 성능으로 해석하지 말고, 국내 유통 보증은 구매 상품을 기준으로 확인하세요. 제조사 제한 보증은 5년과 해당 TBW 중 먼저 도달하는 조건입니다.",
+      "caution": "DRAM Cache NO로 안내됩니다. 1TB 모델의 기록량 한도는 320TBW입니다. 표기 최대 속도를 장시간 쓰기 성능으로 해석하지 말고, 국내 유통 보증은 구매 상품을 기준으로 확인하세요. 제조사 제한 보증은 5년과 해당 TBW 중 먼저 도달하는 조건입니다. 임의 읽기·쓰기 표기는 제조사가 새 드라이브로 측정한 최대값입니다.",
       "source": "https://images.teamgroupinc.com/products/ssd/m2/mp44l/spec-sheet/mp44l-en.pdf",
+      "manufacturerPartNumber": "TM8FPK001T0C101",
       "facts": [
         {
           "key": "capacity",
@@ -234,6 +256,24 @@
           "key": "tbw",
           "value": "320 TBW",
           "label": "기록량 보증 한도"
+        },
+        {
+          "key": "ssdDimensions",
+          "value": "80 × 22 × 2.25 mm",
+          "label": "제조사 제품 치수",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/mp44l/mp44l-TM8FPK001T0C101/"
+        },
+        {
+          "key": "randomReadIops",
+          "value": "525,000 IOPS",
+          "label": "최대 임의 읽기",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/mp44l/mp44l-TM8FPK001T0C101/"
+        },
+        {
+          "key": "randomWriteIops",
+          "value": "550,000 IOPS",
+          "label": "최대 임의 쓰기",
+          "source": "https://www.teamgroupinc.com/en/product-detail/ssd/TEAMGROUP/mp44l/mp44l-TM8FPK001T0C101/"
         }
       ]
     },
@@ -6708,7 +6748,7 @@
     {
       "id": "distributor-seorin-1000004219",
       "expectedName": "써멀라이트 SI-100 그레이",
-      "checkedOn": "2026-12-08",
+      "checkedOn": "2026-12-12",
       "headline": "팬 포함 높이 99.8mm인 SI-100 그레이 상향식 공랭",
       "advantage": "120mm PWM 팬과 히트파이프 6개를 갖춘 구조로, 높이 제한이 있는 소형 케이스를 비교할 때 참고하기 좋습니다.",
       "caution": "케이스가 99.8mm보다 높은 쿨러 장착 여유를 제공하는지 확인하세요. 메모리·전원부 방열판 간섭과 구매 옵션에 포함된 소켓 브래킷은 실제 부품 조합에 따라 확인이 필요합니다.",
@@ -6752,8 +6792,8 @@
         },
         {
           "key": "heatpipes",
-          "label": "히트파이프",
-          "value": "직경 6 mm × 6개",
+          "label": "히트파이프 수",
+          "value": "6개",
           "source": "https://www.thermalright.com/product/si-100/"
         },
         {
@@ -6790,6 +6830,12 @@
           "key": "coolerSocket",
           "label": "제조사 소켓 지원",
           "value": "LGA115x · LGA1200 · LGA1700 · LGA1851 · LGA2011 · LGA2066 · AM4 · AM5",
+          "source": "https://www.thermalright.com/product/si-100/"
+        },
+        {
+          "key": "heatpipeDiameter",
+          "value": "6 mm",
+          "label": "히트파이프 지름",
           "source": "https://www.thermalright.com/product/si-100/"
         }
       ]
@@ -10830,7 +10876,7 @@
     {
       "id": "distributor-seorin-1000001682",
       "expectedName": "써멀라이트 AXP90-X47 서린 (그레이)",
-      "checkedOn": "2026-12-11",
+      "checkedOn": "2026-12-12",
       "headline": "팬 포함 높이 47mm인 AXP90-X47 그레이 상향식 공랭",
       "advantage": "92mm PWM 팬과 히트파이프 4개를 갖춘 구조로, 높이 제한이 있는 소형 케이스를 비교할 때 참고하기 좋습니다.",
       "caution": "케이스의 CPU 쿨러 여유 높이가 47mm를 넘는지 확인하세요. 히트파이프 4개와 TL-9015 기본 팬을 쓰며 풀구리 모델의 실측과 구분해 보세요. 키가 큰 RAM과 필요한 소켓 브래킷도 확인하세요.",
@@ -10874,8 +10920,8 @@
         },
         {
           "key": "heatpipes",
-          "label": "히트파이프",
-          "value": "직경 6 mm × 4개",
+          "label": "히트파이프 수",
+          "value": "4개",
           "source": "https://www.thermalright.com/product/axp90-x47/"
         },
         {
@@ -10931,13 +10977,19 @@
           "label": "베이스 재질",
           "value": "니켈 도금 C1100 구리",
           "source": "https://www.thermalright.com/product/axp90-x47/"
+        },
+        {
+          "key": "heatpipeDiameter",
+          "value": "6 mm",
+          "label": "히트파이프 지름",
+          "source": "https://www.thermalright.com/product/axp90-x47/"
         }
       ]
     },
     {
       "id": "distributor-seorin-1000001685",
       "expectedName": "써멀라이트 AXP90-X53 서린 (그레이)",
-      "checkedOn": "2026-12-11",
+      "checkedOn": "2026-12-12",
       "headline": "팬 포함 높이 53mm인 AXP90-X53 그레이 상향식 공랭",
       "advantage": "92mm PWM 팬과 히트파이프 4개를 갖춘 구조로, 높이 제한이 있는 소형 케이스를 비교할 때 참고하기 좋습니다.",
       "caution": "케이스의 CPU 쿨러 여유 높이가 53mm를 넘는지 확인하세요. 히트파이프 4개와 TL-9015 기본 팬을 쓰며 풀구리 모델의 실측과 구분해 보세요. 키가 큰 RAM과 필요한 소켓 브래킷도 확인하세요.",
@@ -10981,8 +11033,8 @@
         },
         {
           "key": "heatpipes",
-          "label": "히트파이프",
-          "value": "직경 6 mm × 4개",
+          "label": "히트파이프 수",
+          "value": "4개",
           "source": "https://www.thermalright.com/product/axp90-x53/"
         },
         {
@@ -11037,6 +11089,12 @@
           "key": "coldPlate",
           "label": "베이스 재질",
           "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/axp90-x53/"
+        },
+        {
+          "key": "heatpipeDiameter",
+          "value": "6 mm",
+          "label": "히트파이프 지름",
           "source": "https://www.thermalright.com/product/axp90-x53/"
         }
       ]
