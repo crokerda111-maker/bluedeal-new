@@ -3590,10 +3590,10 @@
     {
       "id": "distributor-seorin-1000008131",
       "expectedName": "써멀라이트 A70 ARGB (화이트)",
-      "checkedOn": "2026-12-05",
-      "headline": "그래픽카드 길이 420mm까지 들어가는 화이트 파노라믹 케이스입니다.",
-      "advantage": "측면 또는 하단에 360mm 라디에이터를 지원하며, 최대 168.4mm 공랭 쿨러를 장착할 수 있습니다.",
-      "caution": "제조사 사양표에는 기본 장착 팬이 미포함으로 표시됩니다. 추가 팬 비용과 국내 판매 옵션의 동봉 구성을 확인하세요.",
+      "checkedOn": "2026-12-12",
+      "headline": "기본 장착 팬이 없는 ARGB 대응 케이스입니다. 팬을 별도로 준비해야 합니다.",
+      "advantage": "측면·하단에 120mm 팬 각 3개와 후면 120mm 팬 2개까지 장착할 수 있고, 측면·하단에는 최대 360mm 라디에이터를 지원합니다.",
+      "caution": "제조사 사양상 기본 장착 팬은 없습니다. 상품명에 ARGB가 있어도 팬이 포함된다는 뜻은 아니므로, 판매 구성에 팬이 포함되는지와 별도 구매 비용을 확인하세요.",
       "source": "https://www.thermalright.com/product/a70-argb-white/",
       "manufacturerPartNumber": "TR-A70 ARGB WHITE",
       "facts": [
@@ -3650,10 +3650,10 @@
     {
       "id": "distributor-seorin-1000008132",
       "expectedName": "써멀라이트 A70 ARGB (블랙)",
-      "checkedOn": "2026-12-05",
-      "headline": "그래픽카드 길이 420mm까지 들어가는 블랙 파노라믹 케이스입니다.",
-      "advantage": "측면 또는 하단에 360mm 라디에이터를 지원하며, 최대 168.4mm 공랭 쿨러를 장착할 수 있습니다.",
-      "caution": "제조사 사양표에는 기본 장착 팬이 미포함으로 표시됩니다. 추가 팬 비용과 국내 판매 옵션의 동봉 구성을 확인하세요.",
+      "checkedOn": "2026-12-12",
+      "headline": "기본 장착 팬이 없는 ARGB 대응 케이스입니다. 팬을 별도로 준비해야 합니다.",
+      "advantage": "측면·하단에 120mm 팬 각 3개와 후면 120mm 팬 2개까지 장착할 수 있고, 측면·하단에는 최대 360mm 라디에이터를 지원합니다.",
+      "caution": "제조사 사양상 기본 장착 팬은 없습니다. 상품명에 ARGB가 있어도 팬이 포함된다는 뜻은 아니므로, 판매 구성에 팬이 포함되는지와 별도 구매 비용을 확인하세요.",
       "source": "https://www.thermalright.com/product/a70-argb/",
       "manufacturerPartNumber": "TR-A70 ARGB",
       "facts": [
