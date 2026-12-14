@@ -2,13 +2,33 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { mergeCatalogProducts } from '../../src/lib/catalogMerge.ts';
-import { CATEGORY_FACETS, readProductFilters, productFacetValues, productFacetOptions, matchesProduct, matchesProductSearch, productSearchHref, legacyProductsHref, indexProductOffers, searchProducts } from '../../src/lib/productFilters.ts';
+import { CATEGORY_FACETS, countFacetOptions, readProductFilters, productFacetValues, productFacetOptions, matchesProduct, matchesProductSearch, productSearchHref, legacyProductsHref, indexProductOffers, searchProducts } from '../../src/lib/productFilters.ts';
 
 const products=mergeCatalogProducts(JSON.parse(fs.readFileSync(new URL('../../src/content/products/catalog.json',import.meta.url),'utf8')).products,
   JSON.parse(fs.readFileSync(new URL('../../src/content/products/reviewedFullPcs.json',import.meta.url),'utf8')));
 const offers=fs.readdirSync(new URL('../../src/content/prices/',import.meta.url)).filter(n=>n.endsWith('.json')).flatMap(n=>JSON.parse(fs.readFileSync(new URL('../../src/content/prices/'+n,import.meta.url),'utf8')).items||[]);
 const index=indexProductOffers(products,offers);
 const base={id:'sample',name:'B850M AM5 DDR5 RTX5090 32GB',category:'motherboard',brand:'Example',kind:'model',features:[],specifications:[],listings:[],lifecycle:'unknown'};
+
+test('all catalog facets retain their counts and numeric order when one set of facts is reused',()=>{
+  for(const [category, facets] of Object.entries(CATEGORY_FACETS)){
+    const rows=products.filter(p=>p.category===category);
+    const facts=rows.map(p=>productFacetValues(p,index.get(p.id)));
+    for(const facet of facets){
+      const counted=new Map();
+      for(const row of facts)for(const value of row[facet.key]??[])counted.set(value,(counted.get(value)??0)+1);
+      const values=[...counted].sort(([a],[b])=>a.localeCompare(b,'ko-KR',{numeric:true}));
+      assert.deepEqual(countFacetOptions(facts,facet),{values, unknown:facts.filter(f=>!f[facet.key]?.length).length});
+    }
+  }
+});
+
+test('empty search keeps offer order, numeric Korean names, and stable IDs without reading unrelated specs',()=>{
+  const rows=['부품 10','부품 2','부품 2','부품 20'].map((name,i)=>({...base,id:String(4-i),name,
+    get specifications(){throw Error('unused facets');},listings:i===3?[{id:'priced'}]:[]}));
+  const result=searchProducts(rows,new Map(),readProductFilters({},'motherboard'),[{id:'priced'}]);
+  assert.deepEqual(result.all.map(p=>p.id),['1','2','3','4']);
+});
 
 test('different hardware categories expose relevant facets',()=>{
   assert.equal(Object.keys(CATEGORY_FACETS).length,12);

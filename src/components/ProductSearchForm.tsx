@@ -1,14 +1,16 @@
 import type { CatalogProduct, ProductCategory } from "../lib/productCatalog";
 import type { PriceItem } from "../lib/mockPrices";
 import { PRICE_SORTS } from "../lib/priceFilters";
-import { CATEGORY_FACETS, facetLabel, productFacetOptions, readProductFilters, unknownBrand, type SearchQuery } from "../lib/productFilters";
+import { CATEGORY_FACETS, facetLabel, countFacetOptions, productFacetValues, readProductFilters, unknownBrand, type SearchQuery } from "../lib/productFilters";
 
 const control = "mt-2 min-h-11 w-full rounded-xl border border-white/20 bg-[#0a1428] px-3 py-2 text-sm text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300";
 export default function ProductSearchForm({ category, products, offersById, query }: { category?: ProductCategory; products: readonly CatalogProduct[]; offersById: ReadonlyMap<string, readonly PriceItem[]>; query: SearchQuery }) {
   const filters = readProductFilters(query, category);
+  // Read each model's evidence once for all filters on this request.
+  const facts = category ? products.map(p => productFacetValues(p, offersById.get(p.id))) : [];
   const detailedOptions = (category ? CATEGORY_FACETS[category] : []).map(facet => ({
     facet,
-    options: productFacetOptions(products, offersById, facet),
+    options: countFacetOptions(facts, facet),
     selected: filters.facets[facet.key] ?? "",
   })).filter(({ options, selected }) => options.values.length || selected);
   const brands = [...new Set(products.map(p => p.brand).filter(b => !unknownBrand(b)))].sort((a, b) => a.localeCompare(b, "ko-KR"));

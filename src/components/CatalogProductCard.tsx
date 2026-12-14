@@ -6,6 +6,7 @@ import { priceFreshness } from "../lib/priceFilters";
 import { productHighlights } from "../lib/productFilters";
 import { getCaseOptions, getProductPhoto } from "../lib/productEditorial";
 import ProductPhoto from "./ProductPhoto";
+import { formatPriceTime } from "./PriceOffer";
 import MarketplacePriceLinks from "./MarketplacePriceLinks";
 import type { MarketPriceLink } from "../lib/productMarketplace";
 import { asrockRyzen9000Advisory, getMotherboardExpansion, getMotherboardMedia } from "../lib/motherboardExpansion";
@@ -19,7 +20,7 @@ export default function CatalogProductCard({ product, offers, marketLinks = [], 
   const boardMedia = board ? getMotherboardMedia(product.id) : undefined;
   const platform = board ? product.facts?.find(fact => fact.key === "platform")?.value : undefined;
   const observed = offer?.checkedAt || offer?.updatedAt || "";
-  const observedLabel = Number.isFinite(Date.parse(observed)) ? new Date(observed).toLocaleString("ko-KR", { timeZone: "Asia/Seoul", dateStyle: "medium", timeStyle: "short" }) + " KST" : "시각 미확인";
+  const observedLabel = Number.isFinite(Date.parse(observed)) ? formatPriceTime(observed) : "시각 미확인";
   return <article data-product-id={product.id} className="bd-surface-md flex min-w-0 flex-col p-5">
     <div className="flex flex-wrap items-center gap-2 text-[11px]">
       <span className="rounded-md bg-cyan-300/10 px-2 py-1 text-cyan-100">{productCategoryLabel(product.category)}</span>

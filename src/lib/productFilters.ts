@@ -1,6 +1,9 @@
 import type { CatalogProduct, ProductCategory } from "./productCatalog";
 import type { PriceItem } from "./mockPrices";
 
+// Reuse ICU's Korean numeric ordering instead of building a collator per comparison.
+const compareKorean = new Intl.Collator("ko-KR", { numeric: true }).compare;
+
 export type SearchQuery = Record<string, string | string[] | undefined>;
 export type Facet = { key: string; label: string; unit?: string; labels?: Record<string, string> };
 const memory = { key: "memory", label: "메모리 규격" };
@@ -144,7 +147,9 @@ export function productFacetValues(product: CatalogProduct, offers: readonly Pri
 }
 
 export function matchesProductSearch(product: CatalogProduct, offers: readonly PriceItem[], query: string) {
+  if (!query) return true;
   const terms = normalizeProductText(query).split(" ").filter(Boolean);
+  if (!terms.length) return true;
   const productText = [product.name, product.brand, ...product.features, ...product.specifications.map(s => s.label + " " + s.value)].join(" ");
   const texts = offers.length ? offers.map(offer => normalizeProductText([productText, offer.name, offer.spec, offer.source, offer.seller].join(" "))) : [normalizeProductText(productText)];
   return texts.some(text => terms.every(term => text.includes(term)));
@@ -157,8 +162,9 @@ export function matchesProduct(product: CatalogProduct, offers: readonly PriceIt
   if (product.category === "gpu" && filters.condition !== "all") {
     if (filters.condition === "refurbished" ? !offers.some(o => o.condition === "refurbished") : offers.length > 0 && offers.every(o => o.condition === "refurbished")) return false;
   }
-  const facts = productFacetValues(product, offers);
+  let facts: ReturnType<typeof productFacetValues> | undefined;
   for (const [key, value] of Object.entries(filters.facets)) if (value) {
+    facts ??= productFacetValues(product, offers);
     const known = facts[key] ?? [];
     if (value === "__unknown" || key === "dram" && value === "unknown") { if (known.length) return false; }
     else if (!known.includes(value)) return false;
@@ -166,13 +172,16 @@ export function matchesProduct(product: CatalogProduct, offers: readonly PriceIt
   return matchesProductSearch(product, offers, filters.q);
 }
 export function productFacetOptions(products: readonly CatalogProduct[], offersById: ReadonlyMap<string, readonly PriceItem[]>, facet: Facet) {
+  return countFacetOptions(products.map(p => productFacetValues(p, offersById.get(p.id))), facet);
+}
+
+export function countFacetOptions(facts: readonly ReturnType<typeof productFacetValues>[], facet: Facet) {
   const counts = new Map<string, number>(); let unknown = 0;
-  for (const p of products) {
-    const values = productFacetValues(p, offersById.get(p.id));
+  for (const values of facts) {
     if (!(values[facet.key]?.length)) unknown++;
     for (const value of values[facet.key] ?? []) counts.set(value, (counts.get(value) ?? 0) + 1);
   }
-  return { values: [...counts].sort(([a], [b]) => a.localeCompare(b, "ko-KR", { numeric: true })), unknown };
+  return { values: [...counts].sort(([a], [b]) => compareKorean(a, b)), unknown };
 }
 export function facetLabel(facet: Facet, value: string) {
   if (value === "__unknown") return "미확인";
@@ -214,9 +223,11 @@ export function indexProductOffers(products: readonly CatalogProduct[], offers: 
 }
 export function searchProducts(products: readonly CatalogProduct[], offersById: ReadonlyMap<string, readonly PriceItem[]>, filters: ProductFilters, rankedOffers: readonly PriceItem[], pageSize = 12) {
   const ranks = new Map(rankedOffers.map((offer, index) => [offer.id, index]));
-  const rank = (product: CatalogProduct) => Math.min(Infinity, ...product.listings.map(listing => ranks.get(listing.id) ?? Infinity));
   const matching = products.filter(p => matchesProduct(p, offersById.get(p.id) ?? [], filters));
-  matching.sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name, "ko-KR", { numeric: true }) || a.id.localeCompare(b.id));
+  const byProduct = new Map(matching.map(product => [product, product.listings.reduce(
+    (rank, listing) => Math.min(rank, ranks.get(listing.id) ?? Infinity), Infinity,
+  )]));
+  matching.sort((a, b) => byProduct.get(a)! - byProduct.get(b)! || compareKorean(a.name, b.name) || a.id.localeCompare(b.id));
   const totalPages = Math.max(1, Math.ceil(matching.length / pageSize));
   const page = Math.min(filters.page, totalPages);
   return { items: matching.slice((page - 1) * pageSize, page * pageSize), all: matching, total: matching.length, page, totalPages };

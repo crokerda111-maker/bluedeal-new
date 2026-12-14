@@ -3,15 +3,18 @@ import SmartLink from "./SmartLink";
 import { priceFreshness } from "../lib/priceFilters";
 import { priceBenefits } from "../lib/priceBenefits";
 
+const priceTime = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", dateStyle: "medium", timeStyle: "short" });
+const won = new Intl.NumberFormat("ko-KR");
+
 export function formatPriceTime(ts?: string) {
   if (!ts) return "확인 전";
   const date = new Date(ts);
   if (Number.isNaN(date.getTime())) return "확인 전";
-  return date.toLocaleString("ko-KR", { timeZone: "Asia/Seoul", dateStyle: "medium", timeStyle: "short" }) + " KST";
+  return priceTime.format(date) + " KST";
 }
 
 export function fmtWon(value: number) {
-  return new Intl.NumberFormat("ko-KR").format(value) + "원";
+  return won.format(value) + "원";
 }
 
 export function PriceAmount({ item, now }: { item: PriceItem; now: number }) {
