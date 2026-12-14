@@ -1,6 +1,7 @@
 import { execFileSync, spawnSync } from 'node:child_process';
-import { appendFileSync, existsSync, writeFileSync } from 'node:fs';
+import { appendFileSync, copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import images from './verified-images.cjs';
 
 const target = process.argv[2];
 if (!['preview', 'production'].includes(target)) throw new Error('Specify preview or production');
@@ -26,8 +27,14 @@ execFileSync(process.execPath, ['ops/cloudflare/build-public-api.mjs'], {
   env: { NODE_ENV: 'production', VERCEL_GIT_COMMIT_SHA: sha }, stdio: 'inherit',
 });
 writeFileSync(resolve('.open-next/blue-stage.mjs'), 'export default ' + JSON.stringify(target) + ';\n');
+// No private data, Worker invocation, transformations or cross-origin requests.
+mkdirSync('.open-next/assets/img', { recursive: true });
+for (const [path, url] of Object.entries(images.imageMap())) {
+  copyFileSync('public' + path, '.open-next/assets' + url);
+}
 appendFileSync('.open-next/assets/_headers', [
   '', '/_next/static/*', '  Cache-Control: public,max-age=31536000,immutable',
+  '/img/*', '  Cache-Control: public,max-age=31536000,immutable',
   '/*', '  X-Content-Type-Options: nosniff', '  X-Frame-Options: DENY',
   ...(target === 'preview' ? ['  X-Robots-Tag: noindex, nofollow'] : []), '',
 ].join('\n'));

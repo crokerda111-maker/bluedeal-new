@@ -21,6 +21,12 @@ npm run cf:check
 
 위 점검에서 읽기 전용 캐시를 채운 다음 로컬에서 `npx wrangler dev --local --ip 127.0.0.1 --port 8787`을 열고 다른 터미널에서 `npm run cf:smoke`를 실행한다. 원격 미리보기에는 `npm run cf:smoke -- https://bluedeal-preview.<계정>.workers.dev`로 같은 커밋을 비교한다. 기존 운영 주소는 이 테스트에서 받지 않는다. 로그인 화면은 확인하지만 실제 Google 인증은 기존 운영 도메인에서만 가능하다.
 
+## 공개 이미지
+
+Workers 빌드는 원본과 해시가 일치하는 사진만 같은 사이트의 정적 파일로 제공한다. 원본은 그대로 두고, 사진이 바뀌거나 캐시 주소를 불러오지 못하면 기존 경로를 사용한다. 사이트를 배포할 때마다 미리보기의 사진 MIME 유형, SHA-256, 장기 캐시 설정을 확인한다. 일반 Vercel 빌드에서는 주소를 변경하지 않는다.
+
+목록을 갱신할 때는 저장소 루트에서 `python ops/cloudflare/pack-images.py`를 실행한다. 포함할 사진을 검토하고 `.test-tmp/images.json`을 `ops/cloudflare/images.json`으로 복사한다. 별도 Pages 프로젝트용 ZIP도 만들어지며, 브라우저 업로드를 완료한 경우 `node ops/cloudflare/verify-images.mjs`로 해당 주소를 따로 확인할 수 있다. 미리보기 주소는 운영 사이트에 연결하지 않는다.
+
 ## 운영 전환 전
 
 1. 미리보기에서 홈·가격·검색·이미지·공유 카드와 대표 상품 페이지를 확인한다. 기존 가격 수집기의 검증 기준인 `/api/version`의 커밋, `/api/prices/status`의 커밋과 가격 데이터 지문을 동일 버전끼리 대조한다. 빌드 후에는 변경된 상품 데이터와 코드가 없는지 다시 확인한다.

@@ -42,4 +42,8 @@ const nextConfig = {
   },
 };
 
+nextConfig.env = {
+  ...nextConfig.env,
+  NEXT_PUBLIC_BLUEDEAL_IMAGES: JSON.stringify(workers ? require("./ops/cloudflare/verified-images.cjs").imageMap() : {}),
+};
 module.exports = nextConfig;

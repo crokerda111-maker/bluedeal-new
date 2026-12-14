@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "./CloudImage";
 import Link from "next/link";
 import type { ProductPhoto as Photo } from "../lib/productEditorial";
 
