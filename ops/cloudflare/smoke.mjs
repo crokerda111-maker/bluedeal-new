@@ -19,8 +19,12 @@ const check = async (path, status = 200, type = 'text') => {
 for (let retry = 0; retry < 40; retry++) {
   try {
     const r = await fetch(new URL('/api/version', origin), { redirect: 'manual', signal: AbortSignal.timeout(5000) });
-    await r.body?.cancel();
-    if (r.status === 200) break;
+    // A previous deployment or the initial Worker may still serve a 200 during rollout.
+    if (r.status === 200 && r.headers.get('content-type')?.includes('application/json')) {
+      if ((await r.json()).commit === sha) break;
+    } else {
+      await r.body?.cancel();
+    }
   } catch {}
   await sleep(750);
 }

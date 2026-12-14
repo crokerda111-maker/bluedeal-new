@@ -4,6 +4,8 @@
 
 이 브랜치의 기본 대상은 `bluedeal-preview`다. 운영 도메인, 예약 작업 및 운영 DB를 연결하지 않는다. 테스트용 Worker에는 비밀값을 등록하지 않는다. 검색 수집과 수정 요청을 차단하고 운영용 환경변수가 감지되면 요청을 거부한다.
 
+GitHub Actions는 `codex/cloudflare-20261214` 브랜치에 올린 커밋만 검사한다. 로컬 Worker 검증에 성공하면 같은 빌드로 테스트 Worker를 배포하고, 원격에서 커밋과 주요 페이지를 다시 확인한다. GitHub의 `bluedeal-preview` 환경은 이 브랜치에만 열어 둔다. 환경의 비밀 설정 `CLOUDFLARE_ACCOUNT_ID`와 `BLUEDEAL_PREVIEW_DEPLOY_TOKEN`은 배포 단계에서만 사용한다. 토큰은 이 Worker 하나에만 편집 권한을 주고 만료 기간을 짧게 지정한다. 만료되면 자동 배포가 중단된다. `BLUEDEAL_PREVIEW_ORIGIN` 환경 변수는 이 Worker의 HTTPS 주소다. 운영 브랜치와 Vercel 설정은 이 작업에서 변경하지 않는다.
+
 Node.js 24를 사용한다. Linux에서 아래 순서로 점검한다.
 
 ```sh

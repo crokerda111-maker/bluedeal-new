@@ -1,4 +1,4 @@
-name: Test Cloudflare preview without deploying
+name: Verify and deploy BlueDeal preview
 on:
   push:
     branches: ['codex/cloudflare-20261214']
@@ -9,6 +9,8 @@ concurrency:
   cancel-in-progress: true
 jobs:
   preview:
+    if: github.repository == 'crokerda111-maker/bluedeal-new' && github.ref == 'refs/heads/codex/cloudflare-20261214'
+    environment: bluedeal-preview
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -33,3 +35,17 @@ jobs:
           pid=$!
           trap 'kill "$pid" 2>/dev/null || true' EXIT
           npm run cf:smoke
+      - name: Deploy the isolated preview Worker
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.BLUEDEAL_PREVIEW_DEPLOY_TOKEN }}
+        run: |
+          test -n "$CLOUDFLARE_ACCOUNT_ID" && test -n "$CLOUDFLARE_API_TOKEN" || exit 1
+          node -e "const c=JSON.parse(require('node:fs').readFileSync('wrangler.jsonc','utf8')); if(c.name!=='bluedeal-preview'||c.vars.BLUEDEAL_STAGE!=='preview'||c.route||c.routes||c.triggers) process.exit(1)"
+          ./node_modules/.bin/opennextjs-cloudflare deploy
+      - name: Verify the deployed revision without credentials
+        env:
+          PREVIEW_URL: ${{ vars.BLUEDEAL_PREVIEW_ORIGIN }}
+        run: |
+          test -n "$PREVIEW_URL"
+          npm run cf:smoke -- "$PREVIEW_URL"
