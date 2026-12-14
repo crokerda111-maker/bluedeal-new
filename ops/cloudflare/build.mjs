@@ -21,6 +21,10 @@ const result = spawnSync('opennextjs-cloudflare', ['build', ...(target === 'prod
 });
 if (result.error) throw result.error;
 if (result.status !== 0) process.exit(result.status || 1);
+// Load the normalized route data in a fresh Node process without CI credentials.
+execFileSync(process.execPath, ['ops/cloudflare/build-public-api.mjs'], {
+  env: { NODE_ENV: 'production', VERCEL_GIT_COMMIT_SHA: sha }, stdio: 'inherit',
+});
 writeFileSync(resolve('.open-next/blue-stage.mjs'), 'export default ' + JSON.stringify(target) + ';\n');
 appendFileSync('.open-next/assets/_headers', [
   '', '/_next/static/*', '  Cache-Control: public,max-age=31536000,immutable',

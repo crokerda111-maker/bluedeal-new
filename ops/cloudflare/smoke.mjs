@@ -2,18 +2,23 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { setTimeout as sleep } from 'node:timers/promises';
+import { publicRoutes } from './public-api.mjs';
 
 const origin = new URL(process.argv[2] || 'http://127.0.0.1:8787');
 if (origin.hostname !== '127.0.0.1' && !(origin.protocol === 'https:' && /^bluedeal-preview\.[a-z0-9-]+\.workers\.dev$/.test(origin.hostname))) throw Error('Use localhost or the preview Worker only');
 const sha = process.env.WORKERS_CI_COMMIT_SHA || process.env.GITHUB_SHA || execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
-const check = async (path, status = 200, type = 'text') => {
-  const response = await fetch(new URL(path, origin), { redirect: 'manual', signal: AbortSignal.timeout(30000) });
+const check = async (path, status = 200, type = 'text', method = 'GET') => {
+  const response = await fetch(new URL(path, origin), { method, redirect: 'manual', signal: AbortSignal.timeout(30000) });
   assert.equal(response.status, status, path + ' returned ' + response.status);
   if (!path.startsWith('/_next/static/')) {
     assert.match(response.headers.get('x-robots-tag') || '', /noindex/, path);
     assert.match(response.headers.get('cache-control') || '', /no-store/, path);
   }
-  console.log('OK', status, path.split('?')[0]);
+  if (publicRoutes.includes(path)) {
+    assert.match(response.headers.get('content-type') || '', /^application\/json\b/, path);
+    assert.equal(response.headers.has('set-cookie'), false, path);
+  }
+  console.log('OK', status, method === 'HEAD' ? 'HEAD ' + path : path.split('?')[0]);
   return response[type]();
 };
 for (let retry = 0; retry < 40; retry++) {
@@ -41,6 +46,9 @@ const catalog = await check('/api/products/status', 200, 'json');
 assert.match(catalog.catalogHash, /^[a-f0-9]{64}$/);
 assert.equal(catalog.entries, Object.values(catalog.categoryCounts).reduce((sum, count) => sum + count, 0));
 assert.ok(catalog.entries > 0);
+const { observations } = await check('/api/prices/observations', 200, 'json');
+assert.ok(observations.length > 0 && observations.every(row => row.productId && Number.isSafeInteger(row.price)));
+for (const path of publicRoutes) assert.equal(await check(path, 200, 'text', 'HEAD'), '', path);
 assert.match(await check('/robots.txt'), /Disallow: \//);
 assert.match(await check('/'), /내 예산에 맞는 PC/);
 assert.match(await check('/prices'), /부품별 상품·가격비교/);
