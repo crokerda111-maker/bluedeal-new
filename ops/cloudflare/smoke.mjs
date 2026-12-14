@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { setTimeout as sleep } from 'node:timers/promises';
+
+const origin = new URL(process.argv[2] || 'http://127.0.0.1:8787');
+if (origin.hostname !== '127.0.0.1' && !(origin.protocol === 'https:' && /^bluedeal-preview\.[a-z0-9-]+\.workers\.dev$/.test(origin.hostname))) throw Error('Use localhost or the preview Worker only');
+const sha = process.env.WORKERS_CI_COMMIT_SHA || process.env.GITHUB_SHA || execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim();
+const check = async (path, status = 200, type = 'text') => {
+  const response = await fetch(new URL(path, origin), { redirect: 'manual', signal: AbortSignal.timeout(30000) });
+  assert.equal(response.status, status, path + ' returned ' + response.status);
+  if (!path.startsWith('/_next/static/')) {
+    assert.match(response.headers.get('x-robots-tag') || '', /noindex/, path);
+    assert.match(response.headers.get('cache-control') || '', /no-store/, path);
+  }
+  console.log('OK', status, path.split('?')[0]);
+  return response[type]();
+};
+for (let retry = 0; retry < 40; retry++) {
+  try {
+    const r = await fetch(new URL('/api/version', origin), { redirect: 'manual', signal: AbortSignal.timeout(5000) });
+    await r.body?.cancel();
+    if (r.status === 200) break;
+  } catch {}
+  await sleep(750);
+}
+for (const path of ['/api/version', '/api/prices/status']) {
+  const data = await check(path, 200, 'json');
+  assert.equal(data.commit, sha);
+}
+assert.match(await check('/robots.txt'), /Disallow: \//);
+assert.match(await check('/'), /내 예산에 맞는 PC/);
+assert.match(await check('/prices'), /상품·가격비교/);
+assert.match(await check('/prices/ram'), /data-product-id/);
+assert.match(await check('/privacy'), /Cloudflare/);
+assert.match(await check('/login'), /로그인/);
+await check('/api/internal/daily-pc', 404);
+await check('/api/member/google', 404);
+const image = await check('/opengraph-image', 200, 'arrayBuffer');
+assert.equal(Buffer.from(image).subarray(1, 4).toString(), 'PNG');
+console.log('Workers preview HTTP checks passed');

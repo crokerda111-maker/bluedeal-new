@@ -1,5 +1,23 @@
+const workers = process.env.BLUEDEAL_WORKERS_TARGET;
+if (workers && !["production", "preview"].includes(workers)) throw new Error("Unknown Workers target");
+if (workers && !/^[a-f0-9]{40}$/i.test(process.env.BLUEDEAL_BUILD_SHA || "")) throw new Error("Missing Workers build revision");
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Only non-secret build constants. Keep the same identifiers for the PC
+  // publisher, affiliate namespace and indexing checks on both platforms.
+  ...(workers ? {
+    env: {
+      BLUEDEAL_WORKERS_TARGET: workers,
+      VERCEL_GIT_COMMIT_SHA: process.env.BLUEDEAL_BUILD_SHA,
+      VERCEL_ENV: workers,
+    },
+    // The daily collector runs on the PC. Keep its HTML parser out of Workers.
+    webpack(config, { isServer, webpack }) {
+      if (isServer) config.plugins.push(new webpack.NormalModuleReplacementPlugin(/\/collectDailyPc$/, require.resolve("./ops/cloudflare/no-collector.js")));
+      return config;
+    },
+  } : {}),
   reactStrictMode: true,
   turbopack: { root: __dirname },
   poweredByHeader: false,

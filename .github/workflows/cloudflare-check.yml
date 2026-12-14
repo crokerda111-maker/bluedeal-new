@@ -1,0 +1,35 @@
+name: Test Cloudflare preview without deploying
+on:
+  push:
+    branches: ['codex/cloudflare-20261214']
+permissions:
+  contents: read
+concurrency:
+  group: bluedeal-workers-check
+  cancel-in-progress: true
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NEXT_TELEMETRY_DISABLED: '1'
+      WRANGLER_SEND_METRICS: 'false'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: npm ci --no-audit --no-fund
+      - run: npm run cf:test && node --test ops/tests/daily-pc-local.mjs
+      - run: npm run cf:tools
+      - run: npm run cf:build
+      - run: npm run cf:check
+      - name: Local workerd preview
+        run: |
+          ./node_modules/.bin/wrangler dev --local --ip 127.0.0.1 --port 8787 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          npm run cf:smoke

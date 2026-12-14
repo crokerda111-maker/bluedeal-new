@@ -9,17 +9,25 @@ type Failure = { status: 429 | 503; errorCode: string; error: string; retryAfter
 const WINDOW_SECONDS = 300;
 const LIMITS: Record<Scope, number> = { "admin-login": 10, "private-unlock": 20 };
 
+function authenticationClient(headers: Headers): string {
+  // This is the Workers runtime's navigator, never the request's User-Agent.
+  if (globalThis.navigator?.userAgent === "Cloudflare-Workers") {
+    const ip = headers.get("cf-connecting-ip")?.trim();
+    // Cloudflare provides one address. Never fall back to a forwarded chain.
+    return ip && !ip.includes("%") && isIP(ip) ? ip.toLowerCase() : "unknown";
+  }
+  if (process.env.VERCEL !== "1") return "local";
+  const raw = headers.get("x-vercel-forwarded-for") || headers.get("x-forwarded-for");
+  const first = raw?.split(",")[0].trim();
+  return first && isIP(first) ? first.toLowerCase() : "unknown";
+}
+
 /** Counters are shared across deployments; no password or original IP is stored. */
 export async function limitAuthenticationAttempt(req: Pick<NextRequest, "headers">, scope: Scope): Promise<Failure | null> {
   try {
     const secret = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
     if (!secret) throw new Error("Authentication counter storage is not configured.");
-    // Vercel overwrites these headers. Untrusted forwarding headers on a local
-    // or separately hosted server must not let a caller select fresh counters.
-    const platform = process.env.VERCEL === "1";
-    const raw = platform ? req.headers.get("x-vercel-forwarded-for") || req.headers.get("x-forwarded-for") : null;
-    const first = raw?.split(",")[0].trim();
-    const client = first && isIP(first) ? first.toLowerCase() : platform ? "unknown" : "local";
+    const client = authenticationClient(req.headers);
     const digest = createHmac("sha256", secret).update(`bluedeal-auth-attempt-v1:${client}`).digest("hex");
     const key = `bd:auth-attempt:v1:${scope}:${digest}`;
     const [count, expirationSet, ttl] = await kvMultiExec([

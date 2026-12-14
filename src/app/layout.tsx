@@ -33,7 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <SiteFooter />
           </MemberSession>
         </div>
-        <SiteAnalytics />
+        {!process.env.BLUEDEAL_WORKERS_TARGET && <SiteAnalytics />}
       </body>
     </html>
   );

@@ -1,3 +1,4 @@
 {
+  "git": { "deploymentEnabled": { "codex/cloudflare-20261214": false } },
   "crons": [{ "path": "/api/internal/daily-pc", "schedule": "0 1 * * *" }]
 }

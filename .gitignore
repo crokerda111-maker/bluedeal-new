@@ -40,3 +40,11 @@ npm-audit.local.json
 /BLUEDEAL_CHECKPOINT_*.txt
 /BLUEDEAL_SECURITY_UPDATE_*.txt
 /BLUEDEAL_DEPLOYMENT_*.txt
+
+# Generated Workers files and local bindings
+/.open-next/
+/.wrangler/
+.dev.vars*
+.env
+.env.*
+!.env.example

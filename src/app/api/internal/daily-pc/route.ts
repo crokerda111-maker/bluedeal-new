@@ -19,6 +19,7 @@ function authorized(request: Request) {
 
 export async function GET(request: Request) {
   const headers = { "Cache-Control": "no-store" };
+  if (process.env.BLUEDEAL_WORKERS_TARGET) return new Response(null, { status: 404, headers });
   if (!authorized(request)) return Response.json({ state: "unauthorized" }, { status: 401, headers });
   const now = Date.now();
   const day = kstDay(now);
