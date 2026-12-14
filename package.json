@@ -7,7 +7,7 @@
     "build": "next build --webpack",
     "cf:tools": "npm install --no-save --no-audit --no-fund @opennextjs/cloudflare@1.21.0 wrangler@4.173.1",
     "cf:build": "node ops/cloudflare/build.mjs preview",
-    "cf:check": "wrangler deploy --dry-run --outdir .wrangler/check",
+    "cf:check": "opennextjs-cloudflare populateCache local && wrangler deploy --dry-run --outdir .wrangler/check",
     "cf:test": "node --test ops/tests/cloudflare.mjs ops/tests/auth-attempts.mjs",
     "cf:smoke": "node ops/cloudflare/smoke.mjs",
     "prebuild": "node --experimental-strip-types ops/catalog/normalize-public.mjs",

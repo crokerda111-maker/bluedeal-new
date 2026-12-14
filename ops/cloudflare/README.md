@@ -15,9 +15,9 @@ npm run cf:build
 npm run cf:check
 ```
 
-`cf:tools`는 기존 Next.js 설치 및 잠금 파일을 그대로 둔 채 빌드 환경에 지정한 버전의 OpenNext와 Wrangler를 설치한다. `cf:check`는 배포하지 않는다. 출력의 압축 크기와 정적 파일 개수를 확인한다. 무료 한도 안에 있어도 실제 CPU 사용량 및 오류율 확인이 필요하다.
+`cf:tools`는 기존 Next.js 설치 및 잠금 파일을 그대로 둔 채 빌드 환경에 지정한 버전의 OpenNext와 Wrangler를 설치한다. `cf:check`는 배포하지 않는다. 출력의 원본 크기와 정적 파일 개수를 확인한다. 무료 한도 안에 있어도 실제 CPU 사용량 및 오류율 확인이 필요하다.
 
-로컬에서 `npx wrangler dev --local --ip 127.0.0.1 --port 8787`을 열고 다른 터미널에서 `npm run cf:smoke`를 실행한다. 원격 미리보기에는 `npm run cf:smoke -- https://bluedeal-preview.<계정>.workers.dev`로 같은 커밋을 비교한다. 기존 운영 주소는 이 테스트에서 받지 않는다. 로그인 화면은 확인하지만 실제 Google 인증은 기존 운영 도메인에서만 가능하다.
+위 점검에서 읽기 전용 캐시를 채운 다음 로컬에서 `npx wrangler dev --local --ip 127.0.0.1 --port 8787`을 열고 다른 터미널에서 `npm run cf:smoke`를 실행한다. 원격 미리보기에는 `npm run cf:smoke -- https://bluedeal-preview.<계정>.workers.dev`로 같은 커밋을 비교한다. 기존 운영 주소는 이 테스트에서 받지 않는다. 로그인 화면은 확인하지만 실제 Google 인증은 기존 운영 도메인에서만 가능하다.
 
 ## 운영 전환 전
 

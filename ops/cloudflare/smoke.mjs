@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { setTimeout as sleep } from 'node:timers/promises';
 
@@ -30,7 +31,20 @@ for (const path of ['/api/version', '/api/prices/status']) {
 assert.match(await check('/robots.txt'), /Disallow: \//);
 assert.match(await check('/'), /내 예산에 맞는 PC/);
 assert.match(await check('/prices'), /상품·가격비교/);
-assert.match(await check('/prices/ram'), /data-product-id/);
+const ram = await check('/prices/ram');
+const found = ram.match(/data-product-id="([a-z0-9-]+)"/);
+assert.ok(found);
+const detail = await check('/products/' + found[1]);
+assert.ok(detail.includes('https://bluedeal.co.kr/products/' + found[1]));
+const urls = JSON.parse(readFileSync(new URL('../../src/content/outbound.generated.json', import.meta.url)));
+const item = Object.values(urls).find(row => row.merchant === 'compuzone') || Object.values(urls)[0];
+const redirect = await fetch(new URL('/go/' + item.code, origin), { redirect: 'manual', signal: AbortSignal.timeout(15000) });
+assert.equal(redirect.status, 302);
+assert.match(redirect.headers.get('cache-control') || '', /no-store/);
+assert.equal(new URL(redirect.headers.get('location')).hostname, new URL(item.originalUrl).hostname);
+console.log('OK 302 static outbound destination (not followed)');
+const photo = await check('/_next/image?url=%2Fgmarket-linkprice-banner-320x100.jpg&w=384&q=75', 200, 'arrayBuffer');
+assert.ok(photo.byteLength > 100);
 assert.match(await check('/privacy'), /Cloudflare/);
 assert.match(await check('/login'), /로그인/);
 await check('/api/internal/daily-pc', 404);
