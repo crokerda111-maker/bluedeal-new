@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { isAdminRequest } from "../../../../../lib/adminAuth";
+import { hasAdminAccess } from "../../../../../lib/adminAuth";
 import { legacyAffiliateMappings, parseAffiliateMapping } from "../../../../../lib/affiliate";
 import { importAffiliateMappings } from "../../../../../lib/affiliateStore";
 import { verifyInternalBearer } from "../../../../../lib/internalAuth";
@@ -13,7 +13,7 @@ function reply(data: object, status = 200) {
 }
 
 export async function POST(req: NextRequest) {
-  if (verifyInternalBearer(req.headers.get("authorization")) !== "ok" && !isAdminRequest(req)) return reply({ error: "Unauthorized" }, 401);
+  if (verifyInternalBearer(req.headers.get("authorization")) !== "ok" && !(await hasAdminAccess(req))) return reply({ error: "Unauthorized" }, 401);
 
   try {
     const body = await readJsonObject(req, 262144);

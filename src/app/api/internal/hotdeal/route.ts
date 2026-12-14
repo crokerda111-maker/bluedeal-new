@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { isAdminRequest } from "../../../../lib/adminAuth";
+import { hasAdminAccess } from "../../../../lib/adminAuth";
 import { publishVerifiedHotdeal } from "../../../../lib/hotdealPublisher";
 import { postJson } from "../../../../lib/postAccess";
 import { PostValidationError } from "../../../../lib/postInput";
@@ -9,7 +9,7 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function POST(request: NextRequest) {
-  if (!isAdminRequest(request)) return postJson({ error: "운영자 로그인이 필요합니다." }, { status: 401 });
+  if (!(await hasAdminAccess(request))) return postJson({ error: "운영자 로그인이 필요합니다." }, { status: 401 });
   try {
     const input = await readJsonObject(request, 24 * 1024);
     const result = await publishVerifiedHotdeal(input);

@@ -12,13 +12,38 @@ type Context = {
   error: string;
 };
 const Session = createContext<Context | null>(null);
+const changeKey = "bluedeal_member_changed";
+
+export function notifySessionChange(loggedOut: boolean) {
+  try { window.localStorage.setItem(changeKey, (loggedOut ? "logout:" : "change:") + Date.now()); }
+  catch { /* Other tabs refresh on focus. */ }
+}
 
 export function MemberSession({ enabled, children }: { enabled: boolean; children: ReactNode }) {
   const [status, setStatus] = useState<MemberState | null>(enabled ? null : { state: "disabled" });
+  const [accessRevision, setAccessRevision] = useState(0);
+  const wasAdmin = useRef<boolean | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const request = useRef<AbortController | null>(null);
   const pending = useRef(false);
+
+  // Remount views that may retain unmasked posts or a private inquiry after logout.
+  const clearPrivateViews = useCallback(() => {
+    const { pathname } = window.location;
+    if (/^\/(?:admin|contact|community|it)(?:\/|$)/.test(pathname) && !pathname.endsWith("/write")) {
+      setAccessRevision(value => value + 1);
+    }
+  }, []);
+
+  const applySession = useCallback((next: MemberState) => {
+    if (wasAdmin.current && !next.admin) clearPrivateViews();
+    if (wasAdmin.current === false && next.admin && window.location.pathname === "/admin") {
+      setAccessRevision(value => value + 1);
+    }
+    wasAdmin.current = next.admin === true;
+    setStatus(next);
+  }, [clearPrivateViews]);
 
   const refresh = useCallback(() => {
     if (!enabled || pending.current) return;
@@ -28,27 +53,37 @@ export function MemberSession({ enabled, children }: { enabled: boolean; childre
     fetch("/api/member", { cache: "no-store", signal: controller.signal })
       .then(res => res.ok ? res.json() as Promise<MemberState> : { state: "unavailable" } as const)
       .then(data => {
-        if (!controller.signal.aborted) setStatus(data);
+        if (!controller.signal.aborted) applySession(data);
       }).catch(() => {
-        if (!controller.signal.aborted) setStatus({ state: "unavailable" });
+        if (!controller.signal.aborted) applySession({ state: "unavailable" });
       });
-  }, [enabled]);
+  }, [enabled, applySession]);
 
   useEffect(() => {
-    if (!enabled) return;
     refresh();
     const resume = () => {
       if (document.visibilityState === "visible") refresh();
     };
+    const restored = (event: PageTransitionEvent) => { if (event.persisted) resume(); };
+    const sync = (event: StorageEvent) => {
+      if (event.key !== changeKey) return;
+      if (event.newValue?.startsWith("logout:")) {
+        wasAdmin.current = false;
+        if (enabled) setStatus(null);
+        clearPrivateViews();
+      } else if (!enabled && window.location.pathname === "/admin") setAccessRevision(value => value + 1);
+      refresh();
+    };
     document.addEventListener("visibilitychange", resume);
-    const sync = (event: StorageEvent) => { if (event.key === "bluedeal_member_changed") refresh(); };
     window.addEventListener("storage", sync);
+    window.addEventListener("pageshow", restored);
     return () => {
       request.current?.abort();
       document.removeEventListener("visibilitychange", resume);
       window.removeEventListener("storage", sync);
+      window.removeEventListener("pageshow", restored);
     };
-  }, [enabled, refresh]);
+  }, [enabled, refresh, clearPrivateViews]);
 
   async function mutate(method: "POST" | "DELETE", data?: Record<string, unknown>): Promise<boolean> {
     if (!enabled || pending.current) return false;
@@ -63,8 +98,8 @@ export function MemberSession({ enabled, children }: { enabled: boolean; childre
       });
       const result = await res.json();
       if (!res.ok) throw new Error(result.error || "계정 정보를 처리하지 못했습니다.");
-      setStatus(result as MemberState);
-      try { window.localStorage.setItem("bluedeal_member_changed", String(Date.now())); } catch { /* Other tabs refresh on focus. */ }
+      applySession(result as MemberState);
+      notifySessionChange(method === "DELETE" || data?.action === "withdraw");
       return true;
     } catch (err) {
       setError(err instanceof Error ? err.message : "계정 정보를 처리하지 못했습니다.");
@@ -75,7 +110,7 @@ export function MemberSession({ enabled, children }: { enabled: boolean; childre
     }
   }
 
-  return <Session.Provider value={{ status, busy, refresh, mutate, error }}>{children}</Session.Provider>;
+  return <Session.Provider key={accessRevision} value={{ status, busy, refresh, mutate, error }}>{children}</Session.Provider>;
 }
 
 export function useMemberSession(): Context {

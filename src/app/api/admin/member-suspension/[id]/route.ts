@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { isAdminRequest } from "../../../../../lib/adminAuth";
+import { hasAdminAccess } from "../../../../../lib/adminAuth";
 import { kvCommand } from "../../../../../lib/kvRest";
 import { memberLoginEnabled, writerAuthorKey, writerPostKey, writerSuspensionKey } from "../../../../../lib/memberWrite";
 import { postJson } from "../../../../../lib/postAccess";
@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 type Context = { params: Promise<{ id: string }> };
 
 async function manage(req: NextRequest, { params }: Context) {
-  if (!isAdminRequest(req)) return postJson({ error: "관리자 권한이 필요합니다." }, { status: 403 });
+  if (!(await hasAdminAccess(req))) return postJson({ error: "관리자 권한이 필요합니다." }, { status: 403 });
   if (!memberLoginEnabled()) return postJson({ available: false });
 
   try {

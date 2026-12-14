@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { isAdminRequest } from "../../../../lib/adminAuth";
+import { hasAdminAccess } from "../../../../lib/adminAuth";
 import { BlogValidationError, deleteAdminBlogPost, getHybridBlogPost, saveAdminBlogPost } from "../../../../lib/blogStorage";
 import { KvNotConfiguredError } from "../../../../lib/kvRest";
 import { assertSameOrigin, readJsonObject, RequestInputError } from "../../../../lib/requestGuard";
@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 export async function GET(req: NextRequest, context: { params: Promise<{ slug: string }> }) {
   try {
     const { slug } = await context.params;
-    const post = await getHybridBlogPost(slug, isAdminRequest(req));
+    const post = await getHybridBlogPost(slug, await hasAdminAccess(req));
     if (!post) return postJson({ error: "Not found" }, { status: 404 });
     return postJson({ post });
   } catch {
@@ -20,7 +20,7 @@ export async function GET(req: NextRequest, context: { params: Promise<{ slug: s
 }
 
 export async function PUT(req: NextRequest, context: { params: Promise<{ slug: string }> }) {
-  if (!isAdminRequest(req)) return postJson({ error: "Admin only" }, { status: 403 });
+  if (!(await hasAdminAccess(req))) return postJson({ error: "Admin only" }, { status: 403 });
   try {
     const body: any = await readJsonObject(req, 512 * 1024);
     const { slug } = await context.params;
@@ -37,7 +37,7 @@ export async function PUT(req: NextRequest, context: { params: Promise<{ slug: s
 }
 
 export async function DELETE(req: NextRequest, context: { params: Promise<{ slug: string }> }) {
-  if (!isAdminRequest(req)) return postJson({ error: "Admin only" }, { status: 403 });
+  if (!(await hasAdminAccess(req))) return postJson({ error: "Admin only" }, { status: 403 });
   try {
     assertSameOrigin(req);
     const { slug } = await context.params;

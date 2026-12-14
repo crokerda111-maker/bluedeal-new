@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { isAdminRequest } from "../../../../lib/adminAuth";
+import { hasAdminAccess } from "../../../../lib/adminAuth";
 import { postJson, readAuthorizedPost } from "../../../../lib/postAccess";
 import { KvNotConfiguredError } from "../../../../lib/kvRest";
 import { POST_LIMITS } from "../../../../lib/postInput";
@@ -32,7 +32,7 @@ export async function PUT(req: NextRequest, ctx: { params: Promise<{ id: string 
   const { id } = await ctx.params;
   if (!id) return json({ error: "Missing id" }, { status: 400 });
 
-  if (!isAdminRequest(req)) {
+  if (!(await hasAdminAccess(req))) {
     return json({ error: "Admin only" }, { status: 403 });
   }
 
@@ -69,7 +69,7 @@ export async function DELETE(req: NextRequest, ctx: { params: Promise<{ id: stri
   const { id } = await ctx.params;
   if (!id) return json({ error: "Missing id" }, { status: 400 });
 
-  if (!isAdminRequest(req)) {
+  if (!(await hasAdminAccess(req))) {
     return json({ error: "Admin only" }, { status: 403 });
   }
 

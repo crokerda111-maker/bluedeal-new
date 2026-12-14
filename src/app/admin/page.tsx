@@ -7,6 +7,7 @@ import type { BoardKey, Post } from "../../lib/postTypes";
 import { ApiError, apiAdminLogin, apiAdminLogout, apiAdminStatus, apiDeletePost, apiListPosts } from "../../lib/postsClient";
 import { formatKoreanDate } from "../../lib/postStorage";
 import MobilePostList from "../../components/MobilePostList";
+import { notifySessionChange, useMemberSession } from "../../components/MemberSession";
 
 function PostActions({ post, deletingId, onDelete }: { post: Post; deletingId: string | null; onDelete: (post: Post) => void }) {
   return <div className="flex flex-wrap gap-2">
@@ -43,6 +44,7 @@ async function readBoard(boardKey: BoardKey): Promise<BoardResult> {
 }
 
 export default function AdminPage() {
+  const { status, refresh: refreshMember } = useMemberSession();
   const [checking, setChecking] = useState(true);
   const [isAdmin, setIsAdmin] = useState(false);
 
@@ -113,6 +115,8 @@ export default function AdminPage() {
       await apiAdminLogin(p);
       setIsAdmin(true);
       setPw("");
+      refreshMember();
+      notifySessionChange(false);
     } catch (e: any) {
       setLoginError(typeof e?.message === "string" ? e.message : "로그인 실패");
     } finally { operationInFlight.current = false; setAuthBusy(null); }
@@ -128,6 +132,9 @@ export default function AdminPage() {
       setIsAdmin(false);
       setResult(null);
       setRefreshing(false);
+      setQ("");
+      refreshMember();
+      notifySessionChange(true);
     } catch { setSessionError("로그아웃하지 못했습니다. 로그인 상태는 유지됩니다. 연결을 확인한 뒤 다시 시도해 주세요."); }
     finally { operationInFlight.current = false; setAuthBusy(null); }
   };
@@ -165,7 +172,19 @@ export default function AdminPage() {
       <div className="space-y-6">
         <section className="bd-surface-md p-6">
           <h1 className="text-2xl font-semibold tracking-tight">관리자</h1>
-          <p className="mt-2 text-sm text-white/70">관리자 비밀번호로 로그인하면 게시글 수정/삭제가 가능합니다.</p>
+          {status && status.state !== "disabled" && (
+            <div className="mt-3 border-b border-white/10 pb-5">
+              <p className="text-sm text-white/75">
+                {status.state === "ready" || status.state === "nickname" || status.state === "suspended"
+                  ? "현재 계정에는 관리자 권한이 없습니다. 관리자 계정으로 전환해 주세요."
+                  : "블루딜 관리자로 등록한 Google 계정으로 로그인해 주세요."}
+              </p>
+              <a href="/api/member/google?next=%2Fadmin" className="mt-3 inline-flex min-h-11 items-center rounded-xl bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950 hover:bg-cyan-200">
+                Google로 관리자 로그인
+              </a>
+            </div>
+          )}
+          <p className="mt-5 text-sm text-white/75">관리자 비밀번호로 로그인</p>
 
           <form className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center" aria-busy={authBusy === "login"} onSubmit={(event) => { event.preventDefault(); void onLogin(); }}>
             <input
@@ -180,7 +199,7 @@ export default function AdminPage() {
               placeholder="관리자 비밀번호"
             />
             <button
-              className="inline-flex items-center justify-center rounded-xl bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950 disabled:opacity-60"
+              className="inline-flex min-h-11 items-center justify-center rounded-xl border border-white/20 bg-white/5 px-4 py-2 text-sm font-semibold hover:bg-white/10 disabled:opacity-60"
               type="submit"
               disabled={authBusy !== null}
             >
