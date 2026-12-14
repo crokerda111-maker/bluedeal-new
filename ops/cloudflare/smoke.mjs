@@ -31,10 +31,20 @@ for (let retry = 0; retry < 40; retry++) {
 for (const path of ['/api/version', '/api/prices/status']) {
   const data = await check(path, 200, 'json');
   assert.equal(data.commit, sha);
+  if (path === '/api/prices/status') {
+    assert.match(data.snapshotHash, /^[a-f0-9]{64}$/);
+    assert.equal(data.itemCount, data.categories.reduce((sum, category) => sum + category.itemCount, 0));
+    assert.ok(data.itemCount > 0);
+  }
 }
+const catalog = await check('/api/products/status', 200, 'json');
+assert.match(catalog.catalogHash, /^[a-f0-9]{64}$/);
+assert.equal(catalog.entries, Object.values(catalog.categoryCounts).reduce((sum, count) => sum + count, 0));
+assert.ok(catalog.entries > 0);
 assert.match(await check('/robots.txt'), /Disallow: \//);
 assert.match(await check('/'), /내 예산에 맞는 PC/);
-assert.match(await check('/prices'), /상품·가격비교/);
+assert.match(await check('/prices'), /부품별 상품·가격비교/);
+assert.match(await check('/prices?sort=total-asc'), /data-product-id=/);
 const ram = await check('/prices/ram');
 const found = ram.match(/data-product-id="([a-z0-9-]+)"/);
 assert.ok(found);

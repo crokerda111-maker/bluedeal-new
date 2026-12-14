@@ -31,14 +31,25 @@ const LOCAL_PRICES: Record<PriceCategoryKey, unknown> = {
   bundle,
 };
 
+// Only the imported snapshot is shared. Price age is still evaluated per request.
+let snapshotMeta: MetaPayload | undefined;
+const normalized = new Map<PriceCategoryKey, PricesPayload>();
+
 export function getLocalMeta(): MetaPayload {
+  if (snapshotMeta) return { ...snapshotMeta };
   const items = Object.values(LOCAL_PRICES).flatMap(value => (value as PricesPayload).items);
-  return { ...meta, updatedAt: latestPriceCheck(items), note: `판매처 가격 기록 ${items.length}건 · 상품별 실제 확인 시각 기준입니다.` } as MetaPayload;
+  snapshotMeta = { ...meta, updatedAt: latestPriceCheck(items), note: `판매처 가격 기록 ${items.length}건 · 상품별 실제 확인 시각 기준입니다.` } as MetaPayload;
+  return { ...snapshotMeta };
 }
 
 export function getLocalPrices(category: PriceCategoryKey): PricesPayload {
-  const data = LOCAL_PRICES[category] as PricesPayload;
-  const items = normalizeOfferSpecifications(data.items, CATALOG_PRODUCTS);
-  return { ...data, items, updatedAt: latestPriceCheck(items) };
+  let snapshot = normalized.get(category);
+  if (!snapshot) {
+    const data = LOCAL_PRICES[category] as PricesPayload;
+    const items = normalizeOfferSpecifications(data.items, CATALOG_PRODUCTS);
+    snapshot = { ...data, items, updatedAt: latestPriceCheck(items) };
+    normalized.set(category, snapshot);
+  }
+  return { ...snapshot, items: snapshot.items.slice() };
 }
 

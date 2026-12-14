@@ -8,6 +8,7 @@ import ProductSearchForm from "../../components/ProductSearchForm";
 import PriceCatalogSection from "../../components/PriceCatalogSection";
 import { indexProductOffers, matchesProductSearch, readProductFilters, searchProducts, type SearchQuery } from "../../lib/productFilters";
 import { filterPrices, readPriceFilters } from "../../lib/priceFilters";
+import type { PriceItem } from "../../lib/mockPrices";
 import distributorReview from "../../content/distributorReviewSummary.json";
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<SearchQuery> }) {
@@ -16,11 +17,25 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
   return pageMetadata("PC 상품·가격비교 | BLUEDEAL", "부품별 조건으로 상품과 판매처 가격·배송·할인을 함께 비교하세요.", search.canonical, search.filtered, true);
 }
 
+const timestamp = new Intl.DateTimeFormat("ko-KR", { timeZone: "Asia/Seoul", dateStyle: "medium", timeStyle: "short" });
 function fmtKorean(ts: string) {
   if (!ts) return "확인 전";
   const d = new Date(ts);
   if (Number.isNaN(d.getTime())) return "확인 전";
-  return d.toLocaleString("ko-KR", { timeZone: "Asia/Seoul", dateStyle: "medium", timeStyle: "short" }) + " KST";
+  return timestamp.format(d) + " KST";
+}
+
+function searchCatalog(query: SearchQuery, allOffers: PriceItem[], offersById: ReturnType<typeof indexProductOffers>) {
+  const filters = readProductFilters(query);
+  const owners = new Map(CATALOG_PRODUCTS.flatMap(product => product.listings.map(listing => [listing.id, product] as const)));
+  const rankedOffers = filterPrices(allOffers, "cpu", { ...readPriceFilters(query), query: "" }).filter(offer => {
+    const product = owners.get(offer.id);
+    return Boolean(product && matchesProductSearch(product, [offer], filters.q));
+  });
+  return {
+    results: searchProducts(CATALOG_PRODUCTS, offersById, filters, rankedOffers, 24),
+    offersById: indexProductOffers(CATALOG_PRODUCTS, rankedOffers),
+  };
 }
 
 export default async function PricesHubPage({ searchParams }: { searchParams: Promise<SearchQuery> }) {
@@ -33,17 +48,10 @@ export default async function PricesHubPage({ searchParams }: { searchParams: Pr
   const itemCount = prices.reduce((total, category) => total + category.items.length, 0);
   const populatedCount = prices.filter(category => category.items.length > 0).length;
   const query = await searchParams;
-  const filters = readProductFilters(query);
   const allOffers = prices.flatMap(category => category.items);
   const offersById = indexProductOffers(CATALOG_PRODUCTS, allOffers);
-  const owners = new Map(CATALOG_PRODUCTS.flatMap(product => product.listings.map(listing => [listing.id, product] as const)));
-  const rankedOffers = filterPrices(allOffers, "cpu", { ...readPriceFilters(query), query: "" }).filter(offer => {
-    const product = owners.get(offer.id);
-    return Boolean(product && matchesProductSearch(product, [offer], filters.q));
-  });
-  const results = searchProducts(CATALOG_PRODUCTS, offersById, filters, rankedOffers, 24);
-  const matchedOffers = indexProductOffers(CATALOG_PRODUCTS, rankedOffers);
   const hasSearch = Object.values(query).some(value => typeof value === "string" && value.trim());
+  const search = hasSearch ? searchCatalog(query, allOffers, offersById) : null;
 
   return (
     <div className="space-y-8">
@@ -76,7 +84,7 @@ export default async function PricesHubPage({ searchParams }: { searchParams: Pr
       </section>
 
       <ProductSearchForm products={CATALOG_PRODUCTS} offersById={offersById} query={query} />
-      {hasSearch ? <PriceCatalogSection query={query} results={results} offersById={matchedOffers} now={now} /> : <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" aria-label="부품별 상품·가격비교">
+      {search ? <PriceCatalogSection query={query} {...search} now={now} /> : <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3" aria-label="부품별 상품·가격비교">
         {PRICE_CATEGORIES.map((c, index) => {
           const registered = CATALOG_SUMMARY.categoryCounts[c.key];
           const examples = CATALOG_PRODUCTS.filter(product => product.category === c.key).slice(0, 2);
