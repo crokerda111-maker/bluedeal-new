@@ -1,5 +1,5 @@
 import { NextRequest } from "next/server";
-import { isAdminRequest } from "../../../lib/adminAuth";
+import { hasAdminAccess } from "../../../lib/adminAuth";
 import { BlogValidationError, listHybridBlogPosts, saveAdminBlogPost } from "../../../lib/blogStorage";
 import { KvNotConfiguredError } from "../../../lib/kvRest";
 import { readJsonObject, RequestInputError } from "../../../lib/requestGuard";
@@ -9,7 +9,7 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export async function GET(req: NextRequest) {
-  const admin = isAdminRequest(req);
+  const admin = await hasAdminAccess(req);
   try {
     const result = await listHybridBlogPosts({ includeDrafts: admin, limit: 200 });
     return postJson(result);
@@ -19,7 +19,7 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
-  if (!isAdminRequest(req)) return postJson({ error: "Admin only" }, { status: 403 });
+  if (!(await hasAdminAccess(req))) return postJson({ error: "Admin only" }, { status: 403 });
   try {
     const body: any = await readJsonObject(req, 512 * 1024);
     const post = await saveAdminBlogPost(body);

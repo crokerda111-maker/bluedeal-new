@@ -25,7 +25,7 @@ jobs:
           node-version: '24'
           package-manager-cache: false
       - run: npm ci --no-audit --no-fund
-      - run: npm run cf:test && node --test ops/tests/daily-pc-local.mjs
+      - run: npm run cf:test && node --test ops/tests/daily-pc-local.mjs ops/tests/owner-access.mjs
       - run: node --test ops/tests/product-filters.mjs ops/tests/price-snapshot.mjs
       - run: npm run cf:tools
       - run: npm run cf:build

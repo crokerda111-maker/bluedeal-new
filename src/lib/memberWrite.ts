@@ -37,7 +37,7 @@ export function memberConfig() {
 }
 
 export function writerReturnPath(value: string | null) {
-  if (value === "/login" || value === "/signup" || value === "/account" || value === "/it/write" ||
+  if (value === "/login" || value === "/signup" || value === "/account" || value === "/admin" || value === "/it/write" ||
       value === "/community/issue" || value === "/contact/write") return value;
   const match = value?.match(/^\/community\/([a-z-]+)\/write$/);
   return value && match && getCommunityBoard(match[1]) ? value : "/login";
@@ -160,7 +160,9 @@ export async function readWriter(req: NextRequest): Promise<{ identity: WriterId
   const raw = await kvCommand<string | null>("GET", sessionKey);
   if (!raw) return guest;
   const session = JSON.parse(raw) as WriterSession;
-  if (!TOKEN.test(session.id) || !Number.isSafeInteger(session.issuedAt)) return guest;
+  const now = Date.now();
+  if (typeof session.id !== "string" || !TOKEN.test(session.id) || !Number.isSafeInteger(session.issuedAt) ||
+      session.issuedAt > now + 60_000 || session.issuedAt + SESSION_SECONDS * 1000 <= now) return guest;
 
   const { id, issuedAt } = session;
   const [until, profileRaw, revokedAt] = await kvPipeline([

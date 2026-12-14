@@ -75,8 +75,9 @@ export default function MemberEntry({ nextPath, mode, callbackFailed = false }: 
         <div className="text-xs text-white/70">닉네임</div>
         <p className="mt-1 break-words font-semibold">{accountName}</p>
       </div>}
-      {mode !== "account" && <Link href={nextPath === "/login" || nextPath === "/signup" ? "/account" : nextPath} className={primary}>{nextPath === "/login" || nextPath === "/signup" ? "내 계정" : "글쓰기로 돌아가기"}</Link>}
+      {mode !== "account" && <Link href={nextPath === "/login" || nextPath === "/signup" ? "/account" : nextPath} className={primary}>{nextPath === "/login" || nextPath === "/signup" ? "내 계정" : nextPath === "/admin" ? "관리자 페이지로 이동" : "글쓰기로 돌아가기"}</Link>}
       {mode === "account" && <div className="flex flex-wrap gap-3">
+        {status?.admin && <Link href="/admin" prefetch={false} className={primary}>관리자 대시보드</Link>}
         <Link href="/community" className={primary}>커뮤니티 보기</Link>
         <button type="button" className={link} onClick={() => void mutate("DELETE")} disabled={busy}>로그아웃</button>
       </div>}

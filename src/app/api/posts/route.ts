@@ -2,7 +2,7 @@ import { NextRequest } from "next/server";
 import { postJson, publicPost } from "../../../lib/postAccess";
 import type { BoardKey, Post, PostType } from "../../../lib/postTypes";
 import { getBoardByKey, getAllowedTypes, POST_TYPE_OPTIONS } from "../../../lib/boardConfig";
-import { isAdminRequest } from "../../../lib/adminAuth";
+import { hasAdminAccess } from "../../../lib/adminAuth";
 import { memberLoginEnabled, memberWritingEnabled, readWriter } from "../../../lib/memberWrite";
 import { KvNotConfiguredError } from "../../../lib/kvRest";
 import { createOnlinePost, listHotdealPage, listOnlinePostsByBoard, PostValidationError } from "../../../lib/onlinePosts";
@@ -56,7 +56,7 @@ export async function GET(req: NextRequest) {
     const { posts } = page;
 
     // Non-admin: never expose private content in list.
-    if (!isAdminRequest(req)) {
+    if (!(await hasAdminAccess(req))) {
       return json({ ...page, posts: maskPrivateInList(posts) });
     }
 
@@ -117,7 +117,8 @@ export async function POST(req: NextRequest) {
     return json({ error: "This board does not allow the selected type." }, { status: 400 });
   }
 
-  if (boardKey === "it" && type === "pick" && !isAdminRequest(req)) {
+  const admin = await hasAdminAccess(req);
+  if (boardKey === "it" && type === "pick" && !admin) {
     return json({ error: "곰선생 추천픽은 관리자만 작성할 수 있습니다." }, { status: 403 });
   }
 
@@ -139,7 +140,7 @@ export async function POST(req: NextRequest) {
   }
 
   let writerId: string | undefined;
-  if (memberLoginEnabled() && !isAdminRequest(req)) {
+  if (memberLoginEnabled() && !admin) {
     const privateInquiry = boardKey === "inquiry" && isPrivate;
     try {
       const writer = privateInquiry ? null : await readWriter(req);

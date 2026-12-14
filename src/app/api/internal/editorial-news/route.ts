@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { NextRequest } from "next/server";
-import { isAdminRequest } from "../../../../lib/adminAuth";
+import { hasAdminAccess } from "../../../../lib/adminAuth";
 import { createOnlinePost } from "../../../../lib/onlinePosts";
 import { postJson } from "../../../../lib/postAccess";
 import { PostValidationError } from "../../../../lib/postInput";
@@ -27,7 +27,7 @@ function publishedSource(value: unknown): string {
 }
 
 export async function POST(request: NextRequest) {
-  if (!isAdminRequest(request)) return postJson({ error: "운영자 로그인이 필요합니다." }, { status: 401 });
+  if (!(await hasAdminAccess(request))) return postJson({ error: "운영자 로그인이 필요합니다." }, { status: 401 });
   try {
     const input = await readJsonObject(request, 24 * 1024);
     const source = publishedSource(input.sourceUrl);

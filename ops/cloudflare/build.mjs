@@ -14,7 +14,7 @@ const env = {
 };
 // Deployment secrets belong in runtime bindings only. Never bake them into SSG.
 for (const key of Object.keys(env)) {
-  if (/^(ADMIN_PASSWORD|KV_|UPSTASH_|REDIS_|BLUEDEAL_MEMBER_KEY|BLUEDEAL_GOOGLE_CLIENT_|AFFILIATE_LINKS_JSON|CRON_SECRET|OUTBOUND_INGEST_SECRET)/.test(key)) delete env[key];
+  if (/^(ADMIN_PASSWORD|KV_|UPSTASH_|REDIS_|BLUEDEAL_MEMBER_|BLUEDEAL_OWNER_|BLUEDEAL_GOOGLE_CLIENT_|AFFILIATE_LINKS_JSON|CRON_SECRET|OUTBOUND_INGEST_SECRET)/.test(key)) delete env[key];
 }
 const result = spawnSync('opennextjs-cloudflare', ['build', ...(target === 'production' ? ['--env', 'production'] : [])], {
   env, stdio: 'inherit', shell: process.platform === 'win32',

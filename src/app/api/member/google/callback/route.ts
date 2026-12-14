@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { authorizationCodeGrant, googleWriter } from "../../../../../lib/googleWriter";
 import { createWriterSession, endWriterSession, memberLoginEnabled, takeWriterLogin, WRITER_LOGIN, writerCookie, writerReturnPath } from "../../../../../lib/memberWrite";
 import { SITE_URL } from "../../../../../lib/site";
+import { clearAdminCookie } from "../../../../../lib/adminAuth";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -39,6 +40,7 @@ export async function GET(req: NextRequest) {
     const res = redirect();
     await endWriterSession(req, res);
     await createWriterSession(res, subject);
+    clearAdminCookie(res);
     return res;
   } catch {
     return redirect(true);

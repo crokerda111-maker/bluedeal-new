@@ -7,6 +7,7 @@ const config = JSON.parse(readFileSync(new URL('../../wrangler.jsonc', import.me
 const preview = config.vars;
 const prod = {
   ...config.env.production.vars,
+  BLUEDEAL_OWNER_ALIAS: 'a'.repeat(64),
   ADMIN_PASSWORD: 'fixture', BLUEDEAL_GOOGLE_CLIENT_ID: 'fixture', BLUEDEAL_GOOGLE_CLIENT_SECRET: 'fixture',
   BLUEDEAL_MEMBER_KEY: '0'.repeat(64), AFFILIATE_LINKS_JSON: '[]', KV_REST_API_URL: 'https://kv.invalid', KV_REST_API_TOKEN: 'fixture',
 };
@@ -24,6 +25,7 @@ test('Workers staging never receives production routes, secrets or a clock', asy
   assert.notEqual(config.name, config.env.production.name);
   assert.equal((await handle('bluedeal.co.kr')).status, 421);
   assert.equal((await handle('demo.invalid', { ...preview, KV_REST_API_TOKEN: 'fixture' })).status, 503);
+  assert.equal((await handle('demo.invalid', { ...preview, BLUEDEAL_OWNER_ALIAS: prod.BLUEDEAL_OWNER_ALIAS })).status, 503);
   assert.equal((await handle('demo.invalid', preview, 'GET', 'production')).status, 503);
 });
 test('preview blocks writes and indexing', async () => {
@@ -42,6 +44,8 @@ test('production guards the canonical host and existing session keys', async () 
   assert.equal(redirect.headers.get('location'), 'https://bluedeal.co.kr' + rel);
   assert.equal((await handle('demo.invalid', prod)).status, 421);
   assert.equal((await handle('bluedeal.co.kr', { ...prod, BLUEDEAL_MEMBER_KEY: '' })).status, 503);
+  assert.equal((await handle('bluedeal.co.kr', { ...prod, BLUEDEAL_OWNER_ALIAS: 'missing' })).status, 503);
+  assert.equal((await handle('bluedeal.co.kr', { ...prod, BLUEDEAL_MEMBER_NEXT_KEY: 'invalid' })).status, 503);
   const ok = await handle('bluedeal.co.kr/api/member', prod, 'POST');
   assert.equal(ok.status, 200);
   assert.equal(ok.headers.get('set-cookie'), 'test=1');

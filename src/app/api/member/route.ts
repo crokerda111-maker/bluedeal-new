@@ -1,21 +1,29 @@
 import { NextRequest } from "next/server";
-import { isAdminRequest } from "../../../lib/adminAuth";
-import { chooseWriterNickname, endWriterSession, readWriter, validWriterNickname, withdrawWriter, WRITER_SESSION, writerCookie } from "../../../lib/memberWrite";
+import { clearAdminCookie, hasAdminAccess } from "../../../lib/adminAuth";
+import { chooseWriterNickname, endWriterSession, readWriter, validWriterNickname, withdrawWriter, WRITER_LOGIN, WRITER_SESSION, writerCookie } from "../../../lib/memberWrite";
 import { postJson } from "../../../lib/postAccess";
 import { assertSameOrigin, readJsonObject, RequestInputError } from "../../../lib/requestGuard";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-function unavailable(req: NextRequest) {
-  return postJson({ state: "unavailable", admin: isAdminRequest(req), error: "계정 정보를 확인하지 못했습니다. 잠시 후 다시 시도해 주세요." }, { status: 503 });
+function unavailable() {
+  return postJson({ state: "unavailable", admin: false, error: "계정 정보를 확인하지 못했습니다. 잠시 후 다시 시도해 주세요." }, { status: 503 });
+}
+
+function signedOut() {
+  const res = postJson({ state: "login", admin: false });
+  clearAdminCookie(res);
+  writerCookie(res, WRITER_LOGIN, "", 0);
+  return res;
 }
 
 export async function GET(req: NextRequest) {
   try {
-    return postJson({ ...(await readWriter(req)).status, admin: isAdminRequest(req) });
+    const writer = await readWriter(req);
+    return postJson({ ...writer.status, admin: await hasAdminAccess(req, writer) });
   } catch {
-    return unavailable(req);
+    return unavailable();
   }
 }
 
@@ -26,7 +34,7 @@ export async function POST(req: NextRequest) {
     if (!identity) return postJson({ error: "Google로 로그인해 주세요." }, { status: 401 });
     if (action === "withdraw") {
       if (!await withdrawWriter(identity)) return postJson({ error: "탈퇴할 회원 계정을 확인하지 못했습니다." }, { status: 409 });
-      const res = postJson({ state: "login", admin: isAdminRequest(req) });
+      const res = signedOut();
       writerCookie(res, WRITER_SESSION, "", 0);
       return res;
     }
@@ -35,21 +43,21 @@ export async function POST(req: NextRequest) {
     const saved = await chooseWriterNickname(identity, nickname.trim());
     if (!saved) return postJson({ error: "계정 상태가 바뀌었습니다. 새로고침 후 다시 시도해 주세요." }, { status: 409 });
     if (saved.state === "taken") return postJson({ errorCode: "NICKNAME_TAKEN", error: "이미 사용 중인 닉네임입니다. 다른 이름을 입력해 주세요." }, { status: 409 });
-    return postJson({ state: "ready", nickname: saved.nickname, admin: isAdminRequest(req) });
+    return postJson({ state: "ready", nickname: saved.nickname, admin: await hasAdminAccess(req) });
   } catch (error) {
     if (error instanceof RequestInputError) return postJson({ error: error.message }, { status: error.status });
-    return unavailable(req);
+    return unavailable();
   }
 }
 
 export async function DELETE(req: NextRequest) {
   try {
     assertSameOrigin(req);
-    const res = postJson({ state: "login", admin: isAdminRequest(req) });
+    const res = signedOut();
     await endWriterSession(req, res);
     return res;
   } catch (error) {
     if (error instanceof RequestInputError) return postJson({ error: error.message }, { status: error.status });
-    return unavailable(req);
+    return unavailable();
   }
 }

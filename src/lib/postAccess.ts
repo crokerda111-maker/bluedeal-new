@@ -1,6 +1,6 @@
 import "server-only";
 import { NextRequest, NextResponse } from "next/server";
-import { isAdminRequest } from "./adminAuth";
+import { hasAdminAccess } from "./adminAuth";
 import { limitAuthenticationAttempt } from "./authAttempts";
 import { publicHotdealSourceName } from "./hotdeal";
 import { KvNotConfiguredError } from "./kvRest";
@@ -39,7 +39,7 @@ export async function readAuthorizedPost(req: NextRequest, id: string, password?
   try {
     const post = await getOnlinePostById(id);
     if (!post) return postJson({ error: "Not found" }, { status: 404 });
-    const admin = isAdminRequest(req);
+    const admin = await hasAdminAccess(req);
     if (post.isPrivate && !admin) {
       if (password === undefined) return postJson({ errorCode: "POST_LOCKED", error: "비공개 글입니다. 비밀번호를 입력하세요." }, { status: 401 });
       const limited = await limitAuthenticationAttempt(req, "private-unlock");
