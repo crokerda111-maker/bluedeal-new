@@ -2118,66 +2118,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000007708",
-      "expectedName": "프렉탈디자인 Epoch RGB 강화유리 블랙",
-      "checkedOn": "2026-12-04",
-      "headline": "전면 120mm RGB 팬 3개와 연한 틴트 강화유리를 갖춘 블랙 Epoch입니다.",
-      "advantage": "전면과 상단이 통풍 구조이며, CPU 공랭 쿨러 높이는 170mm까지 지원합니다.",
-      "caution": "그래픽카드 최대 372mm는 전면 라디에이터 없이 기본 전면 팬을 장착한 기준입니다. 라디에이터를 달면 설치 여유를 확인하세요.",
-      "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/",
-      "manufacturerPartNumber": "FD-C-EPO1A-04",
-      "facts": [
-        {
-          "key": "includedFans",
-          "value": "3개",
-          "label": "기본 제공 팬",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
-        },
-        {
-          "key": "fanLayout",
-          "value": "전면 Momentum 12 RGB 3개",
-          "label": "기본 팬 배치",
-          "source": "https://support.fractal-design.com/support/solutions/articles/4000219373-epoch"
-        },
-        {
-          "key": "meshIntake",
-          "value": "있음",
-          "label": "전면 메시 흡기",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "170mm",
-          "label": "CPU 공랭 높이",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
-        },
-        {
-          "key": "gpuLength",
-          "value": "372mm (전면 기본 팬 장착 시)",
-          "label": "그래픽카드 최대 길이",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
-        },
-        {
-          "key": "radiatorTop",
-          "value": "최대 240mm",
-          "label": "상단 라디에이터",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
-        },
-        {
-          "key": "radiatorFront",
-          "value": "최대 360mm",
-          "label": "전면 라디에이터",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
-        },
-        {
-          "key": "sidePanel",
-          "value": "연한 틴트 강화유리",
-          "label": "측면 패널",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
-        }
-      ]
-    },
-    {
       "id": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb",
       "expectedName": "Kingston FURY Beast 화이트 DDR5-5600 CL36 단일 32GB 코잇",
       "checkedOn": "2026-12-04",
@@ -2252,66 +2192,6 @@
           "value": "제한적 평생 보증 (제품 수명 기준)",
           "label": "제조사 제한 보증",
           "source": "https://www.kingston.com/en/company/warranty"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000007709",
-      "expectedName": "프렉탈디자인 Epoch RGB 강화유리 화이트",
-      "checkedOn": "2026-12-04",
-      "headline": "투명 강화유리와 전면 RGB 팬 3개가 들어 있는 화이트 Epoch입니다.",
-      "advantage": "메시 전면 뒤에 120mm 팬 3개를 기본으로 제공하며 공랭 쿨러 높이 170mm를 지원합니다.",
-      "caution": "그래픽카드 최대 372mm는 전면 기본 팬 장착 기준입니다. 전면 수랭을 달면 라디에이터 두께만큼 공간을 다시 확인하세요.",
-      "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/",
-      "manufacturerPartNumber": "FD-C-EPO1A-05",
-      "facts": [
-        {
-          "key": "includedFans",
-          "value": "3개",
-          "label": "기본 제공 팬",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
-        },
-        {
-          "key": "fanLayout",
-          "value": "전면 Momentum 12 RGB 3개",
-          "label": "기본 팬 배치",
-          "source": "https://support.fractal-design.com/support/solutions/articles/4000219373-epoch"
-        },
-        {
-          "key": "meshIntake",
-          "value": "있음",
-          "label": "전면 메시 흡기",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "170mm",
-          "label": "CPU 공랭 높이",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
-        },
-        {
-          "key": "gpuLength",
-          "value": "372mm (전면 기본 팬 장착 시)",
-          "label": "그래픽카드 최대 길이",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
-        },
-        {
-          "key": "radiatorTop",
-          "value": "최대 240mm",
-          "label": "상단 라디에이터",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
-        },
-        {
-          "key": "radiatorFront",
-          "value": "최대 360mm",
-          "label": "전면 라디에이터",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
-        },
-        {
-          "key": "sidePanel",
-          "value": "투명 강화유리",
-          "label": "측면 패널",
-          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
         }
       ]
     },
@@ -4139,47 +4019,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000008564",
-      "expectedName": "써멀라이트 A70 WITH M12Q SERIES (화이트)",
-      "checkedOn": "2026-12-06",
-      "headline": "전면과 측면을 강화유리로 구성한 화이트 미들타워입니다.",
-      "advantage": "하단과 측면 각각 최대 360mm 라디에이터를 지원합니다. 국내 M12Q 구성에는 120mm ARGB PWM 팬이 하단 3개와 후면 2개 포함됩니다.",
-      "caution": "하단 라디에이터를 달 때 기본 팬을 옮길 공간과 그래픽카드 간섭을 확인하세요. 서린 기준 보증은 케이스 1년, M12Q 팬 3년입니다.",
-      "source": "https://www.thermalright.com/product/tl-a70-white/",
-      "facts": [
-        {
-          "key": "coolerHeight",
-          "label": "최대 CPU 공랭 높이",
-          "value": "168.4mm"
-        },
-        {
-          "key": "gpuLength",
-          "label": "최대 그래픽카드 길이",
-          "value": "420mm"
-        },
-        {
-          "key": "radiatorLayout",
-          "label": "라디에이터 장착",
-          "value": "하단·측면 각각 최대 360mm"
-        },
-        {
-          "key": "fanLayout",
-          "label": "케이스 팬 장착 위치",
-          "value": "하단 120mm 3개 · 측면 120mm 3개 · 후면 120mm 2개"
-        },
-        {
-          "key": "motherboardFormFactor",
-          "label": "지원 메인보드",
-          "value": "ATX · microATX · Mini-ITX"
-        },
-        {
-          "key": "warrantyYears",
-          "label": "제조사 케이스 보증",
-          "value": "1년"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000008773",
       "expectedName": "리안리 O11 VISION COMPACT 5FAN (화이트)",
       "checkedOn": "2026-12-06",
@@ -4623,63 +4462,6 @@
           "key": "warrantyYears",
           "value": "2년",
           "label": "제조사 보증"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000005519",
-      "expectedName": "ARCTIC Freezer 4U-M 서린",
-      "checkedOn": "2026-12-12",
-      "headline": "120mm PWM 팬 2개를 쓰는 4U 이상 서버용 싱글타워 공랭 쿨러입니다.",
-      "advantage": "CPU와 직접 닿는 6mm 히트파이프 8개와 53mm 메모리 여유를 제조사가 명시합니다.",
-      "caution": "일반 AM5·LGA1851 플랫폼용이 아닙니다. 제조사가 명시한 서버 소켓 보드와 4U 이상 섀시(쿨러 높이 145mm)를 확인하세요.",
-      "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A",
-      "manufacturerPartNumber": "ACFRE00133A",
-      "facts": [
-        {
-          "key": "coolerDesign",
-          "value": "싱글 타워",
-          "label": "방열판 구조"
-        },
-        {
-          "key": "heatpipes",
-          "value": "8개",
-          "label": "히트파이프 수"
-        },
-        {
-          "key": "heatpipeDiameter",
-          "value": "6 mm",
-          "label": "히트파이프 지름"
-        },
-        {
-          "key": "fanDetails",
-          "value": "120mm PWM 2개, 400~2,300 RPM",
-          "label": "기본 팬·회전수"
-        },
-        {
-          "key": "fanNoise",
-          "value": "40 dBA",
-          "label": "제조사 표기 팬 소음"
-        },
-        {
-          "key": "memoryClearance",
-          "value": "53 mm",
-          "label": "제조사 표기 메모리 여유"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "145 mm",
-          "label": "제품 높이"
-        },
-        {
-          "key": "rackUnits",
-          "value": "4U 이상",
-          "label": "랙 장착 규격"
-        },
-        {
-          "key": "socketSupport",
-          "value": "Intel LGA4710·4189·4677 / AMD SP6·sTR5·SP3·TR4·sTRX4·sWRX8",
-          "label": "제조사 표기 지원 소켓"
         }
       ]
     },
@@ -11223,6 +11005,272 @@
           "key": "warrantyYears",
           "label": "제조사 표기 보증 기간",
           "value": "2년"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007708",
+      "expectedName": "프렉탈디자인 Epoch RGB 강화유리 블랙",
+      "checkedOn": "2026-12-15",
+      "headline": "전면 RGB 팬 3개와 강화유리를 갖춘 Epoch RGB 케이스입니다.",
+      "advantage": "전면 메시와 Momentum 12 RGB 팬 3개가 기본 제공됩니다.",
+      "caution": "전면 팬 장착 시 GPU 최대 372mm입니다. 전면 라디에이터를 설치하면 라디에이터 두께만큼 GPU 공간이 줄어듭니다. 상단 라디에이터는 메인보드 부품 높이를 확인하세요.",
+      "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/",
+      "manufacturerPartNumber": "FD-C-EPO1A-04",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "3개",
+          "label": "기본 제공 팬",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
+        },
+        {
+          "key": "fanLayout",
+          "value": "전면 Momentum 12 RGB 3개",
+          "label": "기본 팬 배치",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "전면 메시 흡기",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "170mm",
+          "label": "CPU 공랭 높이",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "372mm",
+          "label": "전면 팬 장착 시 GPU 최대 길이",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "최대 240mm",
+          "label": "상단 라디에이터",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
+        },
+        {
+          "key": "radiatorFront",
+          "value": "최대 360mm",
+          "label": "전면 라디에이터",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
+        },
+        {
+          "key": "sidePanel",
+          "value": "연한 틴트 강화유리",
+          "label": "측면 패널",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
+        },
+        {
+          "key": "gpuLengthCondition",
+          "value": "전면 라디에이터 두께만큼 줄어듭니다. 제조사 제품 페이지는 전면 라디에이터 장착 시 345mm를 안내합니다.",
+          "label": "전면 라디에이터 장착 시 GPU 여유",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000219370-epoch-radiator-compatibility"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "2년",
+          "label": "제조사 표기 보증 기간",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-black-tg-rgb-light-tint/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007709",
+      "expectedName": "프렉탈디자인 Epoch RGB 강화유리 화이트",
+      "checkedOn": "2026-12-15",
+      "headline": "전면 RGB 팬 3개와 강화유리를 갖춘 Epoch RGB 케이스입니다.",
+      "advantage": "전면 메시와 Momentum 12 RGB 팬 3개가 기본 제공됩니다.",
+      "caution": "전면 팬 장착 시 GPU 최대 372mm입니다. 전면 라디에이터를 설치하면 라디에이터 두께만큼 GPU 공간이 줄어듭니다. 상단 라디에이터는 메인보드 부품 높이를 확인하세요.",
+      "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/",
+      "manufacturerPartNumber": "FD-C-EPO1A-05",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "3개",
+          "label": "기본 제공 팬",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "fanLayout",
+          "value": "전면 Momentum 12 RGB 3개",
+          "label": "기본 팬 배치",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "전면 메시 흡기",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "170mm",
+          "label": "CPU 공랭 높이",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "372mm",
+          "label": "전면 팬 장착 시 GPU 최대 길이",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "최대 240mm",
+          "label": "상단 라디에이터",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "radiatorFront",
+          "value": "최대 360mm",
+          "label": "전면 라디에이터",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "sidePanel",
+          "value": "투명 강화유리",
+          "label": "측면 패널",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        },
+        {
+          "key": "gpuLengthCondition",
+          "value": "전면 라디에이터 두께만큼 줄어듭니다. 제조사 제품 페이지는 전면 라디에이터 장착 시 345mm를 안내합니다.",
+          "label": "전면 라디에이터 장착 시 GPU 여유",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000219370-epoch-radiator-compatibility"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "2년",
+          "label": "제조사 표기 보증 기간",
+          "source": "https://www.fractal-design.com/products/cases/epoch-series/epoch/epoch-white-tg-rgb-clear-tint/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008564",
+      "expectedName": "써멀라이트 A70 WITH M12Q SERIES (화이트)",
+      "checkedOn": "2026-12-15",
+      "headline": "전면과 측면을 강화유리로 구성한 화이트 미들타워입니다.",
+      "advantage": "하단과 측면 각각 최대 360mm 라디에이터를 지원합니다. 국내 M12Q 구성에는 120mm ARGB PWM 팬이 하단 3개와 후면 2개 포함됩니다.",
+      "caution": "CPU 쿨러는 168.4mm, 그래픽카드는 420mm까지 안내됩니다. M12Q 번들 팬 구성은 판매처 출고 옵션을 확인하세요.",
+      "source": "https://www.thermalright.com/product/tl-a70-white/",
+      "facts": [
+        {
+          "key": "coolerHeight",
+          "label": "최대 CPU 공랭 높이",
+          "value": "168.4mm"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "420mm"
+        },
+        {
+          "key": "radiatorLayout",
+          "label": "라디에이터 장착",
+          "value": "하단·측면 각각 최대 360mm"
+        },
+        {
+          "key": "fanLayout",
+          "label": "케이스 팬 장착 위치",
+          "value": "하단 120mm 3개 · 측면 120mm 3개 · 후면 120mm 2개"
+        },
+        {
+          "key": "motherboardFormFactor",
+          "label": "지원 메인보드",
+          "value": "ATX · microATX · Mini-ITX"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 케이스 보증",
+          "value": "1년"
+        },
+        {
+          "key": "psuLength",
+          "value": "200mm",
+          "label": "ATX 파워 길이 한도",
+          "source": "https://www.thermalright.com/product/tl-a70-white/"
+        },
+        {
+          "key": "caseDimensions",
+          "value": "450.8 × 289.5 × 477mm",
+          "label": "케이스 크기 · 길이×폭×높이",
+          "source": "https://www.thermalright.com/product/tl-a70-white/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000005519",
+      "expectedName": "ARCTIC Freezer 4U-M 서린",
+      "checkedOn": "2026-12-15",
+      "headline": "120mm PWM 팬 2개를 쓰는 4U 이상 서버용 싱글타워 공랭 쿨러입니다.",
+      "advantage": "CPU와 직접 닿는 6mm 히트파이프 8개와 53mm 메모리 여유를 제조사가 명시합니다.",
+      "caution": "서버·워크스테이션용 소켓을 지원하는 4U 쿨러입니다. 일반 AM5·LGA1700 보드와는 호환 소켓이 다릅니다. 메모리 높이와 케이스 여유를 확인하세요.",
+      "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A",
+      "manufacturerPartNumber": "ACFRE00133A",
+      "facts": [
+        {
+          "key": "coolerDesign",
+          "value": "싱글 타워",
+          "label": "방열판 구조"
+        },
+        {
+          "key": "heatpipes",
+          "value": "8개",
+          "label": "히트파이프 수"
+        },
+        {
+          "key": "heatpipeDiameter",
+          "value": "6 mm",
+          "label": "히트파이프 지름"
+        },
+        {
+          "key": "fanDetails",
+          "value": "120mm PWM 2개, 400~2,300 RPM",
+          "label": "기본 팬·회전수"
+        },
+        {
+          "key": "fanNoise",
+          "value": "40 dBA",
+          "label": "제조사 표기 팬 소음"
+        },
+        {
+          "key": "memoryClearance",
+          "value": "53 mm",
+          "label": "제조사 표기 메모리 여유"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "145 mm",
+          "label": "제품 높이"
+        },
+        {
+          "key": "rackUnits",
+          "value": "4U 이상",
+          "label": "랙 장착 규격"
+        },
+        {
+          "key": "socketSupport",
+          "value": "Intel LGA4710·4189·4677 / AMD SP6·sTR5·SP3·TR4·sTRX4·sWRX8",
+          "label": "제조사 표기 지원 소켓"
+        },
+        {
+          "key": "fanBearing",
+          "value": "더블 볼 베어링",
+          "label": "팬 베어링",
+          "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A/"
+        },
+        {
+          "key": "thermalPaste",
+          "value": "MX-6 0.8g 포함",
+          "label": "동봉 서멀 페이스트",
+          "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A/"
         }
       ]
     }
