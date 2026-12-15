@@ -98,7 +98,7 @@ function coolerCriteria(product: CatalogProduct, read: Read): Criterion[] {
   const liquid = product.subtype === "cpu-liquid-cooler";
   const sockets = new Set((product.facts ?? []).filter(fact => fact.key === "socket" &&
     isSpecificationSource(fact.source)).map(fact => fact.value));
-  const socketList = read([], ["제조사 표기 지원 소켓", "지원 소켓", "제조사 매뉴얼 표기 지원 소켓"]);
+  const socketList = read(["socketSupport"], ["제조사 표기 지원 소켓", "지원 소켓", "제조사 매뉴얼 표기 지원 소켓"]);
   return [
     check("AM5 또는 LGA1851 장착 지원", sockets.has("AM5") || sockets.has("LGA1851") ? true
       : socketList ? /AM5|LGA\s?1851/.test(socketList.value) : undefined,
@@ -109,6 +109,12 @@ function coolerCriteria(product: CatalogProduct, read: Read): Criterion[] {
     yesNo("메모리·케이스 간섭 검증", read, "clearanceTest"),
     yesNo("온도·소음 동시 비교 실측 양호", read, "coolingTest"),
   ];
+}
+
+function caseFanCount(read: Read): Criterion {
+  const fans = read(["includedFans", "factoryFans"], ["기본 팬 수", "제조사 사양표 기본 장착 팬"]);
+  return fans?.value === "미장착" ? check("기본 제공 팬 2개 이상", false, fans)
+    : atLeast("기본 제공 팬 2개 이상", fans, 2, "개");
 }
 
 function getCriteria(product: CatalogProduct, read: Read): Criterion[] {
@@ -181,7 +187,7 @@ function getCriteria(product: CatalogProduct, read: Read): Criterion[] {
     case "case": {
       const small = read(["caseType"], ["케이스 종류"])?.value.match(/미니ITX|SFF/i);
       return [
-        atLeast("기본 제공 팬 2개 이상", read(["includedFans"], ["기본 팬 수"]), 2, "개"),
+        caseFanCount(read),
         yesNo("메시 등 제약이 적은 흡기", read, "meshIntake"),
         atLeast(`GPU 장착 길이 ${small ? 300 : 350}mm 이상`, read(["gpuLength"], ["제조사 표기 최대 GPU 길이"]), small ? 300 : 350, "mm"),
         atLeast(`CPU 공랭 높이 ${small ? 67 : 160}mm 이상`, read(["coolerHeight"], ["최대 CPU 쿨러 높이"]), small ? 67 : 160, "mm"),
