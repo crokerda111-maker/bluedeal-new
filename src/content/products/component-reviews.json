@@ -455,5 +455,49 @@
       "observedAt": "2026-12-12T17:15:00+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "distributor-seorin-1000004219",
+    "expectedName": "써멀라이트 SI-100 그레이",
+    "summary": "SFFLABS는 Ryzen 7 7800X3D를 20°C 개방형 테스트벤치에서 시험했고, 포함 팬을 50cm 거리 35dB(A) 기준으로 소음 정규화했습니다. 리뷰는 NH-C14S보다 낮은 높이에서 더 나은 냉각 결과와 양호한 RAM·보드 호환성을 보고했지만, 기본 팬의 체감 소음은 동급 상위 팬보다 아쉽다고 평가했습니다. 다른 CPU·케이스에서는 결과가 달라질 수 있습니다.",
+    "source": {
+      "label": "SFFLABS SI-100 리뷰 및 시험 조건",
+      "url": "https://sff.gg/coolers/thermalright-si100/",
+      "observedAt": "2026-12-15T09:33:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000005519",
+    "expectedName": "ARCTIC Freezer 4U-M 서린",
+    "summary": "Club386은 Threadripper 7980X(기본 350W TDP)를 30분 Cinebench 2024 반복 시험으로 부하를 준 뒤 20분 시점에서 78°C를 기록했습니다. 두 팬을 1,200RPM으로 맞춘 비교에서 소음계상 경쟁 수랭보다 약간 높았지만 청감 차이는 크지 않았다고 했습니다. 서버·워크스테이션 소켓용이며 AM5·LGA1851 같은 일반 데스크톱 소켓은 지원하지 않습니다. 시험 보드와 주변 환경이 다른 경우 결과는 달라집니다.",
+    "source": {
+      "label": "Club386 Freezer 4U-M 실측 리뷰",
+      "url": "https://www.club386.com/arctic-freezer-4u-m-review/",
+      "observedAt": "2026-12-15T09:33:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008131",
+    "expectedName": "써멀라이트 A70 ARGB (화이트)",
+    "summary": "GamersNexus의 A70 ARGB 기본 케이스 시험은 기본 팬을 쓰지 않고 다른 케이스의 팬을 빌려 수행했습니다. 27dBA 소음 정규화 조건에서 CPU 평균 온도 상승폭은 P코어 48°C·전체 코어 45°C, GPU는 46°C·VRAM 51°C였습니다. 리뷰는 기본 팬 미포함과 140mm 팬 미지원, 유리 패널 틈새를 구매 전 고려사항으로 들었습니다. 제공 팬을 추가한 판매 구성의 성능으로 오해하지 마세요.",
+    "source": {
+      "label": "GamersNexus Thermalright A70 ARGB 케이스 시험",
+      "url": "https://gamersnexus.net/cases/thermalright-a70-argb-case-review-thermals-acoustics-build-quality",
+      "observedAt": "2026-12-15T09:33:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008132",
+    "expectedName": "써멀라이트 A70 ARGB (블랙)",
+    "summary": "GamersNexus의 A70 ARGB 기본 케이스 시험은 기본 팬을 쓰지 않고 다른 케이스의 팬을 빌려 수행했습니다. 27dBA 소음 정규화 조건에서 CPU 평균 온도 상승폭은 P코어 48°C·전체 코어 45°C, GPU는 46°C·VRAM 51°C였습니다. 리뷰는 기본 팬 미포함과 140mm 팬 미지원, 유리 패널 틈새를 구매 전 고려사항으로 들었습니다. 제공 팬을 추가한 판매 구성의 성능으로 오해하지 마세요.",
+    "source": {
+      "label": "GamersNexus Thermalright A70 ARGB 케이스 시험",
+      "url": "https://gamersnexus.net/cases/thermalright-a70-argb-case-review-thermals-acoustics-build-quality",
+      "observedAt": "2026-12-15T09:33:00+09:00",
+      "kind": "independent-review"
+    }
   }
 ]

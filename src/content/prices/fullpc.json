@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
   "updatedAt": "2026-12-12T09:16:44+09:00",
-  "generatedAt": "2026-12-12T00:18:38.203Z",
+  "generatedAt": "2026-12-15T00:38:37.472Z",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4577318097-offer",
@@ -2277,7 +2277,7 @@
       "availabilityCheckedAt": "2026-12-12T09:01:41+09:00",
       "low7d": null,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "instantApplied": true,
       "instantPrice": 3089460,
       "instantStartsOn": "2026-02-01",
@@ -2331,7 +2331,7 @@
       "availabilityCheckedAt": "2026-12-12T09:01:38+09:00",
       "low7d": null,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "instantApplied": true,
       "instantPrice": 3209430,
       "instantStartsOn": "2026-02-01",
