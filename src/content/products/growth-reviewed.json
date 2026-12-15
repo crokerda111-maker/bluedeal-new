@@ -2472,72 +2472,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000007859",
-      "expectedName": "HYTE X50 AIR (피치 블랙)",
-      "checkedOn": "2026-12-05",
-      "headline": "전면과 측면을 메시로 구성한 피치 블랙 X50 Air입니다.",
-      "advantage": "측면에 라디에이터나 팬을 추가할 수 있어 흡기 방향을 용도에 맞춰 구성할 수 있습니다.",
-      "caution": "구매 옵션의 팬 제공 수량을 확인하세요. 전면·측면 라디에이터를 함께 쓸 때는 팬을 포함한 두께와 그래픽카드 간섭도 확인해야 합니다.",
-      "source": "https://hyte.com/en-gb/store/x50/cs-hyte-x50a-bb",
-      "manufacturerPartNumber": "CS-HYTE-X50A-BB",
-      "facts": [
-        {
-          "key": "meshIntake",
-          "label": "전면 메시 흡기",
-          "value": "있음",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "CPU 공랭 높이",
-          "value": "170mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "gpuLength",
-          "label": "그래픽카드 최대 길이",
-          "value": "430mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "gpuHeight",
-          "label": "그래픽카드 최대 높이",
-          "value": "160mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "radiatorFront",
-          "label": "전면 라디에이터",
-          "value": "최대 360mm · 두께 105mm 한도",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "radiatorSide",
-          "label": "측면 라디에이터",
-          "value": "최대 360mm · 두께 70mm 한도",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "sidePanel",
-          "label": "측면 패널",
-          "value": "곡면 마이크로 메시",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "psuLength",
-          "label": "파워 최대 길이",
-          "value": "223mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "warrantyYears",
-          "label": "제조사 표기 보증 기간",
-          "value": "4년",
-          "source": "https://hyte.com/x50"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000007860",
       "expectedName": "HYTE X50 (말차 밀크)",
       "checkedOn": "2026-12-05",
@@ -10702,82 +10636,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000002588",
-      "expectedName": "써멀라이트 AXP120-X67 ARGB 서린 (화이트)",
-      "checkedOn": "2026-12-11",
-      "headline": "120mm 저상형 팬과 6mm 히트파이프 6개를 사용하는 화이트 ARGB 공랭 쿨러입니다.",
-      "advantage": "슬림형 120mm PWM 팬과 하향 송풍 구조를 사용합니다. 제조사 지원 목록에 AM5·LGA1851이 포함됩니다.",
-      "caution": "케이스의 CPU 쿨러 여유 높이가 67mm를 넘는지 확인하세요. 120mm 팬이 RAM과 메인보드 방열판 위로 걸치는 배치에서는 조립 도면을 대조하세요. 조명에는 5V 3핀 ARGB 헤더가 필요합니다.",
-      "source": "https://www.thermalright.com/product/axp120-x67-white-argb/",
-      "facts": [
-        {
-          "key": "heatpipes",
-          "value": "6개",
-          "label": "히트파이프 수"
-        },
-        {
-          "key": "heatpipeDiameter",
-          "value": "6 mm",
-          "label": "히트파이프 지름"
-        },
-        {
-          "key": "heatsinkSize",
-          "value": "123.5 × 120 × 52 mm",
-          "label": "방열판 크기"
-        },
-        {
-          "key": "fanModel",
-          "value": "TL-C12015W-S",
-          "label": "기본 팬 모델"
-        },
-        {
-          "key": "fanSize",
-          "value": "120 × 120 × 15 mm",
-          "label": "팬 크기"
-        },
-        {
-          "key": "fanSpeed",
-          "value": "최대 1,800 RPM ±10%",
-          "label": "팬 속도"
-        },
-        {
-          "key": "fanNoise",
-          "value": "26.1 dBA",
-          "label": "제조사 표기 팬 소음"
-        },
-        {
-          "key": "fanConnector",
-          "value": "4핀 PWM, 5V 3핀 ARGB",
-          "label": "팬·조명 연결"
-        },
-        {
-          "key": "socketSupport",
-          "value": "AMD AM4·AM5 / Intel LGA115x·1200·1700·1851·2011(-3)·2066",
-          "label": "제조사 표기 지원 소켓"
-        },
-        {
-          "key": "coolerWeight",
-          "label": "기본 팬 포함 무게",
-          "value": "490 g"
-        },
-        {
-          "key": "bearing",
-          "label": "기본 팬 베어링",
-          "value": "S-FDB"
-        },
-        {
-          "key": "fanAirflow",
-          "label": "기본 팬 최대 풍량(제조사값)",
-          "value": "59 CFM"
-        },
-        {
-          "key": "staticPressure",
-          "label": "기본 팬 최대 정압(제조사값)",
-          "value": "1.36 mmH₂O"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000007536",
       "expectedName": "프렉탈디자인 Meshify 3 강화유리 화이트",
       "checkedOn": "2026-12-15",
@@ -11271,6 +11129,172 @@
           "value": "MX-6 0.8g 포함",
           "label": "동봉 서멀 페이스트",
           "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007859",
+      "expectedName": "HYTE X50 AIR (피치 블랙)",
+      "checkedOn": "2026-12-15",
+      "headline": "전면과 측면을 메시로 구성한 피치 블랙 X50 Air입니다.",
+      "advantage": "측면에 라디에이터나 팬을 추가할 수 있어 흡기 방향을 용도에 맞춰 구성할 수 있습니다.",
+      "caution": "구매 옵션의 팬 제공 수량을 확인하세요. 전면·측면 라디에이터를 함께 쓸 때는 팬을 포함한 두께와 그래픽카드 간섭도 확인해야 합니다.",
+      "source": "https://hyte.com/en-gb/store/x50/cs-hyte-x50a-bb",
+      "manufacturerPartNumber": "CS-HYTE-X50A-BB",
+      "facts": [
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "170mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "430mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuHeight",
+          "label": "그래픽카드 최대 높이",
+          "value": "160mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm · 두께 105mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm · 두께 70mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "곡면 마이크로 메시",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "psuLength",
+          "label": "파워 최대 길이",
+          "value": "223mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "4년",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "frontFanSupport",
+          "value": "120mm 또는 140mm 최대 3개",
+          "label": "전면 팬 장착",
+          "source": "https://hyte.com/en-GB/x50"
+        },
+        {
+          "key": "bottomFanSupport",
+          "value": "두께 32mm 이하 120mm 최대 3개",
+          "label": "하단 팬 장착",
+          "source": "https://hyte.com/en-GB/x50"
+        },
+        {
+          "key": "caseDimensions",
+          "value": "510 × 255 × 485mm",
+          "label": "케이스 크기 · 길이×폭×높이",
+          "source": "https://hyte.com/en-GB/x50"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000002588",
+      "expectedName": "써멀라이트 AXP120-X67 ARGB 서린 (화이트)",
+      "checkedOn": "2026-12-15",
+      "headline": "120mm 저상형 팬과 6mm 히트파이프 6개를 사용하는 화이트 ARGB 공랭 쿨러입니다.",
+      "advantage": "슬림형 120mm PWM 팬과 하향 송풍 구조를 사용합니다. 제조사 지원 목록에 AM5·LGA1851이 포함됩니다.",
+      "caution": "케이스의 CPU 쿨러 여유 높이가 67mm를 넘는지 확인하세요. 120mm 팬이 RAM과 메인보드 방열판 위로 걸치는 배치에서는 조립 도면을 대조하세요. 조명에는 5V 3핀 ARGB 헤더가 필요합니다.",
+      "source": "https://www.thermalright.com/product/axp120-x67-white-argb/",
+      "facts": [
+        {
+          "key": "heatpipes",
+          "value": "6개",
+          "label": "히트파이프 수"
+        },
+        {
+          "key": "heatpipeDiameter",
+          "value": "6 mm",
+          "label": "히트파이프 지름"
+        },
+        {
+          "key": "heatsinkSize",
+          "value": "123.5 × 120 × 52 mm",
+          "label": "방열판 크기"
+        },
+        {
+          "key": "fanModel",
+          "value": "TL-C12015W-S",
+          "label": "기본 팬 모델"
+        },
+        {
+          "key": "fanSize",
+          "value": "120 × 120 × 15 mm",
+          "label": "팬 크기"
+        },
+        {
+          "key": "fanSpeed",
+          "value": "최대 1,800 RPM ±10%",
+          "label": "팬 속도"
+        },
+        {
+          "key": "fanNoise",
+          "value": "26.1 dBA",
+          "label": "제조사 표기 팬 소음"
+        },
+        {
+          "key": "fanConnector",
+          "value": "4핀 PWM, 5V 3핀 ARGB",
+          "label": "팬·조명 연결"
+        },
+        {
+          "key": "socketSupport",
+          "value": "AMD AM4·AM5 / Intel LGA115x·1200·1700·1851·2011(-3)·2066",
+          "label": "제조사 표기 지원 소켓"
+        },
+        {
+          "key": "coolerWeight",
+          "label": "기본 팬 포함 무게",
+          "value": "490 g"
+        },
+        {
+          "key": "bearing",
+          "label": "기본 팬 베어링",
+          "value": "S-FDB"
+        },
+        {
+          "key": "fanAirflow",
+          "label": "기본 팬 최대 풍량(제조사값)",
+          "value": "59 CFM"
+        },
+        {
+          "key": "staticPressure",
+          "label": "기본 팬 최대 정압(제조사값)",
+          "value": "1.36 mmH₂O"
+        },
+        {
+          "key": "copperBase",
+          "value": "C1100 순동 니켈 도금",
+          "label": "CPU 접촉면",
+          "source": "https://www.thermalright.com/product/axp120-x67-white-argb/"
         }
       ]
     }
