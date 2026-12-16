@@ -1442,6 +1442,18 @@
       {
         "label": "판매명 그래픽 메모리(GB)",
         "value": "16"
+      },
+      {
+        "label": "제조사 모델명",
+        "value": "PRIME-RX9070XT-O16G"
+      },
+      {
+        "label": "카드 길이·두께",
+        "value": "312 × 130 × 50 mm · 2.5 슬롯"
+      },
+      {
+        "label": "보조전원·권장 파워",
+        "value": "8핀 3개 · 권장 파워 750W"
       }
     ],
     "description": "실제 판매 페이지에서 GPU 모델 표기와 확인 가능한 판매 상태를 검토한 항목입니다. 가격표에 등록한 상품만 수량1 금액·배송비를 대조했습니다. 독립적인 성능·품질·후기 점수는 아직 산정하지 않았습니다.",
@@ -1452,7 +1464,7 @@
     ],
     "lifecycle": "unknown",
     "domesticState": "listing-observed",
-    "manufacturerPartNumber": null,
+    "manufacturerPartNumber": "PRIME-RX9070XT-O16G",
     "sources": [
       {
         "label": "G마켓 판매 구성·상태 확인",
@@ -1465,6 +1477,12 @@
         "url": "https://item.gmarket.co.kr/Item?goodsCode=4696584092",
         "observedAt": "2026-11-21T06:58:02.253Z",
         "kind": "retailer-listing"
+      },
+      {
+        "label": "ASUS PRIME RX 9070 XT OC 공식 사양",
+        "url": "https://www.asus.com/kr/motherboards-components/graphics-cards/prime/prime-rx9070xt-o16g/techspec/",
+        "observedAt": "2026-12-16T13:16:00+09:00",
+        "kind": "manufacturer-specifications"
       }
     ],
     "listObservedAt": null,

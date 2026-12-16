@@ -499,5 +499,72 @@
       "observedAt": "2026-12-15T09:33:00+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "reviewed-gigabyte-b850m-aorus-elite-wifi6e-ice",
+    "expectedName": "GIGABYTE B850M AORUS ELITE WIFI6E ICE",
+    "vrmCriterionMet": true,
+    "summary": "TechSpot의 동일 ICE 보드 시험에서 Ryzen 9 9950X를 21°C 실내, Cinebench 2024 1시간 반복 부하로 구동했을 때 PCB 뒷면 최고 온도는 68°C였습니다. 시험 중 벽전력 기준 시스템 소비전력은 333W였습니다. 다른 CPU·케이스·주변 온도의 결과로 일반화할 수 없습니다.",
+    "source": {
+      "label": "TechSpot GIGABYTE B850M AORUS ELITE WIFI6E ICE VRM 시험",
+      "url": "https://www.techspot.com/review/3027-amd-b850-motherboards/",
+      "observedAt": "2026-12-16T13:16:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "reviewed-asus-prime-rx9070xt-oc-16gb-daewon",
+    "expectedName": "ASUS PRIME RX 9070 XT OC D6 16GB 대원씨티에스",
+    "summary": "ASUS PRIME-RX9070XT-O16G와 일치하는 독립 시험에서 F1 23 QHD 울트라 2랩 부하의 평균 GPU 온도는 59.1°C, 핫스폿 88.9°C, 메모리 접합부 83.2°C, 보드 전력 312.9W였습니다. 약 30°C 개방형 테스트벤치 조건이며, 리뷰어는 기본 팬 곡선에서 팬 소음이 비교 카드보다 들린다고 평가했습니다. 소음 수치(dBA)는 공개하지 않아 정량 등급으로 환산하지 않았습니다.",
+    "source": {
+      "label": "ALKTech ASUS PRIME RX 9070 XT OC 16GB 실측 리뷰",
+      "url": "https://www.alktech.co/articles/review-asus-prime-radeon-rx-9070-xt-oc-edition-16gb-gddr6",
+      "observedAt": "2026-12-16T13:16:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "reviewed-apacer-as2280q4x-1tb",
+    "expectedName": "Apacer AS2280Q4X 1TB",
+    "summary": "동일 1TB 소매형 품번(AP1TBAS2280Q4X-1) 시험 시료는 QLC·전용 DRAM 없음·64MB HMB로 확인됐습니다. 5GB AS SSD 시험 순차 읽기/쓰기는 약 4,251/4,113MB/s였고, 300GB 연속 쓰기 시험은 약 205GB 지점에서 캐시가 찬 뒤 327MB/s까지 낮아졌습니다. 다른 분해 시료에서는 TLC도 보고되어 실제 출고 낸드를 단일 유형으로 단정할 수 없습니다. 시험 자료는 600TBW·3년 보증으로 표기하며 국내 보증은 판매처에서 확인하세요.",
+    "source": {
+      "label": "SSD-Tester Apacer AS2280Q4X 1TB 시험",
+      "url": "https://ssd-tester.com/apacer_as2280q4x_1tb.html",
+      "observedAt": "2026-12-16T13:16:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "reviewed-apacer-as2280q4x-2tb",
+    "expectedName": "Apacer AS2280Q4X 2TB",
+    "summary": "퀘이사존의 2TB 시험 시료는 MAP1602A 컨트롤러와 Intel 144단 QLC, 전용 DRAM 대신 HMB를 사용했습니다. 제조사 데이터시트는 3D NAND까지만 명시하므로 출고 시료의 낸드 구성을 보장할 수 없습니다. 해당 국내 리뷰는 서린씨앤아이 최대 3년 제한 보증으로 표기합니다.",
+    "source": {
+      "label": "퀘이사존 Apacer AS2280Q4X 2TB 실측 리뷰",
+      "url": "https://quasarzone.com/bbs/qc_qsz/views/2158550?page=2",
+      "observedAt": "2026-12-16T17:24:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "reviewed-asrock-b850m-pro-a-wifi",
+    "expectedName": "ASRock B850M Pro-A WiFi",
+    "summary": "DNS 비교 리뷰에서 190W 부하의 전원부 온도는 60.4°C였습니다. 리뷰 시료는 XMP에서 벗어난 메모리 설정 변경 시 불안정했고 BIOS 진입 실패도 보고했습니다. 당시 BIOS와 시험 메모리 조건의 결과로, 최신 BIOS에서도 재현되는지는 확인되지 않았습니다.",
+    "source": {
+      "label": "DNS B850 mATX 동일 모델 비교 시험",
+      "url": "https://club.dns-shop.ru/amp/review/t-102-materinskie-platyi/154533-obzor-i-sravnenie-materinskih-plat-matx-na-chipsete-b850-asus-a/",
+      "observedAt": "2026-12-16T17:24:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "reviewed-gigabyte-b650m-k",
+    "expectedName": "GIGABYTE B650M K",
+    "summary": "TechSpot의 Ryzen 9 7950X 장시간 부하 시험에서 1시간 후 평균 클럭은 4,320MHz, 패키지 전력은 186W였습니다. 단일 실행 점수는 더 높았지만 장시간 부하에서 성능이 떨어졌습니다. 고전력 CPU를 사용할 때는 냉각과 보드 전원부 여유를 고려하세요.",
+    "source": {
+      "label": "TechSpot B650M K 장시간 부하 시험",
+      "url": "https://www.techspot.com/review/2828-amd-b650-motherboard-budget/",
+      "observedAt": "2026-12-16T17:24:00+09:00",
+      "kind": "independent-review"
+    }
   }
 ]

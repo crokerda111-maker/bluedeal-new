@@ -25,6 +25,7 @@ export function enrichCatalogProducts(products: readonly CatalogProduct[], revie
         facts: [...(product.facts ?? []), ...Object.entries({
           psuNoiseTest: componentReview.noiseCriterionMet,
           caseThermals: componentReview.thermalCriterionMet,
+          vrmThermalTest: componentReview.vrmCriterionMet,
         }).flatMap(([key, met]) => typeof met === "boolean" ? [{
           key,
           value: met ? "지원" : "미지원",

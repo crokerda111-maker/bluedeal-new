@@ -2472,138 +2472,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000007860",
-      "expectedName": "HYTE X50 (말차 밀크)",
-      "checkedOn": "2026-12-05",
-      "headline": "말차 밀크 색상의 X50입니다. 발 모양 받침과 곡면 접합유리가 특징입니다.",
-      "advantage": "전면 메시와 하단 팬 자리를 활용해 그래픽카드 가까이 공기를 공급할 수 있습니다.",
-      "caution": "구매 옵션의 팬 제공 수량을 확인하세요. 전면·측면 라디에이터를 함께 쓸 때는 팬을 포함한 두께와 그래픽카드 간섭도 확인해야 합니다.",
-      "source": "https://hyte.com/store/x50/cs-hyte-x50g-mm",
-      "manufacturerPartNumber": "CS-HYTE-X50G-MM",
-      "facts": [
-        {
-          "key": "meshIntake",
-          "label": "전면 메시 흡기",
-          "value": "있음",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "CPU 공랭 높이",
-          "value": "170mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "gpuLength",
-          "label": "그래픽카드 최대 길이",
-          "value": "430mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "gpuHeight",
-          "label": "그래픽카드 최대 높이",
-          "value": "160mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "radiatorFront",
-          "label": "전면 라디에이터",
-          "value": "최대 360mm · 두께 105mm 한도",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "radiatorSide",
-          "label": "측면 라디에이터",
-          "value": "최대 360mm · 두께 70mm 한도",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "sidePanel",
-          "label": "측면 패널",
-          "value": "4mm 곡면 접합유리",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "psuLength",
-          "label": "파워 최대 길이",
-          "value": "223mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "warrantyYears",
-          "label": "제조사 표기 보증 기간",
-          "value": "4년",
-          "source": "https://hyte.com/x50"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000007864",
-      "expectedName": "HYTE X50 (스노우 화이트)",
-      "checkedOn": "2026-12-05",
-      "headline": "스노우 화이트 색상의 X50입니다. 곡면 접합유리 측면과 일반형 받침이 적용돼 있습니다.",
-      "advantage": "전면과 측면에 각각 최대 360mm 라디에이터를 장착할 수 있도록 설계됐습니다.",
-      "caution": "구매 옵션의 팬 제공 수량을 확인하세요. 전면·측면 라디에이터를 함께 쓸 때는 팬을 포함한 두께와 그래픽카드 간섭도 확인해야 합니다.",
-      "source": "https://hyte.com/store/x50/cs-hyte-x50g-ww",
-      "manufacturerPartNumber": "CS-HYTE-X50G-WW",
-      "facts": [
-        {
-          "key": "meshIntake",
-          "label": "전면 메시 흡기",
-          "value": "있음",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "CPU 공랭 높이",
-          "value": "170mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "gpuLength",
-          "label": "그래픽카드 최대 길이",
-          "value": "430mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "gpuHeight",
-          "label": "그래픽카드 최대 높이",
-          "value": "160mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "radiatorFront",
-          "label": "전면 라디에이터",
-          "value": "최대 360mm · 두께 105mm 한도",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "radiatorSide",
-          "label": "측면 라디에이터",
-          "value": "최대 360mm · 두께 70mm 한도",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "sidePanel",
-          "label": "측면 패널",
-          "value": "4mm 곡면 접합유리",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "psuLength",
-          "label": "파워 최대 길이",
-          "value": "223mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "warrantyYears",
-          "label": "제조사 표기 보증 기간",
-          "value": "4년",
-          "source": "https://hyte.com/x50"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000007931",
       "expectedName": "Apacer AS2280Q4X M.2 NVMe (512GB)",
       "checkedOn": "2026-12-05",
@@ -8635,47 +8503,6 @@
       ]
     },
     {
-      "id": "reviewed-gigabyte-b850m-aorus-elite-wifi6e-ice",
-      "expectedName": "GIGABYTE B850M AORUS ELITE WIFI6E ICE",
-      "checkedOn": "2026-12-10",
-      "headline": "DDR5 슬롯 4개와 2.5GbE 유선랜을 갖춘 AM5 mATX 보드입니다.",
-      "advantage": "라이젠 7000·9000 시리즈 사용 시 CPU 연결 M.2 두 곳이 각각 PCIe 5.0 x4와 4.0 x4를 지원합니다.",
-      "caution": "라이젠 8000 시리즈는 상세 CPU에 따라 그래픽카드와 두 번째 M.2의 대역폭이 달라집니다. 보드에 인쇄된 리비전과 지원 BIOS부터 확인하세요.",
-      "source": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp",
-      "facts": [
-        {
-          "key": "formFactor",
-          "label": "폼팩터",
-          "value": "Micro ATX · 24.4 × 24.4 cm"
-        },
-        {
-          "key": "memorySlots",
-          "label": "DDR5 슬롯",
-          "value": "4개"
-        },
-        {
-          "key": "ethernetGbps",
-          "label": "유선 네트워크",
-          "value": "2.5GbE Realtek"
-        },
-        {
-          "key": "m2Slots",
-          "label": "NVMe M.2 슬롯",
-          "value": "2개 · M2A_CPU / M2B_CPU"
-        },
-        {
-          "key": "m2LinkModes",
-          "label": "라이젠 7000·9000 기준 M.2",
-          "value": "M2A_CPU PCIe 5.0 x4 · M2B_CPU PCIe 4.0 x4"
-        },
-        {
-          "key": "primaryGpuLink",
-          "label": "CPU 연결 그래픽카드 슬롯",
-          "value": "7000·9000 PCIe 5.0 x16 · 8000 Phoenix 1 PCIe 4.0 x8 · Phoenix 2 PCIe 4.0 x4"
-        }
-      ]
-    },
-    {
       "id": "curated-amd-ryzen-7-7800x3d-multipack",
       "expectedName": "AMD Ryzen 7 7800X3D 멀티팩 정품",
       "checkedOn": "2026-12-10",
@@ -11064,159 +10891,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000005519",
-      "expectedName": "ARCTIC Freezer 4U-M 서린",
-      "checkedOn": "2026-12-15",
-      "headline": "120mm PWM 팬 2개를 쓰는 4U 이상 서버용 싱글타워 공랭 쿨러입니다.",
-      "advantage": "CPU와 직접 닿는 6mm 히트파이프 8개와 53mm 메모리 여유를 제조사가 명시합니다.",
-      "caution": "서버·워크스테이션용 소켓을 지원하는 4U 쿨러입니다. 일반 AM5·LGA1700 보드와는 호환 소켓이 다릅니다. 메모리 높이와 케이스 여유를 확인하세요.",
-      "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A",
-      "manufacturerPartNumber": "ACFRE00133A",
-      "facts": [
-        {
-          "key": "coolerDesign",
-          "value": "싱글 타워",
-          "label": "방열판 구조"
-        },
-        {
-          "key": "heatpipes",
-          "value": "8개",
-          "label": "히트파이프 수"
-        },
-        {
-          "key": "heatpipeDiameter",
-          "value": "6 mm",
-          "label": "히트파이프 지름"
-        },
-        {
-          "key": "fanDetails",
-          "value": "120mm PWM 2개, 400~2,300 RPM",
-          "label": "기본 팬·회전수"
-        },
-        {
-          "key": "fanNoise",
-          "value": "40 dBA",
-          "label": "제조사 표기 팬 소음"
-        },
-        {
-          "key": "memoryClearance",
-          "value": "53 mm",
-          "label": "제조사 표기 메모리 여유"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "145 mm",
-          "label": "제품 높이"
-        },
-        {
-          "key": "rackUnits",
-          "value": "4U 이상",
-          "label": "랙 장착 규격"
-        },
-        {
-          "key": "socketSupport",
-          "value": "Intel LGA4710·4189·4677 / AMD SP6·sTR5·SP3·TR4·sTRX4·sWRX8",
-          "label": "제조사 표기 지원 소켓"
-        },
-        {
-          "key": "fanBearing",
-          "value": "더블 볼 베어링",
-          "label": "팬 베어링",
-          "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A/"
-        },
-        {
-          "key": "thermalPaste",
-          "value": "MX-6 0.8g 포함",
-          "label": "동봉 서멀 페이스트",
-          "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A/"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000007859",
-      "expectedName": "HYTE X50 AIR (피치 블랙)",
-      "checkedOn": "2026-12-15",
-      "headline": "전면과 측면을 메시로 구성한 피치 블랙 X50 Air입니다.",
-      "advantage": "측면에 라디에이터나 팬을 추가할 수 있어 흡기 방향을 용도에 맞춰 구성할 수 있습니다.",
-      "caution": "구매 옵션의 팬 제공 수량을 확인하세요. 전면·측면 라디에이터를 함께 쓸 때는 팬을 포함한 두께와 그래픽카드 간섭도 확인해야 합니다.",
-      "source": "https://hyte.com/en-gb/store/x50/cs-hyte-x50a-bb",
-      "manufacturerPartNumber": "CS-HYTE-X50A-BB",
-      "facts": [
-        {
-          "key": "meshIntake",
-          "label": "전면 메시 흡기",
-          "value": "있음",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "CPU 공랭 높이",
-          "value": "170mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "gpuLength",
-          "label": "그래픽카드 최대 길이",
-          "value": "430mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "gpuHeight",
-          "label": "그래픽카드 최대 높이",
-          "value": "160mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "radiatorFront",
-          "label": "전면 라디에이터",
-          "value": "최대 360mm · 두께 105mm 한도",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "radiatorSide",
-          "label": "측면 라디에이터",
-          "value": "최대 360mm · 두께 70mm 한도",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "sidePanel",
-          "label": "측면 패널",
-          "value": "곡면 마이크로 메시",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "psuLength",
-          "label": "파워 최대 길이",
-          "value": "223mm",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "warrantyYears",
-          "label": "제조사 표기 보증 기간",
-          "value": "4년",
-          "source": "https://hyte.com/x50"
-        },
-        {
-          "key": "frontFanSupport",
-          "value": "120mm 또는 140mm 최대 3개",
-          "label": "전면 팬 장착",
-          "source": "https://hyte.com/en-GB/x50"
-        },
-        {
-          "key": "bottomFanSupport",
-          "value": "두께 32mm 이하 120mm 최대 3개",
-          "label": "하단 팬 장착",
-          "source": "https://hyte.com/en-GB/x50"
-        },
-        {
-          "key": "caseDimensions",
-          "value": "510 × 255 × 485mm",
-          "label": "케이스 크기 · 길이×폭×높이",
-          "source": "https://hyte.com/en-GB/x50"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000002588",
       "expectedName": "써멀라이트 AXP120-X67 ARGB 서린 (화이트)",
       "checkedOn": "2026-12-15",
@@ -11295,6 +10969,570 @@
           "value": "C1100 순동 니켈 도금",
           "label": "CPU 접촉면",
           "source": "https://www.thermalright.com/product/axp120-x67-white-argb/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000005519",
+      "expectedName": "ARCTIC Freezer 4U-M 서린",
+      "checkedOn": "2026-12-16",
+      "headline": "120mm PWM 팬 2개를 쓰는 4U 이상 서버용 싱글타워 공랭 쿨러입니다.",
+      "advantage": "CPU와 직접 닿는 6mm 히트파이프 8개와 53mm 메모리 여유를 제조사가 명시합니다.",
+      "caution": "서버·워크스테이션용 소켓을 지원하는 4U 쿨러입니다. 일반 AM5·LGA1700 보드와는 호환 소켓이 다릅니다. 메모리 높이와 케이스 여유를 확인하세요.",
+      "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A",
+      "manufacturerPartNumber": "ACFRE00133A",
+      "facts": [
+        {
+          "key": "coolerDesign",
+          "value": "싱글 타워",
+          "label": "방열판 구조"
+        },
+        {
+          "key": "heatpipes",
+          "value": "8개",
+          "label": "히트파이프 수"
+        },
+        {
+          "key": "heatpipeDiameter",
+          "value": "6 mm",
+          "label": "히트파이프 지름"
+        },
+        {
+          "key": "fanDetails",
+          "value": "120mm PWM 2개, 400~2,300 RPM",
+          "label": "기본 팬·회전수"
+        },
+        {
+          "key": "fanNoise",
+          "value": "40 dBA",
+          "label": "제조사 표기 팬 소음"
+        },
+        {
+          "key": "memoryClearance",
+          "value": "53 mm",
+          "label": "제조사 표기 메모리 여유"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "145 mm",
+          "label": "제품 높이"
+        },
+        {
+          "key": "rackUnits",
+          "value": "4U 이상",
+          "label": "랙 장착 규격"
+        },
+        {
+          "key": "socketSupport",
+          "value": "Intel LGA4710·4189·4677 / AMD SP6·sTR5·SP3·TR4·sTRX4·sWRX8",
+          "label": "제조사 표기 지원 소켓"
+        },
+        {
+          "key": "fanBearing",
+          "value": "더블 볼 베어링",
+          "label": "팬 베어링",
+          "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A/"
+        },
+        {
+          "key": "thermalPaste",
+          "value": "MX-6 0.8g 포함",
+          "label": "동봉 서멀 페이스트",
+          "source": "https://www.arctic.de/en/Freezer-4U-M/ACFRE00133A/"
+        },
+        {
+          "key": "manufacturerWarranty",
+          "value": "제한 보증 6년",
+          "label": "제조사 보증",
+          "source": "https://www.arctic.de/media/c7/25/19/1750934482/Spec_Sheet_Freezer_4U_M_Rev2_EN.pdf"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007859",
+      "expectedName": "HYTE X50 AIR (피치 블랙)",
+      "checkedOn": "2026-12-16",
+      "headline": "전면과 측면을 메시로 구성한 피치 블랙 X50 Air입니다.",
+      "advantage": "측면에 라디에이터나 팬을 추가할 수 있어 흡기 방향을 용도에 맞춰 구성할 수 있습니다.",
+      "caution": "구매 옵션의 팬 제공 수량을 확인하세요. 전면·측면 라디에이터를 함께 쓸 때는 팬을 포함한 두께와 그래픽카드 간섭도 확인해야 합니다.",
+      "source": "https://hyte.com/store/x50/cs-hyte-x50a-bb",
+      "manufacturerPartNumber": "CS-HYTE-X50A-BB",
+      "facts": [
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "170mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "430mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuHeight",
+          "label": "그래픽카드 최대 높이",
+          "value": "160mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm · 두께 105mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm · 두께 70mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "곡면 마이크로 메시",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "psuLength",
+          "label": "파워 최대 길이",
+          "value": "223mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "4년",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "frontFanSupport",
+          "value": "120mm 또는 140mm 최대 3개",
+          "label": "전면 팬 장착",
+          "source": "https://hyte.com/en-GB/x50"
+        },
+        {
+          "key": "bottomFanSupport",
+          "value": "두께 32mm 이하 120mm 최대 3개",
+          "label": "하단 팬 장착",
+          "source": "https://hyte.com/en-GB/x50"
+        },
+        {
+          "key": "caseDimensions",
+          "value": "510 × 255 × 485mm",
+          "label": "케이스 크기 · 길이×폭×높이",
+          "source": "https://hyte.com/en-GB/x50"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007860",
+      "expectedName": "HYTE X50 (말차 밀크)",
+      "checkedOn": "2026-12-16",
+      "headline": "말차 밀크 색상의 X50입니다. 발 모양 받침과 곡면 접합유리가 특징입니다.",
+      "advantage": "전면 메시와 하단 팬 자리를 활용해 그래픽카드 가까이 공기를 공급할 수 있습니다.",
+      "caution": "X50 기본 구성은 팬 미포함이라고 독립 리뷰에서 확인됐습니다. 팬을 별도로 준비하세요. 제조사 표기는 최대 10개 장착 지원을 뜻하며, 전면·측면 라디에이터 장착 때 팬 두께와 그래픽카드 간섭을 조립 도면에서 확인하세요.",
+      "source": "https://hyte.com/store/x50/cs-hyte-x50g-mm",
+      "manufacturerPartNumber": "CS-HYTE-X50G-MM",
+      "facts": [
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "170mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "430mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuHeight",
+          "label": "그래픽카드 최대 높이",
+          "value": "160mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm · 두께 105mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm · 두께 70mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "4mm 곡면 접합유리",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "psuLength",
+          "label": "파워 최대 길이",
+          "value": "223mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "4년",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "caseVolume",
+          "value": "63 L",
+          "label": "케이스 용적",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "value": "E-ATX(폭 10.6인치 이하) · ATX · microATX · Mini-ITX",
+          "label": "메인보드 규격",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-mm"
+        },
+        {
+          "key": "fanPositions",
+          "value": "최대 10개 · 전면 120/140mm 3개 · 측면 120mm 3개 · 하단 두께 32mm 이하 120mm 3개 · 후면 120mm 1개",
+          "label": "팬 장착 지원",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-mm"
+        },
+        {
+          "key": "storageSupport",
+          "value": "2.5인치 2개 · 3.5인치 1개",
+          "label": "저장장치 장착",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-mm"
+        },
+        {
+          "key": "expansionSlots",
+          "value": "가로형 풀사이즈 7개",
+          "label": "확장 슬롯",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-mm"
+        },
+        {
+          "key": "bottomDustFilter",
+          "value": "자석식 하단 필터",
+          "label": "먼지 필터",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-mm"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000007864",
+      "expectedName": "HYTE X50 (스노우 화이트)",
+      "checkedOn": "2026-12-16",
+      "headline": "스노우 화이트 색상의 X50입니다. 곡면 접합유리 측면과 일반형 받침이 적용돼 있습니다.",
+      "advantage": "전면과 측면에 각각 최대 360mm 라디에이터를 장착할 수 있도록 설계됐습니다.",
+      "caution": "X50 기본 구성은 팬 미포함이라고 독립 리뷰에서 확인됐습니다. 팬을 별도로 준비하세요. 제조사 표기는 최대 10개 장착 지원을 뜻하며, 전면·측면 라디에이터 장착 때 팬 두께와 그래픽카드 간섭을 조립 도면에서 확인하세요.",
+      "source": "https://hyte.com/store/x50/cs-hyte-x50g-ww",
+      "manufacturerPartNumber": "CS-HYTE-X50G-WW",
+      "facts": [
+        {
+          "key": "meshIntake",
+          "label": "전면 메시 흡기",
+          "value": "있음",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "170mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "430mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "gpuHeight",
+          "label": "그래픽카드 최대 높이",
+          "value": "160mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorFront",
+          "label": "전면 라디에이터",
+          "value": "최대 360mm · 두께 105mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm · 두께 70mm 한도",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "sidePanel",
+          "label": "측면 패널",
+          "value": "4mm 곡면 접합유리",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "psuLength",
+          "label": "파워 최대 길이",
+          "value": "223mm",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "4년",
+          "source": "https://hyte.com/x50"
+        },
+        {
+          "key": "caseVolume",
+          "value": "63 L",
+          "label": "케이스 용적",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ww"
+        },
+        {
+          "key": "motherboardSupport",
+          "value": "E-ATX(폭 10.6인치 이하) · ATX · microATX · Mini-ITX",
+          "label": "메인보드 규격",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ww"
+        },
+        {
+          "key": "fanPositions",
+          "value": "최대 10개 · 전면 120/140mm 3개 · 측면 120mm 3개 · 하단 두께 32mm 이하 120mm 3개 · 후면 120mm 1개",
+          "label": "팬 장착 지원",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ww"
+        },
+        {
+          "key": "storageSupport",
+          "value": "2.5인치 2개 · 3.5인치 1개",
+          "label": "저장장치 장착",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ww"
+        },
+        {
+          "key": "expansionSlots",
+          "value": "가로형 풀사이즈 7개",
+          "label": "확장 슬롯",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ww"
+        },
+        {
+          "key": "bottomDustFilter",
+          "value": "자석식 하단 필터",
+          "label": "먼지 필터",
+          "source": "https://hyte.com/store/x50/cs-hyte-x50g-ww"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-gigabyte-b850m-aorus-elite-wifi6e",
+      "expectedName": "GIGABYTE B850M AORUS ELITE WIFI6E",
+      "checkedOn": "2026-12-16",
+      "headline": "AM5용 mATX 보드로 DDR5 슬롯 4개와 M.2 슬롯 2개를 제공합니다.",
+      "advantage": "2.5GbE 유선랜과 Wi-Fi 6E를 갖추고, M.2 방열판과 Q-Flash Plus 버튼을 제공합니다.",
+      "caution": "제조사 페이지는 Rev. 1.x 기준입니다. CPU에 따라 PCIe와 M.2 연결 속도가 달라질 수 있으므로 보드 리비전과 매뉴얼을 확인하세요. ICE 모델의 온도 실측을 이 모델에 그대로 적용할 수 없습니다.",
+      "source": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-rev-1x",
+      "facts": [
+        {
+          "key": "platform",
+          "label": "CPU 플랫폼",
+          "value": "AMD AM5"
+        },
+        {
+          "key": "chipset",
+          "label": "칩셋",
+          "value": "B850"
+        },
+        {
+          "key": "memory",
+          "label": "메모리 규격",
+          "value": "DDR5"
+        },
+        {
+          "key": "memorySlots",
+          "label": "메모리 슬롯",
+          "value": "4개"
+        },
+        {
+          "key": "nvmeSlots",
+          "label": "M.2 슬롯 수",
+          "value": "2"
+        },
+        {
+          "key": "m2Interfaces",
+          "label": "M.2 연결 규격",
+          "value": "PCIe 5.0 1개, 4.0 1개"
+        },
+        {
+          "key": "ethernetGbps",
+          "label": "유선 네트워크",
+          "value": "2.5 GbE"
+        },
+        {
+          "key": "wireless",
+          "label": "무선 네트워크",
+          "value": "Wi-Fi 6E"
+        },
+        {
+          "key": "vrmPhases",
+          "label": "전원부",
+          "value": "제조사 표기 12+2+2 디지털 전원부"
+        },
+        {
+          "key": "formFactor",
+          "label": "폼팩터",
+          "value": "microATX"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-apacer-as2280q4x-1tb",
+      "expectedName": "Apacer AS2280Q4X 1TB",
+      "checkedOn": "2026-12-16",
+      "headline": "PCIe 4.0 x4 연결을 사용하는 1TB M.2 NVMe SSD입니다.",
+      "advantage": "제조사 표기 최대 순차 읽기 5,000MB/s, 쓰기 4,400MB/s이며 그래핀 방열판을 포함합니다.",
+      "caution": "제조사는 낸드를 3D NAND로만 표기합니다. 리뷰 시료의 낸드 종류와 장시간 쓰기 성능을 출고 제품 전체에 보장할 수 없습니다. 보증 조건은 국내 판매처에서 확인하세요.",
+      "source": "https://www.apacer.com/en/product/personal-product/detail/personal_ssd/as2280q4x",
+      "manufacturerPartNumber": "AP1TBAS2280Q4X-1",
+      "facts": [
+        {
+          "key": "capacity",
+          "label": "제조사 표기 용량",
+          "value": "1000GB"
+        },
+        {
+          "key": "storageBus",
+          "label": "인터페이스",
+          "value": "PCIe 4.0 x4 NVMe 1.4"
+        },
+        {
+          "key": "formFactor",
+          "label": "장착 규격",
+          "value": "M.2 2280"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "제조사 표기 순차 읽기",
+          "value": "5000MB/s"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "제조사 표기 순차 쓰기",
+          "value": "4400MB/s"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증 기간",
+          "value": "3년"
+        },
+        {
+          "key": "nandType",
+          "label": "제조사 표기 낸드",
+          "value": "3D NAND"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-gigabyte-b850m-aorus-elite-wifi6e-ice",
+      "expectedName": "GIGABYTE B850M AORUS ELITE WIFI6E ICE",
+      "checkedOn": "2026-12-16",
+      "headline": "DDR5 슬롯 4개와 2.5GbE 유선랜을 갖춘 AM5 mATX 보드입니다.",
+      "advantage": "라이젠 7000·9000 시리즈 사용 시 CPU 연결 M.2 두 곳이 각각 PCIe 5.0 x4와 4.0 x4를 지원합니다.",
+      "caution": "라이젠 8000 시리즈는 상세 CPU에 따라 그래픽카드와 두 번째 M.2의 대역폭이 달라집니다. 보드에 인쇄된 리비전과 지원 BIOS부터 확인하세요.",
+      "source": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp",
+      "facts": [
+        {
+          "key": "formFactor",
+          "label": "폼팩터",
+          "value": "Micro ATX · 24.4 × 24.4 cm"
+        },
+        {
+          "key": "memorySlots",
+          "label": "DDR5 슬롯",
+          "value": "4개"
+        },
+        {
+          "key": "ethernetGbps",
+          "label": "유선 네트워크",
+          "value": "2.5GbE"
+        },
+        {
+          "key": "m2Slots",
+          "label": "NVMe M.2 슬롯",
+          "value": "2개 · M2A_CPU / M2B_CPU"
+        },
+        {
+          "key": "nvmeSlots",
+          "label": "M.2 슬롯 수",
+          "value": "2"
+        },
+        {
+          "key": "m2LinkModes",
+          "label": "라이젠 7000·9000 기준 M.2",
+          "value": "M2A_CPU PCIe 5.0 x4 · M2B_CPU PCIe 4.0 x4"
+        },
+        {
+          "key": "primaryGpuLink",
+          "label": "CPU 연결 그래픽카드 슬롯",
+          "value": "7000·9000 PCIe 5.0 x16 · 8000 Phoenix 1 PCIe 4.0 x8 · Phoenix 2 PCIe 4.0 x4"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-apacer-as2280q4x-2tb",
+      "expectedName": "Apacer AS2280Q4X 2TB",
+      "checkedOn": "2026-12-16",
+      "headline": "PCIe 4.0 x4 연결의 2TB M.2 NVMe SSD입니다.",
+      "advantage": "제조사 표기 최대 순차 읽기 5,000MB/s, 쓰기 4,400MB/s, 내구성 1,200TBW입니다.",
+      "caution": "제조사는 3D NAND로 표기합니다. 2TB 리뷰 시료는 QLC와 HMB를 사용했습니다. 출고 낸드와 국내 보증 조건은 판매처에 확인하세요.",
+      "source": "https://www.apacer.com/upload/media/download/Personal-biz/Specification%20Sheet/Apacer%20Consumer%20PCIe%20Gen4%20AS2280Q4X_APxxxXAS2280Q4X-1_Spec_v1.0.pdf",
+      "manufacturerPartNumber": "AP2TBAS2280Q4X-1",
+      "facts": [
+        {
+          "key": "capacity",
+          "label": "제조사 표기 용량",
+          "value": "2000GB"
+        },
+        {
+          "key": "storageBus",
+          "label": "인터페이스",
+          "value": "PCIe 4.0 x4 NVMe 1.3"
+        },
+        {
+          "key": "formFactor",
+          "label": "장착 규격",
+          "value": "M.2 2280"
+        },
+        {
+          "key": "sequentialRead",
+          "label": "제조사 표기 순차 읽기",
+          "value": "5000MB/s"
+        },
+        {
+          "key": "sequentialWrite",
+          "label": "제조사 표기 순차 쓰기",
+          "value": "4400MB/s"
+        },
+        {
+          "key": "nandType",
+          "label": "제조사 표기 낸드",
+          "value": "3D NAND"
+        },
+        {
+          "key": "tbw",
+          "label": "제조사 표기 내구성",
+          "value": "1200TBW"
         }
       ]
     }
