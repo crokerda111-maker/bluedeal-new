@@ -1728,6 +1728,17 @@
   },
   {
     "slot": "cpu",
+    "model": "AMD Ryzen 7 9800X3D",
+    "quantity": 1,
+    "price": 639000,
+    "shipping": 0,
+    "checkedAt": "2026-12-17T09:01:43+09:00",
+    "availabilityCheckedAt": "2026-12-17T09:01:43+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0047925893"
+  },
+  {
+    "slot": "cpu",
     "model": "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)",
     "quantity": 1,
     "price": 330000,
