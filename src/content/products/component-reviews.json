@@ -67,8 +67,7 @@
       "observedAt": "2026-12-17T13:19:00+09:00",
       "kind": "independent-review"
     }
-  }
-  ,
+  },
   {
     "id": "distributor-seorin-1000007957",
     "expectedName": "리안리 SP1000 80PLUS플래티넘 블랙",
@@ -634,6 +633,39 @@
       "label": "TechSpot B650M K 장시간 부하 시험",
       "url": "https://www.techspot.com/review/2828-amd-b650-motherboard-budget/",
       "observedAt": "2026-12-16T17:24:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008151",
+    "expectedName": "프렉탈디자인 North Momentum Edition 블랙",
+    "summary": "Tweakers는 기본 Momentum 120mm 팬 3개를 사용한 North Momentum Edition을 시험했습니다. 기존 North 강화유리형보다 냉각 지표가 높고 팬 소음도 낮았습니다. 상단 라디에이터는 최대 240mm로, 큰 수랭은 전면 공간을 함께 확인하세요.",
+    "source": {
+      "label": "Tweakers North Momentum Edition 실측",
+      "url": "https://tweakers.net/reviews/14302/fractal-north-momentum-behuizing-verbeterde-fans-en-extra-zwart.html",
+      "observedAt": "2026-12-17T17:22:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008201",
+    "expectedName": "프렉탈디자인 Pop 2 Vision (블랙)",
+    "summary": "GamersNexus의 기본 팬 4개 시험에서 최대 속도 소음은 34dBA였습니다. 27dBA로 맞춘 CPU P코어 평균은 실온보다 50°C 높아 냉각은 중간 수준이었습니다. 전면 유리 구조라 측면·하단 흡기에 의존합니다.",
+    "source": {
+      "label": "GamersNexus Pop 2 Vision 실측",
+      "url": "https://gamersnexus.net/cases/90-fractal-pop-2-vision-case-review-benchmarks-cable-management-thermals-build-quality",
+      "observedAt": "2026-12-17T17:22:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008202",
+    "expectedName": "프렉탈디자인 Pop 2 Vision RGB (블랙)",
+    "summary": "GinjFo의 블랙 RGB형 시험에서 팬 속도 10~100%에 따라 32~41.7dBA를 기록했습니다. 부하 냉각은 비교군 중간 수준이었고 최대 속도에서는 바람 소리가 들립니다. 측면·하단 흡기 팬 4개가 기본 제공됩니다.",
+    "source": {
+      "label": "GinjFo Pop 2 Vision RGB 블랙 실측",
+      "url": "https://www.ginjfo.com/dossiers/tests-materiel/composants/boitiers/test-pop-2-vision-rgb-de-fractal-design-20260506",
+      "observedAt": "2026-12-17T17:22:00+09:00",
       "kind": "independent-review"
     }
   }
