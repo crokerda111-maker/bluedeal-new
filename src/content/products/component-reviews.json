@@ -1,5 +1,75 @@
 [
   {
+    "id": "distributor-seorin-1000002588",
+    "expectedName": "써멀라이트 AXP120-X67 ARGB 서린 (화이트)",
+    "summary": "SFFLABS의 기본 AXP120-X67 시험에서는 개방형 벤치, 실내 20°C, 50cm 거리에서 팬 최대 속도 약 40dB를 기록했습니다. 시험 팬은 TL-C12015로, 이 화이트 ARGB 판매 옵션의 팬과 동일한지는 확인되지 않았습니다. 옆판과 팬이 가까우면 난류 소음이 생길 수 있습니다.",
+    "source": {
+      "label": "SFFLABS AXP120-X67 기본형 실측",
+      "url": "https://www.caselabs.org/coolers/thermalright-axp120-x67/",
+      "observedAt": "2026-12-17T13:19:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008564",
+    "expectedName": "써멀라이트 A70 WITH M12Q SERIES (화이트)",
+    "summary": "GamersNexus는 팬이 없는 A70 기본형에 별도 120mm 팬을 장착해 시험했습니다. 측면 흡기 3개를 27dBA로 맞췄을 때 CPU P코어는 실온보다 평균 48°C 높았습니다. 국내 M12Q 묶음의 기본 팬 결과는 이 시험과 구분해야 합니다.",
+    "source": {
+      "label": "GamersNexus A70 기본형 실측",
+      "url": "https://gamersnexus.net/cases/thermalright-a70-argb-case-review-thermals-acoustics-build-quality",
+      "observedAt": "2026-12-17T13:19:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000007859",
+    "expectedName": "HYTE X50 AIR (피치 블랙)",
+    "summary": "X50과 X50 Air는 기본 팬이 없어 흡기·배기 팬 비용을 따로 잡아야 합니다. GamersNexus의 냉각 시험은 별도 팬을 사용했습니다. 색상별 실측 결과는 확인되지 않았습니다.",
+    "includedFans": "미장착",
+    "source": {
+      "label": "GamersNexus HYTE X50·X50 Air 리뷰",
+      "url": "https://gamersnexus.net/cases/weirdest-case-so-far-hyte-x50-x50-air-case-review-benchmarks",
+      "observedAt": "2026-12-17T13:19:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000007860",
+    "expectedName": "HYTE X50 (말차 밀크)",
+    "summary": "X50과 X50 Air는 기본 팬이 없어 흡기·배기 팬 비용을 따로 잡아야 합니다. GamersNexus의 냉각 시험은 별도 팬을 사용했습니다. 색상별 실측 결과는 확인되지 않았습니다.",
+    "includedFans": "미장착",
+    "source": {
+      "label": "GamersNexus HYTE X50·X50 Air 리뷰",
+      "url": "https://gamersnexus.net/cases/weirdest-case-so-far-hyte-x50-x50-air-case-review-benchmarks",
+      "observedAt": "2026-12-17T13:19:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000007864",
+    "expectedName": "HYTE X50 (스노우 화이트)",
+    "summary": "X50과 X50 Air는 기본 팬이 없어 흡기·배기 팬 비용을 따로 잡아야 합니다. GamersNexus의 냉각 시험은 별도 팬을 사용했습니다. 색상별 실측 결과는 확인되지 않았습니다.",
+    "includedFans": "미장착",
+    "source": {
+      "label": "GamersNexus HYTE X50·X50 Air 리뷰",
+      "url": "https://gamersnexus.net/cases/weirdest-case-so-far-hyte-x50-x50-air-case-review-benchmarks",
+      "observedAt": "2026-12-17T13:19:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000007932",
+    "expectedName": "Apacer AS2280P4X M.2 NVMe (1TB)",
+    "summary": "다나와의 국내 유통 1TB 리뷰 시료는 단면 기판에 MAP1202A-F1C 컨트롤러를 사용했고 별도 DRAM은 관찰되지 않았습니다. 컨트롤러가 지원하는 낸드 종류만으로 출고 제품의 TLC·QLC를 확정할 수 없습니다.",
+    "source": {
+      "label": "다나와 AS2280P4X 1TB 분해 리뷰",
+      "url": "https://dpg.danawa.com/mobile/news/view?boardSeq=62&listSeq=5973983",
+      "observedAt": "2026-12-17T13:19:00+09:00",
+      "kind": "independent-review"
+    }
+  }
+  ,
+  {
     "id": "distributor-seorin-1000007957",
     "expectedName": "리안리 SP1000 80PLUS플래티넘 블랙",
     "summary": "230V에서 전체 부하 조합의 평균은 34.59dB(A)였습니다. 흡기 30.5°C에서 정격 100% 부하일 때 39.6dB(A)로 올라갔습니다. SFX 케이스에서 높은 부하를 오래 유지한다면 이 차이를 고려하세요.",

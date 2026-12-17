@@ -30,6 +30,10 @@ export function enrichCatalogProducts(products: readonly CatalogProduct[], revie
           key,
           value: met ? "지원" : "미지원",
           source: componentReview.source,
+        }] : []), ...(componentReview.includedFans ? [{
+          key: "includedFans",
+          value: componentReview.includedFans,
+          source: componentReview.source,
         }] : [])],
       };
     }
