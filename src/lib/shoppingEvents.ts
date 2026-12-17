@@ -458,6 +458,16 @@ export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
     announceOn: "2026-12-11",
   },
   {
+    id: "naver-pay-winter-snack-gift-2026",
+    store: "네이버",
+    title: "네이버페이 겨울 간식 선물 이벤트",
+    description: "선물 상자를 열면 매장 교환용 간식 쿠폰이 무작위로 제공됩니다. 1인 1회 참여할 수 있고, 당첨 쿠폰은 1월 17일까지 Npay 앱에서 저장해야 합니다. 쿠폰 사용 기한은 1월 24일이며 준비 수량 소진 시 조기 종료될 수 있습니다.",
+    officialUrl: "https://mkt-npay.naver.com/npay/snowgift/share/",
+    startsOn: "2026-12-14",
+    endsOn: "2027-01-17",
+    announceOn: "2026-12-17",
+  },
+  {
     id: "naver-holiday-plus-sale-2026",
     store: "네이버",
     title: "네이버 홀리데이+세일",
