@@ -62,8 +62,8 @@ for (const filename of ['component-specifications-reviewed.json', 'component-spe
 }
 const { checkedOn: expansionCheckedOn, boards } = JSON.parse(await fs.readFile(path.join(root, 'src/content/products/motherboard-expansion.json'), 'utf8'));
 const boardMedia = JSON.parse(await fs.readFile(path.join(root, 'src/content/products/motherboard-media.json'), 'utf8'));
-for (const { ids, source: url, slots, newModel } of boards) {
-  const source = { label: '메인보드 제조사 확장 사양', url, observedAt: `${expansionCheckedOn}T00:00:00+09:00`, kind: 'manufacturer-specifications' };
+for (const { ids, source: url, slots, newModel, checkedOn = expansionCheckedOn } of boards) {
+  const source = { label: '메인보드 제조사 확장 사양', url, observedAt: `${checkedOn}T00:00:00+09:00`, kind: 'manufacturer-specifications' };
   if (newModel) {
     const [name, brand, socket, chipset, memory, formFactor, wifi] = newModel;
     base.products.push({

@@ -216,5 +216,21 @@
     "gallery": "https://www.msi.com/Motherboard/PRO-H810M-B/Gallery",
     "main": "https://storage-asset.msi.com/global/picture/product/product_17454811345304eb680fc3a4f2c916d65725b0d92b.webp",
     "pcb": "https://storage-asset.msi.com/global/picture/product/product_174548113454f0d33fda2926a7e3929de644c83012.webp"
+  },
+  "reviewed-asus-tuf-b850i-wifi-neo": {
+    "gallery": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850i-wifi-neo/",
+    "main": "https://dlcdnwebimgs.asus.com/gain/57a266ef-6441-4396-9d91-9da60d37a154/w800",
+    "pcb": "https://dlcdnwebimgs.asus.com/gain/8e27719b-ebe4-4fa3-9fa8-30d8c7f8056d/w800"
+  },
+  "reviewed-gigabyte-b850i-aorus-pro-rev-11": {
+    "gallery": "https://www.gigabyte.com/uk/Motherboard/B850I-AORUS-PRO-rev-11/gallery",
+    "main": "https://static.gigabyte.com/StaticFile/Image/Global/48b765850ae2375bb81ce013966a4b4f/Product/45792/png/1000",
+    "pcb": "https://static.gigabyte.com/StaticFile/Image/Global/fc16357e9d3e94991b68b7d8a26b2271/Product/45791/png/1000",
+    "photoRevision": "사진은 Rev. 1.1 기준"
+  },
+  "reviewed-msi-mag-b850-tomahawk-max-wifi-ii": {
+    "gallery": "https://www.msi.com/Motherboard/MAG-B850-TOMAHAWK-MAX-WIFI-II/Gallery",
+    "main": "https://storage-asset.msi.com/global/picture/product/product_17720056894567fdbcfeafbec72b5c3ee8d7fc292f.webp",
+    "pcb": "https://storage-asset.msi.com/global/picture/product/product_17720056870532a6e02998b917b93a063648153e40.webp"
   }
 }

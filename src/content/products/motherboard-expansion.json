@@ -211,6 +211,7 @@
     },
     {
       "ids": ["reviewed-msi-mag-b850-tomahawk-max-wifi"], "newModel": ["MSI MAG B850 TOMAHAWK MAX WIFI", "MSI", "AM5", "AMD B850", "DDR5", "ATX", "Wi-Fi 7"],
+      "checkedOn": "2026-12-06",
       "source": "https://www.msi.com/Motherboard/MAG-B850-TOMAHAWK-MAX-WIFI/Specification",
       "slots": [["M.2_1","CPU · PCIe 5.0 x4"],["M.2_2","CPU · PCIe 5.0 x4"],["M.2_3","칩셋 · PCIe 4.0 x2"],["M.2_4","칩셋 · PCIe 4.0 x4"]],
       "sharing": "M.2_3을 사용하면 하단 PCI_E3이 x2로 동작합니다. BIOS에서 PCI_E3을 x4로 지정하면 M.2_3이 꺼집니다.",
@@ -280,6 +281,99 @@
       "slots": [["M.2_1","칩셋 · PCIe 4.0 x4"]],
       "sharing": "그래픽카드용 PCI_E1은 PCIe 5.0 x16, SSD용 M.2는 PCIe 4.0 x4 한 곳입니다.",
       "tip": "기본 NVMe가 들어간 완본체라면 기본 M.2 증설 자리가 없습니다. 다른 저장장치 연결과 DDR5 슬롯 두 개를 함께 확인하세요."
+    },
+    {
+      "ids": [
+        "reviewed-asus-tuf-b850i-wifi-neo"
+      ],
+      "newModel": [
+        "ASUS TUF GAMING B850I WIFI NEO",
+        "ASUS",
+        "AM5",
+        "AMD B850",
+        "DDR5",
+        "Mini-ITX",
+        "Wi-Fi 6E"
+      ],
+      "checkedOn": "2026-12-06",
+      "source": "https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850i-wifi-neo/techspec/",
+      "slots": [
+        [
+          "M.2_1",
+          "CPU · PCIe 5.0 x4 · 2260/2280"
+        ],
+        [
+          "M.2_2",
+          "칩셋 · PCIe 4.0 x4 · 2260/2280"
+        ]
+      ],
+      "sharing": "Ryzen 7000·9000에서 M.2_1은 PCIe 5.0 x4이며, Ryzen 8000에서는 PCIe 4.0 x4입니다.",
+      "tip": "DDR5 메모리 슬롯은 두 개입니다. PCIe 5.0 SSD는 M.2_1에 장착하세요."
+    },
+    {
+      "ids": [
+        "reviewed-gigabyte-b850i-aorus-pro-rev-11"
+      ],
+      "newModel": [
+        "GIGABYTE B850I AORUS PRO (Rev. 1.1)",
+        "GIGABYTE",
+        "AM5",
+        "AMD B850",
+        "DDR5",
+        "Mini-ITX",
+        "Wi-Fi 7"
+      ],
+      "checkedOn": "2026-12-06",
+      "source": "https://www.gigabyte.com/Motherboard/B850I-AORUS-PRO-rev-11/sp",
+      "revision": "기판 Rev. 1.1 기준",
+      "slots": [
+        [
+          "M2A_CPU",
+          "CPU · PCIe 5.0 x4/x2 · 2280"
+        ],
+        [
+          "M2C_SB",
+          "칩셋 · PCIe 4.0 x4/x2 · 2280 · 기판 뒷면"
+        ]
+      ],
+      "sharing": "Ryzen 7000·9000에서 주 그래픽 슬롯은 PCIe 5.0 x16입니다. Ryzen 8000에서는 CPU 종류에 따라 PCIe 4.0 x8 또는 x4입니다.",
+      "tip": "두 번째 SSD는 보드 뒷면에 장착합니다. 케이스 간격과 판매처의 기판 리비전을 확인하세요."
+    },
+    {
+      "ids": [
+        "reviewed-msi-mag-b850-tomahawk-max-wifi-ii"
+      ],
+      "newModel": [
+        "MSI MAG B850 TOMAHAWK MAX WIFI II",
+        "MSI",
+        "AM5",
+        "AMD B850",
+        "DDR5",
+        "ATX",
+        "Wi-Fi 7"
+      ],
+      "checkedOn": "2026-12-06",
+      "source": "https://www.msi.com/Motherboard/MAG-B850-TOMAHAWK-MAX-WIFI-II/Specification",
+      "slots": [
+        [
+          "M.2_1",
+          "CPU · PCIe 5.0 x4"
+        ],
+        [
+          "M.2_2",
+          "CPU · PCIe 5.0 x4"
+        ],
+        [
+          "M.2_3",
+          "칩셋 · PCIe 4.0 x2"
+        ],
+        [
+          "M.2_4",
+          "칩셋 · PCIe 4.0 x4"
+        ]
+      ],
+      "sharing": "M.2_3을 사용하면 하단 PCI_E3이 x2로 동작합니다. BIOS에서 PCI_E3을 x4로 지정하면 M.2_3이 꺼집니다.",
+      "tip": "Ryzen 7000·9000에서 주 그래픽 슬롯을 x16으로 사용하면서 M.2_1·M.2_2에 PCIe 5.0 SSD를 장착할 수 있습니다."
     }
   ]
 }

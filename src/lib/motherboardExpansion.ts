@@ -6,6 +6,7 @@ export type MotherboardExpansion = {
   ids: string[];
   aliases?: string[];
   source: string;
+  checkedOn?: string;
   revision?: string;
   slots: string[][];
   sharing: string;

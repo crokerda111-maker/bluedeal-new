@@ -27,7 +27,7 @@ export default function MotherboardExpansion({ profile, system = false, cpu }: {
     <p className="flex flex-wrap items-center gap-x-3 text-xs text-white/70">
       <a href={profile.source} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-cyan-200 underline underline-offset-4">제조사 공식 사양<span className="sr-only"> (새 창)</span></a>
       {profile.bios ? <a href={profile.bios.source} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center text-cyan-200 underline underline-offset-4">공식 BIOS {profile.bios.version} · {profile.bios.publishedOn}<span className="sr-only"> (새 창)</span></a> : null}
-      <span>{motherboardExpansionCheckedOn} KST 확인</span>
+      <span>{profile.checkedOn ?? motherboardExpansionCheckedOn} KST 확인</span>
       {system ? <Link prefetch={false} href={`/products/${profile.ids[0]}#motherboard-expansion`} className="inline-flex min-h-11 items-center text-cyan-200 underline underline-offset-4">메인보드 상품 상세</Link> : null}
     </p>
   </div>;
