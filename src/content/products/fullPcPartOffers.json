@@ -2575,5 +2575,60 @@
     "availabilityCheckedAt": "2026-12-17T09:07:35+09:00",
     "availability": "in-stock",
     "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0048683339"
+  },
+  {
+    "slot": "cpu",
+    "model": "AMD Ryzen 7 9800X3D",
+    "quantity": 1,
+    "price": 639000,
+    "shipping": 0,
+    "checkedAt": "2026-12-18T09:02:16+09:00",
+    "availabilityCheckedAt": "2026-12-18T09:02:16+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0047925893"
+  },
+  {
+    "slot": "storage",
+    "model": "KIOXIA EXCERIA PLUS G4 M.2 NVMe 2TB",
+    "quantity": 1,
+    "price": 429000,
+    "shipping": 0,
+    "checkedAt": "2026-12-18T09:02:19+09:00",
+    "availabilityCheckedAt": "2026-12-18T09:02:19+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0073774681"
+  },
+  {
+    "slot": "psu",
+    "model": "ZALMAN GigaMax III 750W 80 PLUS Bronze",
+    "quantity": 1,
+    "price": 84150,
+    "shipping": 0,
+    "checkedAt": "2026-12-18T09:02:23+09:00",
+    "availabilityCheckedAt": "2026-12-18T09:02:23+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0052343282"
+  },
+  {
+    "slot": "cooler",
+    "model": "ZALMAN CNPS15X BP ARGB (블랙)",
+    "quantity": 1,
+    "price": 49900,
+    "shipping": 0,
+    "checkedAt": "2026-12-18T09:02:26+09:00",
+    "availabilityCheckedAt": "2026-12-18T09:02:26+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069029808"
+  },
+  {
+    "slot": "case",
+    "model": "darkFlash DS500 RGB (블랙)",
+    "quantity": 1,
+    "price": 44000,
+    "shipping": 0,
+    "checkedAt": "2026-12-18T09:02:29+09:00",
+    "availabilityCheckedAt": "2026-12-18T09:02:29+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0048683339"
   }
 ]
