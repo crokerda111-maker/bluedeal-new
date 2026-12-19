@@ -380,13 +380,14 @@
   {
     "id": "distributor-seorin-1000005523",
     "expectedName": "리안리 PC-O11D EVO RGB 화이트",
-    "summary": "Tweakers가 O11D EVO RGB 섀시에 Noctua A12x25 PWM 팬 3개를 추가했습니다. CPU 100W·GPU 150W를 모사한 35dB(A) 조건에서 CPU 42.6°C, GPU 47.5°C였습니다. 비교한 기본 케이스에는 팬이 포함되지 않아 이 결과는 별도 팬을 장착한 구성에 해당합니다.",
+    "summary": "Tweakers가 O11D EVO RGB 섀시에 Noctua A12x25 PWM 팬 3개를 추가했습니다. CPU 100W·GPU 150W를 모사한 35dB(A) 조건에서 CPU 42.6°C, GPU 47.5°C였습니다. 비교한 기본 케이스에는 팬이 포함되지 않아 이 결과는 별도 팬을 장착한 구성에 해당합니다. 기본 팬이 없어 흡기·배기 팬 비용을 별도로 고려하세요.",
     "source": {
       "label": "Tweakers O11D EVO RGB 섀시 냉각 비교",
       "url": "https://tweakers.net/reviews/12756/round-up-dualchamberbehuizingen-brede-luxe-kasten-met-glas-en-twee-kamers.html",
       "observedAt": "2026-12-10T21:28:00+09:00",
       "kind": "independent-review"
-    }
+    },
+    "includedFans": "미장착"
   },
   {
     "id": "reviewed-coolermaster-pl360-flux-black-retailer",

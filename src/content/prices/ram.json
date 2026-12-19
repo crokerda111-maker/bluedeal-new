@@ -1,7 +1,7 @@
 {
   "category": "ram",
-  "updatedAt": "2026-12-11T17:16:00+09:00",
-  "generatedAt": "2026-12-11T08:18:18.132Z",
+  "updatedAt": "2026-12-19T09:26:38+09:00",
+  "generatedAt": "2026-12-19T00:26:47.000Z",
   "items": [
     {
       "id": "reviewed-samsung-ddr5-5600-24gb-retailer-gmarket-4763093282",
@@ -499,16 +499,16 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "판매 상세의 택배 기본요금은 1박스 2,500원입니다. 비회원·일반 60만원 이상 주문 시 1박스 무료 안내가 있으며 실제 적용 여부와 지역 추가비는 결제 단계에서 확인하세요.",
-      "priceNote": "동일 판매번호·유통 옵션의 수량 1 일반 판매가입니다. 토스페이 삼성카드 80만원 이상, 토스페이 계좌이체 70만원 이상 5% 할인 안내가 있습니다. 적용 대상과 한도는 주문 단계에서 확인하세요.",
+      "priceNote": "동일 판매번호 기본 선택 수량 1개의 공개 일반 판매가입니다. 쿠폰·결제수단 할인은 주문 단계에서 확인하세요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-11T13:20:45+09:00",
-      "updatedAt": "2026-12-11T13:20:45+09:00",
+      "checkedAt": "2026-12-19T09:26:32+09:00",
+      "updatedAt": "2026-12-19T09:26:32+09:00",
       "capacityGB": 32,
       "moduleCapacityGB": 32,
       "moduleCount": 1,
       "memoryType": "DDR5",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-11T13:20:45+09:00"
+      "availabilityCheckedAt": "2026-12-19T09:26:32+09:00"
     },
     {
       "id": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb-compuzone-1275775",
@@ -523,16 +523,16 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "판매 상세의 택배 기본요금은 1박스 2,500원입니다. 비회원·일반 60만원 이상 주문 시 1박스 무료 안내가 있으며 실제 적용 여부와 지역 추가비는 결제 단계에서 확인하세요.",
-      "priceNote": "동일 판매번호·유통 옵션의 수량 1 일반 판매가입니다. 토스페이 삼성카드 80만원 이상, 토스페이 계좌이체 70만원 이상 5% 할인 안내가 있습니다. 적용 대상과 한도는 주문 단계에서 확인하세요.",
+      "priceNote": "동일 판매번호 기본 선택 수량 1개의 공개 일반 판매가입니다. 쿠폰·결제수단 할인은 주문 단계에서 확인하세요.",
       "officialUrl": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf",
-      "checkedAt": "2026-12-11T13:20:48+09:00",
-      "updatedAt": "2026-12-11T13:20:48+09:00",
+      "checkedAt": "2026-12-19T09:26:35+09:00",
+      "updatedAt": "2026-12-19T09:26:35+09:00",
       "capacityGB": 32,
       "moduleCapacityGB": 16,
       "moduleCount": 2,
       "memoryType": "DDR5",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-11T13:20:48+09:00"
+      "availabilityCheckedAt": "2026-12-19T09:26:35+09:00"
     },
     {
       "id": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb-seorinexpress-1000002375",
@@ -571,12 +571,12 @@
       "seller": "컴퓨존",
       "shippingFee": 2500,
       "shippingNote": "판매 상세의 택배 기본요금은 1박스 2,500원입니다. 비회원·일반 60만원 이상 주문 시 1박스 무료 안내가 있으며 실제 적용 여부와 지역 추가비는 결제 단계에서 확인하세요.",
-      "priceNote": "동일 판매번호 기본 구성 1개의 일반가입니다. 토스페이 삼성카드 80만원 이상 또는 토스페이 계좌이체 70만원 이상 5% 할인 안내가 있으며 대상과 한도는 주문에서 확인하세요.",
+      "priceNote": "동일 판매번호 기본 선택 수량 1개의 공개 일반 판매가입니다. 쿠폰·결제수단 할인은 주문 단계에서 확인하세요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-11T17:16:00+09:00",
-      "updatedAt": "2026-12-11T17:16:00+09:00",
+      "checkedAt": "2026-12-19T09:26:38+09:00",
+      "updatedAt": "2026-12-19T09:26:38+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-11T17:16:00+09:00"
+      "availabilityCheckedAt": "2026-12-19T09:26:38+09:00"
     },
     {
       "id": "agi-turbojet-ud858-rgb-black-6000-cl30-48gb",
@@ -958,7 +958,7 @@
       "moduleCount": 4,
       "memoryType": "DDR5",
       "availability": "out-of-stock",
-      "availabilityCheckedAt": "2026-12-11T17:16:03+09:00"
+      "availabilityCheckedAt": "2026-12-19T09:26:41+09:00"
     }
   ]
 }
