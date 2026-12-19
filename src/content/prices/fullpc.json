@@ -1,6 +1,6 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-12T09:16:44+09:00",
+  "updatedAt": "2026-12-19T09:06:25+09:00",
   "generatedAt": "2026-12-15T00:38:37.472Z",
   "items": [
     {
@@ -2414,25 +2414,24 @@
       "source": "롯데하이마트",
       "seller": "롯데하이마트",
       "goCode": "Hix7pynb2pi9YZcJ",
-      "price": 3225000,
+      "price": 3171000,
       "shippingFee": 0,
       "shippingNote": "일반배송 무료 · 제주·도서산간 추가 비용 가능",
-      "priceNote": "정상가 3,225,000원입니다. 상품 상세의 수량 1대 주문 합계에는 자동 즉시할인 225,750원이 포함됩니다.",
+      "priceNote": "정상가 3,171,000원입니다. 주문 단계에서 즉시할인을 선택해야 2,949,030원이 적용됩니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-12T09:04:22+09:00",
-      "updatedAt": "2026-12-12T09:04:22+09:00",
+      "checkedAt": "2026-12-19T09:06:25+09:00",
+      "updatedAt": "2026-12-19T09:06:25+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-12T09:04:22+09:00",
+      "availabilityCheckedAt": "2026-12-19T09:06:25+09:00",
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
-      "instantPrice": 2999250,
-      "instantApplied": true,
+      "instantPrice": 2949030,
       "instantStartsOn": "2026-02-01",
       "instantEndsOn": "2027-12-31",
-      "instantNote": "수량 1대 주문 합계에 판매처 즉시할인 225,750원이 반영된 금액입니다.",
-      "cardPrice": 2949250,
-      "cardNote": "즉시할인 반영 주문 합계에서 삼성·롯데카드 또는 네이버페이·카카오페이의 대상 결제수단 할인을 추가 적용한 판매처 표시가입니다. 적용 및 소진 조건은 결제 때 확인하세요."
+      "instantNote": "주문 단계에서 판매처 즉시할인을 선택한 경우의 가격입니다.",
+      "cardPrice": 2899030,
+      "cardNote": "즉시할인 선택 후 삼성·롯데카드 또는 카카오페이·네이버페이 대상 결제수단 할인 적용 시 최대 혜택 표시가입니다. 최종 적용 및 한도를 확인하세요."
     },
     {
       "id": "reviewed-fullpc-nexpc-3710974-offer",
