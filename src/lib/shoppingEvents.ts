@@ -65,6 +65,24 @@ export type ShoppingEvent = {
 
 export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
   {
+    id: "naver-holiday-plus-sale-2026",
+    store: "네이버",
+    title: "네이버 홀리데이+세일",
+    description: "12월 10~24일 네이버 PC 쇼핑블록에 홀리데이+세일 탭이 운영됩니다. 대상 상품과 멤버십 쿠폰은 네이버플러스 스토어에서 적용 조건과 수량을 확인하세요.",
+    officialUrl: "https://ads.naver.com/notice/35824",
+    startsOn: "2026-12-10",
+    endsOn: "2026-12-24",
+  },
+  {
+    id: "naver-kb-pay-december-2026",
+    store: "네이버",
+    title: "네이버플러스 스토어 KB국민카드 즉시할인",
+    description: "12월 행사 상품을 네이버페이에 등록한 KB국민 개인 신용·체크카드로 결제하면 최대 12% 즉시할인됩니다. 기업·BC·선불카드는 제외되며 품목별 할인율과 한도가 다릅니다. 예산 소진 시 종료될 수 있습니다.",
+    officialUrl: "https://m.kbcard.com/BON/DVIEW/MBBMCXHIABNC0023?%EC%9D%B4%EB%B2%A4%ED%8A%B8%EC%9D%BC%EB%A0%A8%EB%B2%88%ED%98%B8=8038",
+    startsOn: "2026-12-01",
+    endsOn: "2026-12-31",
+  },
+  {
     id: "gmarket-black-friday",
     store: "G마켓",
     title: GMARKET_BLACK_FRIDAY.title,
