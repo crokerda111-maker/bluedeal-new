@@ -1520,77 +1520,6 @@
       ]
     },
     {
-      "id": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb",
-      "expectedName": "G.SKILL RIPJAWS S5 J 화이트 DDR5-6000 CL30 32GB(16GB×2)",
-      "checkedOn": "2026-12-03",
-      "headline": "화이트 방열판을 장착한 DDR5 32GB 듀얼 모듈 키트예요. XMP 설정은 6000 MT/s에 CL30-40-40-96입니다.",
-      "advantage": "16GB 두 장의 같은 키트를 쓰고, XMP 3.0을 지원하는 보드에서 메모리 프로필을 적용할 수 있어요.",
-      "caution": "제조사 표기 SPD 기본값은 4800 MT/s, 1.10V입니다. 6000 MT/s 프로필이 필요하면 보드의 CPU별 QVL과 BIOS를 보세요. 유통 페이지의 축약 품번만으로 정확한 포장 접미사나 출고 다이를 확정하기 어려워요.",
-      "source": "https://www.gskill.com/cn/specification/204/379/1649234720/F5-6000J3040F16GX2-RS5W-Specification",
-      "facts": [
-        {
-          "key": "memory",
-          "value": "DDR5",
-          "label": "메모리 규격"
-        },
-        {
-          "key": "capacity",
-          "value": "32",
-          "label": "키트 총용량(GB)"
-        },
-        {
-          "key": "modules",
-          "value": "2",
-          "label": "모듈 수"
-        },
-        {
-          "key": "speed",
-          "value": "6000",
-          "label": "메모리 속도(MT/s)"
-        },
-        {
-          "key": "latency",
-          "value": "30",
-          "label": "CAS 지연(CL)"
-        },
-        {
-          "key": "color",
-          "value": "화이트",
-          "label": "색상"
-        },
-        {
-          "key": "warrantyYears",
-          "value": "제한적 평생 보증",
-          "label": "제조사 제한적 보증 표기"
-        },
-        {
-          "key": "timing",
-          "value": "CL30-40-40-96",
-          "label": "XMP 타이밍"
-        },
-        {
-          "key": "profileVoltage",
-          "value": "1.35 V",
-          "label": "XMP 전압"
-        },
-        {
-          "key": "memoryProfile",
-          "value": "Intel XMP 3.0",
-          "label": "메모리 프로필"
-        },
-        {
-          "key": "spdSpeed",
-          "value": "4800 MT/s",
-          "label": "SPD 기본 속도"
-        },
-        {
-          "key": "spdVoltage",
-          "value": "1.10 V",
-          "label": "SPD 기본 전압"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000001187",
       "expectedName": "팀그룹 MS30 M.2 SATA 512GB",
       "checkedOn": "2026-12-03",
@@ -11185,72 +11114,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000008131",
-      "expectedName": "써멀라이트 A70 ARGB (화이트)",
-      "checkedOn": "2026-12-19",
-      "headline": "기본 장착 팬이 없는 ARGB 대응 케이스입니다. 팬을 별도로 준비해야 합니다.",
-      "advantage": "측면·하단에 120mm 팬 각 3개와 후면 120mm 팬 2개까지 장착할 수 있고, 측면·하단에는 최대 360mm 라디에이터를 지원합니다.",
-      "caution": "제조사 사양상 기본 장착 팬은 없습니다. 상품명에 ARGB가 있어도 팬이 포함된다는 뜻은 아니므로, 판매 구성에 팬이 포함되는지와 별도 구매 비용을 확인하세요. 제조사는 하단 360mm 장착을 표기하지만 GamersNexus는 메인보드·확장 슬롯 간섭을 지적했습니다. 하단 수랭은 실제 장착 공간을 먼저 확인하세요.",
-      "source": "https://www.thermalright.com/product/a70-argb-white/",
-      "manufacturerPartNumber": "TR-A70 ARGB WHITE",
-      "facts": [
-        {
-          "key": "factoryFans",
-          "label": "제조사 사양표 기본 장착 팬",
-          "value": "미장착",
-          "source": "https://www.thermalright.com/product/a70-argb-white/"
-        },
-        {
-          "key": "fanLayout",
-          "label": "120mm 팬 장착 자리",
-          "value": "하단 3개 · 측면 3개 · 후면 2개",
-          "source": "https://www.thermalright.com/product/a70-argb-white/"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "CPU 공랭 높이",
-          "value": "168.4mm",
-          "source": "https://www.thermalright.com/product/a70-argb-white/"
-        },
-        {
-          "key": "gpuLength",
-          "label": "그래픽카드 최대 길이",
-          "value": "420mm",
-          "source": "https://www.thermalright.com/product/a70-argb-white/"
-        },
-        {
-          "key": "radiatorSide",
-          "label": "측면 라디에이터",
-          "value": "최대 360mm",
-          "source": "https://www.thermalright.com/product/a70-argb-white/"
-        },
-        {
-          "key": "radiatorBottom",
-          "label": "하단 라디에이터",
-          "value": "최대 360mm",
-          "source": "https://www.thermalright.com/product/a70-argb-white/"
-        },
-        {
-          "key": "psuLength",
-          "label": "ATX 파워 최대 길이",
-          "value": "200mm",
-          "source": "https://www.thermalright.com/product/a70-argb-white/"
-        },
-        {
-          "key": "warrantyYears",
-          "label": "제조사 표기 보증",
-          "value": "1년",
-          "source": "https://www.thermalright.com/product/a70-argb-white/"
-        },
-        {
-          "key": "rgbHeader",
-          "value": "5V 3핀 ARGB",
-          "source": "https://www.thermalright.com/product/a70-argb-white/",
-          "label": "조명 연결"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000008132",
       "expectedName": "써멀라이트 A70 ARGB (블랙)",
       "checkedOn": "2026-12-19",
@@ -11661,6 +11524,191 @@
           "label": "메인보드",
           "value": "E-ATX 폭 280mm 미만 · ATX · microATX · Mini-ITX",
           "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb",
+      "expectedName": "G.SKILL RIPJAWS S5 J 화이트 DDR5-6000 CL30 32GB(16GB×2)",
+      "checkedOn": "2026-12-19",
+      "headline": "화이트 방열판을 장착한 DDR5 32GB 듀얼 모듈 키트예요. XMP 설정은 6000 MT/s에 CL30-40-40-96입니다.",
+      "advantage": "16GB 두 장의 같은 키트를 쓰고, XMP 3.0을 지원하는 보드에서 메모리 프로필을 적용할 수 있어요.",
+      "caution": "제조사 표기 SPD 기본값은 4800 MT/s, 1.10V입니다. 6000 MT/s 프로필이 필요하면 보드의 CPU별 QVL과 BIOS를 보세요. 유통 페이지의 축약 품번만으로 정확한 포장 접미사나 출고 다이를 확정하기 어려워요.",
+      "source": "https://www.gskill.com/cn/specification/204/379/1649234720/F5-6000J3040F16GX2-RS5W-Specification",
+      "facts": [
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격"
+        },
+        {
+          "key": "capacity",
+          "value": "32",
+          "label": "키트 총용량(GB)"
+        },
+        {
+          "key": "modules",
+          "value": "2",
+          "label": "모듈 수"
+        },
+        {
+          "key": "speed",
+          "value": "6000",
+          "label": "메모리 속도(MT/s)"
+        },
+        {
+          "key": "latency",
+          "value": "30",
+          "label": "CAS 지연(CL)"
+        },
+        {
+          "key": "color",
+          "value": "화이트",
+          "label": "색상"
+        },
+        {
+          "key": "warrantyYears",
+          "value": "제한적 평생 보증",
+          "label": "제조사 제한적 보증 표기"
+        },
+        {
+          "key": "timing",
+          "value": "CL30-40-40-96",
+          "label": "XMP 타이밍"
+        },
+        {
+          "key": "profileVoltage",
+          "value": "1.35 V",
+          "label": "XMP 전압"
+        },
+        {
+          "key": "memoryProfile",
+          "value": "Intel XMP 3.0",
+          "label": "메모리 프로필"
+        },
+        {
+          "key": "spdSpeed",
+          "value": "4800 MT/s",
+          "label": "SPD 기본 속도"
+        },
+        {
+          "key": "spdVoltage",
+          "value": "1.10 V",
+          "label": "SPD 기본 전압"
+        },
+        {
+          "key": "ecc",
+          "label": "ECC",
+          "value": "Non-ECC",
+          "source": "https://www.gskill.com/cn/specification/204/379/1649234720/F5-6000J3040F16GX2-RS5W-Specification"
+        },
+        {
+          "key": "memoryBuffer",
+          "label": "버퍼",
+          "value": "Unbuffered",
+          "source": "https://www.gskill.com/cn/specification/204/379/1649234720/F5-6000J3040F16GX2-RS5W-Specification"
+        },
+        {
+          "key": "memoryChannel",
+          "label": "채널",
+          "value": "듀얼 채널",
+          "source": "https://www.gskill.com/cn/specification/204/379/1649234720/F5-6000J3040F16GX2-RS5W-Specification"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008131",
+      "expectedName": "써멀라이트 A70 ARGB (화이트)",
+      "checkedOn": "2026-12-19",
+      "headline": "기본 장착 팬이 없는 ARGB 대응 케이스입니다. 팬을 별도로 준비해야 합니다.",
+      "advantage": "측면·하단에 120mm 팬 각 3개와 후면 120mm 팬 2개까지 장착할 수 있고, 측면·하단에는 최대 360mm 라디에이터를 지원합니다.",
+      "caution": "제조사 사양상 기본 장착 팬은 없습니다. 상품명에 ARGB가 있어도 팬이 포함된다는 뜻은 아니므로, 판매 구성에 팬이 포함되는지와 별도 구매 비용을 확인하세요. 제조사는 하단 360mm 장착을 표기하지만 GamersNexus는 메인보드·확장 슬롯 간섭을 지적했습니다. 하단 수랭은 실제 장착 공간을 먼저 확인하세요.",
+      "source": "https://www.thermalright.com/product/a70-argb-white/",
+      "manufacturerPartNumber": "TR-A70 ARGB WHITE",
+      "facts": [
+        {
+          "key": "factoryFans",
+          "label": "제조사 사양표 기본 장착 팬",
+          "value": "미장착",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "fanLayout",
+          "label": "120mm 팬 장착 자리",
+          "value": "하단 3개 · 측면 3개 · 후면 2개",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "168.4mm",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "420mm",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "radiatorBottom",
+          "label": "하단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 최대 길이",
+          "value": "200mm",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "1년",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "rgbHeader",
+          "value": "5V 3핀 ARGB",
+          "source": "https://www.thermalright.com/product/a70-argb-white/",
+          "label": "조명 연결"
+        },
+        {
+          "key": "caseMaterials",
+          "label": "재질",
+          "value": "ABS · SPCC 강판 · 강화유리",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "caseIo",
+          "label": "입출력 단자",
+          "value": "USB-A 2개 · USB-C 1개 · 헤드셋 오디오",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "caseWeight",
+          "label": "제품 무게",
+          "value": "11.17kg",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "driveBays",
+          "label": "저장장치 베이",
+          "value": "3.5인치 1개 · 2.5인치 2개",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "메인보드",
+          "value": "ATX · Micro-ATX · Mini-ITX. ASUS/MSI ATX 후면 커넥터 지원 표기",
+          "source": "https://www.thermalright.com/product/a70-argb-white/"
         }
       ]
     }
