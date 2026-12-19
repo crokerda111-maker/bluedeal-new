@@ -1268,6 +1268,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000001188",
+      "checkedAt": "2026-12-19T04:19:43.753102+00:00",
+      "price": 114000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000001681",
       "checkedAt": "2026-11-22T03:17:45.534032Z",
       "price": 59000,
@@ -1858,6 +1864,12 @@
     {
       "offerId": "retail-seorin-1000002225",
       "checkedAt": "2026-12-18T12:21:22.120741+00:00",
+      "price": 23900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000002225",
+      "checkedAt": "2026-12-19T04:20:10.774149+00:00",
       "price": 23900,
       "shippingFee": 2500
     },
@@ -2666,6 +2678,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000004207",
+      "checkedAt": "2026-12-19T04:19:46.755794+00:00",
+      "price": 199000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000004208",
       "checkedAt": "2026-11-22T03:10:36.476602Z",
       "price": 299000,
@@ -2764,6 +2782,12 @@
     {
       "offerId": "retail-seorin-1000004208",
       "checkedAt": "2026-12-18T12:21:01.095867+00:00",
+      "price": 299000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000004208",
+      "checkedAt": "2026-12-19T04:19:49.759806+00:00",
       "price": 299000,
       "shippingFee": 2500
     },
@@ -3178,6 +3202,12 @@
     {
       "offerId": "retail-seorin-1000005486",
       "checkedAt": "2026-12-18T12:21:28.090980+00:00",
+      "price": 29900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000005486",
+      "checkedAt": "2026-12-19T04:20:16.789518+00:00",
       "price": 29900,
       "shippingFee": 2500
     },
@@ -3964,6 +3994,12 @@
     {
       "offerId": "retail-seorin-1000006412",
       "checkedAt": "2026-12-18T12:21:25.188695+00:00",
+      "price": 25900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000006412",
+      "checkedAt": "2026-12-19T04:20:13.795390+00:00",
       "price": 25900,
       "shippingFee": 2500
     },
@@ -5620,6 +5656,12 @@
     {
       "offerId": "retail-seorin-1000007431",
       "checkedAt": "2026-12-18T12:20:52.092255+00:00",
+      "price": 199000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007431",
+      "checkedAt": "2026-12-19T04:19:40.746278+00:00",
       "price": 199000,
       "shippingFee": 2500
     },
@@ -7838,6 +7880,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000007931",
+      "checkedAt": "2026-12-19T04:20:46.711813+00:00",
+      "price": 165000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000007932",
       "checkedAt": "2026-11-22T03:10:30.423914Z",
       "price": 242000,
@@ -7936,6 +7984,12 @@
     {
       "offerId": "retail-seorin-1000007932",
       "checkedAt": "2026-12-18T12:21:52.060985+00:00",
+      "price": 242000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007932",
+      "checkedAt": "2026-12-19T04:20:40.701364+00:00",
       "price": 242000,
       "shippingFee": 2500
     },
@@ -8042,6 +8096,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000007933",
+      "checkedAt": "2026-12-19T04:20:43.695353+00:00",
+      "price": 156000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000007934",
       "checkedAt": "2026-11-22T03:10:24.399279Z",
       "price": 127000,
@@ -8140,6 +8200,12 @@
     {
       "offerId": "retail-seorin-1000007934",
       "checkedAt": "2026-12-18T12:22:16.024206+00:00",
+      "price": 127000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000007934",
+      "checkedAt": "2026-12-19T04:21:04.709784+00:00",
       "price": 127000,
       "shippingFee": 2500
     },
@@ -9050,6 +9116,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000008027",
+      "checkedAt": "2026-12-19T04:20:55.748506+00:00",
+      "price": 229000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000008028",
       "checkedAt": "2026-11-22T03:11:24.419586Z",
       "price": 229000,
@@ -9148,6 +9220,12 @@
     {
       "offerId": "retail-seorin-1000008028",
       "checkedAt": "2026-12-18T12:22:04.071449+00:00",
+      "price": 229000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008028",
+      "checkedAt": "2026-12-19T04:20:52.763335+00:00",
       "price": 229000,
       "shippingFee": 2500
     },
@@ -9262,6 +9340,12 @@
     {
       "offerId": "retail-seorin-1000008030",
       "checkedAt": "2026-12-18T12:21:16.047154+00:00",
+      "price": 199000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008030",
+      "checkedAt": "2026-12-19T04:20:04.713680+00:00",
       "price": 199000,
       "shippingFee": 2500
     },
@@ -9578,6 +9662,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000008052",
+      "checkedAt": "2026-12-19T04:20:49.771893+00:00",
+      "price": 209000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000008056",
       "checkedAt": "2026-11-22T03:13:42.444153Z",
       "price": 207000,
@@ -9842,6 +9932,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000008061",
+      "checkedAt": "2026-12-19T04:21:01.815015+00:00",
+      "price": 259000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000008062",
       "checkedAt": "2026-11-22T03:10:18.493901Z",
       "price": 160000,
@@ -9940,6 +10036,12 @@
     {
       "offerId": "retail-seorin-1000008062",
       "checkedAt": "2026-12-18T12:22:10.063866+00:00",
+      "price": 160000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008062",
+      "checkedAt": "2026-12-19T04:20:58.790484+00:00",
       "price": 160000,
       "shippingFee": 2500
     },
@@ -11276,6 +11378,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000008275",
+      "checkedAt": "2026-12-19T04:19:58.775456+00:00",
+      "price": 339000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000008276",
       "checkedAt": "2026-11-22T03:10:12.523908Z",
       "price": 235000,
@@ -11378,6 +11486,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000008276",
+      "checkedAt": "2026-12-19T04:19:52.756547+00:00",
+      "price": 235000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000008277",
       "checkedAt": "2026-11-22T03:10:09.491697Z",
       "price": 140000,
@@ -11476,6 +11590,12 @@
     {
       "offerId": "retail-seorin-1000008277",
       "checkedAt": "2026-12-18T12:21:07.239293+00:00",
+      "price": 140000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008277",
+      "checkedAt": "2026-12-19T04:19:55.737749+00:00",
       "price": 140000,
       "shippingFee": 2500
     },
@@ -11674,6 +11794,12 @@
     {
       "offerId": "retail-seorin-1000008542",
       "checkedAt": "2026-12-18T12:21:49.121244+00:00",
+      "price": 379000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008542",
+      "checkedAt": "2026-12-19T04:20:37.823310+00:00",
       "price": 379000,
       "shippingFee": 2500
     },
@@ -11926,6 +12052,12 @@
     {
       "offerId": "retail-seorin-1000008770",
       "checkedAt": "2026-12-18T12:21:46.091745+00:00",
+      "price": 175000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008770",
+      "checkedAt": "2026-12-19T04:20:34.765125+00:00",
       "price": 175000,
       "shippingFee": 2500
     },
@@ -12454,6 +12586,12 @@
     {
       "offerId": "retail-seorin-1000008944",
       "checkedAt": "2026-12-18T12:21:19.102806+00:00",
+      "price": 13900,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000008944",
+      "checkedAt": "2026-12-19T04:20:07.807994+00:00",
       "price": 13900,
       "shippingFee": 2500
     },
@@ -13016,6 +13154,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000009054",
+      "checkedAt": "2026-12-19T04:21:13.809148+00:00",
+      "price": 239000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000009059",
       "checkedAt": "2026-11-22T03:12:39.439333Z",
       "price": 102000,
@@ -13322,6 +13466,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000009061",
+      "checkedAt": "2026-12-19T04:20:25.725108+00:00",
+      "price": 78000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000009062",
       "checkedAt": "2026-11-22T03:12:30.452015Z",
       "price": 78000,
@@ -13420,6 +13570,12 @@
     {
       "offerId": "retail-seorin-1000009062",
       "checkedAt": "2026-12-18T12:21:34.059287+00:00",
+      "price": 78000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009062",
+      "checkedAt": "2026-12-19T04:20:22.723700+00:00",
       "price": 78000,
       "shippingFee": 2500
     },
@@ -13526,6 +13682,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000009063",
+      "checkedAt": "2026-12-19T04:20:31.691371+00:00",
+      "price": 89000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000009064",
       "checkedAt": "2026-11-22T03:12:24.486759Z",
       "price": 89000,
@@ -13624,6 +13786,12 @@
     {
       "offerId": "retail-seorin-1000009064",
       "checkedAt": "2026-12-18T12:21:40.029647+00:00",
+      "price": 89000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009064",
+      "checkedAt": "2026-12-19T04:20:28.723198+00:00",
       "price": 89000,
       "shippingFee": 2500
     },
@@ -14342,6 +14510,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000009071",
+      "checkedAt": "2026-12-19T04:20:19.728596+00:00",
+      "price": 63000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000009072",
       "checkedAt": "2026-11-22T03:12:00.439260Z",
       "price": 63000,
@@ -14462,6 +14636,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000009110",
+      "checkedAt": "2026-12-19T04:20:01.786898+00:00",
+      "price": 167000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000009111",
       "checkedAt": "2026-11-22T03:10:51.460119Z",
       "price": 429000,
@@ -14564,6 +14744,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "retail-seorin-1000009111",
+      "checkedAt": "2026-12-19T04:21:10.806588+00:00",
+      "price": 429000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "retail-seorin-1000009112",
       "checkedAt": "2026-11-22T03:10:48.514304Z",
       "price": 429000,
@@ -14662,6 +14848,12 @@
     {
       "offerId": "retail-seorin-1000009112",
       "checkedAt": "2026-12-18T12:22:19.127354+00:00",
+      "price": 429000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "retail-seorin-1000009112",
+      "checkedAt": "2026-12-19T04:21:07.800749+00:00",
       "price": 429000,
       "shippingFee": 2500
     },
@@ -16378,6 +16570,12 @@
     {
       "offerId": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb-seorinexpress-1000002375",
       "checkedAt": "2026-12-09T17:19:09+09:00",
+      "price": 999000,
+      "shippingFee": 0
+    },
+    {
+      "offerId": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb-seorinexpress-1000002375",
+      "checkedAt": "2026-12-19T04:27:39.336289+00:00",
       "price": 999000,
       "shippingFee": 0
     },
