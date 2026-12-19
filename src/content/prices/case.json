@@ -1,7 +1,7 @@
 {
   "category": "case",
-  "updatedAt": "2026-12-19T04:20:31.691371+00:00",
-  "generatedAt": "2026-12-19T04:21:30.442Z",
+  "updatedAt": "2026-12-19T04:28:43.970396+00:00",
+  "generatedAt": "2026-12-19T04:43:07.842Z",
   "items": [
     {
       "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer-compuzone-1377849",
@@ -335,13 +335,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
-      "priceNote": "동일 판매번호의 기본 구성 수량 1 일반가입니다.",
+      "shippingNote": "공개 기본 배송비 2,500원. 도서산간 추가 비용은 판매처 확인.",
+      "priceNote": "동일 판매번호 기본 상품 1개 공개 일반 판매가. 쿠폰·카드 할인은 별도 확인.",
       "officialUrl": null,
-      "checkedAt": "2026-12-11T21:24:49+09:00",
-      "updatedAt": "2026-12-11T21:24:49+09:00",
+      "checkedAt": "2026-12-19T04:28:43.970396+00:00",
+      "updatedAt": "2026-12-19T04:28:43.970396+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-11T21:24:49+09:00"
+      "availabilityCheckedAt": "2026-12-19T04:28:43.970396+00:00"
     },
     {
       "id": "retail-seorin-1000009065",
@@ -715,13 +715,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
-      "priceNote": "동일 판매번호 기본 구성 1개의 일반가입니다.",
+      "shippingNote": "공개 기본 배송비 2,500원. 도서산간 추가 비용은 판매처 확인.",
+      "priceNote": "동일 판매번호 기본 상품 1개 공개 일반 판매가. 쿠폰·카드 할인은 별도 확인.",
       "officialUrl": null,
-      "checkedAt": "2026-12-11T17:16:12+09:00",
-      "updatedAt": "2026-12-11T17:16:12+09:00",
+      "checkedAt": "2026-12-19T04:28:40.813931+00:00",
+      "updatedAt": "2026-12-19T04:28:40.813931+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-11T17:16:12+09:00"
+      "availabilityCheckedAt": "2026-12-19T04:28:40.813931+00:00"
     },
     {
       "id": "retail-seorin-1000008066",
