@@ -11360,174 +11360,6 @@
       ]
     },
     {
-      "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer",
-      "expectedName": "1STPlayer 와칠 WA7-K RGB 블랙",
-      "checkedOn": "2026-12-19",
-      "headline": "기본 팬 4개가 제공되는 WA7-K 블랙 국내 RGB 구성",
-      "advantage": "제조사는 전면 140mm 팬 3개와 후면 팬 1개가 달린 블랙 구성을 안내합니다. 기본 그래픽카드 지지대가 있고 표준 ATX 보드를 장착할 수 있어요.",
-      "caution": "블랙 무팬 구성도 있으니 주문할 때 RGB 팬 4개 포함 여부를 확인하세요. 그래픽카드 310mm, CPU 쿨러 170mm, ATX 파워 길이 150mm가 제조사 장착 한도입니다.",
-      "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf",
-      "facts": [
-        {
-          "key": "includedFans",
-          "value": "4개",
-          "label": "기본 팬 수",
-          "source": "https://www.maxelite.co.kr/goods/list.php?M2_IDX=30564"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "170mm",
-          "label": "최대 CPU 쿨러 높이",
-          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
-        },
-        {
-          "key": "gpuLength",
-          "value": "310mm",
-          "label": "최대 그래픽카드 길이",
-          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
-        },
-        {
-          "key": "radiatorTop",
-          "value": "240mm",
-          "label": "상단 라디에이터 한도",
-          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
-        },
-        {
-          "key": "boardSize",
-          "value": "ATX / Micro-ATX / Mini-ITX",
-          "label": "메인보드 규격",
-          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
-        },
-        {
-          "key": "caseDimensions",
-          "label": "외형 치수(깊이 × 너비 × 높이)",
-          "value": "380 × 225 × 485 mm"
-        },
-        {
-          "key": "powerLength",
-          "label": "최대 ATX 파워 길이",
-          "value": "150 mm"
-        },
-        {
-          "key": "fanPlacement",
-          "label": "팬 포함 블랙판 기본 배치",
-          "value": "전면 140 mm 3개 · 후면 120 mm 1개"
-        },
-        {
-          "key": "fanPackage",
-          "label": "제조사 블랙 팬 패키지 표기",
-          "value": "WA7-K-BK-3FA4S-14-1FA4M. WA7-K-BK는 팬 미포함"
-        },
-        {
-          "key": "meshIntake",
-          "label": "메시 전면 흡기",
-          "value": "있음",
-          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
-        },
-        {
-          "key": "intakeLayout",
-          "label": "팬 장착 위치",
-          "value": "전면 120/140mm 3개 · 상단 120/140mm 2개 · 하단 120mm 2개 · 후면 120mm 1개",
-          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
-        },
-        {
-          "key": "caseIo",
-          "label": "전면 연결 단자",
-          "value": "USB 3.0 1개 · USB 2.0 1개 · HD Audio",
-          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
-        },
-        {
-          "key": "driveBays",
-          "label": "저장장치 장착",
-          "value": "3.5인치 1개 + 2.5인치 3개 또는 3.5인치 2개 + 2.5인치 2개",
-          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
-        },
-        {
-          "key": "frontPanel",
-          "label": "전면 패널",
-          "value": "메시",
-          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000005523",
-      "expectedName": "리안리 PC-O11D EVO RGB 화이트",
-      "checkedOn": "2026-12-19",
-      "headline": "리안리 O11D EVO RGB 화이트 · 보드 장착 높이를 고르는 듀얼 챔버",
-      "advantage": "보드 위치를 두 높이 중에서 고를 수 있습니다. 상단 420mm 또는 측면·하단 360mm 라디에이터를 선택해 쓸 수 있습니다.",
-      "caution": "기본 전면은 유리이며 메시 전면은 별도 O11DERGB-4X/4W 키트가 필요해요. 기본 팬이 없어 흡기·배기 팬 비용을 고려하세요.",
-      "source": "https://lian-li.com/product/o11d-evo-rgb/",
-      "facts": [
-        {
-          "key": "caseType",
-          "value": "듀얼 챔버 타워",
-          "label": "케이스 종류",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "frontPanel",
-          "value": "전면·측면 강화유리",
-          "label": "패널 재질",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "gpuLength",
-          "value": "455.7 mm",
-          "label": "제조사 표기 최대 GPU 길이",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "167 mm",
-          "label": "최대 CPU 쿨러 높이",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "radiatorLayout",
-          "value": "상단 최대 420mm(별도 브래킷) · 측면·하단 최대 360mm",
-          "label": "라디에이터 장착",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "dimensions",
-          "value": "깊이 478 × 너비 290 × 높이 471 mm",
-          "label": "케이스 크기",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "top420Clearance",
-          "label": "상단 420mm 장착 공간",
-          "value": "보드 상단 위치 63.1mm · 하단 위치 83.4mm",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "sideComboThickness",
-          "label": "측면 라디에이터·팬 두께",
-          "value": "메인 챔버 방향 최대 83.2mm",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "frontMeshAccessory",
-          "label": "전면 메시 교체 키트",
-          "value": "화이트 O11DERGB-4W 별도 구매",
-          "source": "https://lian-li.com/product/o11dergb-4/"
-        },
-        {
-          "key": "powerSupplyLength",
-          "label": "ATX 파워 길이",
-          "value": "220mm 미만",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        },
-        {
-          "key": "sideExpansionSupport",
-          "label": "메인보드",
-          "value": "E-ATX 폭 280mm 미만 · ATX · microATX · Mini-ITX",
-          "source": "https://lian-li.com/product/o11d-evo-rgb/"
-        }
-      ]
-    },
-    {
       "id": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb",
       "expectedName": "G.SKILL RIPJAWS S5 J 화이트 DDR5-6000 CL30 32GB(16GB×2)",
       "checkedOn": "2026-12-19",
@@ -11709,6 +11541,216 @@
           "label": "메인보드",
           "value": "ATX · Micro-ATX · Mini-ITX. ASUS/MSI ATX 후면 커넥터 지원 표기",
           "source": "https://www.thermalright.com/product/a70-argb-white/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer",
+      "expectedName": "1STPlayer 와칠 WA7-K RGB 블랙",
+      "checkedOn": "2026-12-19",
+      "headline": "기본 팬 4개가 제공되는 WA7-K 블랙 국내 RGB 구성",
+      "advantage": "제조사는 전면 140mm 팬 3개와 후면 팬 1개가 달린 블랙 구성을 안내합니다. 기본 그래픽카드 지지대가 있고 표준 ATX 보드를 장착할 수 있어요.",
+      "caution": "블랙 무팬 구성도 있으니 주문할 때 RGB 팬 4개 포함 여부를 확인하세요. 그래픽카드 310mm, CPU 쿨러 170mm, ATX 파워 길이 150mm가 제조사 장착 한도입니다.",
+      "source": "https://1stplayer.com/product/pc-case-wa7-k/",
+      "facts": [
+        {
+          "key": "includedFans",
+          "value": "4개",
+          "label": "기본 팬 수",
+          "source": "https://www.maxelite.co.kr/goods/list.php?M2_IDX=30564"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "170mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "310mm",
+          "label": "최대 그래픽카드 길이",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "radiatorTop",
+          "value": "240mm",
+          "label": "상단 라디에이터 한도",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "boardSize",
+          "value": "ATX / Micro-ATX / Mini-ITX",
+          "label": "메인보드 규격",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "외형 치수(깊이 × 너비 × 높이)",
+          "value": "380 × 225 × 485 mm"
+        },
+        {
+          "key": "powerLength",
+          "label": "최대 ATX 파워 길이",
+          "value": "150 mm"
+        },
+        {
+          "key": "fanPlacement",
+          "label": "팬 포함 블랙판 기본 배치",
+          "value": "전면 140 mm 3개 · 후면 120 mm 1개"
+        },
+        {
+          "key": "fanPackage",
+          "label": "제조사 블랙 팬 패키지 표기",
+          "value": "WA7-K-BK-3FA4S-14-1FA4M. WA7-K-BK는 팬 미포함"
+        },
+        {
+          "key": "meshIntake",
+          "label": "메시 전면 흡기",
+          "value": "있음",
+          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
+        },
+        {
+          "key": "intakeLayout",
+          "label": "팬 장착 위치",
+          "value": "전면 120/140mm 3개 · 상단 120/140mm 2개 · 하단 120mm 2개 · 후면 120mm 1개",
+          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
+        },
+        {
+          "key": "caseIo",
+          "label": "전면 연결 단자",
+          "value": "USB 3.0 1개 · USB 2.0 1개 · HD Audio",
+          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
+        },
+        {
+          "key": "driveBays",
+          "label": "저장장치 장착",
+          "value": "3.5인치 1개 + 2.5인치 3개 또는 3.5인치 2개 + 2.5인치 2개",
+          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
+        },
+        {
+          "key": "frontPanel",
+          "label": "전면 패널",
+          "value": "메시",
+          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
+        },
+        {
+          "key": "caseMaterials",
+          "label": "재질",
+          "value": "SPCC 강판 · 강화유리 · 플라스틱",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "caseWeight",
+          "label": "제품 순중량",
+          "value": "5.7kg",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "expansionSlots",
+          "label": "확장 슬롯",
+          "value": "7개",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000005523",
+      "expectedName": "리안리 PC-O11D EVO RGB 화이트",
+      "checkedOn": "2026-12-19",
+      "headline": "리안리 O11D EVO RGB 화이트 · 보드 장착 높이를 고르는 듀얼 챔버",
+      "advantage": "보드 위치를 두 높이 중에서 고를 수 있습니다. 상단 420mm 또는 측면·하단 360mm 라디에이터를 선택해 쓸 수 있습니다.",
+      "caution": "기본 전면은 유리이며 메시 전면은 별도 O11DERGB-4X/4W 키트가 필요해요. 기본 팬이 없어 흡기·배기 팬 비용을 고려하세요.",
+      "source": "https://lian-li.com/product/o11d-evo-rgb/",
+      "facts": [
+        {
+          "key": "caseType",
+          "value": "듀얼 챔버 타워",
+          "label": "케이스 종류",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "frontPanel",
+          "value": "전면·측면 강화유리",
+          "label": "패널 재질",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "gpuLength",
+          "value": "455.7 mm",
+          "label": "제조사 표기 최대 GPU 길이",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "167 mm",
+          "label": "최대 CPU 쿨러 높이",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "radiatorLayout",
+          "value": "상단 최대 420mm(별도 브래킷) · 측면·하단 최대 360mm",
+          "label": "라디에이터 장착",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "dimensions",
+          "value": "깊이 478 × 너비 290 × 높이 471 mm",
+          "label": "케이스 크기",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "top420Clearance",
+          "label": "상단 420mm 장착 공간",
+          "value": "보드 상단 위치 63.1mm · 하단 위치 83.4mm",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "sideComboThickness",
+          "label": "측면 라디에이터·팬 두께",
+          "value": "메인 챔버 방향 최대 83.2mm",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "frontMeshAccessory",
+          "label": "전면 메시 교체 키트",
+          "value": "화이트 O11DERGB-4W 별도 구매",
+          "source": "https://lian-li.com/product/o11dergb-4/"
+        },
+        {
+          "key": "powerSupplyLength",
+          "label": "ATX 파워 길이",
+          "value": "220mm 미만",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "sideExpansionSupport",
+          "label": "메인보드",
+          "value": "E-ATX 폭 280mm 미만 · ATX · microATX · Mini-ITX",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "caseMaterials",
+          "label": "재질",
+          "value": "4mm 강화유리 · 알루미늄 · 강철",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "caseIo",
+          "label": "입출력 단자",
+          "value": "USB 3.0 2개 · USB-C 1개 · 오디오 1개",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "driveBays",
+          "label": "저장장치 위치",
+          "value": "측면 3.5인치 2개 또는 2.5인치 4개 · 보드 뒤 2.5인치 2개 · 케이지 3.5/2.5인치 2개",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        },
+        {
+          "key": "manufacturerWarrantyPolicy",
+          "label": "제조사 보증 표기",
+          "value": "1년. 국내 판매처 보증 조건 별도 확인",
+          "source": "https://lian-li.com/product/o11d-evo-rgb/"
         }
       ]
     }
