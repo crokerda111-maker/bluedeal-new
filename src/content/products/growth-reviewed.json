@@ -11661,6 +11661,7 @@
       "advantage": "보드 위치를 두 높이 중에서 고를 수 있습니다. 상단 420mm 또는 측면·하단 360mm 라디에이터를 선택해 쓸 수 있습니다.",
       "caution": "기본 전면은 유리이며 메시 전면은 별도 O11DERGB-4X/4W 키트가 필요해요. 기본 팬이 없어 흡기·배기 팬 비용을 고려하세요.",
       "source": "https://lian-li.com/product/o11d-evo-rgb/",
+      "manufacturerPartNumber": "O11DERGBW",
       "facts": [
         {
           "key": "caseType",
