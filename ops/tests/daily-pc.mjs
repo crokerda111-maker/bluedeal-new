@@ -23,6 +23,9 @@ test("추가 확인 구성은 당일 자료만 표시하고 판매번호 중복�
   const row = { sourceId: "one", state: "observed", checkedAt: at };
   const other = { ...row, sourceId: "two" };
   assert.deepEqual(currentSupplementalPcs([row, row, other], [row], now), [other]);
+  const newer = { ...row, checkedAt: "2026-11-22T00:30:00Z" };
+  assert.deepEqual(currentSupplementalPcs([newer], [row], now), [newer]);
+  assert.deepEqual(currentSupplementalPcs([row], [newer], now), []);
   assert.deepEqual(currentSupplementalPcs([row], [], now + 86400_000), []);
   assert.deepEqual(currentSupplementalPcs([{ ...row, state: "sold-out" }], [], now), []);
 });

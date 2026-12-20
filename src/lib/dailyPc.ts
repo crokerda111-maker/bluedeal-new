@@ -81,10 +81,11 @@ export function isPcToday(checkedAt: string, now: number) {
 }
 
 export function currentSupplementalPcs(supplemental: PcObservation[], existing: PcObservation[], now: number) {
-  const seen = new Set(existing.map(row => row.sourceId));
+  const latest = new Map(existing.map(row => [row.sourceId, Date.parse(row.checkedAt)]));
   return supplemental.filter(row => {
-    if (seen.has(row.sourceId) || row.state !== "observed" || !isPcToday(row.checkedAt, now)) return false;
-    seen.add(row.sourceId);
+    const at = Date.parse(row.checkedAt);
+    if ((latest.get(row.sourceId) ?? -Infinity) >= at || row.state !== "observed" || !isPcToday(row.checkedAt, now)) return false;
+    latest.set(row.sourceId, at);
     return true;
   });
 }

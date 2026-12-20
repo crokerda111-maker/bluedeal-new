@@ -93,8 +93,10 @@ export default async function DailyPcComparison({ kind, now }: { kind: PcKind; n
   const liveRows = report?.rows.filter(row => row.kind === kind && isPcToday(row.checkedAt, now)) ?? [];
   const snapshot = kind === "fullpc" && !liveRows.length && Date.parse(verifiedFullPcSnapshot.completedAt) <= now
     ? verifiedFullPcSnapshot : null;
-  const rows = snapshot ? snapshot.rows as PcObservation[] : liveRows;
-  const supplemental = kind === "fullpc" ? currentSupplementalPcs(supplementalFullPcs as PcObservation[], rows, now) : [];
+  const updates = kind === "fullpc" ? currentSupplementalPcs(supplementalFullPcs as PcObservation[], liveRows, now) : [];
+  const latest = new Map(updates.map(row => [row.sourceId, row]));
+  const rows = snapshot ? snapshot.rows as PcObservation[] : liveRows.map(row => latest.get(row.sourceId) ?? row);
+  const supplemental = updates.filter(row => !rows.some(existing => existing.sourceId === row.sourceId) || Boolean(snapshot));
   const comparisonTime = snapshot ? Date.parse(snapshot.completedAt) : now;
   const groups = rankDailyPcs(rows, comparisonTime, snapshot ? [] : buildReviews.builds as BuildReview[], qualityReviews, row => {
     const review = matchFullPcObservation(row, fullPcReviews);
