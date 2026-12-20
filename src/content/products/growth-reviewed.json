@@ -4883,77 +4883,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000009061",
-      "expectedName": "포뮬라 브이라인 Crystal Z4M PLUS (화이트)",
-      "checkedOn": "2026-12-07",
-      "headline": "측면·후면·하단에 120mm ARGB 팬 6개가 기본인 화이트 microATX 케이스입니다.",
-      "advantage": "GPU 최대 415mm와 상단 360mm 라디에이터를 지원합니다. 하단 팬은 케이스 아래쪽 타공부로 공기를 끌어옵니다.",
-      "caution": "microATX·Mini-ITX 보드용입니다. 공랭 쿨러의 높이는 160mm 이내여야 하며, 라디에이터와 팬을 함께 달 때는 메인보드 방열판과의 간격을 확인하세요.",
-      "source": "https://www.formulav-line.com/production/crystal-z4m-z4m-plus/",
-      "facts": [
-        {
-          "key": "color",
-          "label": "색상",
-          "value": "화이트"
-        },
-        {
-          "key": "caseDimensions",
-          "label": "크기 (너비 × 깊이 × 높이)",
-          "value": "274 × 439 × 370 mm"
-        },
-        {
-          "key": "motherboardSupport",
-          "label": "지원 메인보드",
-          "value": "microATX · Mini-ITX"
-        },
-        {
-          "key": "frontPanel",
-          "label": "전면 재질",
-          "value": "ABS 플라스틱 · 강화유리"
-        },
-        {
-          "key": "gpuLength",
-          "label": "최대 그래픽카드 길이",
-          "value": "415 mm"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "최대 공랭 쿨러 높이",
-          "value": "160 mm"
-        },
-        {
-          "key": "includedFans",
-          "label": "기본 팬 수",
-          "value": "6개"
-        },
-        {
-          "key": "includedFanLayout",
-          "label": "기본 팬 구성",
-          "value": "120 mm ARGB · 우측 2개 · 후면 1개 · 하단 3개"
-        },
-        {
-          "key": "airIntake",
-          "label": "하단 흡기",
-          "value": "하단 경사부 타공"
-        },
-        {
-          "key": "radSupport",
-          "label": "상단 라디에이터",
-          "value": "최대 360 mm"
-        },
-        {
-          "key": "frontIo",
-          "label": "외부 단자",
-          "value": "USB-C 20Gbps 1개 · USB 3.0 1개 · HD 오디오"
-        },
-        {
-          "key": "ean",
-          "label": "제조사 표기 EAN",
-          "value": "4711401669159"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000009062",
       "expectedName": "포뮬라 브이라인 Crystal Z4M PLUS (블랙)",
       "checkedOn": "2026-12-07",
@@ -11752,6 +11681,87 @@
           "label": "제조사 보증 표기",
           "value": "1년. 국내 판매처 보증 조건 별도 확인",
           "source": "https://lian-li.com/product/o11d-evo-rgb/"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000009061",
+      "expectedName": "포뮬라 브이라인 Crystal Z4M PLUS (화이트)",
+      "checkedOn": "2026-12-20",
+      "headline": "측면·후면·하단에 120mm ARGB 팬 6개가 기본인 화이트 microATX 케이스입니다.",
+      "advantage": "GPU 최대 415mm와 상단 360mm 라디에이터를 지원합니다. 하단 팬은 케이스 아래쪽 타공부로 공기를 끌어옵니다.",
+      "caution": "microATX·Mini-ITX 보드용입니다. 공랭 쿨러의 높이는 160mm 이내여야 하며, 라디에이터와 팬을 함께 달 때는 메인보드 방열판과의 간격을 확인하세요.",
+      "source": "https://www.formulav-line.com/production/crystal-z4m-z4m-plus/",
+      "facts": [
+        {
+          "key": "color",
+          "label": "색상",
+          "value": "화이트"
+        },
+        {
+          "key": "caseDimensions",
+          "label": "크기 (너비 × 깊이 × 높이)",
+          "value": "274 × 439 × 370 mm"
+        },
+        {
+          "key": "motherboardSupport",
+          "label": "지원 메인보드",
+          "value": "microATX · Mini-ITX"
+        },
+        {
+          "key": "frontPanel",
+          "label": "전면 재질",
+          "value": "ABS 플라스틱 · 강화유리"
+        },
+        {
+          "key": "gpuLength",
+          "label": "최대 그래픽카드 길이",
+          "value": "415 mm"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "최대 공랭 쿨러 높이",
+          "value": "160 mm"
+        },
+        {
+          "key": "includedFans",
+          "label": "기본 팬 수",
+          "value": "6개"
+        },
+        {
+          "key": "includedFanLayout",
+          "label": "기본 팬 구성",
+          "value": "120 mm ARGB · 우측 2개 · 후면 1개 · 하단 3개"
+        },
+        {
+          "key": "airIntake",
+          "label": "하단 흡기",
+          "value": "하단 경사부 타공"
+        },
+        {
+          "key": "radSupport",
+          "label": "상단 라디에이터",
+          "value": "최대 360 mm"
+        },
+        {
+          "key": "frontIo",
+          "label": "외부 단자",
+          "value": "USB-C 20Gbps 1개 · USB 3.0 1개 · HD 오디오"
+        },
+        {
+          "key": "ean",
+          "label": "제조사 표기 EAN",
+          "value": "4711401669159"
+        },
+        {
+          "key": "steelThickness",
+          "value": "0.5 mm",
+          "label": "제조사 표기 강판 두께"
+        },
+        {
+          "key": "globalWarranty",
+          "value": "제한적 2년 · 지역별 상이",
+          "label": "제조사 보증 표기"
         }
       ]
     }
