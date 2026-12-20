@@ -703,5 +703,38 @@
       "observedAt": "2026-12-20T09:36:00+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "distributor-seorin-1000008203",
+    "expectedName": "프렉탈디자인 Pop 2 Vision RGB (화이트)",
+    "summary": "GamersNexus는 같은 Pop 2 Vision의 블랙 비RGB 모델을 시험했습니다. 기본 팬 4개를 최고 속도로 돌렸을 때 34dBA였고 냉각 성능은 비교군 중 중간 수준이었습니다. 화이트 RGB 모델의 팬과 소음 수치는 별도로 확인하세요.",
+    "source": {
+      "label": "GamersNexus Pop 2 Vision 비RGB 실측",
+      "url": "https://gamersnexus.net/cases/90-fractal-pop-2-vision-case-review-benchmarks-cable-management-thermals-build-quality",
+      "observedAt": "2026-12-20T21:15:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008256",
+    "expectedName": "리안리 O11 VISION-M (블랙)",
+    "summary": "KitGuru는 상단 360mm 수랭과 측면 팬 2개, 하단 팬 3개를 쓴 구성에서 CPU·GPU가 실온보다 각각 54°C·51°C 높았다고 보고했습니다. 하단 팬을 뺀 구성의 GPU는 실온보다 55°C 높았습니다. 기본 제공 팬만 쓰는 구성과 시험 조건이 다릅니다.",
+    "source": {
+      "label": "KitGuru O11 Vision-M 냉각·소음 실측",
+      "url": "https://www.kitguru.net/components/cases/james-dawson/lian-li-o11-vision-m-pc-case-review/",
+      "observedAt": "2026-12-20T21:15:00+09:00",
+      "kind": "independent-review"
+    }
+  },
+  {
+    "id": "distributor-seorin-1000008249",
+    "expectedName": "HYTE Y70 Touch infinite 건담 윙 에디션 (케이스)",
+    "summary": "MP1st의 일반 Y70 Touch Infinite 조립 후기에서는 내부 작업 공간을 장점으로, 하단 팬 3개 장착 순서를 번거로운 점으로 짚었습니다. 리뷰에 사용한 색상은 건담 윙 에디션과 다릅니다.",
+    "source": {
+      "label": "MP1st Y70 Touch Infinite 조립 리뷰",
+      "url": "https://mp1st.com/reviews/hyte-y70-touch-infinite-case-review-what-dreams-are-made-of",
+      "observedAt": "2026-12-20T21:15:00+09:00",
+      "kind": "independent-review"
+    }
   }
 ]
