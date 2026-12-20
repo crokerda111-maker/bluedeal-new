@@ -1,7 +1,7 @@
 {
   "category": "fullpc",
-  "updatedAt": "2026-12-19T09:06:25+09:00",
-  "generatedAt": "2026-12-15T00:38:37.472Z",
+  "updatedAt": "2026-12-20T09:03:53+09:00",
+  "generatedAt": "2026-12-20T00:03:53.000Z",
   "items": [
     {
       "id": "reviewed-fullpc-gmarket-4577318097-offer",
@@ -2419,13 +2419,13 @@
       "shippingNote": "일반배송 무료 · 제주·도서산간 추가 비용 가능",
       "priceNote": "정상가 3,171,000원입니다. 주문 단계에서 즉시할인을 선택해야 2,949,030원이 적용됩니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-19T09:06:25+09:00",
-      "updatedAt": "2026-12-19T09:06:25+09:00",
+      "checkedAt": "2026-12-20T09:03:53+09:00",
+      "updatedAt": "2026-12-20T09:03:53+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-19T09:06:25+09:00",
+      "availabilityCheckedAt": "2026-12-20T09:03:53+09:00",
       "low7d": null,
       "low30d": null,
-      "change24hPct": null,
+      "change24hPct": 0,
       "instantPrice": 2949030,
       "instantStartsOn": "2026-02-01",
       "instantEndsOn": "2027-12-31",
