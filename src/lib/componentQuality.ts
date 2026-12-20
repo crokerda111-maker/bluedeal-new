@@ -55,6 +55,13 @@ function capacity(read: Read, label: string, min: number) {
 
 function warranty(read: Read, min: number) {
   const evidence = read(["warrantyYears"], ["제조사 표기 보증 기간", "제조사 보증", "제조사 제한적 보증 표기"]);
+  const policy = read(["manufacturerWarrantyPolicy"]) ?? read(["warranty"]);
+  const range = policy?.source.url === "https://www.thermalright.com/warranty/"
+    ? policy.value.match(/(\d+)\s*[~–-]\s*(\d+)\s*년/) : null;
+  if (!evidence && range && policy) {
+    const lower = Number(range[1]), upper = Number(range[2]);
+    return check(`제조사 보증 ${min}년 이상`, lower >= min ? true : upper < min ? false : undefined, policy);
+  }
   const years = evidence && (/^\d+$/.test(evidence.value) ? evidence.value
     : evidence.value.match(/(\d+)\s*(?:년|years?\b|yrs?\b)/i)?.[1]);
   return check(`제조사 보증 ${min}년 이상`, evidence && /평생|lifetime/i.test(evidence.value)

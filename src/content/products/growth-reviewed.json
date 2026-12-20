@@ -8404,7 +8404,7 @@
     {
       "id": "maker-thermalright-cooler-c2fee3f0d5577fe1",
       "expectedName": "Peerless Assassin 140 Digital WHITE",
-      "checkedOn": "2026-12-11",
+      "checkedOn": "2026-12-20",
       "headline": "Peerless Assassin 140 Digital 화이트 · 120mm와 140mm 팬 구성",
       "advantage": "120mm 팬과 140mm 팬을 조합한 듀얼 타워입니다. 상단 디지털 표시부의 연결은 메인보드 내부 USB 9핀을 사용합니다.",
       "caution": "방열판 표기 높이는 165mm입니다. 전면 팬을 높여 장착해야 하는 메모리를 쓰면 케이스 안쪽 실제 여유를 함께 확인하세요.",
@@ -8481,13 +8481,19 @@
           "label": "제조사 제품군 보증 안내",
           "value": "Peerless Assassin 제품군 3~6년 제한 보증. 국내 적용 기간은 서린 판매 조건 확인",
           "source": "https://www.thermalright.com/warranty/"
+        },
+        {
+          "key": "fanBearing",
+          "value": "120mm·140mm 모두 S-FDB",
+          "label": "팬 베어링",
+          "source": "https://www.thermalright.com/product/peerless-assassin-140-digital-white/"
         }
       ]
     },
     {
       "id": "maker-thermalright-cooler-d2bb22a0bcf2cd07",
       "expectedName": "Peerless Assassin 120 Digital ARGB WHITE",
-      "checkedOn": "2026-12-11",
+      "checkedOn": "2026-12-20",
       "headline": "Peerless Assassin 120 Digital ARGB 화이트 · 디지털 표시와 조명",
       "advantage": "듀얼 타워에 6mm 히트파이프 6개와 28mm 두께의 120mm 팬을 사용합니다. 디지털 표시와 ARGB 조명은 각기 다른 헤더를 사용합니다.",
       "caution": "팬을 뺀 방열판이 162mm입니다. 높은 메모리를 쓰면 전면 팬 장착 위치와 조립 후 전체 높이를 확인하세요.",
@@ -8558,6 +8564,12 @@
           "label": "제조사 제품군 보증 안내",
           "value": "Peerless Assassin 제품군 3~6년 제한 보증. 국내 적용 기간은 서린 판매 조건 확인",
           "source": "https://www.thermalright.com/warranty/"
+        },
+        {
+          "key": "fanBearing",
+          "value": "S-FDB",
+          "label": "팬 베어링",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-digital-argb-white/"
         }
       ]
     },
@@ -10532,7 +10544,7 @@
     {
       "id": "maker-thermalright-cooler-a78270048a8e1c37",
       "expectedName": "Phantom Spirit 120 Vision SNOW",
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-20",
       "headline": "3.95인치 LCD와 히트파이프 7개를 갖춘 듀얼 타워",
       "advantage": "7개의 6mm 히트파이프, 니켈 도금 구리 베이스와 480×480 화면을 사용합니다. LCD는 보드의 내부 USB 2.0 헤더에 연결합니다.",
       "caution": "방열판 높이는 160mm입니다. 높은 메모리 때문에 전면 팬을 올려야 하면 완성 높이가 늘어날 수 있어 케이스 여유를 확인하세요.",
@@ -10607,13 +10619,19 @@
           "key": "cpuSocket",
           "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
           "label": "지원 소켓"
+        },
+        {
+          "key": "heatsinkDimensions",
+          "value": "125 × 138 × 160mm",
+          "label": "방열판 크기",
+          "source": "https://www.thermalright.com/product/phantom-spirit-120-vision-snow/"
         }
       ]
     },
     {
       "id": "maker-thermalright-cooler-c28c7d9c611c8253",
       "expectedName": "Assassin X 120 R Digital ARGB BLACK",
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-20",
       "headline": "151mm 싱글 타워 · TL-P12-S ARGB 팬",
       "advantage": "6mm 히트파이프 4개와 25mm 두께의 120mm 팬을 사용합니다. 팬 회전과 조명은 4핀 PWM과 5V 3핀 ARGB로 각각 연결합니다.",
       "caution": "방열판 높이는 151mm입니다. 높은 램 방열판을 사용하면 공식 도면에서 슬롯과 앞쪽 팬의 여유를 확인하세요.",
@@ -10671,13 +10689,19 @@
           "key": "fanBearing",
           "value": "S-FDB",
           "label": "팬 베어링"
+        },
+        {
+          "key": "heatsinkDimensions",
+          "value": "120 × 46 × 151mm",
+          "label": "방열판 크기",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
         }
       ]
     },
     {
       "id": "maker-thermalright-cooler-d5c4f67a138cbcbc",
       "expectedName": "Peerless Assassin 120 SE WHITE ARGB",
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-20",
       "headline": "Peerless Assassin 120 SE 화이트 ARGB · 155mm 듀얼 타워",
       "advantage": "155mm 듀얼 타워에 6mm 히트파이프 6개를 적용했습니다. 흰색 PWM 팬의 조명은 5V ARGB 헤더로 연결합니다.",
       "caution": "화이트 ARGB의 팬 모델을 일반형이나 다른 리비전과 구분하세요. 램 방열판 때문에 전면 팬을 올리면 케이스에 추가 높이가 필요합니다.",
@@ -10742,13 +10766,25 @@
           "label": "제조사 표기 팬 베어링",
           "value": "S-FDB 베어링",
           "key": "fanBearing"
+        },
+        {
+          "key": "coldPlate",
+          "value": "니켈 도금 C1100 구리",
+          "label": "접촉면",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
+        },
+        {
+          "key": "heatsinkWeight",
+          "value": "730g",
+          "label": "방열판 사양 표기 무게",
+          "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
         }
       ]
     },
     {
       "id": "maker-thermalright-cooler-ecb2c5cd363bd77c",
       "expectedName": "AXP90-X53 BLACK",
-      "checkedOn": "2026-12-18",
+      "checkedOn": "2026-12-20",
       "headline": "AXP90-X53 블랙 · 소형 케이스용 53mm 하향식 공랭",
       "advantage": "38mm 방열판과 15mm 두께의 92mm 팬을 조합한 하향식 쿨러입니다. 세로 공간이 좁은 Mini-ITX 케이스에서 장착 여부를 비교하기 쉽습니다.",
       "caution": "블랙 모델과 Full Black은 제품 구성을 구분하세요. 케이스 옆판과 팬 사이 여유, 메모리와 메인보드 방열판 간격을 공식 도면으로 확인하세요.",
@@ -10813,6 +10849,18 @@
           "label": "제조사 표기 팬 베어링",
           "value": "HYDRAULIC 베어링",
           "key": "fanBearing"
+        },
+        {
+          "key": "fanWeightTotal",
+          "value": "팬 포함 330g",
+          "label": "팬 포함 무게",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "finDimensions",
+          "value": "두께 0.3mm · 간격 1.6mm",
+          "label": "방열핀 규격",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
         }
       ]
     },

@@ -83,3 +83,8 @@ test('manufacturer heat pipe dimensions retain the pipe count in cooler scoring'
   const cooler=products.find(p=>p.id==='maker-thermalright-cooler-f9e3ebbfd1b8975f');
   assert.equal(assessComponentQuality(cooler).criteria.find(c=>c.label==='히트파이프 5개 이상').met,true);
 });
+
+test('manufacturer warranty range can establish a minimum without assuming a local term',()=>{
+  const cooler=products.find(p=>p.id==='maker-thermalright-cooler-c2fee3f0d5577fe1');
+  assert.equal(assessComponentQuality(cooler).criteria.find(c=>c.label==='제조사 보증 3년 이상').met,true);
+});
