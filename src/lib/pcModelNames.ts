@@ -1,6 +1,11 @@
 import type { PcKind } from "./dailyPc";
 
 const gpuTokens = /(?:^|[^A-Z0-9])(RTX|GTX|RX|ARC)[ _-]*([AB]?\d{3,4})[ _-]*(TI[ _-]*SUPER|TI|SUPER|XTX|XT|GRE)?(?![A-Z0-9])/g;
+const knownGpuMemory: Readonly<Record<string, readonly string[]>> = {
+  "RTX 5060": ["8"], "RTX 5060 TI": ["8", "16"], "RTX 5070": ["12"], "RTX 5070 TI": ["16"],
+  "RTX 5080": ["16"], "RTX 5090": ["32"], "RX 9070": ["16"], "RX 9070 XT": ["16"],
+  "RX 9070 GRE": ["12"], "RX 9060 XT": ["8", "16"], "RX 7600": ["8"], "RX 7600 XT": ["16"],
+};
 
 export function cpuModel(title: string) {
   const upper = title.toUpperCase().replace(gpuTokens, " ");
@@ -28,8 +33,14 @@ export function gpuModel(title: string, kind: PcKind) {
   const [, brand, model, rawSuffix] = matches[0];
   const suffix = (rawSuffix ?? "").replace(/[ _-]+/g, " ");
   const modelName = `${brand} ${model}${suffix ? " " + suffix : ""}`;
-  const capacity = [...upper.slice(matches[0].index! + matches[0][0].length).matchAll(/\b(\d{1,2})\s*GB\b/g)];
-  const memory = capacity.length === 1 ? capacity[0][1] : undefined;
+  const remainder = upper.slice(matches[0].index! + matches[0][0].length);
+  const capacity = [...remainder.matchAll(/\b(\d{1,2})\s*GB\b/g)];
+  const candidate = capacity.length === 1 ? capacity[0] : null;
+  const before = candidate ? remainder.slice(0, candidate.index) : "";
+  const after = candidate ? remainder.slice(candidate.index! + candidate[0].length) : "";
+  const isSystemMemory = /RAM|메모리|DDR\d|램|SSD|NVME/.test(before) || /^\s*(?:RAM|메모리|램)/.test(after);
+  const memory = candidate && !isSystemMemory && knownGpuMemory[modelName]?.includes(candidate[1])
+    ? candidate[1] : undefined;
   if (["RTX 5060 TI", "RTX 4060 TI", "RTX 3060", "RTX 3080", "RX 9060 XT", "RX 5600"].includes(modelName) && !memory) return null;
   return memory ? `${modelName} ${memory}GB` : modelName;
 }

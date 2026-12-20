@@ -69,6 +69,9 @@ test("급수 분류는 RTX·RX 모델을 식별하고 복수 선택형 제목은
   assert.equal(gpuModel("AMD 9800X3D RX9070 GRE 12GB +32GB +1TB 화이트", "fullpc"), "RX 9070 GRE");
   assert.equal(gpuModel("AMD RX9070_GRE 12GB", "fullpc"), "RX 9070 GRE 12GB");
   assert.equal(gpuModel("AMD RX9070 16GB", "fullpc"), "RX 9070 16GB");
+  assert.equal(gpuModel("라이젠7 9700X RTX 5070 Ti 32GB RAM 1TB", "fullpc"), "RTX 5070 TI");
+  assert.equal(gpuModel("라이젠7 9800X3D RTX 5080 SSD 32GB", "fullpc"), "RTX 5080");
+  assert.equal(gpuModel("라이젠5 7500F RTX 5060 Ti 32GB RAM", "fullpc"), null);
   assert.equal(cpuModel("AMD Ryzen 5 5600T · RX 7600 8GB"), "Ryzen 5600T");
 });
 
