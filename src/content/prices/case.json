@@ -1,7 +1,7 @@
 {
   "category": "case",
   "updatedAt": "2026-12-19T04:28:43.970396+00:00",
-  "generatedAt": "2026-12-19T04:43:07.842Z",
+  "generatedAt": "2026-12-20T00:19:52.000Z",
   "items": [
     {
       "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer-compuzone-1377849",
@@ -370,7 +370,7 @@
       "price": 129000,
       "low7d": null,
       "low30d": null,
-      "change24hPct": 0,
+      "change24hPct": null,
       "goCode": "zTn0W9PLntyxcFHf",
       "source": "서린 공식몰",
       "seller": "서린씨앤아이",
