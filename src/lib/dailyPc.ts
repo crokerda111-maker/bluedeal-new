@@ -80,6 +80,15 @@ export function isPcToday(checkedAt: string, now: number) {
   return Number.isFinite(at) && at <= now && kstDay(at) === kstDay(now);
 }
 
+export function currentSupplementalPcs(supplemental: PcObservation[], existing: PcObservation[], now: number) {
+  const seen = new Set(existing.map(row => row.sourceId));
+  return supplemental.filter(row => {
+    if (seen.has(row.sourceId) || row.state !== "observed" || !isPcToday(row.checkedAt, now)) return false;
+    seen.add(row.sourceId);
+    return true;
+  });
+}
+
 const partReviews: PartReview[] = [{
   slot: "board",
   name: "[MSI] MAG B850M 박격포 WIFI (AMD B850/M-ATX)",

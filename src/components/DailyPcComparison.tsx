@@ -1,9 +1,10 @@
 import Link from "next/link";
-import { PC_PARTS, PC_SCORE_RULES, isPcToday, kstDay, pcPartReview, rankDailyPcs, type PcSlot, type BuildReview, type QualityReview, type PcKind, type PcObservation } from "../lib/dailyPc";
+import { PC_PARTS, PC_SCORE_RULES, currentSupplementalPcs, isPcToday, kstDay, pcPartReview, rankDailyPcs, type PcSlot, type BuildReview, type QualityReview, type PcKind, type PcObservation } from "../lib/dailyPc";
 import { readDailyPc } from "../lib/dailyPcStore";
 import buildReviews from "../content/pcBuildReviews.json";
 import fullPcReviews from "../content/fullPcReviews.json";
 import verifiedFullPcSnapshot from "../content/fullPcVerifiedSnapshot.json";
+import supplementalFullPcs from "../content/fullPcSupplemental.json";
 import { matchFullPcObservation } from "../lib/fullPcReview";
 import { assessMarketplaceFullPc, assessPartialFullPc } from "../lib/marketplacePcQuality";
 import { getPartEditorial } from "../lib/productEditorial";
@@ -93,6 +94,7 @@ export default async function DailyPcComparison({ kind, now }: { kind: PcKind; n
   const snapshot = kind === "fullpc" && !liveRows.length && Date.parse(verifiedFullPcSnapshot.completedAt) <= now
     ? verifiedFullPcSnapshot : null;
   const rows = snapshot ? snapshot.rows as PcObservation[] : liveRows;
+  const supplemental = kind === "fullpc" ? currentSupplementalPcs(supplementalFullPcs as PcObservation[], rows, now) : [];
   const comparisonTime = snapshot ? Date.parse(snapshot.completedAt) : now;
   const groups = rankDailyPcs(rows, comparisonTime, snapshot ? [] : buildReviews.builds as BuildReview[], qualityReviews, row => {
     const review = matchFullPcObservation(row, fullPcReviews);
@@ -126,6 +128,11 @@ export default async function DailyPcComparison({ kind, now }: { kind: PcKind; n
           {...rankedIndex.get(row.sourceId)} />)}</div>
       </div>;
     })}
+    {supplemental.length ? <div className="space-y-3 border-t border-white/10 pt-4">
+      <h3 className="font-semibold">추가 확인한 판매 구성</h3>
+      <p className="text-sm text-white/70">판매 페이지에서 확인한 배송 포함 가격입니다. OS·본체 보증 확인 전에는 종합 순위에 반영하지 않습니다.</p>
+      <div className="grid gap-3 lg:grid-cols-2">{supplemental.map(row => <Observation key={row.sourceId} row={row} />)}</div>
+    </div> : null}
     {pending.length ? <details className="border-t border-white/10 pt-3">
       <summary className="min-h-11 cursor-pointer py-3 text-sm text-cyan-200">가격·CPU·GPU 추가 확인 {pending.length}건</summary>
       <div className="grid gap-3 lg:grid-cols-2">{pending.map(row => <Observation key={row.sourceId} row={row} />)}</div>

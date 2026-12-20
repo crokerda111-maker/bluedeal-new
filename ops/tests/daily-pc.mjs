@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { registerHooks } from "node:module";
 import test from "node:test";
-import { kstDay, PC_PARTS, PC_SCORE_RULES, rankDailyPcs, pcPartReview } from "../../src/lib/dailyPc.ts";
+import { currentSupplementalPcs, kstDay, PC_PARTS, PC_SCORE_RULES, rankDailyPcs, pcPartReview } from "../../src/lib/dailyPc.ts";
 
 registerHooks({ resolve(specifier, context, next) {
   if (["./pcModelNames", "./dailyPc", "./fullPcTiers", "./prebuiltPartRating", "./motherboardExpansion"].includes(specifier)) return next(`${specifier}.ts`, context);
@@ -18,6 +18,14 @@ const { default: fullPcSnapshot } = await import("../../src/content/fullPcVerifi
 
 const at = "2026-11-22T00:03:00Z";
 const now = Date.parse("2026-11-22T01:00:00Z");
+
+test("추가 확인 구성은 당일 자료만 표시하고 판매번호 중복을 제거한다", () => {
+  const row = { sourceId: "one", state: "observed", checkedAt: at };
+  const other = { ...row, sourceId: "two" };
+  assert.deepEqual(currentSupplementalPcs([row, row, other], [row], now), [other]);
+  assert.deepEqual(currentSupplementalPcs([row], [], now + 86400_000), []);
+  assert.deepEqual(currentSupplementalPcs([{ ...row, state: "sold-out" }], [], now), []);
+});
 
 test("메인 베스트는 검증된 추천만 서로 다른 모델 조합으로 묶고 인텔 14세대는 제외한다", () => {
   const candidate = (id, cpu, gpu) => ({

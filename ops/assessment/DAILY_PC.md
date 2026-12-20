@@ -15,6 +15,8 @@
 
 개발 검증은 `node --experimental-strip-types --test ops/tests/daily-pc.mjs`를 사용한다. 운영 모집단 크기, 수집 중단, 당일 건수는 상품 비교 화면에서 확인한다.
 
+수집 시각 이후 직접 확인한 컴퓨존 구성은 `src/content/fullPcSupplemental.json`에 실제 확인 시각과 판매번호를 보관한다. 당일 자료만 추가 영역에 표시하고 같은 판매번호가 정기 수집에 있으면 중복 표시하지 않는다. OS·본체 보증 및 평가 근거를 확인하기 전에는 종합 순위에 넣지 않는다.
+
 ## 커뮤니티 구매 사례를 평가에 반영하는 방법
 
 2026-08-27부터 2026-11-27까지 데스크탑 갤러리 공개 글 42건과 확인 가능한 댓글 188건을 검토했다. 특가 완본체와 개별 구매 가격 차이, 부품 확보에 드는 시간, 구매 후 부품을 교체하는 비용이 반복해서 나왔다. [완본체와 개별 견적 비교](https://gall.dcinside.com/mgallery/board/view/?id=desktopcomputer&no=132218) · [24GB 단일 램 보완비 논의](https://gall.dcinside.com/mgallery/board/view/?id=desktopcomputer&no=142204) · [동일 판매번호의 구성 변경 보고](https://gall.dcinside.com/mgallery/board/view/?id=desktopcomputer&no=112221)
