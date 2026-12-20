@@ -65,15 +65,6 @@ export type ShoppingEvent = {
 
 export const SHOPPING_EVENTS: readonly ShoppingEvent[] = [
   {
-    id: "naver-holiday-plus-sale-2026",
-    store: "네이버",
-    title: "네이버 홀리데이+세일",
-    description: "12월 10~24일 네이버 PC 쇼핑블록에 홀리데이+세일 탭이 운영됩니다. 대상 상품과 멤버십 쿠폰은 네이버플러스 스토어에서 적용 조건과 수량을 확인하세요.",
-    officialUrl: "https://ads.naver.com/notice/35824",
-    startsOn: "2026-12-10",
-    endsOn: "2026-12-24",
-  },
-  {
     id: "naver-kb-pay-december-2026",
     store: "네이버",
     title: "네이버플러스 스토어 KB국민카드 즉시할인",
