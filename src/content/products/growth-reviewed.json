@@ -3019,72 +3019,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000008202",
-      "expectedName": "프렉탈디자인 Pop 2 Vision RGB (블랙)",
-      "checkedOn": "2026-12-05",
-      "headline": "전면·측면이 강화유리인 블랙 RGB형으로, 측면과 하단에 기본 흡기 팬 4개가 달려 있습니다.",
-      "advantage": "172mm 공랭 쿨러와 412mm 그래픽카드, 상단 360mm 라디에이터를 지원합니다.",
-      "caution": "기본 팬 전원은 3핀입니다. 팬 속도를 조절하려면 메인보드 팬 헤더의 DC 제어 지원을 확인하세요.",
-      "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/",
-      "manufacturerPartNumber": "FD-C-POV2A-02",
-      "facts": [
-        {
-          "key": "includedFans",
-          "label": "기본 제공 팬",
-          "value": "4개",
-          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
-        },
-        {
-          "key": "fanLayout",
-          "label": "포함 팬 배치",
-          "value": "Aspect 12X Reverse RGB 120mm · 측면 2개, 하단 2개",
-          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
-        },
-        {
-          "key": "fanControl",
-          "label": "포함 팬 전원",
-          "value": "3핀",
-          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
-        },
-        {
-          "key": "frontPanel",
-          "label": "전면 패널",
-          "value": "강화유리",
-          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "CPU 공랭 높이",
-          "value": "172mm",
-          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
-        },
-        {
-          "key": "gpuLength",
-          "label": "그래픽카드 최대 길이",
-          "value": "412mm",
-          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
-        },
-        {
-          "key": "radiatorTop",
-          "label": "상단 라디에이터",
-          "value": "최대 360mm",
-          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
-        },
-        {
-          "key": "psuLength",
-          "label": "ATX 파워 최대 길이",
-          "value": "190mm",
-          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
-        },
-        {
-          "key": "warrantyYears",
-          "label": "제조사 표기 보증",
-          "value": "2년",
-          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000008203",
       "expectedName": "프렉탈디자인 Pop 2 Vision RGB (화이트)",
       "checkedOn": "2026-12-05",
@@ -11685,12 +11619,84 @@
       ]
     },
     {
+      "id": "distributor-seorin-1000008202",
+      "expectedName": "프렉탈디자인 Pop 2 Vision RGB (블랙)",
+      "checkedOn": "2026-12-20",
+      "headline": "전면·측면이 강화유리인 블랙 RGB형으로, 측면과 하단에 기본 흡기 팬 4개가 달려 있습니다.",
+      "advantage": "172mm 공랭 쿨러와 412mm 그래픽카드, 상단 360mm 라디에이터를 지원합니다.",
+      "caution": "전면은 유리로 막혀 있고 측면·하단의 기본 3핀 역방향 팬 4개로 흡기합니다. 팬 속도 제어 방식과 측면 통풍 공간을 확인하세요.",
+      "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/",
+      "manufacturerPartNumber": "FD-C-POV2A-02",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "4개",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
+        },
+        {
+          "key": "fanLayout",
+          "label": "포함 팬 배치",
+          "value": "Aspect 12X Reverse RGB 120mm · 측면 2개, 하단 2개",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
+        },
+        {
+          "key": "fanControl",
+          "label": "포함 팬 전원",
+          "value": "3핀",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
+        },
+        {
+          "key": "frontPanel",
+          "label": "전면 패널",
+          "value": "강화유리",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "172mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "412mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 최대 길이",
+          "value": "190mm",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "2년",
+          "source": "https://www.fractal-design.com/products/cases/pop-series/pop-2-vision/pop-2-vision-black-rgb/"
+        },
+        {
+          "key": "meshIntake",
+          "label": "통풍 구조",
+          "value": "지원",
+          "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
+        }
+      ]
+    },
+    {
       "id": "distributor-seorin-1000009061",
       "expectedName": "포뮬라 브이라인 Crystal Z4M PLUS (화이트)",
       "checkedOn": "2026-12-20",
       "headline": "측면·후면·하단에 120mm ARGB 팬 6개가 기본인 화이트 microATX 케이스입니다.",
       "advantage": "GPU 최대 415mm와 상단 360mm 라디에이터를 지원합니다. 하단 팬은 케이스 아래쪽 타공부로 공기를 끌어옵니다.",
-      "caution": "microATX·Mini-ITX 보드용입니다. 공랭 쿨러의 높이는 160mm 이내여야 하며, 라디에이터와 팬을 함께 달 때는 메인보드 방열판과의 간격을 확인하세요.",
+      "caution": "하단 타공 흡기 구조이며 전면은 ABS·강화유리입니다. 팬 6개가 기본인 PLUS 구성과 일반형을 구분하고, 하단 흡기부 청소 공간을 확보하세요. 독립 냉각 실측은 별도로 확인해야 합니다.",
       "source": "https://www.formulav-line.com/production/crystal-z4m-z4m-plus/",
       "facts": [
         {
@@ -11762,6 +11768,12 @@
           "key": "globalWarranty",
           "value": "제한적 2년 · 지역별 상이",
           "label": "제조사 보증 표기"
+        },
+        {
+          "key": "meshIntake",
+          "label": "통풍 구조",
+          "value": "지원",
+          "source": "https://www.formulav-line.com/production/crystal-z4m-z4m-plus/?color=black"
         }
       ]
     }

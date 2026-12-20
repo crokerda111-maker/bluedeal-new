@@ -78,3 +78,8 @@ test('all four guides have usable sections, exact source references and live int
   assert.equal(GUIDE_POSTS.length,4);
   for(const guide of GUIDE_POSTS){assert.ok(guide.description&&guide.faq.length&&guide.sections.length>=3);for(const section of guide.sections)for(const index of section.sourceIndexes??[])assert.match(guide.sources[index].url,/^https:\/\//);for(const link of guide.relatedLinks??[])if(link.href.startsWith('/products/'))assert.ok(products.some(p=>link.href==='/products/'+p.id),link.href);}
 });
+
+test('manufacturer heat pipe dimensions retain the pipe count in cooler scoring',()=>{
+  const cooler=products.find(p=>p.id==='maker-thermalright-cooler-f9e3ebbfd1b8975f');
+  assert.equal(assessComponentQuality(cooler).criteria.find(c=>c.label==='히트파이프 5개 이상').met,true);
+});

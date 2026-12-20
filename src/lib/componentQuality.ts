@@ -99,12 +99,15 @@ function coolerCriteria(product: CatalogProduct, read: Read): Criterion[] {
   const sockets = new Set((product.facts ?? []).filter(fact => fact.key === "socket" &&
     isSpecificationSource(fact.source)).map(fact => fact.value));
   const socketList = read(["socketSupport"], ["제조사 표기 지원 소켓", "지원 소켓", "제조사 매뉴얼 표기 지원 소켓"]);
+  const pipeSpec = read(["heatpipes", "heatPipes"], ["히트파이프 수"]);
+  const pipeCount = pipeSpec?.value.match(/^\d+(?:\.\d+)?\s*mm\s*[×x]\s*(\d+)\s*개$/i)?.[1];
+  const pipes = pipeCount && pipeSpec ? { ...pipeSpec, value: pipeCount + "개" } : pipeSpec;
   return [
     check("AM5 또는 LGA1851 장착 지원", sockets.has("AM5") || sockets.has("LGA1851") ? true
       : socketList ? /AM5|LGA\s?1851/.test(socketList.value) : undefined,
     (product.facts ?? []).find(fact => fact.key === "socket" && /^(AM5|LGA1851)$/.test(fact.value) && isSpecificationSource(fact.source)) ?? socketList),
     liquid ? atLeast("라디에이터 240mm 이상", read(["radiator"], ["라디에이터 규격"]), 240, "mm")
-      : atLeast("히트파이프 5개 이상", read(["heatpipes"], ["히트파이프 수"]), 5, "개"),
+      : atLeast("히트파이프 5개 이상", pipes, 5, "개"),
     warranty(read, 3),
     yesNo("메모리·케이스 간섭 검증", read, "clearanceTest"),
     yesNo("온도·소음 동시 비교 실측 양호", read, "coolingTest"),
