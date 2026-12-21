@@ -11090,10 +11090,10 @@
     {
       "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer",
       "expectedName": "1STPlayer 와칠 WA7-K RGB 블랙",
-      "checkedOn": "2026-12-19",
+      "checkedOn": "2026-12-21",
       "headline": "기본 팬 4개가 제공되는 WA7-K 블랙 국내 RGB 구성",
       "advantage": "제조사는 전면 140mm 팬 3개와 후면 팬 1개가 달린 블랙 구성을 안내합니다. 기본 그래픽카드 지지대가 있고 표준 ATX 보드를 장착할 수 있어요.",
-      "caution": "블랙 무팬 구성도 있으니 주문할 때 RGB 팬 4개 포함 여부를 확인하세요. 그래픽카드 310mm, CPU 쿨러 170mm, ATX 파워 길이 150mm가 제조사 장착 한도입니다.",
+      "caution": "팬 없는 블랙 모델도 판매됩니다. RGB 4팬 포함 구성과 구분하세요. GPU 310mm, 공랭 쿨러 170mm, ATX 파워 150mm가 제조사 장착 한도이며 BTF 보드와 수직 GPU 장착은 지원하지 않습니다.",
       "source": "https://1stplayer.com/product/pc-case-wa7-k/",
       "facts": [
         {
@@ -11192,6 +11192,30 @@
           "key": "expansionSlots",
           "label": "확장 슬롯",
           "value": "7개",
+          "source": "https://1stplayer.com/product/pc-case-wa7-k/"
+        },
+        {
+          "key": "frameThickness",
+          "label": "제조사 표기 구조 두께",
+          "value": "0.6mm",
+          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
+        },
+        {
+          "key": "verticalGpuSupport",
+          "label": "수직 그래픽카드 장착",
+          "value": "미지원",
+          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
+        },
+        {
+          "key": "btfSupport",
+          "label": "후면 커넥터 BTF 보드",
+          "value": "미지원",
+          "source": "https://1stplayer.com/wp-content/uploads/2026/07/WA7-K-Specs-V20260914M.pdf"
+        },
+        {
+          "key": "fanRatedNoise",
+          "label": "FA4 팬 제조사 표기 소음",
+          "value": "전면 140mm ≤29.2 dB(A) · 후면 120mm ≤29.8 dB(A), 제조사 수치",
           "source": "https://1stplayer.com/product/pc-case-wa7-k/"
         }
       ]
