@@ -11872,6 +11872,63 @@
           "source": "https://download.thermalright.com/manuals/ASSASSINKING120MINIV2.pdf"
         }
       ]
+    },
+    {
+      "id": "reviewed-asus-prime-rx9070xt-oc-16gb-daewon",
+      "expectedName": "ASUS PRIME RX 9070 XT OC D6 16GB 대원씨티에스",
+      "checkedOn": "2026-12-21",
+      "headline": "RX 9070 XT와 16GB GDDR6를 탑재한 ASUS PRIME OC 모델입니다.",
+      "advantage": "HDMI 2.1b 1개와 DisplayPort 2.1a 3개로 최대 4대의 화면을 연결할 수 있습니다.",
+      "caution": "카드 길이 312mm, 두께 2.5슬롯과 8핀 전원 3개를 확인하세요. ASUS 권장 파워는 750W이며 시스템 구성에 따라 달라집니다. 국내 보증은 판매처에 확인하세요.",
+      "source": "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070xt-o16g/techspec/",
+      "manufacturerPartNumber": "PRIME-RX9070XT-O16G",
+      "facts": [
+        {
+          "value": "AMD Radeon RX 9070 XT",
+          "key": "chip",
+          "label": "GPU"
+        },
+        {
+          "value": "16GB GDDR6",
+          "key": "capacity",
+          "label": "그래픽 메모리"
+        },
+        {
+          "value": "256-bit",
+          "key": "memoryBus",
+          "label": "메모리 버스"
+        },
+        {
+          "value": "PCIe 5.0",
+          "key": "pciInterface",
+          "label": "인터페이스"
+        },
+        {
+          "value": "312 × 130 × 50 mm · 2.5슬롯",
+          "key": "dimensions",
+          "label": "크기"
+        },
+        {
+          "value": "8핀 3개",
+          "key": "powerConnectors",
+          "label": "보조전원"
+        },
+        {
+          "value": "750W",
+          "key": "recommendedPsu",
+          "label": "제조사 권장 파워"
+        },
+        {
+          "value": "HDMI 2.1b 1개 · DisplayPort 2.1a 3개",
+          "key": "displayOutputs",
+          "label": "화면 출력"
+        },
+        {
+          "value": "기본 최대 3010MHz · OC 모드 최대 3030MHz",
+          "key": "boostClock",
+          "label": "부스트 클럭"
+        }
+      ]
     }
   ]
 }
