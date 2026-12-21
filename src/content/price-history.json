@@ -356,6 +356,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "curated-biwin-dw100-rgb-white-6000-cl28-48gb-compuzone-1270920",
+      "checkedAt": "2026-12-21T13:26:31+09:00",
+      "price": 990000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "curated-klevv-fit-v-white-6000-cl30-32gb-11st-8323227821",
       "checkedAt": "2026-11-21T06:22:09.547000Z",
       "price": 799000,
@@ -15782,6 +15788,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-1stplayer-wa7-k-rgb-black-retailer-compuzone-1377849",
+      "checkedAt": "2026-12-21T13:26:37+09:00",
+      "price": 44990,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-acer-predator-gm9000-2tb-retailer-gmarket-4691332268",
       "checkedAt": "2026-11-21T06:36:02.312000Z",
       "price": 721690,
@@ -16277,6 +16289,12 @@
       "offerId": "reviewed-deepcool-lt360-vision-argb-black-retailer-compuzone-1332721",
       "checkedAt": "2026-12-19T09:26:44+09:00",
       "price": 148930,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-deepcool-lt360-vision-argb-black-retailer-compuzone-1332721",
+      "checkedAt": "2026-12-21T13:26:34+09:00",
+      "price": 145800,
       "shippingFee": 2500
     },
     {
@@ -17516,6 +17534,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb-compuzone-1275775",
+      "checkedAt": "2026-12-21T13:26:28+09:00",
+      "price": 993610,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb-compuzone-1296171",
       "checkedAt": "2026-11-21T06:13:44.892000Z",
       "price": 953000,
@@ -17560,6 +17584,12 @@
     {
       "offerId": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb-compuzone-1296171",
       "checkedAt": "2026-12-19T09:26:32+09:00",
+      "price": 750000,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-kingston-fury-beast-white-5600-cl36-single-32gb-compuzone-1296171",
+      "checkedAt": "2026-12-21T13:26:25+09:00",
       "price": 750000,
       "shippingFee": 2500
     },

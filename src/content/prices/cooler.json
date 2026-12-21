@@ -1,7 +1,7 @@
 {
   "category": "cooler",
-  "updatedAt": "2026-12-20T00:41:12.980586+00:00",
-  "generatedAt": "2026-12-20T00:42:31.322Z",
+  "updatedAt": "2026-12-21T13:26:34+09:00",
+  "generatedAt": "2026-12-21T04:27:17.962Z",
   "items": [
     {
       "id": "reviewed-antec-nova-120-pwm-black-1pack-controller-retailer-compuzone-1252712",
@@ -847,7 +847,7 @@
       "id": "reviewed-deepcool-lt360-vision-argb-black-retailer-compuzone-1332721",
       "name": "DEEPCOOL LT360 VISION ARGB 블랙",
       "spec": "CPU 수랭 쿨러 · [DEEPCOOL] LT360 VISION ARGB [CPU쿨러] [블랙] · 수량1 · 장착 공간·브래킷·구성품·국내 보증 추가 확인",
-      "price": 148930,
+      "price": 145800,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -855,13 +855,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
-      "priceNote": "동일 판매번호 기본 선택 수량 1개의 공개 일반 판매가입니다. 쿠폰·결제수단 할인은 주문 단계에서 확인하세요.",
+      "shippingNote": "판매 상세의 택배 기본요금은 1박스 2,500원입니다. 금액별 무료배송·회원 혜택과 지역 추가비는 결제 단계에서 확인하세요.",
+      "priceNote": "동일 판매번호 기본 선택 수량 1개의 공개 판매가입니다. 쿠폰·카드 할인은 별도 조건을 확인하세요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-19T09:26:44+09:00",
-      "updatedAt": "2026-12-19T09:26:44+09:00",
+      "checkedAt": "2026-12-21T13:26:34+09:00",
+      "updatedAt": "2026-12-21T13:26:34+09:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-19T09:26:44+09:00"
+      "availabilityCheckedAt": "2026-12-21T13:26:34+09:00"
     },
     {
       "id": "reviewed-arctic-liquid-freezer-iii-pro-360-seorin-retailer-gmarket-4440739203",
