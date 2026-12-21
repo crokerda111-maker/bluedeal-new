@@ -1257,72 +1257,6 @@
       ]
     },
     {
-      "id": "distributor-seorin-1000008249",
-      "expectedName": "HYTE Y70 Touch infinite 건담 윙 에디션 (케이스)",
-      "checkedOn": "2026-12-03",
-      "headline": "윙 건담 제로 색상과 전용 화면 펌웨어가 들어간 듀얼 챔버 미들타워입니다.",
-      "advantage": "그래픽카드 길이 422mm와 CPU 공랭 높이 180mm까지 지원합니다. 측면과 상단에 360mm 라디에이터를 달 수 있습니다.",
-      "caution": "케이스 폭이 320mm입니다. 그래픽카드 두께는 105mm까지이며, 측면·상단 라디에이터 두께와 팬을 합친 공간을 장착 전에 확인하세요.",
-      "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing",
-      "manufacturerPartNumber": "CS-HYTE-Y70TTI-GWING",
-      "facts": [
-        {
-          "key": "caseType",
-          "value": "듀얼 챔버 ATX 미들타워",
-          "label": "케이스 종류",
-          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
-        },
-        {
-          "key": "gpuLength",
-          "value": "422",
-          "label": "제조사 표기 최대 GPU 길이 (mm)",
-          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
-        },
-        {
-          "key": "coolerHeight",
-          "value": "180",
-          "label": "최대 CPU 쿨러 높이 (mm)",
-          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
-        },
-        {
-          "key": "gpuThickness",
-          "value": "105",
-          "label": "그래픽카드 두께 한도 (mm)",
-          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
-        },
-        {
-          "key": "psuLength",
-          "value": "235",
-          "label": "파워 길이 한도 (mm)",
-          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
-        },
-        {
-          "key": "caseDimensions",
-          "value": "470 × 320 × 470mm",
-          "label": "외부 크기",
-          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
-        },
-        {
-          "key": "topRadiator",
-          "value": "최대 360mm · 두께 68mm까지",
-          "label": "상단 라디에이터",
-          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
-        },
-        {
-          "key": "sideRadiator",
-          "value": "최대 360mm · 두께 125mm까지",
-          "label": "측면 라디에이터",
-          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
-        },
-        {
-          "key": "caseIo",
-          "value": "USB-C 1개 · USB-A 2개 · 3.5mm 단자",
-          "label": "전면 입출력",
-          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
-        }
-      ]
-    },
-    {
       "id": "distributor-seorin-1000008276",
       "expectedName": "AGI AI298 M.2 NVMe 서린 (1TB)",
       "checkedOn": "2026-12-08",
@@ -3075,84 +3009,6 @@
           "label": "ATX 파워 최대 길이",
           "value": "190mm",
           "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
-        }
-      ]
-    },
-    {
-      "id": "distributor-seorin-1000008256",
-      "expectedName": "리안리 O11 VISION-M (블랙)",
-      "checkedOn": "2026-12-05",
-      "headline": "140mm PWM 팬 1개와 그래픽카드 지지대를 기본 제공하는 블랙 듀얼 챔버 케이스입니다.",
-      "advantage": "mATX 보드로도 길이 410mm 그래픽카드와 최대 360mm 상단 라디에이터를 구성할 수 있습니다.",
-      "caution": "mATX 보드의 두 번째 슬롯에 4슬롯 그래픽카드를 달면 하단 팬을 장착할 수 없습니다. 후면 커넥터 메인보드와 ATX 메인보드 설치가 필요한지도 확인하세요.",
-      "source": "https://lian-li.com/product/o11-vision-m/",
-      "manufacturerPartNumber": "O11VMX",
-      "facts": [
-        {
-          "key": "includedFans",
-          "label": "기본 제공 팬",
-          "value": "1개",
-          "source": "https://lian-li.com/product/o11-vision-m/"
-        },
-        {
-          "key": "fanLayout",
-          "label": "기본 팬 규격",
-          "value": "보조 챔버 측면 140mm 4핀 PWM 1개",
-          "source": "https://lian-li.com/product/o11-vision-m/"
-        },
-        {
-          "key": "boardSupport",
-          "label": "메인보드 지원",
-          "value": "Micro-ATX / Mini-ITX",
-          "source": "https://lian-li.com/product/o11-vision-m/"
-        },
-        {
-          "key": "rearConnect",
-          "label": "후면 커넥터 보드",
-          "value": "미지원",
-          "source": "https://lian-li.com/product/o11-vision-m/"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "CPU 공랭 높이",
-          "value": "162mm",
-          "source": "https://lian-li.com/product/o11-vision-m/"
-        },
-        {
-          "key": "gpuLength",
-          "label": "그래픽카드 최대 길이",
-          "value": "410mm",
-          "source": "https://lian-li.com/product/o11-vision-m/"
-        },
-        {
-          "key": "radiatorTop",
-          "label": "상단 라디에이터",
-          "value": "최대 360mm",
-          "source": "https://lian-li.com/product/o11-vision-m/"
-        },
-        {
-          "key": "radiatorSide",
-          "label": "측면 라디에이터",
-          "value": "240mm",
-          "source": "https://lian-li.com/product/o11-vision-m/"
-        },
-        {
-          "key": "psuLength",
-          "label": "ATX 파워 길이",
-          "value": "182mm 미만",
-          "source": "https://lian-li.com/product/o11-vision-m/"
-        },
-        {
-          "key": "factoryLcd",
-          "label": "기본 LCD",
-          "value": "미포함",
-          "source": "https://lian-li.com/product/o11-vision-m/"
-        },
-        {
-          "key": "warrantyYears",
-          "label": "제조사 표기 보증",
-          "value": "1년",
-          "source": "https://lian-li.com/product/o11-vision-m/"
         }
       ]
     },
@@ -10629,76 +10485,6 @@
       ]
     },
     {
-      "id": "maker-thermalright-cooler-c28c7d9c611c8253",
-      "expectedName": "Assassin X 120 R Digital ARGB BLACK",
-      "checkedOn": "2026-12-20",
-      "headline": "151mm 싱글 타워 · TL-P12-S ARGB 팬",
-      "advantage": "6mm 히트파이프 4개와 25mm 두께의 120mm 팬을 사용합니다. 팬 회전과 조명은 4핀 PWM과 5V 3핀 ARGB로 각각 연결합니다.",
-      "caution": "방열판 높이는 151mm입니다. 높은 램 방열판을 사용하면 공식 도면에서 슬롯과 앞쪽 팬의 여유를 확인하세요.",
-      "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/",
-      "facts": [
-        {
-          "key": "heatsinkType",
-          "label": "방열판 형식",
-          "value": "싱글 타워",
-          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "방열판 높이",
-          "value": "151mm",
-          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
-        },
-        {
-          "key": "heatPipes",
-          "label": "히트파이프",
-          "value": "6mm × 4개",
-          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
-        },
-        {
-          "key": "fanModel",
-          "label": "팬 모델",
-          "value": "TL-P12-S · 120×120×25mm",
-          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
-        },
-        {
-          "key": "fanSpec",
-          "label": "제조사 팬 사양",
-          "value": "최대 2,000RPM(±10%) · 70.84CFM · 2.63mmH₂O",
-          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
-        },
-        {
-          "key": "fanNoiseRated",
-          "label": "제조사 표기 팬 소음",
-          "value": "29.8dBA · 부하 실측과 별도",
-          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
-        },
-        {
-          "key": "fanConnector",
-          "label": "팬·조명 연결",
-          "value": "4핀 PWM · 5V 3핀 ARGB",
-          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
-        },
-        {
-          "key": "cpuSocket",
-          "label": "지원 소켓",
-          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
-          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
-        },
-        {
-          "key": "fanBearing",
-          "value": "S-FDB",
-          "label": "팬 베어링"
-        },
-        {
-          "key": "heatsinkDimensions",
-          "value": "120 × 46 × 151mm",
-          "label": "방열판 크기",
-          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
-        }
-      ]
-    },
-    {
       "id": "maker-thermalright-cooler-d5c4f67a138cbcbc",
       "expectedName": "Peerless Assassin 120 SE WHITE ARGB",
       "checkedOn": "2026-12-20",
@@ -10778,160 +10564,6 @@
           "value": "730g",
           "label": "방열판 사양 표기 무게",
           "source": "https://www.thermalright.com/product/peerless-assassin-120-se-white-argb/"
-        }
-      ]
-    },
-    {
-      "id": "maker-thermalright-cooler-ecb2c5cd363bd77c",
-      "expectedName": "AXP90-X53 BLACK",
-      "checkedOn": "2026-12-20",
-      "headline": "AXP90-X53 블랙 · 소형 케이스용 53mm 하향식 공랭",
-      "advantage": "38mm 방열판과 15mm 두께의 92mm 팬을 조합한 하향식 쿨러입니다. 세로 공간이 좁은 Mini-ITX 케이스에서 장착 여부를 비교하기 쉽습니다.",
-      "caution": "블랙 모델과 Full Black은 제품 구성을 구분하세요. 케이스 옆판과 팬 사이 여유, 메모리와 메인보드 방열판 간격을 공식 도면으로 확인하세요.",
-      "source": "https://www.thermalright.com/product/axp90-x53-black/",
-      "facts": [
-        {
-          "key": "heatsinkType",
-          "label": "방열판 형식",
-          "value": "로우프로파일 하향식",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "방열판과 팬 높이",
-          "value": "방열판 38mm · 팬 15mm",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        },
-        {
-          "key": "heatPipes",
-          "label": "히트파이프",
-          "value": "6mm × 4개",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        },
-        {
-          "key": "coldPlate",
-          "label": "베이스",
-          "value": "니켈 도금 C1100 구리",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        },
-        {
-          "key": "fanModel",
-          "label": "팬 모델",
-          "value": "TL-9015B · 92 × 92 × 15mm",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        },
-        {
-          "key": "fanSpec",
-          "label": "제조사 팬 사양",
-          "value": "최대 2,700RPM·42.58CFM·1.33mmH₂O",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        },
-        {
-          "key": "fanNoiseRated",
-          "label": "제조사 표기 팬 소음",
-          "value": "22.4dBA · 시스템 실측과 별도",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        },
-        {
-          "key": "fanConnector",
-          "label": "팬 연결",
-          "value": "4핀 PWM",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        },
-        {
-          "key": "cpuSocket",
-          "label": "지원 소켓",
-          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        },
-        {
-          "source": "https://www.thermalright.com/product/axp90-x53-black/",
-          "label": "제조사 표기 팬 베어링",
-          "value": "HYDRAULIC 베어링",
-          "key": "fanBearing"
-        },
-        {
-          "key": "fanWeightTotal",
-          "value": "팬 포함 330g",
-          "label": "팬 포함 무게",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        },
-        {
-          "key": "finDimensions",
-          "value": "두께 0.3mm · 간격 1.6mm",
-          "label": "방열핀 규격",
-          "source": "https://www.thermalright.com/product/axp90-x53-black/"
-        }
-      ]
-    },
-    {
-      "id": "maker-thermalright-cooler-ee763a42d50fbbe9",
-      "expectedName": "Assassin King 120 MINI V2",
-      "checkedOn": "2026-12-18",
-      "headline": "Assassin King 120 MINI V2 · 135mm 싱글 타워",
-      "advantage": "135mm 방열판에 6mm 히트파이프 5개와 120mm 팬을 사용합니다. 150mm를 넘는 타워가 들어가기 어려운 케이스에서 장착을 검토할 만합니다.",
-      "caution": "케이스 쿨러 높이와 RAM 위쪽 여유를 도면으로 확인하세요. CPU 부하에서의 소음은 팬 제품 사양과 구분해야 합니다.",
-      "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/",
-      "facts": [
-        {
-          "key": "heatsinkType",
-          "label": "방열판 형식",
-          "value": "싱글 타워",
-          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
-        },
-        {
-          "key": "coolerHeight",
-          "label": "방열판 높이",
-          "value": "135mm",
-          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
-        },
-        {
-          "key": "heatPipes",
-          "label": "히트파이프",
-          "value": "6mm × 5개",
-          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
-        },
-        {
-          "key": "coldPlate",
-          "label": "베이스",
-          "value": "니켈 도금 C1100 구리",
-          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
-        },
-        {
-          "key": "fanModel",
-          "label": "팬 모델",
-          "value": "TL-D12B · 120 × 120 × 25mm",
-          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
-        },
-        {
-          "key": "fanSpec",
-          "label": "제조사 팬 사양",
-          "value": "최대 1,500RPM·64.87CFM·1.53mmH₂O",
-          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
-        },
-        {
-          "key": "fanNoiseRated",
-          "label": "제조사 표기 팬 소음",
-          "value": "25.6dBA · 시스템 실측과 별도",
-          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
-        },
-        {
-          "key": "fanConnector",
-          "label": "팬 연결",
-          "value": "4핀 PWM",
-          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
-        },
-        {
-          "key": "cpuSocket",
-          "label": "지원 소켓",
-          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
-          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
-        },
-        {
-          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/",
-          "label": "제조사 표기 팬 베어링",
-          "value": "S-FDB 베어링",
-          "key": "fanBearing"
         }
       ]
     },
@@ -11822,6 +11454,422 @@
           "label": "통풍 구조",
           "value": "지원",
           "source": "https://www.formulav-line.com/production/crystal-z4m-z4m-plus/?color=black"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008249",
+      "expectedName": "HYTE Y70 Touch infinite 건담 윙 에디션 (케이스)",
+      "checkedOn": "2026-12-21",
+      "headline": "윙 건담 제로 색상과 전용 화면 펌웨어가 들어간 듀얼 챔버 미들타워입니다.",
+      "advantage": "그래픽카드 길이 422mm와 CPU 공랭 높이 180mm까지 지원합니다. 측면과 상단에 360mm 라디에이터를 달 수 있습니다.",
+      "caution": "케이스 폭이 320mm입니다. 그래픽카드 두께는 105mm까지이며, 측면·상단 라디에이터 두께와 팬을 합친 공간을 장착 전에 확인하세요.",
+      "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing",
+      "manufacturerPartNumber": "CS-HYTE-Y70TTI-GWING",
+      "facts": [
+        {
+          "key": "caseType",
+          "value": "듀얼 챔버 ATX 미들타워",
+          "label": "케이스 종류",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "gpuLength",
+          "value": "422",
+          "label": "제조사 표기 최대 GPU 길이 (mm)",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "coolerHeight",
+          "value": "180",
+          "label": "최대 CPU 쿨러 높이 (mm)",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "gpuThickness",
+          "value": "105",
+          "label": "그래픽카드 두께 한도 (mm)",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "psuLength",
+          "value": "235",
+          "label": "파워 길이 한도 (mm)",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "caseDimensions",
+          "value": "470 × 320 × 470mm",
+          "label": "외부 크기",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "topRadiator",
+          "value": "최대 360mm · 두께 68mm까지",
+          "label": "상단 라디에이터",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "sideRadiator",
+          "value": "최대 360mm · 두께 125mm까지",
+          "label": "측면 라디에이터",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "caseIo",
+          "value": "USB-C 1개 · USB-A 2개 · 3.5mm 단자",
+          "label": "전면 입출력",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "touchscreen",
+          "label": "터치스크린",
+          "value": "14.9인치 IPS · 682×2560 · 60Hz",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "riserCable",
+          "label": "포함 라이저",
+          "value": "PCIe 4.0 x16",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "touchConnections",
+          "label": "화면 연결",
+          "value": "USB 2.0 헤더 · SATA 전원 · DisplayPort",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        }
+      ]
+    },
+    {
+      "id": "distributor-seorin-1000008256",
+      "expectedName": "리안리 O11 VISION-M (블랙)",
+      "checkedOn": "2026-12-21",
+      "headline": "140mm PWM 팬 1개와 그래픽카드 지지대를 기본 제공하는 블랙 듀얼 챔버 케이스입니다.",
+      "advantage": "mATX 보드로도 길이 410mm 그래픽카드와 최대 360mm 상단 라디에이터를 구성할 수 있습니다.",
+      "caution": "mATX 보드의 두 번째 슬롯에 4슬롯 그래픽카드를 달면 하단 팬을 장착할 수 없습니다. 후면 커넥터 메인보드와 ATX 메인보드 설치가 필요한지도 확인하세요.",
+      "source": "https://lian-li.com/product/o11-vision-m/",
+      "manufacturerPartNumber": "O11VMX",
+      "facts": [
+        {
+          "key": "includedFans",
+          "label": "기본 제공 팬",
+          "value": "1개",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "fanLayout",
+          "label": "기본 팬 규격",
+          "value": "보조 챔버 측면 140mm 4핀 PWM 1개",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "boardSupport",
+          "label": "메인보드 지원",
+          "value": "Micro-ATX / Mini-ITX",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "rearConnect",
+          "label": "후면 커넥터 보드",
+          "value": "미지원",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "CPU 공랭 높이",
+          "value": "162mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "gpuLength",
+          "label": "그래픽카드 최대 길이",
+          "value": "410mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "radiatorTop",
+          "label": "상단 라디에이터",
+          "value": "최대 360mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "radiatorSide",
+          "label": "측면 라디에이터",
+          "value": "240mm",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "psuLength",
+          "label": "ATX 파워 길이",
+          "value": "182mm 미만",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "factoryLcd",
+          "label": "기본 LCD",
+          "value": "미포함",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 표기 보증",
+          "value": "1년",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "topPanelVent",
+          "label": "상단 통풍",
+          "value": "상단 강화유리 일부에 통풍용 메시 개구부",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "displayOption",
+          "label": "화면 옵션",
+          "value": "일반형은 9.2인치 LCD 별매 · Digital 별도 모델",
+          "source": "https://lian-li.com/product/o11-vision-m/"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-c28c7d9c611c8253",
+      "expectedName": "Assassin X 120 R Digital ARGB BLACK",
+      "checkedOn": "2026-12-21",
+      "headline": "151mm 싱글 타워 · TL-P12-S ARGB 팬",
+      "advantage": "6mm 히트파이프 4개와 25mm 두께의 120mm 팬을 사용합니다. 팬 회전과 조명은 4핀 PWM과 5V 3핀 ARGB로 각각 연결합니다.",
+      "caution": "방열판 높이는 151mm입니다. 높은 램 방열판을 사용하면 공식 도면에서 슬롯과 앞쪽 팬의 여유를 확인하세요.",
+      "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "싱글 타워",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판 높이",
+          "value": "151mm",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 4개",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-P12-S · 120×120×25mm",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "최대 2,000RPM(±10%) · 70.84CFM · 2.63mmH₂O",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "29.8dBA · 부하 실측과 별도",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬·조명 연결",
+          "value": "4핀 PWM · 5V 3핀 ARGB",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "cpuSocket",
+          "label": "지원 소켓",
+          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "fanBearing",
+          "value": "S-FDB",
+          "label": "팬 베어링"
+        },
+        {
+          "key": "heatsinkDimensions",
+          "value": "120 × 46 × 151mm",
+          "label": "방열판 크기",
+          "source": "https://www.thermalright.com/product/assassin-x-120-r-digital-black-argb/"
+        },
+        {
+          "key": "installationGuide",
+          "label": "설치 안내",
+          "value": "제조사 설치 설명서 제공",
+          "source": "https://download.thermalright.com/manuals/ASSASSINX120RDIGITALARGBBLACK.pdf"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-ecb2c5cd363bd77c",
+      "expectedName": "AXP90-X53 BLACK",
+      "checkedOn": "2026-12-21",
+      "headline": "AXP90-X53 블랙 · 소형 케이스용 53mm 하향식 공랭",
+      "advantage": "38mm 방열판과 15mm 두께의 92mm 팬을 조합한 하향식 쿨러입니다. 세로 공간이 좁은 Mini-ITX 케이스에서 장착 여부를 비교하기 쉽습니다.",
+      "caution": "블랙 모델과 Full Black은 제품 구성을 구분하세요. 케이스 옆판과 팬 사이 여유, 메모리와 메인보드 방열판 간격을 공식 도면으로 확인하세요.",
+      "source": "https://www.thermalright.com/product/axp90-x53-black/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "로우프로파일 하향식",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판과 팬 높이",
+          "value": "방열판 38mm · 팬 15mm",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 4개",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "coldPlate",
+          "label": "베이스",
+          "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-9015B · 92 × 92 × 15mm",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "최대 2,700RPM·42.58CFM·1.33mmH₂O",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "22.4dBA · 시스템 실측과 별도",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬 연결",
+          "value": "4핀 PWM",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "cpuSocket",
+          "label": "지원 소켓",
+          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "source": "https://www.thermalright.com/product/axp90-x53-black/",
+          "label": "제조사 표기 팬 베어링",
+          "value": "HYDRAULIC 베어링",
+          "key": "fanBearing"
+        },
+        {
+          "key": "fanWeightTotal",
+          "value": "팬 포함 330g",
+          "label": "팬 포함 무게",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "finDimensions",
+          "value": "두께 0.3mm · 간격 1.6mm",
+          "label": "방열핀 규격",
+          "source": "https://www.thermalright.com/product/axp90-x53-black/"
+        },
+        {
+          "key": "installationGuide",
+          "label": "설치 안내",
+          "value": "제조사 설치 설명서 제공",
+          "source": "https://download.thermalright.com/manuals/AXP90-X53BLACK.pdf"
+        }
+      ]
+    },
+    {
+      "id": "maker-thermalright-cooler-ee763a42d50fbbe9",
+      "expectedName": "Assassin King 120 MINI V2",
+      "checkedOn": "2026-12-21",
+      "headline": "Assassin King 120 MINI V2 · 135mm 싱글 타워",
+      "advantage": "135mm 방열판에 6mm 히트파이프 5개와 120mm 팬을 사용합니다. 150mm를 넘는 타워가 들어가기 어려운 케이스에서 장착을 검토할 만합니다.",
+      "caution": "케이스 쿨러 높이와 RAM 위쪽 여유를 도면으로 확인하세요. CPU 부하에서의 소음은 팬 제품 사양과 구분해야 합니다.",
+      "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/",
+      "facts": [
+        {
+          "key": "heatsinkType",
+          "label": "방열판 형식",
+          "value": "싱글 타워",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "coolerHeight",
+          "label": "방열판 높이",
+          "value": "135mm",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "heatPipes",
+          "label": "히트파이프",
+          "value": "6mm × 5개",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "coldPlate",
+          "label": "베이스",
+          "value": "니켈 도금 C1100 구리",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "fanModel",
+          "label": "팬 모델",
+          "value": "TL-D12B · 120 × 120 × 25mm",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "fanSpec",
+          "label": "제조사 팬 사양",
+          "value": "최대 1,500RPM·64.87CFM·1.53mmH₂O",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "fanNoiseRated",
+          "label": "제조사 표기 팬 소음",
+          "value": "25.6dBA · 시스템 실측과 별도",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "fanConnector",
+          "label": "팬 연결",
+          "value": "4핀 PWM",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "key": "cpuSocket",
+          "label": "지원 소켓",
+          "value": "Intel LGA115x·1200·1700·1851 / AMD AM4·AM5",
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/"
+        },
+        {
+          "source": "https://www.thermalright.com/product/assassin-king-120-mini-v2/",
+          "label": "제조사 표기 팬 베어링",
+          "value": "S-FDB 베어링",
+          "key": "fanBearing"
+        },
+        {
+          "key": "installationGuide",
+          "label": "설치 안내",
+          "value": "제조사 설치 설명서 제공",
+          "source": "https://download.thermalright.com/manuals/ASSASSINKING120MINIV2.pdf"
         }
       ]
     }
