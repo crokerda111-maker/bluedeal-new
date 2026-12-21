@@ -2961,5 +2961,274 @@
       "cardPrice": 75730,
       "cardNote": "대상 삼성·롯데 카드 할인 표시가입니다. 최종 결제 조건을 확인하세요."
     }
+  },
+  {
+    "slot": "cpu",
+    "model": "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)",
+    "quantity": 1,
+    "price": 330000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-21T09:05:16+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:16+09:00",
+    "availability": "in-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1013843"
+  },
+  {
+    "slot": "cpu",
+    "model": "AMD Ryzen 7 7800X3D",
+    "quantity": 1,
+    "price": 330000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-21T09:05:16+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:16+09:00",
+    "availability": "in-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1013843"
+  },
+  {
+    "slot": "gpu",
+    "model": "ASUS PRIME GeForce RTX 5070 OC D7 12GB",
+    "quantity": 1,
+    "price": 1519000,
+    "shipping": 0,
+    "checkedAt": "2026-12-21T09:05:19+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:19+09:00",
+    "availability": "in-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1219651"
+  },
+  {
+    "slot": "ram",
+    "model": "GeIL PRISTINE V DDR5-5600 CL46 32GB (16GB × 2)",
+    "quantity": 2,
+    "price": 337000,
+    "shipping": 0,
+    "checkedAt": "2026-12-21T09:05:24+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:24+09:00",
+    "availability": "in-stock",
+    "source": "https://www.seorinexpress.com/goods/goods_view.php?goodsNo=1000004850"
+  },
+  {
+    "slot": "storage",
+    "model": "KIOXIA EXCERIA PLUS G4 M.2 NVMe 2TB",
+    "quantity": 1,
+    "price": 429000,
+    "shipping": 0,
+    "checkedAt": "2026-12-21T09:05:25+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:25+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0073774681"
+  },
+  {
+    "slot": "psu",
+    "model": "ZALMAN GigaMax III 750W 80 PLUS Bronze",
+    "quantity": 1,
+    "price": 85000,
+    "shipping": 3000,
+    "checkedAt": "2026-12-21T09:05:28+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:28+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0052343282",
+    "orderBenefits": {
+      "instantPrice": 84150,
+      "instantStartsOn": "2026-11-30",
+      "instantEndsOn": "2026-12-31",
+      "instantNote": "주문 단계에서 판매처 즉시할인을 선택해야 적용됩니다.",
+      "cardPrice": 75730,
+      "cardNote": "대상 삼성·롯데 카드 할인 표시가입니다. 최종 결제 조건을 확인하세요."
+    }
+  },
+  {
+    "slot": "cooler",
+    "model": "ZALMAN CNPS15X BP ARGB (블랙)",
+    "quantity": 1,
+    "price": 49900,
+    "shipping": 0,
+    "checkedAt": "2026-12-21T09:05:31+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:31+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069029808"
+  },
+  {
+    "slot": "cooler",
+    "model": "Zalman CNPS15X BP ARGB 블랙",
+    "quantity": 1,
+    "price": 49900,
+    "shipping": 0,
+    "checkedAt": "2026-12-21T09:05:31+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:31+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0069029808"
+  },
+  {
+    "slot": "case",
+    "model": "darkFlash DS500 RGB 블랙",
+    "quantity": 1,
+    "price": 44000,
+    "shipping": 0,
+    "checkedAt": "2026-12-21T09:05:34+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:34+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0048683339"
+  },
+  {
+    "slot": "case",
+    "model": "darkFlash DS500 RGB (블랙)",
+    "quantity": 1,
+    "price": 44000,
+    "shipping": 0,
+    "checkedAt": "2026-12-21T09:05:34+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:34+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0048683339"
+  },
+  {
+    "slot": "storage",
+    "model": "KIOXIA EXCERIA PLUS G4 M.2 NVMe 1TB",
+    "quantity": 1,
+    "price": 289000,
+    "shipping": 0,
+    "checkedAt": "2026-12-21T09:05:40+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:40+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0057512163"
+  },
+  {
+    "slot": "storage",
+    "model": "KIOXIA EXCERIA PLUS G4 PCIe 5.0 NVMe 1TB",
+    "quantity": 1,
+    "price": 289000,
+    "shipping": 0,
+    "checkedAt": "2026-12-21T09:05:40+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:40+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0057512163"
+  },
+  {
+    "slot": "cpu",
+    "model": "AMD Ryzen 7 9800X3D",
+    "quantity": 1,
+    "price": 639000,
+    "shipping": 0,
+    "checkedAt": "2026-12-21T09:05:48+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:48+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0047925893"
+  },
+  {
+    "slot": "gpu",
+    "model": "ASRock Radeon RX 9070 XT Challenger 16GB",
+    "quantity": 1,
+    "price": 1623930,
+    "shipping": 3000,
+    "checkedAt": "2026-12-21T09:05:51+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:51+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0063253705",
+    "orderBenefits": {
+      "instantPrice": 1607690,
+      "instantStartsOn": "2026-11-30",
+      "instantEndsOn": "2026-12-31",
+      "instantNote": "주문 단계에서 판매처 즉시할인을 선택해야 적용됩니다.",
+      "cardPrice": 1446920,
+      "cardNote": "대상 삼성·롯데 카드로 직접 결제하고 주문 단계에서 카드 할인을 선택한 표시가입니다. 카드 및 한도와 최종 적용 여부를 확인하세요."
+    }
+  },
+  {
+    "slot": "gpu",
+    "model": "ASRock Radeon RX 9070 XT Challenger D6 16GB",
+    "quantity": 1,
+    "price": 1623930,
+    "shipping": 3000,
+    "checkedAt": "2026-12-21T09:05:51+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:51+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0063253705",
+    "orderBenefits": {
+      "instantPrice": 1607690,
+      "instantStartsOn": "2026-11-30",
+      "instantEndsOn": "2026-12-31",
+      "instantNote": "주문 단계에서 판매처 즉시할인을 선택해야 적용됩니다.",
+      "cardPrice": 1446920,
+      "cardNote": "대상 삼성·롯데 카드로 직접 결제하고 주문 단계에서 카드 할인을 선택한 표시가입니다. 카드 및 한도와 최종 적용 여부를 확인하세요."
+    }
+  },
+  {
+    "slot": "board",
+    "model": "ASUS B850M MAX GAMING WIFI",
+    "quantity": 1,
+    "price": 185000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-21T09:05:53+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:53+09:00",
+    "availability": "in-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1309696"
+  },
+  {
+    "slot": "psu",
+    "model": "Zalman GigaMax III 850W",
+    "quantity": 1,
+    "price": 100000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-21T09:05:55+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:55+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0056183410",
+    "orderBenefits": {
+      "instantPrice": 99000,
+      "instantStartsOn": "2026-11-30",
+      "instantEndsOn": "2026-12-31",
+      "instantNote": "주문 단계에서 판매처 즉시할인을 선택해야 적용됩니다.",
+      "cardPrice": 89100,
+      "cardNote": "대상 삼성·롯데 카드로 직접 결제하고 주문 단계에서 카드 할인을 선택한 표시가입니다. 카드 및 한도와 최종 적용 여부를 확인하세요."
+    }
+  },
+  {
+    "slot": "psu",
+    "model": "ZALMAN GigaMax III 850W 80 PLUS Bronze",
+    "quantity": 1,
+    "price": 100000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-21T09:05:55+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:55+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0056183410",
+    "orderBenefits": {
+      "instantPrice": 99000,
+      "instantStartsOn": "2026-11-30",
+      "instantEndsOn": "2026-12-31",
+      "instantNote": "주문 단계에서 판매처 즉시할인을 선택해야 적용됩니다.",
+      "cardPrice": 89100,
+      "cardNote": "대상 삼성·롯데 카드로 직접 결제하고 주문 단계에서 카드 할인을 선택한 표시가입니다. 카드 및 한도와 최종 적용 여부를 확인하세요."
+    }
+  },
+  {
+    "slot": "board",
+    "model": "MSI PRO B650M-B",
+    "quantity": 1,
+    "price": 117530,
+    "shipping": 2500,
+    "checkedAt": "2026-12-21T09:06:04+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:06:04+09:00",
+    "availability": "in-stock",
+    "source": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0053377624",
+    "orderBenefits": {
+      "instantPrice": 116350,
+      "instantApplied": true,
+      "instantStartsOn": "2026-11-30",
+      "instantEndsOn": "2026-12-31",
+      "instantNote": "일반 구매 요약에 1,180원 즉시할인이 자동 반영됩니다.",
+      "cardPrice": 104710,
+      "cardNote": "주문 단계에서 삼성·롯데 대상 카드로 직접 결제해 즉시할인을 선택한 표시가입니다. 대상 카드 및 할인 한도를 확인하세요."
+    }
+  },
+  {
+    "slot": "case",
+    "model": "잘만 N30 백사십 PLUS 블랙",
+    "quantity": 1,
+    "price": 49340,
+    "shipping": 2500,
+    "checkedAt": "2026-12-21T09:05:43+09:00",
+    "availabilityCheckedAt": "2026-12-21T09:05:43+09:00",
+    "availability": "in-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1274096"
   }
 ]
