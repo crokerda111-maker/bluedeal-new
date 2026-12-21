@@ -8840,7 +8840,7 @@
     {
       "id": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb",
       "expectedName": "Kingston FURY Beast RGB 블랙 DDR5-6000 CL30 32GB(16GB×2) 코잇",
-      "checkedOn": "2026-12-11",
+      "checkedOn": "2026-12-21",
       "headline": "Kingston FURY Beast RGB · 16GB 두 장과 XMP·EXPO 프로필",
       "advantage": "KF560C30BBEAK2-32는 16GB 1Rx8 모듈 두 장입니다. Kingston은 FURY 메모리에 제품 수명 기간 제한 보증을 안내합니다.",
       "caution": "이 키트의 인증 자료에는 SK하이닉스 A 스테핑 시료가 기록돼 있습니다. 실제 출고 IC는 모듈 리비전이나 라벨로 확인하세요. 보증 접수 시 두 모듈과 국내 유통 라벨을 함께 확인하세요.",
@@ -8903,6 +8903,18 @@
           "label": "제조사 보증",
           "value": "제품 수명 기간 제한적 평생 보증",
           "source": "https://www.kingston.com/en/company/warranty"
+        },
+        {
+          "key": "jedecTiming",
+          "label": "JEDEC 기본 타이밍",
+          "value": "DDR5-4800 CL40-39-39 · 1.1V",
+          "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf"
+        },
+        {
+          "key": "moduleDimensions",
+          "label": "제조사 도면 모듈 크기",
+          "value": "133.35 × 42.23 mm · 두께 7.11 ± 0.3 mm",
+          "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf"
         }
       ]
     },
@@ -8950,7 +8962,7 @@
     {
       "id": "curated-biwin-dw100-rgb-white-6000-cl28-48gb",
       "expectedName": "BIWIN DW100 RGB 화이트 DDR5-6000 CL28 48GB(24GB×2)",
-      "checkedOn": "2026-12-11",
+      "checkedOn": "2026-12-21",
       "headline": "화이트 RGB 방열판을 쓴 DDR5-6000 CL28 48GB 키트예요. 24GB 모듈 두 장으로 구성됩니다.",
       "advantage": "32GB가 부족한 편집·개발 작업에 48GB를 확보하면서 보드의 DIMM 슬롯 두 개만 사용해요. 제조사 화이트 사양의 표준 프로필은 CL28-36-36-72, 1.40V입니다.",
       "caution": "6000 MT/s는 XMP 또는 EXPO 적용값입니다. CPU·보드의 QVL과 BIOS, 50.24mm 방열판과 공랭 쿨러 간섭을 확인하세요. 랭크와 다이를 따져 구매한다면 판매처에 포장 라벨의 정확한 품번을 요청하세요.",
@@ -9030,6 +9042,12 @@
           "label": "위 품번의 중국어 제조사 사양서 표기",
           "value": "SK hynix M 다이",
           "source": "https://cn.biwintech.com/wp-content/uploads/2025/02/BLACK-OPAL%E9%BB%91%E8%80%80%E7%B3%BB%E5%88%97-DW100%E5%86%85%E5%AD%98%E8%A7%84%E6%A0%BC%E4%B9%A6-RGB%E7%89%88%E6%9C%AC.pdf#page=3"
+        },
+        {
+          "key": "moduleDimensions",
+          "label": "제조사 표기 모듈 크기",
+          "value": "136.19 × 50.24 × 8.40 mm",
+          "source": "https://www.biwintech.com/wp-content/uploads/2025/06/Black-Opal-DW100-Specifications-2.pdf#page=2"
         }
       ]
     },
@@ -10307,7 +10325,7 @@
     {
       "id": "reviewed-gigabyte-b850m-aorus-elite-wifi6e-ice",
       "expectedName": "GIGABYTE B850M AORUS ELITE WIFI6E ICE",
-      "checkedOn": "2026-12-16",
+      "checkedOn": "2026-12-21",
       "headline": "DDR5 슬롯 4개와 2.5GbE 유선랜을 갖춘 AM5 mATX 보드입니다.",
       "advantage": "라이젠 7000·9000 시리즈 사용 시 CPU 연결 M.2 두 곳이 각각 PCIe 5.0 x4와 4.0 x4를 지원합니다.",
       "caution": "라이젠 8000 시리즈는 상세 CPU에 따라 그래픽카드와 두 번째 M.2의 대역폭이 달라집니다. 보드에 인쇄된 리비전과 지원 BIOS부터 확인하세요.",
@@ -10347,6 +10365,30 @@
           "key": "primaryGpuLink",
           "label": "CPU 연결 그래픽카드 슬롯",
           "value": "7000·9000 PCIe 5.0 x16 · 8000 Phoenix 1 PCIe 4.0 x8 · Phoenix 2 PCIe 4.0 x4"
+        },
+        {
+          "key": "secondaryPcie",
+          "label": "보조 확장 슬롯",
+          "value": "물리 x16 · PCIe 3.0 x4 동작",
+          "source": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp"
+        },
+        {
+          "key": "rearUsb",
+          "label": "후면 USB",
+          "value": "USB 2.0 4개 · USB 3.2 Gen 1 5개 · Gen 2 Type-A 2개와 Type-C 1개",
+          "source": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp"
+        },
+        {
+          "key": "fanHeaders",
+          "label": "팬·펌프 헤더",
+          "value": "CPU 2개 · 시스템 4개 · 이 중 각각 1개는 펌프 겸용",
+          "source": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp"
+        },
+        {
+          "key": "biosFlash",
+          "label": "BIOS 갱신 버튼",
+          "value": "후면 Q-Flash Plus 버튼",
+          "source": "https://www.gigabyte.com/Motherboard/B850M-AORUS-ELITE-WIFI6E-ICE-rev-1x/sp"
         }
       ]
     },
@@ -11951,6 +11993,18 @@
           "value": "기본 최대 3010MHz · OC 모드 최대 3030MHz",
           "key": "boostClock",
           "label": "부스트 클럭"
+        },
+        {
+          "key": "memorySpeed",
+          "label": "메모리 전송 속도",
+          "value": "20 Gbps",
+          "source": "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070xt-o16g/techspec/"
+        },
+        {
+          "key": "gameClock",
+          "label": "게임 클럭 제조사 표기",
+          "value": "기본 최대 2460MHz · OC 모드 최대 2480MHz",
+          "source": "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070xt-o16g/techspec/"
         }
       ]
     }
