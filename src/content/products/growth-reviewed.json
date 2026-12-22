@@ -4262,11 +4262,12 @@
     {
       "id": "distributor-seorin-1000008275",
       "expectedName": "AGI AI828 M.2 NVMe (1TB)",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-22",
       "headline": "AGI AI828 1TB는 PCIe 4.0 x4용 M.2 2280 SSD입니다.",
       "advantage": "제조사 데이터시트의 1TB 기준 순차 읽기 최대 7,400 MB/s, 쓰기 최대 5,200 MB/s, 내구성 표기는 750 TBW입니다.",
       "caution": "제조사는 낸드를 3D NAND로 표기합니다. 출고 품번과 방열판 포함 여부, 국내 보증 접수 조건은 구매 옵션에서 확인하세요.",
       "source": "https://agi-gear.com/wp-content/uploads/2026/05/Datasheet_AI828_0413.pdf",
+      "manufacturerPartNumber": "AGI1T0G44AI828-CB",
       "facts": [
         {
           "key": "storageBus",
