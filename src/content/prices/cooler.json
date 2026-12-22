@@ -1,7 +1,7 @@
 {
   "category": "cooler",
-  "updatedAt": "2026-12-22T00:32:34.433267+00:00",
-  "generatedAt": "2026-12-22T00:33:51.902Z",
+  "updatedAt": "2026-12-22T08:23:29+00:00",
+  "generatedAt": "2026-12-22T08:24:44.569Z",
   "items": [
     {
       "id": "reviewed-antec-nova-120-pwm-black-1pack-controller-retailer-compuzone-1252712",
@@ -555,13 +555,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
-      "priceNote": "컴퓨존 동일 판매번호·색상·구성의 수량 1 일반 주문 표시가입니다. 선택 쿠폰·회원·카드 조건은 일반가에 포함하지 않았습니다.",
+      "shippingNote": "비회원 택배 1박스 2,500원 · 지역 추가비 별도",
+      "priceNote": "컴퓨존 동일 모델 일반 판매가입니다. 쿠폰·결제수단 할인은 별도 조건입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-10T12:21:12+00:00",
-      "updatedAt": "2026-12-10T12:21:12+00:00",
+      "checkedAt": "2026-12-22T08:23:23+00:00",
+      "updatedAt": "2026-12-22T08:23:23+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-10T12:21:12+00:00"
+      "availabilityCheckedAt": "2026-12-22T08:23:23+00:00"
     },
     {
       "id": "retail-seorin-1000002822",
@@ -795,13 +795,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
-      "priceNote": "컴퓨존 동일 판매번호·색상·구성의 수량 1 일반 주문 표시가입니다. 선택 쿠폰·회원·카드 조건은 일반가에 포함하지 않았습니다.",
+      "shippingNote": "비회원 택배 1박스 2,500원 · 지역 추가비 별도",
+      "priceNote": "컴퓨존 동일 모델 일반 판매가입니다. 쿠폰·결제수단 할인은 별도 조건입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-11T09:16:29+09:00",
-      "updatedAt": "2026-12-11T09:16:29+09:00",
+      "checkedAt": "2026-12-22T08:23:26+00:00",
+      "updatedAt": "2026-12-22T08:23:26+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-11T09:16:29+09:00"
+      "availabilityCheckedAt": "2026-12-22T08:23:26+00:00"
     },
     {
       "id": "retail-seorin-1000008140",
@@ -888,7 +888,7 @@
       "id": "reviewed-tcomas-neox-360-argb-white-retailer-compuzone-1384425",
       "name": "TCOMAS NEOX 360 ARGB 화이트",
       "spec": "CPU 수랭 쿨러 · [TCOMAS] NEOX 360 ARGB [CPU쿨러] [화이트] · 수량1 · 장착 공간·브래킷·구성품·국내 보증 추가 확인",
-      "price": 287360,
+      "price": 297590,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -896,13 +896,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "수량 1 기본 택배 배송비 2,500원. 제주·도서산간과 묶음 주문 조건은 결제 화면에서 확인하세요.",
-      "priceNote": "컴퓨존 동일 판매번호·색상·구성의 수량 1 일반 주문 표시가입니다. 선택 쿠폰·회원·카드 조건은 일반가에 포함하지 않았습니다.",
+      "shippingNote": "비회원 택배 1박스 2,500원 · 지역 추가비 별도",
+      "priceNote": "컴퓨존 동일 모델 일반 판매가입니다. 쿠폰·결제수단 할인은 별도 조건입니다.",
       "officialUrl": null,
-      "checkedAt": "2026-12-11T09:16:32+09:00",
-      "updatedAt": "2026-12-11T09:16:32+09:00",
+      "checkedAt": "2026-12-22T08:23:29+00:00",
+      "updatedAt": "2026-12-22T08:23:29+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-11T09:16:32+09:00"
+      "availabilityCheckedAt": "2026-12-22T08:23:29+00:00"
     },
     {
       "id": "reviewed-noctua-nl-lc1-36-retailer-ssg-1000848335149",

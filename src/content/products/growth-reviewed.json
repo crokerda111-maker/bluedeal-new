@@ -8743,7 +8743,7 @@
     {
       "id": "reviewed-msi-mpg-coreliquid-p22-360-black-retailer",
       "expectedName": "MSI MPG 코어리퀴드 P22 360 블랙",
-      "checkedOn": "2026-12-11",
+      "checkedOn": "2026-12-22",
       "headline": "MSI MPG 코어리퀴드 P22 360 · 394mm 라디에이터와 IPS 표시창",
       "advantage": "사전 장착된 120mm 팬 세 개와 2.1인치 540×540 IPS 화면이 있습니다. 인텔 LGA1700·1851과 AMD AM4·AM5에 설치할 수 있습니다.",
       "caution": "라디에이터와 팬 합계 두께가 약 52.2mm입니다. 상단 장착 시 메모리와 보드 방열판 여유를 확인하세요. 31.1dBA는 제조사가 기재한 팬 소음입니다.",
@@ -8777,6 +8777,24 @@
           "key": "fanNoiseRated",
           "label": "제조사 팬 소음 표기",
           "value": "31.1 dBA",
+          "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification"
+        },
+        {
+          "key": "pumpSpeed",
+          "label": "펌프 회전수",
+          "value": "3,400±340 RPM",
+          "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification"
+        },
+        {
+          "key": "fanPressure",
+          "label": "제조사 팬 정압",
+          "value": "2.36 mmH₂O",
+          "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification"
+        },
+        {
+          "key": "fanAirflow",
+          "label": "제조사 팬 풍량",
+          "value": "62.6 CFM",
           "source": "https://kr.msi.com/Liquid-Cooling/MPG-CORELIQUID-P22-360/Specification"
         }
       ]
