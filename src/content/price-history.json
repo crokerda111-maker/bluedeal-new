@@ -800,6 +800,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "motherboard-compuzone-1377854",
+      "checkedAt": "2026-12-22T00:46:59+00:00",
+      "price": 473000,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "motherboard-gmarket-3785146015",
       "checkedAt": "2026-11-27T13:54:36.131Z",
       "price": 149000,
@@ -16898,6 +16904,12 @@
       "shippingFee": 2500
     },
     {
+      "offerId": "reviewed-darkflash-floatron-f1-argb-black-retailer-compuzone-1368746",
+      "checkedAt": "2026-12-22T00:46:56+00:00",
+      "price": 120500,
+      "shippingFee": 2500
+    },
+    {
       "offerId": "reviewed-darkflash-perfectmost-750-white-darkflash-785",
       "checkedAt": "2026-11-21T05:47:18.782000Z",
       "price": 115000,
@@ -18194,6 +18206,12 @@
       "shippingFee": 0
     },
     {
+      "offerId": "reviewed-gskill-ripjaws-s5-j-white-6000-cl30-32gb-seorinexpress-1000002375",
+      "checkedAt": "2026-12-22T00:46:47.399962+00:00",
+      "price": 999000,
+      "shippingFee": 0
+    },
+    {
       "offerId": "reviewed-halfpc-11st-8847096814-offer",
       "checkedAt": "2026-11-27T12:42:00.000Z",
       "price": 2003780,
@@ -18737,6 +18755,12 @@
       "offerId": "reviewed-phanteks-ex5-black-retailer-compuzone-1384367",
       "checkedAt": "2026-12-19T04:28:40.813931+00:00",
       "price": 176830,
+      "shippingFee": 2500
+    },
+    {
+      "offerId": "reviewed-phanteks-ex5-black-retailer-compuzone-1384367",
+      "checkedAt": "2026-12-22T00:46:53+00:00",
+      "price": 173830,
       "shippingFee": 2500
     },
     {

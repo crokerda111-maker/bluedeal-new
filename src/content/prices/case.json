@@ -1,7 +1,7 @@
 {
   "category": "case",
-  "updatedAt": "2026-12-22T00:32:49.386218+00:00",
-  "generatedAt": "2026-12-22T00:33:51.902Z",
+  "updatedAt": "2026-12-22T00:46:56+00:00",
+  "generatedAt": "2026-12-22T00:48:21.414Z",
   "items": [
     {
       "id": "reviewed-1stplayer-wa7-k-rgb-black-retailer-compuzone-1377849",
@@ -327,7 +327,7 @@
       "id": "reviewed-darkflash-floatron-f1-argb-black-retailer-compuzone-1368746",
       "name": "darkFlash FLOATRON F1 ARGB 블랙",
       "spec": "케이스 단품 · darkFlash FLOATRON F1 ARGB 미들타워 블랙 · 수량1 · PSU·PC 부품 미포함 여부와 기본팬·구성품·보증 확인",
-      "price": 125000,
+      "price": 120500,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -335,13 +335,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "공개 기본 배송비 2,500원. 도서산간 추가 비용은 판매처 확인.",
-      "priceNote": "동일 판매번호 기본 상품 1개 공개 일반 판매가. 쿠폰·카드 할인은 별도 확인.",
+      "shippingNote": "판매 페이지 기준 기본 택배비 1박스 2,500원입니다. 회원·지역별 조건은 결제 단계에서 확인하세요.",
+      "priceNote": "동일 판매번호의 기본 옵션 1개 공개 판매가입니다. 쿠폰·카드 혜택은 별도 조건을 확인하세요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-19T04:28:43.970396+00:00",
-      "updatedAt": "2026-12-19T04:28:43.970396+00:00",
+      "checkedAt": "2026-12-22T00:46:56+00:00",
+      "updatedAt": "2026-12-22T00:46:56+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-19T04:28:43.970396+00:00"
+      "availabilityCheckedAt": "2026-12-22T00:46:56+00:00"
     },
     {
       "id": "retail-seorin-1000009065",
@@ -707,7 +707,7 @@
       "id": "reviewed-phanteks-ex5-black-retailer-compuzone-1384367",
       "name": "PHANTEKS EX5 블랙",
       "spec": "케이스 단품 · PHANTEKS EX5 미들타워 블랙 · 수량1 · PSU·PC 부품 미포함 여부와 기본팬·구성품·보증 확인",
-      "price": 176830,
+      "price": 173830,
       "low7d": null,
       "low30d": null,
       "change24hPct": null,
@@ -715,13 +715,13 @@
       "source": "컴퓨존",
       "seller": "컴퓨존",
       "shippingFee": 2500,
-      "shippingNote": "공개 기본 배송비 2,500원. 도서산간 추가 비용은 판매처 확인.",
-      "priceNote": "동일 판매번호 기본 상품 1개 공개 일반 판매가. 쿠폰·카드 할인은 별도 확인.",
+      "shippingNote": "판매 페이지 기준 기본 택배비 1박스 2,500원입니다. 회원·지역별 조건은 결제 단계에서 확인하세요.",
+      "priceNote": "동일 판매번호의 기본 옵션 1개 공개 판매가입니다. 쿠폰·카드 혜택은 별도 조건을 확인하세요.",
       "officialUrl": null,
-      "checkedAt": "2026-12-19T04:28:40.813931+00:00",
-      "updatedAt": "2026-12-19T04:28:40.813931+00:00",
+      "checkedAt": "2026-12-22T00:46:53+00:00",
+      "updatedAt": "2026-12-22T00:46:53+00:00",
       "availability": "in-stock",
-      "availabilityCheckedAt": "2026-12-19T04:28:40.813931+00:00"
+      "availabilityCheckedAt": "2026-12-22T00:46:53+00:00"
     },
     {
       "id": "retail-seorin-1000008066",
