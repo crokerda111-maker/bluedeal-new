@@ -158,5 +158,45 @@
       "cooler": 1
     },
     "excluded": []
+  },
+  {
+    "sourceId": "1361341",
+    "productId": "compuzone-pc-1361341",
+    "kind": "fullpc",
+    "merchantUrl": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1361341",
+    "checkedAt": "2026-12-22T02:25:21+00:00",
+    "title": "[컴퓨존] 아이웍스X-0247 (7500F/5060Ti)",
+    "seller": "컴퓨존",
+    "state": "observed",
+    "price": 1786000,
+    "shipping": 0,
+    "cpu": "Ryzen 7500F",
+    "gpu": "RTX 5060 TI 8GB",
+    "parts": {
+      "cpu": "[AMD] 라이젠5 라파엘 7500F (6코어/12스레드/3.7GHz/대리점정품/멀티팩) 쿨러미포함",
+      "gpu": "[MSI] 지포스 RTX 5060 Ti 벤투스 2X OC 플러스 D7 8GB",
+      "board": "[MSI] PRO B650M-P (AMD B650/M-ATX)",
+      "ram": "[삼성전자] 삼성 DDR5 PC5-44800 [16GB] (5600) ▶ PC용◀ 1개",
+      "storage": "[키오시아] EXCERIA BASIC M.2 NVMe 2280 [1TB] PC",
+      "case": "[3RSYS] K201 [미들타워] [블랙]",
+      "psu": "[ABKO] 코어맥스 CM-700B ETA BRONZE ATX 블랙 [700W]",
+      "cooler": "[DEEPCOOL] AG400 G2 [CPU쿨러] [블랙]"
+    },
+    "os": null,
+    "warranty": null,
+    "configuration": "7a7e692be27a0a21f391ebcc4ad06c1c7d9c92102a9b98fa5c27829d40480c7c",
+    "detailDigest": "5ed9718f0812387ff047da3c5251c0ab7808e32944f66774e3533cf294d637f7",
+    "note": "본체 1대 기본 무료배송 표기. 지역 추가비와 쿠폰·카드·회원 혜택은 별도 확인.",
+    "quantities": {
+      "cpu": 1,
+      "gpu": 1,
+      "board": 1,
+      "ram": 1,
+      "storage": 1,
+      "case": 1,
+      "psu": 1,
+      "cooler": 1
+    },
+    "excluded": []
   }
 ]
