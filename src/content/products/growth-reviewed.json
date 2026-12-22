@@ -7899,128 +7899,6 @@
       ]
     },
     {
-      "id": "curated-amd-ryzen-7-7800x3d-multipack",
-      "expectedName": "AMD Ryzen 7 7800X3D 멀티팩 정품",
-      "checkedOn": "2026-12-10",
-      "headline": "Zen 4 8코어 16스레드, 96MB L3 캐시를 갖춘 AM5·DDR5 CPU입니다.",
-      "advantage": "기본 TDP 120W, 제조사 표기 최대 부스트 5.0 GHz입니다.",
-      "caution": "국내 멀티팩의 실제 포장 품번, 유통사 보증과 기본 쿨러 포함 여부를 구매 전에 확인하세요. 메인보드의 지원 BIOS도 대조하세요.",
-      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800X3d.html",
-      "facts": [
-        {
-          "key": "socket",
-          "label": "CPU 소켓",
-          "value": "AM5"
-        },
-        {
-          "key": "memory",
-          "label": "지원 메모리",
-          "value": "DDR5"
-        },
-        {
-          "key": "cores",
-          "label": "코어 수",
-          "value": "8"
-        },
-        {
-          "key": "threads",
-          "label": "스레드 수",
-          "value": "16"
-        },
-        {
-          "key": "graphics",
-          "label": "내장그래픽",
-          "value": "present"
-        },
-        {
-          "key": "l3Cache",
-          "label": "L3 캐시",
-          "value": "96 MB"
-        },
-        {
-          "key": "tdp",
-          "label": "기본 TDP",
-          "value": "120 W"
-        },
-        {
-          "key": "boostClock",
-          "label": "최대 부스트 클럭",
-          "value": "최대 5.0 GHz"
-        },
-        {
-          "key": "amdBoxedId",
-          "label": "AMD 공식 박스 제품 번호",
-          "value": "100-100000910WOF"
-        },
-        {
-          "key": "amdTrayId",
-          "label": "AMD 공식 트레이 제품 번호",
-          "value": "100-000000910"
-        }
-      ]
-    },
-    {
-      "id": "curated-amd-ryzen-7-9800x3d-multipack",
-      "expectedName": "AMD Ryzen 7 9800X3D 멀티팩 정품",
-      "checkedOn": "2026-12-10",
-      "headline": "Zen 5 8코어 16스레드, 96MB L3 캐시를 갖춘 AM5·DDR5 CPU입니다.",
-      "advantage": "기본 TDP 120W, 제조사 표기 최대 부스트 5.2 GHz입니다.",
-      "caution": "국내 멀티팩의 실제 포장 품번, 유통사 보증과 기본 쿨러 포함 여부를 구매 전에 확인하세요. 메인보드의 지원 BIOS도 대조하세요.",
-      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html",
-      "facts": [
-        {
-          "key": "socket",
-          "label": "CPU 소켓",
-          "value": "AM5"
-        },
-        {
-          "key": "memory",
-          "label": "지원 메모리",
-          "value": "DDR5"
-        },
-        {
-          "key": "cores",
-          "label": "코어 수",
-          "value": "8"
-        },
-        {
-          "key": "threads",
-          "label": "스레드 수",
-          "value": "16"
-        },
-        {
-          "key": "graphics",
-          "label": "내장그래픽",
-          "value": "present"
-        },
-        {
-          "key": "tdp",
-          "label": "기본 TDP",
-          "value": "120 W"
-        },
-        {
-          "key": "boostClock",
-          "label": "최대 부스트 클럭",
-          "value": "최대 5.2 GHz"
-        },
-        {
-          "key": "l3Cache",
-          "label": "L3 캐시",
-          "value": "96 MB"
-        },
-        {
-          "key": "amdBoxedId",
-          "label": "AMD 공식 박스 제품 번호",
-          "value": "100-100001084WOF"
-        },
-        {
-          "key": "amdTrayId",
-          "label": "AMD 공식 트레이 제품 번호",
-          "value": "100-000001084"
-        }
-      ]
-    },
-    {
       "id": "curated-colorful-rtx-5060-ti-gaming-duo-16gb",
       "expectedName": "COLORFUL GeForce RTX 5060 Ti GAMING DUO 16GB",
       "checkedOn": "2026-12-10",
@@ -8834,87 +8712,6 @@
           "label": "고용량 GPU 케이블",
           "value": "공식 출시 자료 표기 최대 600W",
           "source": "https://m.darkflash.co.kr/article/%EB%B3%B4%EB%8F%84%EC%9E%90%EB%A3%8C/2/25863/"
-        }
-      ]
-    },
-    {
-      "id": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb",
-      "expectedName": "Kingston FURY Beast RGB 블랙 DDR5-6000 CL30 32GB(16GB×2) 코잇",
-      "checkedOn": "2026-12-21",
-      "headline": "Kingston FURY Beast RGB · 16GB 두 장과 XMP·EXPO 프로필",
-      "advantage": "KF560C30BBEAK2-32는 16GB 1Rx8 모듈 두 장입니다. Kingston은 FURY 메모리에 제품 수명 기간 제한 보증을 안내합니다.",
-      "caution": "이 키트의 인증 자료에는 SK하이닉스 A 스테핑 시료가 기록돼 있습니다. 실제 출고 IC는 모듈 리비전이나 라벨로 확인하세요. 보증 접수 시 두 모듈과 국내 유통 라벨을 함께 확인하세요.",
-      "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf",
-      "manufacturerPartNumber": "KF560C30BBEAK2-32",
-      "facts": [
-        {
-          "key": "memory",
-          "value": "DDR5",
-          "label": "메모리 규격"
-        },
-        {
-          "key": "capacity",
-          "value": "32",
-          "label": "키트 총용량(GB)"
-        },
-        {
-          "key": "modules",
-          "value": "2",
-          "label": "모듈 수"
-        },
-        {
-          "key": "speed",
-          "value": "6000",
-          "label": "프로필 전송률(MT/s)"
-        },
-        {
-          "key": "latency",
-          "value": "30",
-          "label": "프로필 CAS 지연(CL)"
-        },
-        {
-          "key": "memoryRank",
-          "value": "1Rx8",
-          "label": "모듈 랭크"
-        },
-        {
-          "key": "jedecSpeed",
-          "value": "4800 MT/s",
-          "label": "JEDEC 기본 전송률"
-        },
-        {
-          "key": "profileVoltage",
-          "value": "1.4 V",
-          "label": "6000MT/s 프로필 전압"
-        },
-        {
-          "key": "moduleHeight",
-          "value": "42.23 mm",
-          "label": "방열판 포함 모듈 높이"
-        },
-        {
-          "key": "moduleRevisionReference",
-          "label": "공식 EXPO 인증 시료",
-          "value": "리비전 1 · SK hynix A 스테핑 · 국내 판매 재고의 고정 다이 근거는 없음",
-          "source": "https://media.kingston.com/pdfs/memory/self-certifications/KF560C30BBEAK2-32.pdf"
-        },
-        {
-          "key": "warrantyYears",
-          "label": "제조사 보증",
-          "value": "제품 수명 기간 제한적 평생 보증",
-          "source": "https://www.kingston.com/en/company/warranty"
-        },
-        {
-          "key": "jedecTiming",
-          "label": "JEDEC 기본 타이밍",
-          "value": "DDR5-4800 CL40-39-39 · 1.1V",
-          "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf"
-        },
-        {
-          "key": "moduleDimensions",
-          "label": "제조사 도면 모듈 크기",
-          "value": "133.35 × 42.23 mm · 두께 7.11 ± 0.3 mm",
-          "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf"
         }
       ]
     },
@@ -11940,9 +11737,278 @@
       ]
     },
     {
+      "id": "curated-amd-ryzen-7-9800x3d-multipack",
+      "expectedName": "AMD Ryzen 7 9800X3D 멀티팩 정품",
+      "checkedOn": "2026-12-22",
+      "headline": "Zen 5 8코어 16스레드, 96MB L3 캐시를 갖춘 AM5·DDR5 CPU입니다.",
+      "advantage": "기본 TDP 120W, 제조사 표기 최대 부스트 5.2 GHz입니다.",
+      "caution": "국내 멀티팩의 실제 포장 품번, 유통사 보증과 기본 쿨러 포함 여부를 구매 전에 확인하세요. 메인보드의 지원 BIOS도 대조하세요.",
+      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html",
+      "facts": [
+        {
+          "key": "socket",
+          "label": "CPU 소켓",
+          "value": "AM5"
+        },
+        {
+          "key": "memory",
+          "label": "지원 메모리",
+          "value": "DDR5"
+        },
+        {
+          "key": "cores",
+          "label": "코어 수",
+          "value": "8"
+        },
+        {
+          "key": "threads",
+          "label": "스레드 수",
+          "value": "16"
+        },
+        {
+          "key": "graphics",
+          "label": "내장그래픽",
+          "value": "present"
+        },
+        {
+          "key": "tdp",
+          "label": "기본 TDP",
+          "value": "120 W"
+        },
+        {
+          "key": "boostClock",
+          "label": "최대 부스트 클럭",
+          "value": "최대 5.2 GHz"
+        },
+        {
+          "key": "l3Cache",
+          "label": "L3 캐시",
+          "value": "96 MB"
+        },
+        {
+          "key": "amdBoxedId",
+          "label": "AMD 공식 박스 제품 번호",
+          "value": "100-100001084WOF"
+        },
+        {
+          "key": "amdTrayId",
+          "label": "AMD 공식 트레이 제품 번호",
+          "value": "100-000001084"
+        },
+        {
+          "key": "officialMemorySpeed",
+          "value": "2개 장착 DDR5-5600 · 4개 장착 DDR5-3600",
+          "label": "AMD 공식 메모리 속도",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html"
+        },
+        {
+          "key": "nativePcieLanes",
+          "value": "전체 28개 · 사용 가능 24개 · PCIe 5.0",
+          "label": "CPU PCIe 레인",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html"
+        },
+        {
+          "key": "maxOperatingTemp",
+          "value": "95°C",
+          "label": "최대 동작 온도",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html"
+        },
+        {
+          "key": "maxMemory",
+          "value": "256GB",
+          "label": "공식 최대 메모리",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9800X3d.html"
+        }
+      ]
+    },
+    {
+      "id": "curated-amd-ryzen-7-7800x3d-multipack",
+      "expectedName": "AMD Ryzen 7 7800X3D 멀티팩 정품",
+      "checkedOn": "2026-12-22",
+      "headline": "Zen 4 8코어 16스레드, 96MB L3 캐시를 갖춘 AM5·DDR5 CPU입니다.",
+      "advantage": "기본 TDP 120W, 제조사 표기 최대 부스트 5.0 GHz입니다.",
+      "caution": "국내 멀티팩의 실제 포장 품번, 유통사 보증과 기본 쿨러 포함 여부를 구매 전에 확인하세요. 메인보드의 지원 BIOS도 대조하세요.",
+      "source": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800X3d.html",
+      "facts": [
+        {
+          "key": "socket",
+          "label": "CPU 소켓",
+          "value": "AM5"
+        },
+        {
+          "key": "memory",
+          "label": "지원 메모리",
+          "value": "DDR5"
+        },
+        {
+          "key": "cores",
+          "label": "코어 수",
+          "value": "8"
+        },
+        {
+          "key": "threads",
+          "label": "스레드 수",
+          "value": "16"
+        },
+        {
+          "key": "graphics",
+          "label": "내장그래픽",
+          "value": "present"
+        },
+        {
+          "key": "l3Cache",
+          "label": "L3 캐시",
+          "value": "96 MB"
+        },
+        {
+          "key": "tdp",
+          "label": "기본 TDP",
+          "value": "120 W"
+        },
+        {
+          "key": "boostClock",
+          "label": "최대 부스트 클럭",
+          "value": "최대 5.0 GHz"
+        },
+        {
+          "key": "amdBoxedId",
+          "label": "AMD 공식 박스 제품 번호",
+          "value": "100-100000910WOF"
+        },
+        {
+          "key": "amdTrayId",
+          "label": "AMD 공식 트레이 제품 번호",
+          "value": "100-000000910"
+        },
+        {
+          "key": "officialMemorySpeed",
+          "value": "2개 장착 DDR5-5200 · 4개 장착 DDR5-3600",
+          "label": "AMD 공식 메모리 속도",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800X3d.html"
+        },
+        {
+          "key": "nativePcieLanes",
+          "value": "전체 28개 · 사용 가능 24개 · PCIe 5.0",
+          "label": "CPU PCIe 레인",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800X3d.html"
+        },
+        {
+          "key": "maxOperatingTemp",
+          "value": "89°C",
+          "label": "최대 동작 온도",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800X3d.html"
+        },
+        {
+          "key": "maxMemory",
+          "value": "128GB",
+          "label": "공식 최대 메모리",
+          "source": "https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800X3d.html"
+        }
+      ]
+    },
+    {
+      "id": "reviewed-kingston-fury-beast-rgb-black-6000-cl30-32gb",
+      "expectedName": "Kingston FURY Beast RGB 블랙 DDR5-6000 CL30 32GB(16GB×2) 코잇",
+      "checkedOn": "2026-12-22",
+      "headline": "Kingston FURY Beast RGB · 16GB 두 장과 XMP·EXPO 프로필",
+      "advantage": "KF560C30BBEAK2-32는 16GB 1Rx8 모듈 두 장입니다. Kingston은 FURY 메모리에 제품 수명 기간 제한 보증을 안내합니다.",
+      "caution": "이 키트의 인증 자료에는 SK하이닉스 A 스테핑 시료가 기록돼 있습니다. 실제 출고 IC는 모듈 리비전이나 라벨로 확인하세요. 보증 접수 시 두 모듈과 국내 유통 라벨을 함께 확인하세요.",
+      "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf",
+      "manufacturerPartNumber": "KF560C30BBEAK2-32",
+      "facts": [
+        {
+          "key": "memory",
+          "value": "DDR5",
+          "label": "메모리 규격"
+        },
+        {
+          "key": "capacity",
+          "value": "32",
+          "label": "키트 총용량(GB)"
+        },
+        {
+          "key": "modules",
+          "value": "2",
+          "label": "모듈 수"
+        },
+        {
+          "key": "speed",
+          "value": "6000",
+          "label": "프로필 전송률(MT/s)"
+        },
+        {
+          "key": "latency",
+          "value": "30",
+          "label": "프로필 CAS 지연(CL)"
+        },
+        {
+          "key": "memoryRank",
+          "value": "1Rx8",
+          "label": "모듈 랭크"
+        },
+        {
+          "key": "jedecSpeed",
+          "value": "4800 MT/s",
+          "label": "JEDEC 기본 전송률"
+        },
+        {
+          "key": "profileVoltage",
+          "value": "1.4 V",
+          "label": "6000MT/s 프로필 전압"
+        },
+        {
+          "key": "moduleHeight",
+          "value": "42.23 mm",
+          "label": "방열판 포함 모듈 높이"
+        },
+        {
+          "key": "moduleRevisionReference",
+          "label": "공식 EXPO 인증 시료",
+          "value": "리비전 1 · SK hynix A 스테핑 · 국내 판매 재고의 고정 다이 근거는 없음",
+          "source": "https://media.kingston.com/pdfs/memory/self-certifications/KF560C30BBEAK2-32.pdf"
+        },
+        {
+          "key": "warrantyYears",
+          "label": "제조사 보증",
+          "value": "제품 수명 기간 제한적 평생 보증",
+          "source": "https://www.kingston.com/en/company/warranty"
+        },
+        {
+          "key": "jedecTiming",
+          "label": "JEDEC 기본 타이밍",
+          "value": "DDR5-4800 CL40-39-39 · 1.1V",
+          "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf"
+        },
+        {
+          "key": "moduleDimensions",
+          "label": "제조사 도면 모듈 크기",
+          "value": "133.35 × 42.23 mm · 두께 7.11 ± 0.3 mm",
+          "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf"
+        },
+        {
+          "key": "memoryProfile",
+          "value": "AMD EXPO 1.1 · Intel XMP 3.0",
+          "label": "메모리 프로필",
+          "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf"
+        },
+        {
+          "key": "expoTiming",
+          "value": "DDR5-6000 CL30-36-36 · 1.4V",
+          "label": "EXPO 프로필",
+          "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf"
+        },
+        {
+          "key": "xmpTiming",
+          "value": "DDR5-6000 CL30-36-36 · 1.4V",
+          "label": "XMP 프로필",
+          "source": "https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf"
+        }
+      ]
+    },
+    {
       "id": "reviewed-asus-prime-rx9070xt-oc-16gb-daewon",
       "expectedName": "ASUS PRIME RX 9070 XT OC D6 16GB 대원씨티에스",
-      "checkedOn": "2026-12-21",
+      "checkedOn": "2026-12-22",
       "headline": "RX 9070 XT와 16GB GDDR6를 탑재한 ASUS PRIME OC 모델입니다.",
       "advantage": "HDMI 2.1b 1개와 DisplayPort 2.1a 3개로 최대 4대의 화면을 연결할 수 있습니다.",
       "caution": "카드 길이 312mm, 두께 2.5슬롯과 8핀 전원 3개를 확인하세요. ASUS 권장 파워는 750W이며 시스템 구성에 따라 달라집니다. 국내 보증은 판매처에 확인하세요.",
@@ -12004,6 +12070,18 @@
           "key": "gameClock",
           "label": "게임 클럭 제조사 표기",
           "value": "기본 최대 2460MHz · OC 모드 최대 2480MHz",
+          "source": "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070xt-o16g/techspec/"
+        },
+        {
+          "key": "streamProcessors",
+          "value": "4096개",
+          "label": "스트림 프로세서",
+          "source": "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070xt-o16g/techspec/"
+        },
+        {
+          "key": "slotThickness",
+          "value": "2.5슬롯",
+          "label": "장착 두께",
           "source": "https://www.asus.com/motherboards-components/graphics-cards/prime/prime-rx9070xt-o16g/techspec/"
         }
       ]
