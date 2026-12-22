@@ -2955,7 +2955,7 @@
     {
       "id": "distributor-seorin-1000008203",
       "expectedName": "프렉탈디자인 Pop 2 Vision RGB (화이트)",
-      "checkedOn": "2026-12-05",
+      "checkedOn": "2026-12-22",
       "headline": "전면과 측면에 강화유리를 쓰고 120mm 리버스 RGB 팬 4개를 기본 제공하는 화이트 케이스입니다.",
       "advantage": "앞쪽 오른편과 하단에 팬이 두 개씩 달립니다. 그래픽카드는 최대 412mm, 공랭 쿨러는 최대 172mm까지 들어갑니다.",
       "caution": "기본 팬은 PWM을 지원하지 않습니다. 팬을 바꾸거나 상단 360mm 라디에이터를 달 때 나사 규격과 조립 간섭을 확인하세요.",
@@ -3009,13 +3009,25 @@
           "label": "ATX 파워 최대 길이",
           "value": "190mm",
           "source": "https://assets.fractal-design.com/files/uxzbxy2o/production/8a13731754d395764b440f1eaa4317e7e464a2e9.pdf"
+        },
+        {
+          "key": "meshIntake",
+          "value": "지원",
+          "label": "통풍형 흡기",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228476-pop-2-vision"
+        },
+        {
+          "key": "intakeLayout",
+          "value": "측면 120mm 2개 · 하단 120mm 2개 리버스 흡기",
+          "label": "기본 흡기 팬 배치",
+          "source": "https://support.fractal-design.com/support/solutions/articles/4000228470-pop-2-vision-fan-installation"
         }
       ]
     },
     {
       "id": "distributor-seorin-1000008257",
       "expectedName": "리안리 O11 VISION-M (화이트)",
-      "checkedOn": "2026-12-05",
+      "checkedOn": "2026-12-22",
       "headline": "140mm PWM 팬 1개와 그래픽카드 지지대를 기본 제공하는 화이트 듀얼 챔버 케이스입니다.",
       "advantage": "mATX 보드로도 길이 410mm 그래픽카드와 최대 360mm 상단 라디에이터를 구성할 수 있습니다.",
       "caution": "mATX 보드의 두 번째 슬롯에 4슬롯 그래픽카드를 달면 하단 팬을 장착할 수 없습니다. 후면 커넥터 메인보드와 ATX 메인보드 설치가 필요한지도 확인하세요.",
@@ -3087,6 +3099,18 @@
           "label": "제조사 표기 보증",
           "value": "1년",
           "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "intakeLayout",
+          "value": "보조 챔버 140mm 기본 흡기 팬으로 CPU 쪽에 공기 공급",
+          "label": "기본 흡기 방향",
+          "source": "https://lian-li.com/lian-li-unveils-o11-vision-m/"
+        },
+        {
+          "key": "topPanelVent",
+          "value": "상단 강화유리 메시 개구부로 라디에이터 배기 지원",
+          "label": "상단 통풍",
+          "source": "https://lian-li.com/lian-li-unveils-o11-vision-m/"
         }
       ]
     },
@@ -11324,7 +11348,7 @@
     {
       "id": "distributor-seorin-1000008249",
       "expectedName": "HYTE Y70 Touch infinite 건담 윙 에디션 (케이스)",
-      "checkedOn": "2026-12-21",
+      "checkedOn": "2026-12-22",
       "headline": "윙 건담 제로 색상과 전용 화면 펌웨어가 들어간 듀얼 챔버 미들타워입니다.",
       "advantage": "그래픽카드 길이 422mm와 CPU 공랭 높이 180mm까지 지원합니다. 측면과 상단에 360mm 라디에이터를 달 수 있습니다.",
       "caution": "케이스 폭이 320mm입니다. 그래픽카드 두께는 105mm까지이며, 측면·상단 라디에이터 두께와 팬을 합친 공간을 장착 전에 확인하세요.",
@@ -11402,13 +11426,19 @@
           "label": "화면 연결",
           "value": "USB 2.0 헤더 · SATA 전원 · DisplayPort",
           "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
+        },
+        {
+          "key": "intakeLayout",
+          "value": "하단 120mm 3개 또는 140mm 2개로 GPU에 외부 공기 공급",
+          "label": "하단 흡기 배치",
+          "source": "https://hyte.com/store/gundam-wing-y70tti/cs-hyte-y70tti-gwing"
         }
       ]
     },
     {
       "id": "distributor-seorin-1000008256",
       "expectedName": "리안리 O11 VISION-M (블랙)",
-      "checkedOn": "2026-12-21",
+      "checkedOn": "2026-12-22",
       "headline": "140mm PWM 팬 1개와 그래픽카드 지지대를 기본 제공하는 블랙 듀얼 챔버 케이스입니다.",
       "advantage": "mATX 보드로도 길이 410mm 그래픽카드와 최대 360mm 상단 라디에이터를 구성할 수 있습니다.",
       "caution": "mATX 보드의 두 번째 슬롯에 4슬롯 그래픽카드를 달면 하단 팬을 장착할 수 없습니다. 후면 커넥터 메인보드와 ATX 메인보드 설치가 필요한지도 확인하세요.",
@@ -11492,6 +11522,12 @@
           "label": "화면 옵션",
           "value": "일반형은 9.2인치 LCD 별매 · Digital 별도 모델",
           "source": "https://lian-li.com/product/o11-vision-m/"
+        },
+        {
+          "key": "intakeLayout",
+          "value": "보조 챔버 140mm 기본 흡기 팬으로 CPU 쪽에 공기 공급",
+          "label": "기본 흡기 방향",
+          "source": "https://lian-li.com/lian-li-unveils-o11-vision-m/"
         }
       ]
     },
