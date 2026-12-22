@@ -6703,11 +6703,11 @@
     {
       "id": "distributor-seorin-1000009043",
       "expectedName": "리안리 EDGE 1200W 80PLUS플래티넘 V2 (화이트)",
-      "checkedOn": "2026-12-09",
+      "checkedOn": "2026-12-22",
       "headline": "리안리 EDGE Platinum V2 1200W 화이트. 듀얼 챔버 케이스의 배선을 고려한 ㄱ자 단자 배치의 ATX 3.1 파워입니다.",
       "advantage": "듀얼 챔버에서 ㄱ자 단자에 접근하기 쉽고, 동봉된 EDGE Hub V2로 케이스 팬·USB 배선을 모을 수 있어요.",
       "caution": "길이 182mm에 ㄱ자 단자 앞 케이블 공간까지 필요합니다. 케이스 장착 방향과 국내 유통 제품의 보증 조건을 확인하세요.",
-      "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/",
+      "source": "https://lian-li.com/product/edge-platinum-v2/",
       "facts": [
         {
           "key": "psuModelCode",
@@ -6762,17 +6762,41 @@
           "label": "제조사 표기 보증 기간",
           "value": "10년",
           "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "rail12v",
+          "label": "제조사 +12V 합산 출력",
+          "value": "1,200 W",
+          "source": "https://lian-li.com/product/edge-platinum-v2/"
+        },
+        {
+          "key": "protectionCircuits",
+          "label": "보호 회로",
+          "value": "OCP·OVP·OTP·OPP·SCP·UVP·SIP·NLP",
+          "source": "https://lian-li.com/product/edge-platinum-v2/"
+        },
+        {
+          "key": "psuFanSpeed",
+          "label": "제조사 팬 최대 회전수",
+          "value": "2,400 RPM",
+          "source": "https://lian-li.com/product/edge-platinum-v2/"
+        },
+        {
+          "key": "capacitors",
+          "label": "제조사 캐패시터 표기",
+          "value": "일본산 Rubycon·Nichicon·Nippon Chemi-Con",
+          "source": "https://lian-li.com/product/edge-platinum-v2/"
         }
       ]
     },
     {
       "id": "distributor-seorin-1000009045",
       "expectedName": "리안리 EDGE 1000W 80PLUS플래티넘 V2 (화이트)",
-      "checkedOn": "2026-12-09",
+      "checkedOn": "2026-12-22",
       "headline": "리안리 EDGE Platinum V2 1000W 화이트. 듀얼 챔버 케이스의 배선을 고려한 ㄱ자 단자 배치의 ATX 3.1 파워입니다.",
       "advantage": "듀얼 챔버에서 ㄱ자 단자에 접근하기 쉽고, 동봉된 EDGE Hub V2로 케이스 팬·USB 배선을 모을 수 있어요.",
       "caution": "길이 182mm에 ㄱ자 단자 앞 케이블 공간까지 필요합니다. 케이스 장착 방향과 국내 유통 제품의 보증 조건을 확인하세요.",
-      "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/",
+      "source": "https://lian-li.com/product/edge-platinum-v2/",
       "facts": [
         {
           "key": "psuModelCode",
@@ -6827,6 +6851,30 @@
           "label": "제조사 표기 보증 기간",
           "value": "10년",
           "source": "https://lian-li.com/lian-li-announces-edge-platinum-v2-edge-gold-v2-and-gpu-cable-thermal-monitoring-via-edge-hub-adv/"
+        },
+        {
+          "key": "rail12v",
+          "label": "제조사 +12V 합산 출력",
+          "value": "996 W",
+          "source": "https://lian-li.com/product/edge-platinum-v2/"
+        },
+        {
+          "key": "protectionCircuits",
+          "label": "보호 회로",
+          "value": "OCP·OVP·OTP·OPP·SCP·UVP·SIP·NLP",
+          "source": "https://lian-li.com/product/edge-platinum-v2/"
+        },
+        {
+          "key": "psuFanSpeed",
+          "label": "제조사 팬 최대 회전수",
+          "value": "2,000 RPM",
+          "source": "https://lian-li.com/product/edge-platinum-v2/"
+        },
+        {
+          "key": "capacitors",
+          "label": "제조사 캐패시터 표기",
+          "value": "일본산 Rubycon·Nichicon·Nippon Chemi-Con",
+          "source": "https://lian-li.com/product/edge-platinum-v2/"
         }
       ]
     },
