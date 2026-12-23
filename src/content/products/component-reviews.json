@@ -769,5 +769,17 @@
       "observedAt": "2026-12-23T00:22:07.619Z",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "distributor-seorin-1000009067",
+    "expectedName": "포뮬라 브이라인 Air Power G10 (블랙 티타늄실버)",
+    "summary": "Tom’s Hardware의 블랙 티타늄실버 기본 구성 시험에서 소음 42dBA로 맞춘 CPU 평균은 90°C, GPU 평균은 80°C였습니다. 시험 환경의 비교군에서는 평균 수준으로 평가했습니다. 기본 팬 최대 속도에서 1m 거리 소음은 50dBA였고, 전면 팬 각도 조절에 따른 냉각 차이는 작았습니다. 하단 팬을 추가하면 결과가 달라질 수 있습니다.",
+    "thermalCriterionMet": true,
+    "source": {
+      "label": "Tom’s Hardware Air Power G10 티타늄실버 냉각·소음 시험",
+      "url": "https://www.tomshardware.com/pc-components/pc-cases/formula-v-line-air-power-g10-case-review",
+      "observedAt": "2026-12-23T08:20:58.596Z",
+      "kind": "independent-review"
+    }
   }
 ]
