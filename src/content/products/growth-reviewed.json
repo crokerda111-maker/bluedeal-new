@@ -4774,7 +4774,7 @@
     {
       "id": "distributor-seorin-1000009062",
       "expectedName": "포뮬라 브이라인 Crystal Z4M PLUS (블랙)",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-23",
       "headline": "측면·후면·하단에 120mm ARGB 팬 6개가 기본인 블랙 microATX 케이스입니다.",
       "advantage": "GPU 최대 415mm와 상단 360mm 라디에이터를 지원합니다. 하단 팬은 케이스 아래쪽 타공부로 공기를 끌어옵니다.",
       "caution": "microATX·Mini-ITX 보드용입니다. 공랭 쿨러의 높이는 160mm 이내여야 하며, 라디에이터와 팬을 함께 달 때는 메인보드 방열판과의 간격을 확인하세요.",
@@ -4839,13 +4839,19 @@
           "key": "ean",
           "label": "제조사 표기 EAN",
           "value": "4711401669135"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "흡기 구조",
+          "source": "https://www.formulav-line.com/production/crystal-z4m-z4m-plus/"
         }
       ]
     },
     {
       "id": "distributor-seorin-1000009063",
       "expectedName": "포뮬라 브이라인 Crystal Z3 PLUS (화이트)",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-23",
       "headline": "PA2 120mm ARGB PWM 팬 3개와 탈착식 하단 브래킷을 갖춘 화이트 ATX 케이스입니다.",
       "advantage": "그래픽카드는 최대 425mm, 공랭 쿨러는 최대 180mm까지 장착할 수 있습니다. 하단 팬 브래킷과 먼지 필터를 분리할 수 있어 청소하기 편합니다.",
       "caution": "제조사 표의 파워 장착 한도는 케이블을 포함해 140mm입니다. 커넥터가 길거나 케이블이 뻣뻣한 파워를 쓰면 실제 공간을 확인하세요.",
@@ -4915,13 +4921,19 @@
           "key": "ean",
           "label": "제조사 표기 EAN",
           "value": "4711739820017"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "흡기 구조",
+          "source": "https://www.formulav-line.com/production/crystal-z3/"
         }
       ]
     },
     {
       "id": "distributor-seorin-1000009064",
       "expectedName": "포뮬라 브이라인 Crystal Z3 PLUS (블랙 로즈골드)",
-      "checkedOn": "2026-12-07",
+      "checkedOn": "2026-12-23",
       "headline": "PA2 120mm ARGB PWM 팬 3개와 탈착식 하단 브래킷을 갖춘 블랙 로즈골드 ATX 케이스입니다.",
       "advantage": "그래픽카드는 최대 425mm, 공랭 쿨러는 최대 180mm까지 장착할 수 있습니다. 하단 팬 브래킷과 먼지 필터를 분리할 수 있어 청소하기 편합니다.",
       "caution": "제조사 표의 파워 장착 한도는 케이블을 포함해 140mm입니다. 커넥터가 길거나 케이블이 뻣뻣한 파워를 쓰면 실제 공간을 확인하세요.",
@@ -4991,6 +5003,12 @@
           "key": "ean",
           "label": "제조사 표기 EAN",
           "value": "4711739820024"
+        },
+        {
+          "key": "meshIntake",
+          "value": "있음",
+          "label": "흡기 구조",
+          "source": "https://www.formulav-line.com/production/crystal-z3/"
         }
       ]
     },
