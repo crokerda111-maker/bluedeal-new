@@ -758,5 +758,16 @@
       "observedAt": "2026-12-22T17:26:00+09:00",
       "kind": "independent-review"
     }
+  },
+  {
+    "id": "distributor-seorin-1000008773",
+    "expectedName": "리안리 O11 VISION COMPACT 5FAN (화이트)",
+    "summary": "퀘이사존의 국내 5FAN 화이트 검토에서는 상단 유리로 3면을 보여주거나 메시로 바꿔 상단 라디에이터를 달 수 있습니다. 측면 라디에이터 호스 정리와 팬 브래킷 방향 변경이 편리합니다. 그래픽카드 보조전원 케이블이 하단 팬과 닿지 않도록 배선 공간을 살펴보세요. 이 자료로 동일 팬 구성의 온도·소음 점수를 확정할 수는 없습니다.",
+    "source": {
+      "label": "퀘이사존 O11 VISION COMPACT 5FAN 화이트 리뷰",
+      "url": "https://quasarzone.com/bbs/qc_qsz/views/2179058",
+      "observedAt": "2026-12-23T00:22:07.619Z",
+      "kind": "independent-review"
+    }
   }
 ]
