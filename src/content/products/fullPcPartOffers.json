@@ -3534,5 +3534,49 @@
       "cardPrice": 75730,
       "cardNote": "대상 삼성·롯데 카드 할인 표시가입니다. 최종 결제 조건을 확인하세요."
     }
+  },
+  {
+    "slot": "cpu",
+    "model": "AMD Ryzen 7 7800X3D (멀티팩 정품 표기)",
+    "quantity": 1,
+    "price": 326000,
+    "shipping": 2500,
+    "checkedAt": "2026-12-24T09:02:05+09:00",
+    "availabilityCheckedAt": "2026-12-24T09:02:05+09:00",
+    "availability": "in-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1013843"
+  },
+  {
+    "slot": "board",
+    "model": "ASUS B850M MAX GAMING WIFI",
+    "quantity": 1,
+    "price": 179500,
+    "shipping": 2500,
+    "checkedAt": "2026-12-24T09:02:08+09:00",
+    "availabilityCheckedAt": "2026-12-24T09:02:08+09:00",
+    "availability": "in-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1309696"
+  },
+  {
+    "slot": "gpu",
+    "model": "ASUS PRIME GeForce RTX 5070 OC D7 12GB",
+    "quantity": 1,
+    "price": 1517000,
+    "shipping": 0,
+    "checkedAt": "2026-12-24T09:02:11+09:00",
+    "availabilityCheckedAt": "2026-12-24T09:02:11+09:00",
+    "availability": "in-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1219651"
+  },
+  {
+    "slot": "case",
+    "model": "잘만 N30 백사십 PLUS 블랙",
+    "quantity": 1,
+    "price": 45310,
+    "shipping": 2500,
+    "checkedAt": "2026-12-24T09:02:14+09:00",
+    "availabilityCheckedAt": "2026-12-24T09:02:14+09:00",
+    "availability": "in-stock",
+    "source": "https://www.compuzone.co.kr/product/product_detail.htm?ProductNo=1274096"
   }
 ]
