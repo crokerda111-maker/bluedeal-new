@@ -74208,7 +74208,7 @@
       "description": "국내 유통사 공식 판매 상세에서 모델·판매 구성과 조건을 확인한 항목입니다. 사양·보증·후기와 품질 평가는 출처별로 구분합니다.",
       "lifecycle": "unknown",
       "domesticState": "listing-observed",
-      "manufacturerPartNumber": null,
+      "manufacturerPartNumber": "EG1350P",
       "listObservedAt": null,
       "strengths": [],
       "issues": [],
