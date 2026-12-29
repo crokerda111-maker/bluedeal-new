@@ -141,6 +141,11 @@ def news_review(state, now):
                 checked[name] = 'robots 제한'
                 continue
             headers = {'Accept': 'application/rss+xml, application/atom+xml, text/xml'}
+            # A 304 response cannot restore a missing body. Discard orphaned
+            # validators from old empty caches before the scheduled request.
+            if not isinstance(old, dict) or not isinstance(old.get('items'), list) or not old['items']:
+                cache.pop(name, None)
+                old = {}
             for request_header, cache_key in [('If-None-Match', 'etag'), ('If-Modified-Since', 'modified')]:
                 if previous := old.get(cache_key):
                     headers[request_header] = previous
@@ -160,7 +165,13 @@ def news_review(state, now):
                 raise ValueError('FEED_STATUS')
             checked[name] = '변경 없음' if code == 304 else '수집됨'
         except (OSError, ValueError, HTTPException, XML.ParseError) as error:
-            checked[name] = f'HTTP {error.code}' if isinstance(error, HTTPError) else type(error).__name__
+            if isinstance(error, HTTPError):
+                checked[name] = f'HTTP {error.code}'
+            elif isinstance(error, ValueError) and str(error) in {
+                    'UNSUPPORTED_FEED_DECLARATION', 'FEED_CACHE_MISSING', 'FEED_STATUS', 'RESPONSE_LIMIT'}:
+                checked[name] = str(error)
+            else:
+                checked[name] = type(error).__name__
     merged = {}
     for name, status in checked.items():
         if status not in FEED_OK:

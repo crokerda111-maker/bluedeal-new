@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import unittest
+from ops.tests.reviewed_offer_checks import checked_cohort
 
 from ops.catalog.apply_reviewed_gpus import validate_offers
 from ops.collector.build_prices import parse_now, availability_fields
@@ -45,9 +46,16 @@ class ReviewedGpus(unittest.TestCase):
 
     def test_three_sold_out_prices_keep_their_original_amounts_timestamps_and_links(self):
         review=read('ops/catalog/gpu-review-2026-11-21.json')
-        prices={p['id']:p for p in read('src/content/prices/gpu.json')['items']}
+        original,_=checked_cohort(self,'gpu',read('src/content/prices/gpu.json')['items'],
+                                  {'gpu-gmarket-4764270433','gpu-11st-9582251057'})
+        prices={p['id']:p for p in original}
         self.assertEqual(len(prices),31)
-        self.assertEqual(sum(p['availability']=='out-of-stock' for p in prices.values()),3)
+        historical={row['id'] for row in review['retainedHistory']}
+        self.assertEqual(len(historical),3)
+        later='pny-rtx-5050-dual-fan-8gb'
+        self.assertEqual({k for k,p in prices.items() if p['availability']=='out-of-stock'},historical|{later})
+        self.assertEqual(prices[later]['availabilityCheckedAt'],'2026-11-24T09:02:47.298Z')
+        self.assertEqual(prices[later]['checkedAt'],'2026-11-21T06:59:19.405000Z')
         for old in review['retainedHistory']:
             item=prices[old['id']]
             for field in ['price','checkedAt','goCode']:self.assertEqual(item[field],old[field])
@@ -59,8 +67,11 @@ class ReviewedGpus(unittest.TestCase):
         models=read('src/content/products/reviewed-gpus.json');prices=read('src/content/prices/gpu.json')['items']
         listings=[p['id'] for m in models for p in m['listings']]
         self.assertEqual(len(set(listings)),len(listings))
-        self.assertEqual(set(listings),{p['id'] for p in prices})
-        self.assertEqual(sum(p['availability']!='out-of-stock' and p.get('condition')!='refurbished' for p in prices),26)
+        original,_=checked_cohort(self,'gpu',prices,{'gpu-gmarket-4764270433','gpu-11st-9582251057'})
+        self.assertEqual(set(listings),{p['id'] for p in original})
+        retained={p['id'] for p in read('ops/catalog/gpu-review-2026-11-21.json')['retainedHistory']}
+        self.assertEqual(sum(p['id'] not in retained and p.get('condition')!='refurbished' for p in original),26)
+        self.assertEqual(sum(p['availability']!='out-of-stock' and p.get('condition')!='refurbished' for p in original),25)
         self.assertTrue(all(p.get('capacityGB') in [8,12,16,32] for p in prices if p.get('condition')!='refurbished'))
         refurb=[p for p in prices if p.get('condition')=='refurbished']
         self.assertEqual(len(refurb),2)

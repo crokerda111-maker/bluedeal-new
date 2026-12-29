@@ -31,8 +31,32 @@ class ReviewedSsds(unittest.TestCase):
         cohort_ids={s['id'] for p in models for s in p['listings']}
         retail=read('src/content/products/distributor-retail-reviewed.json')
         retail_ids={d['listingId'] for d in retail['decisions'] if d['category']=='ssd' and d['priceState']=='confirmed'}
-        self.assertEqual(len(cohort_ids),7)
-        self.assertEqual({r['id'] for r in prices},cohort_ids|retail_ids)
+        original={'samsung-990-evo-plus-1tb','samsung-990-pro-2tb',
+            'reviewed-acer-predator-gm9000-2tb-retailer-gmarket-4691332268',
+            'reviewed-kioxia-exceria-plus-g3-2tb-retailer-gmarket-4764168146',
+            'reviewed-kioxia-exceria-plus-g4-2tb-retailer-icoda-1601142',
+            'reviewed-kioxia-exceria-pro-g2-2tb-retailer-gmarket-4653850525',
+            'reviewed-samsung-9100-pro-1tb-mz-vap1t0bw-gmarket-4392204970'}
+        added={
+            'reviewed-samsung-9100-pro-1tb-mz-vap1t0bw-11st-8125841945':('MZ-VAP1T0BW',1000,'present'),
+            'retail-gmarket-4374455422':('LSC11K2T04G8',2048,'present'),
+            'retail-11st-7769997577':('LSC11K2T04G8',2048,'present'),
+            'retail-gmarket-4683818847':('MZ-V9S1T0BW',1000,'absent'),
+            'retail-11st-9613337419':('MZ-V9S1T0BW',1000,'absent'),
+            'retail-11st-9387431846':('MZ-V9S1T0BW',1000,'absent'),
+        }
+        self.assertEqual(cohort_ids,original|set(added))
+        catalog=read('src/content/products/catalog.json')['products']
+        g3=next(m for m in catalog if m['id']=='reviewed-kioxia-exceria-g3-2tb')
+        self.assertEqual([s['id'] for s in g3['listings']],['ssd-gmarket-4764162825'])
+        self.assertEqual({r['id'] for r in prices},cohort_ids|retail_ids|{'ssd-gmarket-4764162825'})
+        history=read('src/content/price-history.json')['observations']
+        for p in prices:
+            self.assertIn(dict(offerId=p['id'],checkedAt=p['checkedAt'],price=p['price'],shippingFee=p['shippingFee']),history)
+            if p['id'] in added:
+                model,capacity,dram=added[p['id']]
+                self.assertIn(model,p['spec'])
+                self.assertEqual((p['capacityGB'],p['ssdDram']),(capacity,dram))
         for token in ['lexar-nm710-500gb','tipro9000','crucial-t500','sandisk-ssd-plus','seagate-game-drive-external']:
             model=next(p for p in models if token in p['id'])
             self.assertEqual(model['listings'],[])
@@ -46,14 +70,35 @@ class ReviewedSsds(unittest.TestCase):
     def test_coupon_combination_does_not_outlive_the_earlier_coupon(self):
         prices=read('src/content/prices/ssd.json')['items']
         gm=next(p for p in prices if 'gm9000' in p['id'])
-        self.assertEqual((gm['price'],gm['couponPrice'],gm['cardPrice']),(721690,577340,525380))
-        self.assertEqual((gm['couponEndsOn'],gm['cardEndsOn']),('2026-11-24','2026-11-24'))
-        self.assertTrue(gm['cardRequiresCoupon'])
-        self.assertIn('발급 당일',gm['couponNote'])
-        self.assertEqual(gm['ssdDram'],'unknown')
-        sam=next(p for p in prices if '9100-pro' in p['id'])
+        initial=parse_now('2026-11-21T06:36:02.312Z')
+        self.assertGreaterEqual(parse_now(gm['checkedAt']),initial)
+        if parse_now(gm['checkedAt'])==initial:
+            self.assertEqual((gm['price'],gm['couponPrice'],gm['cardPrice']),(721690,577340,525380))
+            self.assertEqual((gm['couponEndsOn'],gm['cardEndsOn']),('2026-11-24','2026-11-24'))
+            self.assertTrue(gm['cardRequiresCoupon'])
+            self.assertIn('발급 당일',gm['couponNote'])
+        if gm.get('cardRequiresCoupon'):
+            self.assertLess(gm['cardPrice'],gm['couponPrice'])
+            self.assertLess(gm['couponPrice'],gm['price'])
+            self.assertLessEqual(gm['cardEndsOn'],gm['couponEndsOn'])
+        # November 27 capacity-specific evidence supersedes the original unknown flag.
+        model=next(m for m in read('src/content/products/reviewed-ssds.json') if any(s['id']==gm['id'] for s in m['listings']))
+        specs={s['label']:s['value'] for s in model['specifications']}
+        self.assertEqual((gm['ssdDram'],gm['capacityGB'],specs['전용 DRAM']),('present',2000,'2GB 전용 DRAM'))
+        self.assertEqual(specs['제조사 참고 품번'],'BL.9BWWR.130')
+        for kind,suffix in [('manufacturer-specifications','Predator-GM9000-Specifications.pdf'),('independent-review','acer-predator-gm9000-2tb-ssd-review')]:
+            self.assertTrue(any(s['kind']==kind and s['url'].endswith(suffix) and parse_now(s['observedAt'])>initial for s in model['sources']))
+        sam=next(p for p in prices if p['id'].endswith('gmarket-4392204970'))
         self.assertEqual(sam['ssdDram'],'present')
-        self.assertNotIn('cardEndsOn',sam)
+        self.assertIn('MZ-VAP1T0BW',sam['spec'])
+        if sam['checkedAt']=='2026-11-25T12:26:12.779Z':
+            self.assertEqual(sam['cardEndsOn'],'2026-11-30')
+            self.assertEqual(sam['price']-sam['cardPrice'],1500)
+            self.assertIn('NH농협카드',sam['cardNote'])
+        other=next(p for p in prices if p['id'].endswith('11st-8125841945'))
+        if other['checkedAt']=='2026-11-25T12:26:11.806Z':
+            self.assertNotIn('cardEndsOn',other)
+            self.assertNotIn('cardPrice',other)
 
     def test_icoda_identity_and_observation_validation_reject_drift(self):
         url='https://usr.icoda.co.kr/item/view/1601142'

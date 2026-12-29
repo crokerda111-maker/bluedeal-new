@@ -2,6 +2,7 @@
 import json
 from pathlib import Path
 import unittest
+from ops.tests.reviewed_offer_checks import checked_cohort
 
 from ops.catalog.apply_reviewed_cpus import validate_offers
 from ops.catalog.store import merchant_identity
@@ -31,7 +32,8 @@ class ReviewedCpus(unittest.TestCase):
         prices = json.loads((ROOT / 'src/content/prices/cpu.json').read_text(encoding='utf-8'))['items']
         self.assertEqual(len({p['id'] for p in models}), len(models))
         listings = [s['id'] for p in models for s in p['listings']]
-        self.assertEqual(set(listings), {p['id'] for p in prices})
+        original,_=checked_cohort(self,'cpu',prices,{'cpu-gmarket-4021269208'})
+        self.assertEqual(set(listings), {p['id'] for p in original})
         self.assertEqual(len(listings), len(set(listings)))
         k = next(p for p in models if p['id'].endswith('14600k-bulk-cynex'))
         kf = next(p for p in models if p['id'].endswith('14600kf-bulk-cynex'))

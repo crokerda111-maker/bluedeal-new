@@ -45,7 +45,12 @@ class ReviewedRam(unittest.TestCase):
         rgb=next(m for m in models if m['manufacturerPartNumber']=='KF560C30BBEAK2-32')
         self.assertIn('4800',str(rgb['specifications']))
         self.assertIn('6000',str(rgb['specifications']))
-        self.assertTrue(any(s['kind']=='manufacturer-datasheet' for s in rgb['sources']))
+        # Same model-specific PDF as the original manufacturer-datasheet observation.
+        pdf='https://www.kingston.com/datasheets/KF560C30BBEAK2-32.pdf'
+        sources=[s for s in rgb['sources'] if s['url']==pdf]
+        self.assertEqual(len(sources),1)
+        self.assertEqual(sources[0]['kind'],'manufacturer-specifications')
+        self.assertIn('데이터시트',sources[0]['label'])
 
     def test_ended_promotions_and_conditional_prices(self):
         models=read('src/content/products/reviewed-ram.json')

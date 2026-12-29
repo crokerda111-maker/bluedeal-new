@@ -102,6 +102,29 @@ class CollectionTest(unittest.TestCase):
             self.assertEqual(transport.call_count, 2)
             transport.return_value.get.assert_not_called()
 
+    def test_orphaned_validators_are_not_sent_and_a_fresh_body_can_be_reused(self):
+        feeds = {'News': ('https://open.test/rss', {'open.test'})}
+        state = {'feeds': {'News': {'items': [], 'etag': 'old', 'modified': 'old'}}}
+        xml = b'<rss><item><title>New GPU driver</title><link>https://open.test/release</link>' \
+              b'<pubDate>2026-12-25T10:00:00+09:00</pubDate></item></rss>'
+        with patch.object(inbox, 'RSS', feeds), patch.object(inbox, 'feed_allowed', return_value=True), \
+                patch.object(inbox, 'request', side_effect=[(200, {'ETag': 'new'}, xml), (304, {}, b'')]) as fetch:
+            first, _ = inbox.news_review(state, NOW)
+            cached, _ = inbox.news_review(state, NOW)
+        initial = fetch.call_args_list[0].args[1]
+        self.assertNotIn('If-None-Match', initial)
+        self.assertNotIn('If-Modified-Since', initial)
+        self.assertEqual(fetch.call_args_list[1].args[1]['If-None-Match'], 'new')
+        self.assertEqual(len(first), 1)
+        self.assertEqual(first, cached)
+
+    def test_cache_miss_and_unknown_errors_report_only_safe_reasons(self):
+        feeds = {'News': ('https://open.test/rss', {'open.test'})}
+        with patch.object(inbox, 'RSS', feeds), patch.object(inbox, 'feed_allowed', return_value=True), \
+                patch.object(inbox, 'request', side_effect=[(304, {}, b''), ValueError('test-only-nonpublic')]):
+            self.assertEqual(inbox.news_review({}, NOW), ([], {'News': 'FEED_CACHE_MISSING'}))
+            self.assertEqual(inbox.news_review({}, NOW), ([], {'News': 'ValueError'}))
+
     def test_blocked_feed_does_not_submit_cache_or_silence_other_sources(self):
         feeds = {'Blocked': ('https://blocked.test/rss', {'blocked.test'}),
                  'Open': ('https://open.test/rss', {'open.test'})}

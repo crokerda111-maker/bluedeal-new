@@ -1,6 +1,7 @@
 """Official model columns never become inferred retailer prices or package units."""
 import json,unittest
 from pathlib import Path
+from ops.tests.reviewed_offer_checks import checked_cohort
 R=Path(__file__).resolve().parents[2]
 read=lambda p:json.loads((R/p).read_text(encoding='utf-8'))
 
@@ -25,8 +26,20 @@ class ReviewedHdds(unittest.TestCase):
         self.assertEqual(posts['2002185']['modelIds'],[])
         self.assertEqual(posts['1969676']['modelIds'],[])
         self.assertTrue(all(not p['verifiedListingIds'] for p in posts.values()))
-        self.assertEqual(read('src/content/prices/hdd.json')['items'],[])
+        items=read('src/content/prices/hdd.json')['items']
+        original,_=checked_cohort(self,'hdd',items,{'hdd-gmarket-4719836689','hdd-gmarket-2293235238'})
+        self.assertEqual(original,[])
+        self.assertEqual({p['name'] for p in items},{'WD Blue WD40EZZX 4TB','WD Blue WD80EAAZ 8TB'})
         self.assertEqual(sum(p['merchantChecks'][0]['status']=='previous-access-restriction-not-retried' for p in posts.values()),3)
+
+    def test_additional_drives_cannot_exchange_seller_urls_or_hide_missing_evidence(self):
+        items=read('src/content/prices/hdd.json')['items']
+        expected={'hdd-gmarket-4719836689','hdd-gmarket-2293235238'}
+        first,second=items
+        for changed in [[first],[first,first],[dict(first,seller='wrong'),second],
+                        [dict(first,goCode=second['goCode']),second]]:
+            with self.assertRaises(AssertionError):
+                checked_cohort(self,'hdd',changed,expected)
 
     def test_displayed_bom_rows_have_distinct_labels_and_ram_followup_is_linked(self):
         mixed=read('src/content/products/reviewed-mixed.json')

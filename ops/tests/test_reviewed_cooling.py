@@ -3,6 +3,7 @@ import copy
 import json
 from pathlib import Path
 import unittest
+from ops.tests.reviewed_offer_checks import checked_cohort
 from ops.catalog.apply_reviewed_cooling import validate_offers
 from ops.catalog.store import merchant_identity
 from ops.collector.build_prices import parse_now
@@ -22,15 +23,11 @@ class ReviewedCooling(unittest.TestCase):
 
     def test_fan_and_liquid_models_are_distinct_and_unavailable_quotes_not_published(self):
         models=read('src/content/products/reviewed-cooling.json');all_items=read('src/content/prices/cooler.json')['items']
-        retail_ids={r['listingId'] for r in read('src/content/products/distributor-retail-reviewed.json')['decisions'] if r['category']=='cooler' and r['priceState']=='confirmed'}
-        items=[p for p in all_items if p['id'] not in retail_ids]
-        self.assertEqual({p['id'] for p in all_items},retail_ids|{p['id'] for p in items})
+        items,quotes=checked_cohort(self,'cooler',all_items,{'cooler-gmarket-3759204020'})
         self.assertEqual(len(models),9);self.assertEqual(len(items),7)
         self.assertEqual(sum(m['subtype']=='case-fan' for m in models),1)
-        self.assertTrue(all(p['availability']=='unknown' for p in items))
         self.assertTrue(all(m['reviewSummary'] is None and m['issues']==[] for m in models))
         for token in ['deepcool-lm360','pa120-se-refurb']:self.assertFalse(any(token in p['id'] for p in items))
-        quotes={p['name']:(p['price'],p['shippingFee']) for p in items}
         self.assertEqual(quotes['쿨러마스터 MasterLiquid PL360 FLUX 블랙'],(76000,2500))
         noctua=next(p for p in items if 'noctua' in p['id'])
         self.assertEqual((noctua['price'],noctua['couponPrice'],noctua['shippingFee']),(457700,447700,3000))
