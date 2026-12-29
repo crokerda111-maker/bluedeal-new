@@ -839,63 +839,120 @@ try {
     } finally { kv.controls.unavailable = false; }
   });
 
-  await check('home is independent of board storage and feed distinguishes outages from empty boards', async () => {
+  await check('home renders boards on the server and offers a retry instead of reporting an empty site during an outage', async () => {
     kv.controls.unavailable = true;
     try {
       const before = kv.requests.length;
       const response = await fetch(app.base);
       assert.equal(response.status, 200);
       const html = await response.text();
-      assert.match(html, /핫딜을 불러오는 중입니다/);
-      assert.match(html, /id="home-title"/);
-      assert.match(html, /구성과 총비용을/);
-      assert.match(html, /<a[^>]+href="\/prices\/fullpc"/);
-      assert.match(html, /완본체 조합·예산 비교/);
-      const boardReads = kv.requests.slice(before).flatMap(entry => entry.commands).filter(([command, key]) => command === 'ZREVRANGE' && String(key).startsWith('bd:board:'));
-      assert.deepEqual(boardReads, [], 'the initial home document must not query boards');
+      const $ = load(html);
+      const board = $('section[aria-labelledby="home-title"]');
+      assert.equal(board.find('h1#home-title').text(), '커뮤니티');
+      assert.equal(board.find('button[aria-label="새 글 불러오기"]').length, 1);
+      assert.match(board.find('[role="status"] button').text(), /다시 시도/);
+      assert.match($('aside').text(), /핫딜을 불러오지 못/);
+      assert.doesNotMatch(html, /PRIVATE_BACKEND_DIAGNOSTIC|현재 확인된 핫딜이 없어요/);
+      assert.ok(board.find('a[href="/community/free/write"]').length);
+      assert.ok(board.find('a[href="/community/hardware/write?type=question"]').length);
+      assert.ok($('nav[aria-label="게시판 바로가기"] a[href="/community/free"]').length);
+      assert.ok($('form[role="search"][action="/community/search"] input[name="q"]').length);
+      assert.ok($('a[href="/prices/fullpc"]').length, 'PC comparison remains reachable');
+      const keys = kv.requests.slice(before).flatMap(entry => entry.commands)
+        .filter(([command]) => command === 'ZREVRANGE').map(([, key]) => key);
+      for (const key of ['free', 'hardware', 'it', 'hotdeal']) assert.ok(keys.includes('bd:board:' + key + ':posts'));
+      assert.equal(keys.includes('bd:board:inquiry:posts'), false);
       const feed = await api('GET', '/api/home-feed');
       assert.equal(feed.status, 200);
       assert.equal(feed.data.deals, null);
+      assert.deepEqual(feed.data.posts, []);
       assert.ok(feed.data.failedCount > 0);
       assert.match(feed.headers.get('cache-control'), /no-store/);
     } finally { kv.controls.unavailable = false; }
     const feed = await api('GET', '/api/home-feed');
     assert.deepEqual(feed.data.deals, []);
     assert.equal(feed.data.failedCount, 0);
+    const $ = load(await (await fetch(app.base)).text());
+    assert.match($('aside').text(), /현재 확인된 핫딜이 없어요/);
+    assert.equal($('section[aria-labelledby="home-title"] [role="status"] button').length, 0);
   });
 
-  await check('home feed returns compact public summaries and retains healthy boards during a partial outage', async () => {
+  await check('home, community and search include only eligible public summaries and recover from a partial outage', async () => {
     const now = Date.now();
     const deal = {
       option: 'Test model', conditions: '공개가', price: 48000, shipping: 0,
       checkedAt: new Date(now - 60_000).toISOString(), validUntil: new Date(now + 120_000).toISOString(),
     };
+    const qualified = { ...deal, priceEvidence: { low: 47000, count: 3, basis: 'history' } };
     const fixtures = [
-      { id: 'home-feed-public-deal', boardKey: 'hotdeal', title: 'Public deal fixture', content: 'Public preview. '.repeat(50), extra: { store: 'Test store' }, hotdeal: { ...deal, priceEvidence: { low: 47000, count: 3, basis: 'history' } } },
+      { id: 'home-feed-public-deal', boardKey: 'hotdeal', title: 'Public deal fixture', content: 'Public preview. '.repeat(50), extra: { store: 'Test store' }, hotdeal: qualified },
       { id: 'home-feed-old-deal', boardKey: 'hotdeal', title: 'UNVERIFIED_DEAL_FIXTURE', hotdeal: deal },
       { id: 'home-feed-expensive-deal', boardKey: 'hotdeal', title: 'EXPENSIVE_DEAL_FIXTURE', hotdeal: { ...deal, priceEvidence: { low: 45000, count: 3, basis: 'history' } } },
-      { id: 'home-feed-public-post', boardKey: 'hardware', title: 'Newest public post fixture', content: 'Do not transfer the whole post body' },
-      { id: 'home-feed-private', boardKey: 'hotdeal', title: 'PRIVATE_HOTDEAL_TITLE', content: 'PRIVATE_HOTDEAL_BODY', isPrivate: true, passwordHash: 'PRIVATE_HASH' },
+      { id: 'home-feed-public-post', boardKey: 'hardware', type: 'question', title: 'Newest public post fixture', content: 'Do not transfer the whole post body' },
+      { id: 'home-feed-private', boardKey: 'hotdeal', title: 'PRIVATE_HOTDEAL_TITLE', content: 'PRIVATE_HOTDEAL_BODY', hotdeal: qualified, isPrivate: true, passwordHash: 'PRIVATE_HASH' },
       { id: 'home-feed-inquiry', boardKey: 'inquiry', title: 'EXCLUDED_INQUIRY_TITLE', content: 'EXCLUDED_INQUIRY_BODY' },
+      { id: 'home-feed-free', boardKey: 'free', title: 'Fixture free discussion', authorName: 'Public writer' },
+      { id: 'home-feed-review', boardKey: 'review', type: 'monitor', title: 'Recovered review' },
+      { id: 'home-feed-locked', boardKey: 'free', title: 'PRIVATE_DISCUSSION', isPrivate: true, passwordHash: 'PRIVATE_HASH' },
+      { id: 'home-feed-invalid', boardKey: 'free', title: 'INVALID_DATE', createdAt: 'invalid' },
     ];
     fixtures.forEach((post, index) => {
       const key = 'bd:board:' + post.boardKey + ':posts';
       const entries = kv.sorted.get(key) ?? new Map();
-      const score = Date.now() + 1000 + index;
+      const score = now + 1000 + index;
       entries.set(post.id, score);
       kv.sorted.set(key, entries);
-      kv.values.set('bd:post:' + post.id, JSON.stringify({ ...post, createdAt: new Date(score).toISOString() }));
+      kv.values.set('bd:post:' + post.id, JSON.stringify({ type: 'general', content: 'Local fixture', createdAt: new Date(score).toISOString(), ...post }));
     });
+    // Even a misplaced reference in a public index must never surface an inquiry.
+    kv.sorted.get('bd:board:free:posts').set('home-feed-inquiry', now + 2000);
+    kv.values.set('bd:replies:count:home-feed-free', '3');
+    const excluded = /PRIVATE_HOTDEAL|PRIVATE_DISCUSSION|PRIVATE_HASH|EXCLUDED_INQUIRY|INVALID_DATE|UNVERIFIED_DEAL_FIXTURE|EXPENSIVE_DEAL_FIXTURE|Do not transfer the whole post body|PRIVATE_BACKEND_DIAGNOSTIC/;
     kv.controls.partial = true;
     try {
+      const before = kv.requests.length;
       const { status, data } = await api('GET', '/api/home-feed');
       assert.equal(status, 200);
       assert.equal(data.failedCount, 1);
       assert.ok(data.deals.some(deal => deal.title === 'Public deal fixture' && deal.excerpt.length <= 140));
-      assert.equal(data.posts[0].title, 'Newest public post fixture');
-      assert.doesNotMatch(JSON.stringify(data), /PRIVATE_HOTDEAL|PRIVATE_HASH|EXCLUDED_INQUIRY|UNVERIFIED_DEAL_FIXTURE|EXPENSIVE_DEAL_FIXTURE|Do not transfer the whole post body/);
+      assert.equal(data.posts[0].title, 'Fixture free discussion');
+      assert.equal(data.posts[0].replyCount, 3);
+      assert.ok(data.posts.some(post => post.title === 'Newest public post fixture' && post.type === 'question'));
+      assert.doesNotMatch(JSON.stringify(data), excluded);
+      for (const path of ['/', '/community']) {
+        const response = await fetch(app.base + path);
+        assert.equal(response.status, 200);
+        const html = await response.text();
+        assert.doesNotMatch(html, excluded);
+        const $ = load(html);
+        const board = $('section[aria-labelledby="home-title"]');
+        assert.match(board.find('[role="status"] button').text(), /다시 시도/);
+        assert.match(board.find('li a[href="/community/free/home-feed-free"]').text(), /Fixture free discussion/);
+        assert.equal(board.find('li [aria-label="댓글 3개"]').length, 1);
+        assert.ok(board.find('li a[href="/community/hardware/home-feed-public-post"]').length);
+        assert.ok($('aside a[href="/community/hotdeal/home-feed-public-deal"]').length);
+        assert.equal(board.find('li a[href="/community/review/home-feed-review"]').length, 0);
+      }
+      const searched = await api('GET', '/api/home-feed?q=discussion');
+      assert.deepEqual(searched.data.posts.map(post => post.href), ['/community/free/home-feed-free']);
+      const search = await fetch(app.base + '/community/search?q=discussion');
+      assert.equal(search.status, 200);
+      const html = await search.text();
+      assertExcludedMetadata(html);
+      assert.doesNotMatch(html, excluded);
+      const $ = load(html);
+      assert.equal($('section[aria-labelledby="home-title"] li a').attr('href'), '/community/free/home-feed-free');
+      assert.equal($('nav[aria-label="커뮤니티 게시판"]').length, 0);
+      assert.ok(kv.requests.slice(before).every(item => item.commands.every(([, key]) => key !== 'bd:board:inquiry:posts')));
+      kv.controls.partial = false;
+      const refreshed = await api('GET', '/api/home-feed');
+      assert.equal(refreshed.data.failedCount, 0);
+      assert.ok(refreshed.data.posts.some(post => post.href === '/community/review/home-feed-review'));
+      assert.doesNotMatch(JSON.stringify(refreshed.data), excluded);
     } finally {
       kv.controls.partial = false;
+      kv.values.delete('bd:replies:count:home-feed-free');
+      kv.sorted.get('bd:board:free:posts')?.delete('home-feed-inquiry');
       for (const post of fixtures) {
         kv.values.delete('bd:post:' + post.id);
         kv.sorted.get('bd:board:' + post.boardKey + ':posts')?.delete(post.id);
@@ -913,7 +970,7 @@ try {
     assert.match(response.headers.get('cache-control'), /no-store/);
   });
 
-  await check('prebuilt analysis renders sourced model scores and shows missing evidence at the floor', async () => {
+  await check('prebuilt analysis shows sourced scores and defers uncertain parts and incomplete averages', async () => {
     async function details(id) {
       const response = await fetch(`${app.base}/products/${id}`);
       assert.equal(response.status, 200);
@@ -932,7 +989,10 @@ try {
     }
     const budget = await details('reviewed-fullpc-gmarket-4864796475');
     const budgetRam = budget('[data-part-quality="ram"]');
-    assert.equal(budgetRam.find('strong.tabular-nums').text(), '2.0/5점');
+    assert.match(budgetRam.find('strong.tabular-nums').text(), /평가 보류/);
+    assert.match(budget('[data-fullpc-parts-score]').text(), /평가 보류/);
+    assert.doesNotMatch(budget('[data-fullpc-parts-score]').text(), /\/5점/);
+    assert.ok(budget('a[href="/scores"]').length);
     assert.match(budgetRam.find('dialog').text(), /IC·다이.*확인할 수 없.*출고 모듈 수는 명시하지 않습니다/);
     assert.match(budgetRam.text(), /출고 IC 또는 단면 여부 미확인/);
     assert.doesNotMatch(budgetRam.text(), /16GB 한 장|16GB 한 모듈|모듈 두 개|메모리 모듈 2개 이상/);
@@ -953,7 +1013,7 @@ try {
     assert.match(basicSsdDetail, /1TB 320TBW/);
     const foryou = await details('reviewed-fullpc-11st-6685069886');
     const ram = foryou('[data-part-quality="ram"]');
-    assert.equal(ram.find('strong.tabular-nums').text(), '2.0/5점');
+    assert.match(ram.find('strong.tabular-nums').text(), /평가 보류/);
     assert.match(ram.find('[data-ram-warranty]').text(), /램 단품 A\/S.*기간 미확인.*본체 보증.*하드웨어 1년 무상 A\/S/);
     assert.equal(foryou('[data-part-quality="gpu"] strong.tabular-nums').text(), '2.5/5점');
     assert.equal(foryou('[data-part-quality="storage"] strong.tabular-nums').text(), '4.8/5점');
@@ -962,8 +1022,9 @@ try {
       const response = await fetch(`${app.base}/products/${id}`);
       assert.equal(response.status, 200);
       const ram = load(await response.text())('[data-part-quality="ram"]');
-      assert.equal(ram.find('strong.tabular-nums').text(), '3.5/5점');
-      assert.ok(ram.find('[data-ram-die-estimate]').text().includes(chip + '일 가능성이 높습니다'));
+      assert.match(ram.find('strong.tabular-nums').text(), /평가 보류/);
+      assert.ok(ram.find('[data-ram-die-estimate]').text().includes('다이 추정 · ' + chip));
+      assert.doesNotMatch(ram.text(), /3\.2점|3\.5\/5점|최저점 적용/);
       assert.match(ram.find('[data-ram-die-estimate] a').attr('href'), /^https:/);
       assert.match(ram.find('[data-ram-warranty]').text(), /평생 보증/);
     }
@@ -972,7 +1033,7 @@ try {
     const partial = load(await partialResponse.text());
     assert.equal(partial('[data-part-quality]').length, 8);
     assert.equal(partial('[data-part-quality="cpu"] strong.tabular-nums').length, 0);
-    assert.equal(partial('[data-part-quality="ram"] strong.tabular-nums').text(), '2.0/5점');
+    assert.match(partial('[data-part-quality="ram"] strong.tabular-nums').text(), /평가 보류/);
     assert.match(partial('[data-ram-warranty]').text(), /램 단품 A\/S.*기간 미확인/);
   });
 
@@ -1094,7 +1155,7 @@ try {
     assert.match(html, /<h1[^>]*>커뮤니티 운영정책<\/h1>/);
     assert.match(html, /href="\/contact\/write\?vis=private"[^>]*>비공개로 신고·이의 제기/);
     assert.match(html, /광고·홍보와 도배 금지/);
-    const pages = ['/community/hotdeal/write', '/it/write', '/community/issue'];
+    const pages = ['/community/free/write', '/community/hotdeal/write', '/it/write', '/community/issue'];
     await Promise.all(pages.map(async pathname => {
       const page = await fetch(app.base + pathname);
       assert.equal(page.status, 200, pathname);
@@ -1103,12 +1164,12 @@ try {
   });
 
   await check('board sharing metadata matches each public page without leaking list canonicals into write or private pages', async () => {
-    for (const route of ['/it', '/community', '/community/hardware', '/community/hotdeal']) {
+    for (const route of ['/it', '/community', '/community/free', '/community/hardware', '/community/hotdeal']) {
       const response = await fetch(app.base + route);
       assert.equal(response.status, 200);
       assertPublicMetadata(await response.text(), route);
     }
-    for (const route of ['/it/write', '/community/hardware/write', '/community/hotdeal/write', '/contact/write?vis=private', '/admin']) {
+    for (const route of ['/it/write', '/community/free/write', '/community/hardware/write', '/community/hotdeal/write', '/contact/write?vis=private', '/admin']) {
       const response = await fetch(app.base + route);
       assert.equal(response.status, 200);
       assertExcludedMetadata(await response.text());
@@ -1129,7 +1190,7 @@ try {
     assert.equal((await api('POST', '/api/posts', { boardKey: 'it', type: 'pick', title: 'test', content: 'test' })).status, 403);
   });
   await check('IT, community and hotdeal create/list/detail work', async () => {
-    for (const [boardKey, type] of [['it', 'news'], ['hardware', 'general'], ['hotdeal', 'general']]) {
+    for (const [boardKey, type] of [['it', 'news'], ['hardware', 'general'], ['hotdeal', 'general'], ['free', 'general']]) {
       const response = await api('POST', '/api/posts', { boardKey, type, title: `LOCAL QA ${boardKey}`, content: 'Local fixture content https://www.coupang.com/vp/products/1', authorName: '로컬 검증', extra: { dealLink: 'https://www.coupang.com/vp/products/1' } });
       assert.equal(response.status, 201);
       const post = response.data.post;
@@ -1172,7 +1233,7 @@ try {
     assert.equal(post.content, line);
     const list = (await api('GET', '/api/posts?boardKey=issue')).data.posts;
     assert.equal(list[0].id, post.id);
-    assert.deepEqual(list.find(row => row.id === legacy.id), legacy);
+    assert.deepEqual(list.find(row => row.id === legacy.id), { ...legacy, replyCount: 0 });
     assert.equal((await api('GET', '/api/posts/' + post.id)).data.post.content, line);
     assert.equal((await fetch(app.base + '/community/issue/' + legacy.id)).status, 200);
     assert.equal((await fetch(app.base + '/community/issue/' + post.id)).status, 200);

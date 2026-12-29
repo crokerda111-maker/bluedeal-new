@@ -4,6 +4,7 @@ import { getOfferAffiliateCodes } from "../lib/affiliateStore";
 import { previousFullPcRanks } from "../lib/fullPcRankStore";
 import { buildFullPcBoard, buildHalfPcBoard, getFullPcPhoto, groupComparableFullPcs, orderFullPcBoard, type FullPcBoardRow } from "../lib/marketFullPc";
 import { asrockRyzen9000Advisory } from "../lib/motherboardExpansion";
+import { configurationScoreText } from "../lib/marketplacePcQuality";
 import { desktopGpuBenchmarks, groupMarketPcs, hasCurrentMarketPrice, homeMarketPcs, marketPcsUnderBudget, parsePcBudget, pcMarketGroup } from "../lib/pcMarketGroups";
 import type { PcKind } from "../lib/dailyPc";
 import type { PriceItem } from "../lib/mockPrices";
@@ -41,9 +42,9 @@ function PcCard({ row, now, affiliate, home, movement }: { row: FullPcBoardRow; 
       {row.boardPurchaseHold ? <p className="mt-2 text-xs leading-5 text-amber-100">{asrockRyzen9000Advisory.title}</p> : null}
       {!half ? <dl className="mt-3 grid grid-cols-2 gap-2 text-sm">
         <div className="min-w-0 rounded-lg border border-white/10 bg-white/5 px-2 py-2 sm:px-3">
-          <dt className="text-xs text-white/75">부품 평균</dt>
+          <dt className="text-xs text-white/75">구성 평가</dt>
           <dd data-fullpc-parts-score className="mt-1 font-semibold tabular-nums text-cyan-100">
-            {quality?.displayScore != null ? `${quality.displayScore}/5점 · ${quality.rated}/${quality.eligible}종 평가` : review?.configurationConflict ? "출고 구성 확인 필요" : "판매처 부품표 확인 필요"}
+            {configurationScoreText(quality, review?.configurationConflict)}
           </dd>
         </div>
         <div className="min-w-0 rounded-lg border border-white/10 bg-white/5 px-2 py-2 sm:px-3">
@@ -78,7 +79,7 @@ function PcCard({ row, now, affiliate, home, movement }: { row: FullPcBoardRow; 
         이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
       </p> : null}
       <div className="mt-1 flex flex-wrap items-center gap-x-3">
-        <Link prefetch={false} href={`/products/${product.id}#fullpc-configuration`} className="inline-flex min-h-11 items-center text-sm text-cyan-200 underline underline-offset-4">{half ? "부품 구성·구매 조건" : "구성·점수 근거"}</Link>
+        <Link prefetch={false} href={`/products/${product.id}#fullpc-configuration`} className="inline-flex min-h-11 items-center text-sm text-cyan-200 underline underline-offset-4">{half ? "부품 구성·구매 조건" : "구성 평가 근거"}</Link>
         {recommendation && offer?.goCode ? <a href={`/go/${offer.goCode}`} target="_blank" rel={affiliate ? "sponsored noopener noreferrer" : "noopener noreferrer"}
           className="inline-flex min-h-11 items-center text-sm font-semibold text-cyan-100 underline underline-offset-4">
           판매처 보기 ↗<span className="sr-only"> (새 창)</span>
@@ -222,7 +223,7 @@ export default async function MarketplaceFullPcPicks({
           <span className="text-white/75">조합 {groupPage}/{totalGroupPages} 페이지</span>
           {groupPage < totalGroupPages ? <Link href={pageQueryHref(route, query, "pcPage", groupPage + 1, section)} className="inline-flex min-h-11 items-center rounded-xl border border-white/20 px-4">다음 조합</Link> : null}
         </nav> : null}
-        {!half ? <p className="text-xs leading-5 text-white/70">가격 점수는 동일 부품 8종의 당일 배송 포함 개별 구매가와 완본체의 배송 포함 기본가를 비교해 계산합니다.</p> : null}
+        {!half ? <p className="text-xs leading-5 text-white/70">구성 평가는 대상 부품을 모두 확인한 조합에만 표시합니다. 가격 점수는 동일 부품 8종의 당일 배송 포함 개별 구매가와 완본체의 배송 포함 기본가를 비교해 계산합니다.</p> : null}
       </>}
     </section>
   );

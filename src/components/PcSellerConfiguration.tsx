@@ -23,7 +23,7 @@ export default function PcSellerConfiguration({ product, quality }: { product: C
   const confirmed = fields.filter(field => field.values.length > 0);
   const missing = fields.filter(field => !field.values.length).map(field => field.label);
   return <div className="text-sm leading-6">
-    {quality && <p className="mb-3 text-white/75">CPU는 점수에서 제외합니다. 기본점을 정할 세부 사양이 확인되지 않은 부품은 2점입니다.</p>}
+    {quality && <p className="mb-3 text-white/75">판매처 부품표에서 모델과 사양을 확인한 항목만 표시합니다. CPU와 내장 그래픽은 채점에서 제외하고, 출고 구성을 확인할 때까지 완본체 구성 평가는 보류합니다.</p>}
     {confirmed.length || quality ? <>
     <dl className="divide-y divide-white/10 border-y border-white/10">
       {(quality ? fields.filter(field => field.values.length || quality.slots.some(part => part.slot === field.key)) : confirmed).map(({ key, label, values, source }) => {

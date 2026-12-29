@@ -27,7 +27,7 @@ export default function HotdealPhoto({
           alt={alt}
           fill
           loading={detail ? "eager" : "lazy"}
-          sizes={detail ? "(max-width: 639px) calc(100vw - 64px), 512px" : "(max-width: 639px) 96px, (max-width: 1023px) 45vw, 350px"}
+          sizes={detail ? "(max-width: 447px) calc(100vw - 64px), (max-width: 1023px) 384px, 320px" : "(max-width: 639px) 64px, 96px"}
           className="object-contain"
           onError={() => setFailedSrc(src)}
         />

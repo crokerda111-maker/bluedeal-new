@@ -1,12 +1,11 @@
 "use client";
 
-import Link from "next/link";
+import BoardPostList, { includesQuery } from "./BoardPostList";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import CommunityPolicyNotice from "./CommunityPolicyNotice";
 import MemberWriteGate, { useWriterNickname, WriterNicknameEditor } from "./MemberWriteGate";
 import PostLoadError from "./PostLoadError";
-import { issuePostTitle, POST_LIMITS } from "../lib/postInput";
-import { formatKoreanDate } from "../lib/postStorage";
+import { POST_LIMITS } from "../lib/postInput";
 import type { Post } from "../lib/postTypes";
 import { apiCreatePost, apiListPosts, postErrorMessage } from "../lib/postsClient";
 
@@ -19,11 +18,13 @@ function IssueWriterIdentity() {
   </div>;
 }
 
-const fieldClass = "min-w-0 rounded-xl border border-white/20 bg-white/5 px-3 py-2 text-base text-white placeholder:text-white/60 focus-visible:outline-2 focus-visible:outline-cyan-300";
+const fieldClass = "min-w-0 rounded-lg border border-[#35445c] bg-[#0c111a] px-3 py-2 text-base text-white placeholder:text-white/60 focus-visible:outline-2 focus-visible:outline-[#5da9ff]";
 
-export default function IssueFeed({ title, description, initialPosts, initialFailure = false }: { title: string; description: string; initialPosts?: Post[]; initialFailure?: boolean }) {
+export default function IssueFeed({ title, description, initialPosts, initialFailure = false, initialQuery = "" }: {
+  title: string; description: string; initialPosts?: Post[]; initialFailure?: boolean; initialQuery?: string;
+}) {
   const [draft, setDraft] = useState("");
-  const [query, setQuery] = useState("");
+  const [query, setQuery] = useState(initialQuery);
   const [posts, setPosts] = useState<Post[] | null>(initialPosts ?? null);
   const [recentPosts, setRecentPosts] = useState<Post[]>([]);
   const [attempt, setAttempt] = useState(0);
@@ -69,14 +70,12 @@ export default function IssueFeed({ title, description, initialPosts, initialFai
   const recentIds = new Set(recentPosts.map(post => post.id));
   const normalizedQuery = query.trim().toLowerCase();
   const visiblePosts = [...recentPosts, ...(posts ?? []).filter(post => !recentIds.has(post.id))]
-    .filter(post => !normalizedQuery || [post.title, post.content, post.authorName ?? "",
-      ...Object.values(post.extra ?? {}).map(value => String(value ?? "")),
-    ].some(value => value.toLowerCase().includes(normalizedQuery)));
+    .filter(post => post.boardKey === "issue" && !post.isPrivate && includesQuery(post, normalizedQuery));
 
   return (
     <div className="space-y-4">
-      <section className="bd-surface-md p-4 sm:p-6" aria-labelledby="issue-title">
-        <h1 id="issue-title" className="text-2xl font-semibold tracking-tight">{title}</h1>
+      <section className="bd-surface-md p-4 sm:px-5" aria-labelledby="issue-title">
+        <h1 id="issue-title" className="text-xl font-bold tracking-tight sm:text-2xl">{title}</h1>
         <p className="mt-1 text-sm text-white/75">{description}</p>
         <div className="mt-2 space-y-2">
           <CommunityPolicyNotice />
@@ -102,7 +101,7 @@ export default function IssueFeed({ title, description, initialPosts, initialFai
                 <button
                   type="submit"
                   disabled={saving || !draft.trim()}
-                  className="min-h-11 rounded-xl bg-cyan-300 px-4 text-sm font-semibold text-slate-950 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300 disabled:opacity-60"
+                  className="min-h-11 rounded-lg bg-[#2165df] px-4 text-sm font-semibold text-white hover:bg-blue-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5da9ff] disabled:opacity-60"
                 >
                   {saving ? "등록 중" : "등록"}
                 </button>
@@ -110,7 +109,7 @@ export default function IssueFeed({ title, description, initialPosts, initialFai
               <div className="mt-2 flex items-start justify-between gap-2 text-xs">
                 <div>
                   {feedback.error ? <p role="alert" className="text-red-200">{feedback.error}</p> : null}
-                  <p role="status" className="text-cyan-200">{feedback.status}</p>
+                  <p role="status" className="text-[#82bdff]">{feedback.status}</p>
                 </div>
                 <p id="issue-line-limit" className="shrink-0 text-white/70">{draft.length}/{POST_LIMITS.issueLine}자</p>
               </div>
@@ -120,48 +119,33 @@ export default function IssueFeed({ title, description, initialPosts, initialFai
       </section>
 
       <section className="bd-surface-md" aria-labelledby="issue-list">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 p-4 sm:px-6">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#29364a] p-4 sm:px-5">
           <h2 id="issue-list" className="font-semibold">최근 이슈</h2>
-          <input
-            type="search"
-            aria-label="이슈 검색"
-            className={`${fieldClass} w-full sm:w-64`}
-            value={query}
-            onChange={event => setQuery(event.target.value)}
-            maxLength={100}
-            placeholder="내용·닉네임 검색"
-          />
+          <div className="flex w-full min-w-0 items-center gap-3 sm:w-auto">
+            <input
+              type="search"
+              aria-label="이슈 검색"
+              className={`${fieldClass} grow sm:w-64 sm:text-sm`}
+              value={query}
+              onChange={event => setQuery(event.target.value)}
+              maxLength={100}
+              placeholder="내용·닉네임 검색"
+            />
+            {normalizedQuery ? <button type="button" onClick={() => setQuery("")} className="shrink-0 text-sm font-medium text-[#82bdff] hover:underline">초기화</button> : null}
+          </div>
         </div>
 
         {loadError ? <div className="p-4"><PostLoadError onRetry={() => {
           setLoadError(false);
+          setPosts(null);
           setAttempt(count => count + 1);
         }} /></div> : null}
         {!posts && !loadError ? <p role="status" className="p-5 text-sm text-white/70">이슈를 불러오는 중입니다.</p> : null}
-        {posts && !visiblePosts.length ? (
-          <p className="p-5 text-sm text-white/70">{normalizedQuery ? "검색 결과가 없습니다." : "아직 등록된 이슈가 없습니다."}</p>
+        {!loadError && posts && !visiblePosts.length ? (
+          <p role="status" className="p-5 text-sm text-white/70">{normalizedQuery ? "검색 결과가 없습니다." : "아직 등록된 이슈가 없습니다."}</p>
         ) : null}
         {visiblePosts.length ? (
-          <ul aria-label="이슈 목록" className="divide-y divide-white/10">
-            {visiblePosts.map(post => {
-              const isLine = !post.isPrivate && post.title === issuePostTitle(post.content);
-              return (
-                <li key={post.id} className="px-4 py-3.5 sm:px-6">
-                  <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-xs text-white/65">
-                    <span className="font-semibold text-white/85 [overflow-wrap:anywhere]">{post.authorName ?? "익명"}</span>
-                    <time dateTime={post.createdAt}>{formatKoreanDate(post.createdAt)}</time>
-                    <Link className="shrink-0 text-xs text-cyan-200 hover:underline focus-visible:outline-2 focus-visible:outline-cyan-300" href={`/community/issue/${encodeURIComponent(post.id)}`}>
-                      상세<span className="sr-only"> 정보</span>
-                    </Link>
-                  </div>
-                  {!isLine ? <p className="mt-1.5 font-semibold [overflow-wrap:anywhere]">{post.title}</p> : null}
-                  {post.isPrivate ? <p className="mt-1 text-sm text-white/70">비공개 글</p> : (
-                    <p className={`mt-1 text-sm leading-relaxed text-white/90 [overflow-wrap:anywhere]${isLine ? "" : " line-clamp-2"}`}>{post.content}</p>
-                  )}
-                </li>
-              );
-            })}
-          </ul>
+          <BoardPostList posts={visiblePosts} board={{ key: "issue", slug: "issue", title }} />
         ) : null}
       </section>
     </div>

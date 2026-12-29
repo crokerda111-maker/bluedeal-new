@@ -40,12 +40,77 @@ export function applyDistributorReview(products, review, now=Date.now()) {
   return result;
 }
 
+function observedAt(stamp) {
+  return typeof stamp === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,6})?(?:Z|[+-]\d{2}:\d{2})$/.test(stamp)
+    ? Date.parse(stamp) : NaN;
+}
+
+/** Review timestamps attest to the original option. New price checks must be
+ * independently present in the observation log before they can be linked. */
+export function linkReviewedDistributorOffers(products, review, pricePayloads, history, outbound, now = Date.now()) {
+  const fail = () => { throw new Error('INVALID_DISTRIBUTOR_OFFER_LINK'); };
+  if (review.schemaVersion !== 1 || history.schemaVersion !== 1 || !Number.isFinite(now)) fail();
+  const confirmed = review.decisions.filter(row => row.priceState === 'confirmed');
+  const decisions = new Map(confirmed.map(row => [row.listingId, row]));
+  if (decisions.size !== confirmed.length || decisions.size !== review.links.length) fail();
+  const models = new Map([...review.additions, ...review.enrichments].map(row => [row.id, row]));
+  const offers = new Map();
+  for (const { category, items } of pricePayloads) {
+    for (const item of items) {
+      if (!decisions.has(item.id)) continue;
+      if (offers.has(item.id)) fail();
+      offers.set(item.id, { ...item, category });
+    }
+  }
+  const observations = new Map();
+  for (const row of history.observations) {
+    if (!decisions.has(row.offerId)) continue;
+    if (!observations.has(row.offerId)) observations.set(row.offerId, []);
+    observations.get(row.offerId).push(row);
+  }
+  const links = review.links.map(link => {
+    const decision = decisions.get(link.listingId);
+    const offer = offers.get(link.listingId);
+    const rows = observations.get(link.listingId);
+    if (!decision || !offer || !rows || decision.productId !== link.productId ||
+        decision.category !== offer.category || !/^\d+$/.test(decision.sourceId) ||
+        typeof decision.checkedAt !== 'string' || decision.checkedAt.replace(/\+00:00$/, 'Z') !== link.checkedAt) fail();
+    const url = 'https://www.seorinexpress.com/goods/goods_view.php?goodsNo=' + decision.sourceId;
+    const endpoint = outbound[offer.goCode];
+    const model = models.get(link.productId);
+    if (endpoint?.code !== offer.goCode || endpoint?.merchant !== 'seorinexpress' || endpoint.originalUrl !== url ||
+        !model?.sources.some(source => source.kind === 'retailer-listing' && source.url === url &&
+          source.observedAt === decision.checkedAt && source.label === '서린 공식몰 · ' + offer.name)) fail();
+
+    const original = observedAt(link.checkedAt);
+    const current = observedAt(offer.checkedAt);
+    if (!Number.isFinite(original) || !Number.isFinite(current) || current > now ||
+        (offer.checkedAt !== link.checkedAt && current <= original)) fail();
+    const matches = (stamp, quote) => {
+      const found = rows.filter(row => row.checkedAt === stamp);
+      return found.length === 1 && Number.isSafeInteger(quote.price) && quote.price > 0 &&
+        Number.isSafeInteger(quote.shippingFee) && quote.shippingFee >= 0 &&
+        found[0].price === quote.price && found[0].shippingFee === quote.shippingFee;
+    };
+    if (!matches(link.checkedAt, decision) || !matches(offer.checkedAt, offer) ||
+        rows.some(row => !(observedAt(row.checkedAt) <= current))) fail();
+    return { ...link, checkedAt: offer.checkedAt };
+  });
+  return linkDistributorOffers(products, links, pricePayloads);
+}
+
 /** A separate evidence gate links already-validated merchant observations, never prices in model rows. */
 export function linkDistributorOffers(products, links, pricePayloads) {
   const result=structuredClone(products);
   const byId=new Map(result.map(p=>[p.id,p]));
   const prices=new Map(pricePayloads.flatMap(payload=>payload.items.map(item=>[item.id,{...item,category:payload.category}])));
-  const owners=new Map(result.flatMap(p=>p.listings.map(listing=>[listing.id,p.id])));
+  const owners=new Map();
+  for (const product of result) {
+    for (const listing of product.listings) {
+      if (owners.has(listing.id)) throw new Error('INVALID_DISTRIBUTOR_OFFER_LINK');
+      owners.set(listing.id, product.id);
+    }
+  }
   const seen=new Set();
   for(const link of links){
     const product=byId.get(link.productId),offer=prices.get(link.listingId);

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { PC_PARTS, type PcSlot } from "../lib/dailyPc";
 import { separatePcTotal, type FullPcReview } from "../lib/fullPcReview";
 import type { assessMarketplaceFullPc } from "../lib/marketplacePcQuality";
@@ -15,7 +16,7 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
   return <div className="space-y-4 text-sm leading-6">
     <div>
       <p className="mt-1 text-white/75">{review.condition} · {review.checkedOn} KST</p>
-      <p className="mt-1 text-white/70">{review.integratedOffice ? "사무용 내장그래픽 구성 기준입니다. " : ""}CPU는 사양만 안내합니다. 다른 부품은 2~5점으로 평가하며, 기본점을 정할 사양이 확인되지 않으면 2점을 적용합니다.</p>
+      <p className="mt-1 text-white/70">{review.integratedOffice ? "사무용 내장그래픽 구성 기준입니다. " : ""}CPU와 내장 그래픽은 사양만 안내합니다. 나머지 부품은 출고 사양을 확인한 경우에만 2~5점으로 평가합니다. 하나라도 평가가 보류되면 구성 평균과 종합 순위를 표시하지 않습니다.</p>
       {review.purchaseTerms ? <p className="mt-1 text-white/75">{review.purchaseTerms.os} · {review.purchaseTerms.warranty} <a className={sourceStyle} href={review.purchaseTerms.source} target="_blank" rel="noopener noreferrer">조건 출처<span className="sr-only"> (새 창)</span></a></p> : null}
       {review.configurationConflict ? <p className="mt-2 rounded-lg bg-amber-500/10 p-3 text-amber-100">{review.configurationConflict}</p> : null}
     </div>
@@ -23,7 +24,10 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
       <span className="font-semibold text-cyan-100">블루딜 총평</span> · {review.verdict}
     </div> : null}
     <section aria-labelledby="fullpc-part-quality-title" className="space-y-2">
-      <h3 id="fullpc-part-quality-title" className="font-semibold text-white">부품별 평가</h3>
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <h3 id="fullpc-part-quality-title" className="font-semibold text-white">완본체 구성 평가</h3>
+        <Link href="/scores" prefetch={false} className="text-xs text-blue-300 hover:underline">단품 점수 비교</Link>
+      </div>
       <details className="text-sm text-white/80">
         <summary className="cursor-pointer py-2 font-medium text-cyan-200">부품별 점수표와 가감점 기준</summary>
         <table className="mt-2 w-full text-left text-xs leading-6">
@@ -66,7 +70,6 @@ export default function FullPcConfiguration({ review, quality }: { review: FullP
                 <strong className="tabular-nums">{points === null ? reason : `${points.toFixed(1)}/5점`}</strong>
               </span>}
             </div>
-            {reason && points !== null && <p className="mt-1 text-xs text-amber-100">{reason} · 최저점 적용</p>}
             {ramDieEstimate && <RamDieEstimateNote estimate={ramDieEstimate} />}
             {slot === "ram" && <p className="mt-1 text-xs text-white/80" data-ram-warranty>
               램 단품 A/S · {(!review.configurationConflict && facts.find(item => item.label === "A/S")?.evidence?.[0]) || "기간 미확인"}

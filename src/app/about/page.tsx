@@ -18,8 +18,8 @@ export default async function AboutPage() {
     <div className="space-y-6">
       <section className="bd-surface-md p-6">
         <h1 className="text-2xl font-semibold tracking-tight">블루딜 소개</h1>
-        <p className="mt-3 leading-relaxed text-white/75">블루딜은 완본체를 고를 때 CPU와 그래픽카드의 급, 기본 부품의 실제 모델과 배송비를 한눈에 비교할 수 있게 정리합니다. 반본체와 개별 부품 가격, IT 소식도 함께 제공합니다.</p>
-        <Link prefetch={false} className="mt-3 inline-flex min-h-11 items-center text-sm text-cyan-200 underline underline-offset-4" href="/prices/fullpc#fullpc-picks">오늘의 완본체 베스트 보기</Link>
+        <p className="mt-3 leading-relaxed text-white/75">블루딜은 PC를 직접 쓰고 만지는 사람들이 모이는 곳입니다. 부품을 고를 때 생긴 질문부터 오버클럭 설정, 온도와 소음 실측, 오래 써 본 후기까지 서로 나눕니다. 핫딜과 부품 가격도 함께 확인할 수 있습니다.</p>
+        <Link prefetch={false} className="mt-3 inline-flex min-h-11 items-center text-sm text-cyan-200 underline underline-offset-4" href="/community">게시판 둘러보기</Link>
       </section>
       <section id="operation" className="bd-surface-md scroll-mt-24 p-6">
         <h2 className="text-xl font-semibold">운영·문의 안내</h2>

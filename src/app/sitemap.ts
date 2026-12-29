@@ -33,7 +33,7 @@ async function publicPostUrls(): Promise<MetadataRoute.Sitemap> {
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   if (process.env.VERCEL_ENV === "preview") return [];
-  const paths = ["/", "/about", "/community-policy", "/it", "/community", "/prices", "/evaluate", "/events", "/guides", GMARKET_BLACK_FRIDAY.path, ...COMMUNITY_BOARDS.map(board => `/community/${board.slug}`)];
+  const paths = ["/", "/about", "/community-policy", "/it", "/community", "/scores", "/prices", "/evaluate", "/events", "/guides", GMARKET_BLACK_FRIDAY.path, ...COMMUNITY_BOARDS.map(board => `/community/${board.slug}`)];
   return [
     ...paths.map(path => ({ url: `${SITE_URL}${path}` })),
     ...GUIDE_POSTS.map(guide => ({ url: `${SITE_URL}/guides/${guide.slug}`, lastModified: guide.checkedOn })),

@@ -16,7 +16,7 @@ export default function CommunityPolicyPage() {
     <article className="bd-surface-md mx-auto max-w-3xl space-y-6 p-5 text-sm leading-7 text-white/85 sm:p-8">
       <header>
         <h1 className="text-2xl font-semibold tracking-tight text-white sm:text-3xl">커뮤니티 운영정책</h1>
-        <p className="mt-2">블루딜의 게시글, 핫딜, 사용기, 한 줄 이슈에 적용합니다.</p>
+        <p className="mt-2">블루딜의 게시글, 댓글, 핫딜, 사용기, 한 줄 이슈에 적용합니다.</p>
         <p className="mt-1 text-xs text-white/70"><time dateTime="2026-11-23">2026년 11월 23일</time> 시행</p>
       </header>
 
@@ -48,7 +48,7 @@ export default function CommunityPolicyPage() {
 
       <section id="report" aria-labelledby="report-title" className={`${sectionClass} scroll-mt-24`}>
         <h2 id="report-title" className={headingClass}>신고와 운영 조치</h2>
-        <p>운영팀은 위반 내용을 확인해 수정을 요청하거나 게시글을 삭제할 수 있습니다. 위반이 반복되거나 피해가 큰 경우 해당 회원 계정의 글쓰기를 제한할 수 있습니다.</p>
+        <p>운영팀은 위반 내용을 확인해 수정을 요청하거나 게시글이나 댓글을 삭제할 수 있습니다. 위반이 반복되거나 피해가 큰 경우 해당 회원 계정의 글쓰기를 제한할 수 있습니다.</p>
         <p>신고, 권리 침해로 인한 삭제 요청, 운영 조치에 대한 이의 제기는 비공개 문의로 접수합니다. 해당 게시글 주소, 문제 되는 내용, 신고 또는 이의 제기 사유를 적어 주세요.</p>
         <Link href="/contact/write?vis=private" prefetch={false} className={linkClass}>비공개로 신고·이의 제기</Link>
       </section>

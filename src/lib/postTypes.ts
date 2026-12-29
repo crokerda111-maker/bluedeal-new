@@ -17,6 +17,7 @@ export type ITBoardKey = "it";
 
 /** 커뮤니티 게시판 */
 export type CommunityBoardKey =
+  | "free"
   | "review"
   | "hardware"
   | "overclock"
@@ -70,4 +71,6 @@ export type Post = {
   linkInfo?: PostLinkInfo;
   hotdeal?: VerifiedHotdeal;
   hotdealClicks?: number;
+  /** Computed for public lists, not part of the stored post. */
+  replyCount?: number;
 };

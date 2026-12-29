@@ -24,6 +24,7 @@ import MarketplacePriceLinks from "../../../components/MarketplacePriceLinks";
 import MotherboardExpansion from "../../../components/MotherboardExpansion";
 import MotherboardMedia from "../../../components/MotherboardMedia";
 import { asrockRyzen9000Advisory, getMotherboardExpansion, getMotherboardMedia } from "../../../lib/motherboardExpansion";
+import { gameTest } from "../../../lib/componentScores";
 import { assessComponentQuality, componentEvidenceLabel } from "../../../lib/componentQuality";
 import JsonLd from "../../../components/JsonLd";
 import GuideCards from "../../../components/GuideCards";
@@ -68,6 +69,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
   const buyingNotes = getProductBuyingNotes(product);
   const documentedIssue = editorial?.issue ?? buyingNotes?.issue;
   const componentQuality = assessComponentQuality(product);
+  const benchmark = gameTest(product, "qhd");
   const advantage = editorial?.advantage ?? buyingNotes?.advantage;
   const caution = editorial?.caution ?? buyingNotes?.caution;
   const fullPcPhoto = fullPc ? getFullPcPhoto(product.id) : undefined;
@@ -172,7 +174,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             <h2 id="component-quality-title" className="text-xl font-semibold">단품 기준 확인</h2>
             <strong className="text-cyan-100 tabular-nums">
-              {componentQuality.score !== null ? `${componentQuality.score}/5점` : componentQuality.checked
+              {componentQuality.checked
                 ? `충족 ${componentQuality.points}개 · 확인 ${componentQuality.checked}/5` : "평가 보류"}
             </strong>
           </div>

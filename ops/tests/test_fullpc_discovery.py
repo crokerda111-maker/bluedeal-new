@@ -13,7 +13,9 @@ class FullPcDiscoveryTests(unittest.TestCase):
         old = "https://www.11st.co.kr/products/92201"
         catalog = {"products": [{"category": "fullpc", "sources": [{"url": known}]}]}
         posts = [{"source": "quasarzone", "post_id": str(index), "post_url": f"https://quasarzone.com/bbs/qb_saleinfo/views/{index}",
-                  "category": "fullpc", "title": "조립 PC", "posted_upper": day} for index in range(5)]
+                  "category": "fullpc", "title": "조립 PC", "posted_upper": day,
+                  "posted_lower": "2026-11-23T11:59:00+09:00", "reported_observed_at": day,
+                  "ended": False, "offer_kind": "listing"} for index in range(5)]
         posts[3]["ended"] = True
         posts[4]["posted_upper"] = "2026-11-01T00:00:00+09:00"
         links = {("quasarzone", "0"): [known.replace("goodscode", "goodsCode"), new],

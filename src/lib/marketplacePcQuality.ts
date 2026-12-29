@@ -44,7 +44,8 @@ export function assessPartialFullPc(parts: Partial<Record<PcSlot, string>>, part
   const names = Object.fromEntries(Object.keys(PC_PARTS).map(key => [key, parts[key as PcSlot] ?? ""])) as Record<PcSlot, string>;
   const assessment = assessMarketplaceFullPc({ parts: names, partsUrl, tested: {},
     integratedOffice: fullPcGpuChip(names.gpu) === "내장그래픽" });
-  return { ...assessment, score: null };
+  // Seller tables are not a reviewed configuration, even if every model matches.
+  return { ...assessment, score: null, displayScore: null };
 }
 
 export function assessMarketplaceFullPc(review: RatingConfiguration) {
@@ -52,7 +53,8 @@ export function assessMarketplaceFullPc(review: RatingConfiguration) {
   const raster = review.configurationConflict ? null : fullPcGpuRasterBenchmark(review.parts.gpu);
   const slots = (Object.keys(PC_PARTS) as PcSlot[]).map(slot => {
     const name = review.parts[slot];
-    const profile = evidence.get(slot)?.get(name) ?? aliases.get(modelKey(slot, name)) ?? undefined;
+    const profile = review.configurationConflict ? undefined
+      : evidence.get(slot)?.get(name) ?? aliases.get(modelKey(slot, name)) ?? undefined;
     const rating = ratePrebuiltPart(review, slot, profile);
     const noise = slot === "psu" && !review.configurationConflict ? profile?.psuNoise : undefined;
     const facts = factLabels[slot].map(label => ({ label, evidence: profile?.facts[label] }));
@@ -69,7 +71,18 @@ export function assessMarketplaceFullPc(review: RatingConfiguration) {
   });
   const scores = slots.flatMap(part => part.points === null ? [] : [part.points]);
   const eligible = review.integratedOffice ? 6 : 7;
-  const average = scores.length ? scores.reduce((sum, value) => sum + value, 0) / scores.length : null;
-  return { rated: scores.length, eligible, displayScore: average === null ? null : Number(average.toFixed(1)),
-    score: !review.configurationConflict && scores.length === eligible ? average : null, slots, checkedOn: data.checkedOn };
+  const score = !review.configurationConflict && scores.length === eligible
+    ? scores.reduce((sum, value) => sum + value, 0) / eligible : null;
+  return { rated: scores.length, eligible, displayScore: score === null ? null : Number(score.toFixed(1)),
+    score, slots, checkedOn: data.checkedOn };
+}
+
+export function configurationScoreText(quality?: ReturnType<typeof assessMarketplaceFullPc>, conflict?: string) {
+  if (conflict) return "평가 보류 · 출고 구성 불일치";
+  if (!quality) return "평가 보류 · 부품표 확인 필요";
+  const { score, displayScore, rated, eligible } = quality;
+  if (score === null || displayScore === null || rated !== eligible) {
+    return rated === eligible ? "평가 보류 · 출고 구성 확인 필요" : `평가 보류 · ${rated}/${eligible}종 평가`;
+  }
+  return `${displayScore.toFixed(1)}/5점 · ${rated}/${eligible}종 평가`;
 }

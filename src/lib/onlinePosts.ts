@@ -5,8 +5,9 @@ import type { BoardKey, Post, PostExtra, PostType } from "./postTypes";
 import { isHotdealAuthor, type VerifiedHotdeal } from "./hotdeal";
 import { getBoardByKey, getAllowedTypes } from "./boardConfig";
 import { getAdminPassword } from "./adminAuth";
-import { kvCommand, kvMultiExec, kvPipeline } from "./kvRest";
+import { kvCommand, kvCommandWithSignal, kvMultiExec, kvPipeline, KvRequestError } from "./kvRest";
 import { writerPostKey } from "./memberWrite";
+import { replyCountKey, replyKeys } from "./replyKeys";
 import { createOrReuseOutboundCode, isHttpUrlString } from "./onlineOutbound";
 import { issuePostTitle, PostValidationError, validatePostFields } from "./postInput";
 export { PostValidationError } from "./postInput";
@@ -228,7 +229,12 @@ export async function getOnlinePostById(id: string): Promise<Post | null> {
 export async function listOnlinePostsByBoard(
   boardKey: BoardKey,
   limit = 50,
-  { includeHotdealClicks = true, createdBetween }: { includeHotdealClicks?: boolean; createdBetween?: { from: number; until: number } } = {},
+  { includeHotdealClicks = true, createdBetween, batchSignal }: {
+    includeHotdealClicks?: boolean;
+    createdBetween?: { from: number; until: number };
+    /** Share the feed deadline with the index, summaries and click counters. */
+    batchSignal?: AbortSignal;
+  } = {},
 ): Promise<Post[]> {
   const b = getBoardByKey(boardKey);
   if (!b) throw new Error("Invalid boardKey");
@@ -237,9 +243,10 @@ export async function listOnlinePostsByBoard(
 
   const key = boardZsetKey(boardKey);
   const ids = createdBetween
-    ? await kvCommand<string[]>("ZREVRANGEBYSCORE", key, "(" + createdBetween.until, createdBetween.from, "LIMIT", 0, safeLimit)
-    : await kvCommand<string[]>("ZREVRANGE", key, 0, safeLimit - 1);
-  return readBoardPosts(boardKey, ids, includeHotdealClicks);
+    ? await kvCommandWithSignal<string[]>(batchSignal, "ZREVRANGEBYSCORE", key, "(" + createdBetween.until, createdBetween.from, "LIMIT", 0, safeLimit)
+    : await kvCommandWithSignal<string[]>(batchSignal, "ZREVRANGE", key, 0, safeLimit - 1);
+  if (!Array.isArray(ids) || ids.length > safeLimit || ids.some(id => typeof id !== "string")) throw new KvRequestError();
+  return readBoardPosts(boardKey, ids, includeHotdealClicks, batchSignal);
 }
 
 export async function listHotdealPage(after: string | null) {
@@ -258,16 +265,29 @@ export async function listHotdealPage(after: string | null) {
   return null;
 }
 
-async function readBoardPosts(boardKey: BoardKey, ids: string[], includeHotdealClicks: boolean): Promise<Post[]> {
+async function readBoardPosts(boardKey: BoardKey, ids: string[], includeHotdealClicks: boolean, batchSignal?: AbortSignal): Promise<Post[]> {
   if (!Array.isArray(ids) || ids.length === 0) return [];
 
-  const results = await kvPipeline(ids.map((id) => ["GET", postKey(id)]));
+  // Read counts with the same MGET as the posts. No per-reply or per-post round trip.
+  const counts = boardKey !== "inquiry" ? ids.map(replyCountKey) : [];
+  const keys = [...ids.map(postKey), ...counts];
+  const results = batchSignal
+    ? await kvCommandWithSignal<unknown[]>(batchSignal, "MGET", ...keys)
+    : (await kvPipeline([["MGET", ...keys]]))[0];
+  if (!Array.isArray(results) || results.length !== keys.length) throw new KvRequestError();
 
   const posts: Post[] = [];
-  for (const raw of results) {
+  for (const [index, raw] of results.slice(0, ids.length).entries()) {
     if (!raw || typeof raw !== "string") continue;
     try {
       const p = JSON.parse(raw) as Post;
+      if (p?.id !== ids[index] || p.boardKey !== boardKey) continue;
+      delete p.hotdealClicks;
+      delete p.replyCount;
+      if (counts.length && !p.isPrivate && !p.passwordHash) {
+        const count = Number(results[index + ids.length]);
+        if (Number.isSafeInteger(count) && count >= 0) p.replyCount = count;
+      }
       posts.push(p);
     } catch {
       // ignore
@@ -282,7 +302,7 @@ async function readBoardPosts(boardKey: BoardKey, ids: string[], includeHotdealC
     });
     if (verifiedPosts.length) {
       try {
-        const clicks = await kvCommand<unknown[]>("MGET", ...verifiedPosts.map(item => "bd:out:click:" + item.code));
+        const clicks = await kvCommandWithSignal<unknown[]>(batchSignal, "MGET", ...verifiedPosts.map(item => "bd:out:click:" + item.code));
         verifiedPosts.forEach(({ post }, index) => {
           const count = Number(clicks[index]);
           if (Number.isSafeInteger(count) && count > 0) post.hotdealClicks = count;
@@ -381,7 +401,7 @@ export async function deleteOnlinePost(id: string): Promise<boolean> {
   if (!current) return false;
 
   await kvMultiExec([
-    ["DEL", postKey(id), writerPostKey(id)],
+    ["DEL", postKey(id), writerPostKey(id), ...replyKeys(id)],
     ["ZREM", boardZsetKey(current.boardKey), id],
   ]);
 

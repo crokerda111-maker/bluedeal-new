@@ -16,16 +16,16 @@ import PostCreatedNotice from "../../../../components/PostCreatedNotice";
 
 function Field({ def, value, onChange }: { def: FieldDef; value: string; onChange: (v: string) => void }) {
   const base =
-    "mt-1 w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white outline-none placeholder:text-white/65 focus:border-cyan-300/50";
+    "mt-1 w-full rounded-lg border border-[#35445c] bg-[#0c111a] px-3 py-2 text-base sm:text-sm text-white outline-none placeholder:text-white/65 focus:border-[#5da9ff]";
   const id = `f_${def.key}`;
   const optionStyle: CSSProperties = { color: "#000" };
 
   return (
     <label className="block">
-      <div className="text-sm text-white/80">
+      <span className="block text-sm text-slate-200">
         {def.label}
-        {def.required ? <span className="text-cyan-200"> *</span> : null}
-      </div>
+        {def.required ? <span className="text-[#82bdff]"> *</span> : null}
+      </span>
 
       {def.type === "textarea" ? (
         <textarea
@@ -64,22 +64,27 @@ function Field({ def, value, onChange }: { def: FieldDef; value: string; onChang
         />
       )}
 
-      {def.help ? <div id={`${id}_help`} className="mt-1 text-[12px] text-white/70">{def.help}</div> : null}
+      {def.help ? <span id={`${id}_help`} className="mt-1 block text-xs text-slate-400">{def.help}</span> : null}
     </label>
   );
 }
 
-export default function CommunityWritePage({ params }: { params: Promise<{ board: string }> }) {
+export default function CommunityWritePage({ params, searchParams }: {
+  params: Promise<{ board: string }>;
+  searchParams: Promise<{ type?: string | string[] }>;
+}) {
   const { board: boardSlug } = use(params);
-  return <CommunityWrite key={boardSlug} boardSlug={boardSlug} />;
+  const { type } = use(searchParams);
+  return <CommunityWrite key={boardSlug} boardSlug={boardSlug} initialType={typeof type === "string" ? type : ""} />;
 }
 
-function CommunityWrite({ boardSlug }: { boardSlug: string }) {
+function CommunityWrite({ boardSlug, initialType }: { boardSlug: string; initialType: string }) {
   const router = useRouter();
   const board = getCommunityBoard(boardSlug);
   const typeOptions = useMemo(() => getTypeOptionsForBoard(board), [board]);
 
-  const [type, setType] = useState<PostType>(typeOptions[0]?.value ?? "general");
+  const [type, setType] = useState<PostType>(() =>
+    typeOptions.find(option => option.value === initialType)?.value ?? typeOptions[0]?.value ?? "general");
   const [title, setTitle] = useState("");
   const [content, setContent] = useState("");
   const authorName = useWriterNickname();
@@ -97,7 +102,7 @@ function CommunityWrite({ boardSlug }: { boardSlug: string }) {
     return (
       <div className="bd-surface-md p-6">
         <div className="text-lg font-semibold">없는 게시판</div>
-        <Link className="mt-4 inline-block text-sm text-cyan-200 hover:underline" href="/community">
+        <Link className="mt-4 inline-block text-sm text-[#82bdff] hover:underline" href="/community">
           커뮤니티로 돌아가기
         </Link>
       </div>
@@ -134,7 +139,7 @@ function CommunityWrite({ boardSlug }: { boardSlug: string }) {
         password: null,
       });
 
-      const href = `/community/${board.slug}/${post.id}`;
+      const href = `/community/${board.slug}/${encodeURIComponent(post.id)}`;
       submissionState.current = "submitted";
       setCreatedHref(href);
       router.push(href);
@@ -149,13 +154,13 @@ function CommunityWrite({ boardSlug }: { boardSlug: string }) {
   };
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-3">
       <div className="flex items-center justify-between">
         <div>
           <div className="text-sm text-white/60">{board.title}</div>
           <h1 className="text-2xl font-semibold tracking-tight">글쓰기</h1>
         </div>
-        <Link className="text-sm text-cyan-200 hover:underline" href={`/community/${board.slug}`}>
+        <Link className="text-sm text-[#82bdff] hover:underline" href={`/community/${board.slug}`}>
           목록으로
         </Link>
       </div>
@@ -163,15 +168,15 @@ function CommunityWrite({ boardSlug }: { boardSlug: string }) {
       <form className="bd-surface-md p-4 sm:p-6" aria-busy={saving} onSubmit={(event) => { event.preventDefault(); void onSubmit(); }}>
         {board.writeHint ? <div className="mb-4 text-sm text-white/70">{board.writeHint}</div> : null}
 
-        <div className="grid gap-4">
+        <fieldset className="grid min-w-0 gap-4" disabled={saving || createdHref !== null}>
           {/* 작성자 */}
           <div className="flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
             <label className="block w-full md:max-w-sm">
-              <div className="text-sm text-white/80">작성자(닉네임)</div>
+              <span className="text-sm text-slate-200">작성자(닉네임)</span>
               <input
                 value={authorName}
                 readOnly
-                className="mt-1 w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white/80 outline-none"
+                className="mt-1 w-full rounded-lg border border-[#35445c] bg-[#0c111a] px-3 py-2 text-base sm:text-sm text-white/80 outline-none"
               />
             </label>
             <WriterNicknameEditor />
@@ -188,9 +193,9 @@ function CommunityWrite({ boardSlug }: { boardSlug: string }) {
                     onClick={() => setType(o.value)}
                     type="button"
                     aria-pressed={type === o.value}
-                    className={`rounded-full border px-3 py-1.5 text-sm ${
+                    className={`rounded-lg border px-3 py-1.5 text-sm ${
                       type === o.value
-                        ? "border-cyan-300/50 bg-cyan-300/15 text-cyan-100"
+                        ? "border-[#5da9ff] bg-blue-400/15 text-blue-200"
                         : "border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
                     }`}
                     title={o.hint}
@@ -203,12 +208,14 @@ function CommunityWrite({ boardSlug }: { boardSlug: string }) {
           ) : null}
 
           {/* 제목 */}
-          <label className="block">
-            <div className="text-sm text-white/80">제목</div>
+          <label className="block" htmlFor="post-title">
+            <span className="flex justify-between gap-2 text-sm text-slate-200">제목 <span id="title-limit" aria-hidden="true" className="text-xs text-slate-400">{title.length}/{POST_LIMITS.title}자</span></span>
             <input
               required
+              id="post-title"
+              aria-describedby="title-limit"
               maxLength={POST_LIMITS.title}
-              className="mt-1 w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white outline-none placeholder:text-white/65 focus:border-cyan-300/50"
+              className="mt-1 w-full rounded-lg border border-[#35445c] bg-[#0c111a] px-3 py-2 text-base sm:text-sm text-white outline-none placeholder:text-white/65 focus:border-[#5da9ff]"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
               placeholder="제목을 입력하세요"
@@ -225,34 +232,38 @@ function CommunityWrite({ boardSlug }: { boardSlug: string }) {
           ))}
 
           {/* 본문은 게시판별 추가정보를 입력한 뒤 마지막에 작성 */}
-          <label className="block">
-            <div className="text-sm text-white/80">내용</div>
+          <label className="block" htmlFor="post-content">
+            <span className="flex justify-between gap-2 text-sm text-slate-200">내용 <span id="content-limit" aria-hidden="true" className="text-xs text-slate-400">{content.length}/{POST_LIMITS.content}자</span></span>
             <textarea
               required
+              id="post-content"
+              aria-describedby="content-limit"
               maxLength={POST_LIMITS.content}
               rows={10}
-              className="mt-1 w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white outline-none placeholder:text-white/65 focus:border-cyan-300/50"
+              className="mt-1 w-full rounded-lg border border-[#35445c] bg-[#0c111a] px-3 py-2 text-base sm:text-sm text-white outline-none placeholder:text-white/65 focus:border-[#5da9ff]"
               value={content}
               onChange={(e) => setContent(e.target.value)}
               placeholder="본문을 입력하세요"
             />
           </label>
+        </fieldset>
 
-          {error ? <div role="alert" className="rounded-xl border border-red-500/30 bg-red-500/10 p-3 text-sm text-red-200">{error}</div> : null}
+        <div className="mt-4 grid gap-3">
+          {error ? <div role="alert" className="rounded-lg border border-red-500/30 bg-red-500/10 p-3 text-sm text-red-200">{error}</div> : null}
           <PostCreatedNotice href={createdHref} writeHref={`/community/${board.slug}/write`} />
 
           <div className="flex items-center gap-2">
             <button
               type="submit"
               disabled={saving || createdHref !== null}
-              className="inline-flex items-center justify-center rounded-xl bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950 disabled:opacity-60"
+              className="inline-flex items-center justify-center rounded-lg min-h-11 bg-[#2165df] px-5 py-2 text-sm font-semibold text-white hover:bg-blue-600 disabled:opacity-60"
             >
               {createdHref ? "등록 완료" : saving ? "저장 중..." : "등록"}
             </button>
 
             <Link
               href={`/community/${board.slug}`}
-              className="inline-flex items-center justify-center rounded-xl border border-white/10 bg-white/5 px-4 py-2 text-sm font-semibold text-white/90 hover:bg-white/10"
+              className="inline-flex items-center justify-center rounded-lg min-h-11 border border-[#35445c] px-4 py-2 text-sm font-semibold text-white/90 hover:bg-white/10"
             >
               {createdHref ? "목록으로" : "취소"}
             </Link>

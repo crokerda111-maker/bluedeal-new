@@ -9,9 +9,13 @@ import json
 from pathlib import Path
 import re
 import sqlite3
+import sys
 import unicodedata
 
 ROOT = Path(__file__).resolve().parents[2]
+if not __package__:
+    sys.path.insert(0, str(ROOT))
+
 KST = timezone(timedelta(hours=9))
 # These three existing listing pairs differ by retailer, not by the curated RAM option.
 # Equality checks below reject future option drift rather than silently merging it.
@@ -75,7 +79,7 @@ def read_archive(file, label):
 
 def observation_time(row):
     try:
-        value = datetime.fromisoformat(row.get('observed_at', '').replace('Z', '+00:00'))
+        value = datetime.fromisoformat(str(row.get('observed_at', '')).replace('Z', '+00:00'))
         if value.tzinfo is not None: return value
     except (ValueError, TypeError): pass
     return datetime.min.replace(tzinfo=timezone.utc)
@@ -100,6 +104,7 @@ def review_entry(row):
     return {
         'source': row['source'], 'post_id': row['post_id'], 'post_url': row['post_url'],
         'category': row['category'], 'title': row['title'], 'title_candidate_group': row['candidate_key'],
+        'ended': row.get('ended'), 'offer_kind': row.get('offer_kind'),
         'reported_price_text': row.get('price_text'), 'reported_observed_at': row.get('observed_at'),
         'posted_lower': row.get('posted_lower'), 'posted_upper': row.get('posted_upper'), 'date_precision': row.get('date_precision'),
         'provenance': row['provenance'], 'manufacturer_sku_verified': False, 'internal_model_id': None,
@@ -115,6 +120,8 @@ def csv_cell(value):
 
 
 def build_index(root=ROOT, *, refresh_fullpc_links=False):
+    # catalog.store imports baseline_models from this module.
+    from ops.maintenance.fullpc_discovery import save_json, write_fullpc_discovery
     listings, models = baseline_models(root)
     rows = []; coverage = []
     for label in ('hotdeal-research', 'hotdeal-watch'):
@@ -128,9 +135,12 @@ def build_index(root=ROOT, *, refresh_fullpc_links=False):
                'candidate_current_prices_verified': 0, 'candidate_manufacturer_skus_verified': 0, 'publication_authorized': False,
                'coverage': coverage, 'note': '제목 후보 그룹·내부 모델·판매 상품을 구분합니다. 목록 금액은 현재 판매가가 아니며 조사 자료의 상업적 재사용 범위는 별도 확인해야 합니다.'}
     output = root / 'ops/private/catalog-review'; output.mkdir(parents=True, exist_ok=True)
-    for name, value in [('summary.local.json', summary), ('baseline-models.local.json', models), ('candidates.local.json', entries)]:
-        (output / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    columns = ['source','post_id','post_url','category','title','title_candidate_group','reported_price_text','reported_observed_at','internal_model_id','merchant_url','selected_variant','seller','current_price_krw','shipping_krw','availability','price_checked_at','review_state']
+    # Include closures found on the detail page before handing leads to the inbox.
+    summary['fullpc_discovery'] = write_fullpc_discovery(root, entries, datetime.now(KST), refresh_links=refresh_fullpc_links)
+    # Editorial review can poll during a crawl. Readers must only see complete JSON.
+    save_json(output / 'baseline-models.local.json', models)
+    save_json(output / 'candidates.local.json', entries)
+    columns = ['source','post_id','post_url','category','title','title_candidate_group','ended','ended_in_heading','offer_kind','reported_price_text','reported_observed_at','internal_model_id','merchant_url','selected_variant','seller','current_price_krw','shipping_krw','availability','price_checked_at','review_state']
     with (output / 'candidate-queue.generated.csv').open('w', encoding='utf-8-sig', newline='') as stream:
         writer = csv.DictWriter(stream, fieldnames=columns); writer.writeheader()
         for row in entries: writer.writerow({key: csv_cell(row.get(key)) for key in columns})
@@ -138,9 +148,7 @@ def build_index(root=ROOT, *, refresh_fullpc_links=False):
     table = ''.join(f"<tr><td>{e(row['category'])}</td><td>{e(row['title'])}</td><td>{e(row['reported_observed_at'] or '미확인')}</td><td>모델·판매처 검증 전</td></tr>" for row in entries[:100])
     page = f'''<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>블루딜 통합 상품 검토</title><style>body{{background:#060b1a;color:#edf2fa;font:16px/1.8 system-ui;margin:24px}}a{{color:#9dedff}}table{{border-collapse:collapse;width:100%}}td,th{{padding:12px;border-bottom:1px solid #354057;text-align:left}}.scroll{{overflow:auto}}</style><h1>통합 상품 검토</h1><p>기존 판매 상품 {len(listings)}개 → 내부 모델 {len(models)}개. 제조사 SKU 확인과는 구분합니다.</p><p>PC 게시글 {len(rows)}행 중 동일 출처·글 번호 중복 {len(rows)-len(entries)}행을 제거해 {len(entries)}건을 정리했습니다.</p><p>현재 판매가와 후보 상품 SKU는 아직 확인하지 않았습니다. 같은 제목을 동일 제품이라고 자동 확정하지 않습니다.</p><p><a href="candidate-queue.generated.csv">자동생성 후보 목록 CSV</a> · <a href="fullpc-discovery.html">완본체 누락 후보</a> · <a href="../maintenance/dashboard.html">자동 관리 현황</a></p><p>목록은 수집 후 다시 생성됩니다. 검증 결과는 이 파일을 덮어쓰지 말고 별도 검증 기록에 보관해야 합니다.</p><p>아래는 첫 {min(100,len(entries))}건입니다. 과거 글·최근 글의 원래 관측 시각을 보존합니다.</p><div class="scroll"><table><thead><tr><th>분류</th><th>원문 제목</th><th>목록 관측 시각</th><th>검토 상태</th></tr></thead><tbody>{table}</tbody></table></div></html>'''
     (output / 'report.html').write_text(page, encoding='utf-8')
-    from ops.maintenance.fullpc_discovery import write_fullpc_discovery
-    summary['fullpc_discovery'] = write_fullpc_discovery(root, entries, datetime.now(KST), refresh_links=refresh_fullpc_links)
-    (output / 'summary.local.json').write_text(json.dumps(summary, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    save_json(output / 'summary.local.json', summary)
     return summary
 
 

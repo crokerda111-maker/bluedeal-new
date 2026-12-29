@@ -2,204 +2,81 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useId, useMemo, useRef, useState } from "react";
+import { useRef } from "react";
 import { COMMUNITY_BOARDS } from "../../lib/boardConfig";
 import { PRICE_CATEGORIES } from "../../lib/priceCategories";
 import { useMemberSession } from "../../components/MemberSession";
+import Glyph from "./Glyph";
 
-function cn(...v: Array<string | false | null | undefined>) {
-  return v.filter(Boolean).join(" ");
-}
-
-const mobileLinks = [
-  { href: "/prices", label: "상품·가격비교" },
-  { href: "/guides", label: "구매 가이드" },
-  { href: "/saved", label: "관심 상품" },
-  { href: "/it", label: "IT 소식" },
-  { href: "/community/hotdeal", label: "핫딜" },
-  { href: "/community", label: "커뮤니티" },
-  { href: "/contact", label: "문의" },
+const links = [
+  ["/community", "커뮤니티"], ["/community/hotdeal", "핫딜"], ["/it", "IT 소식"],
+  ["/community/review", "리뷰"], ["/scores", "부품 점수"], ["/prices", "가격비교"],
+  ["/evaluate", "견적 계산"], ["/guides", "가이드"], ["/events", "행사 일정"],
+];
+const groups = [
+  { title: "게시판", items: COMMUNITY_BOARDS.map(b => ["/community/" + b.slug, b.title]) },
+  { title: "탐색", items: [...links.slice(2), ["/saved", "관심 상품"], ["/contact", "문의"]] },
+  { title: "가격비교", items: PRICE_CATEGORIES.map(c => ["/prices/" + c.key, c.shortTitle]) },
 ];
 
-function sectionActive(pathname: string, href: string) {
-  if (href === "/prices" && pathname.startsWith("/products/")) return true;
-  if (href === "/community" && pathname.startsWith("/community/hotdeal")) return false;
-  return pathname === href || pathname.startsWith(`${href}/`);
-}
+export default function SiteHeader() {
+  const path = usePathname();
+  const menu = useRef<HTMLDetailsElement>(null);
+  const { status } = useMemberSession();
+  const loggedIn = status?.state === "ready" || status?.state === "nickname" || status?.state === "suspended";
+  const active = path === "/" ? "/community" : path.startsWith("/products/") ? "/prices"
+    : links.slice().reverse().find(([href]) => path === href || path.startsWith(href + "/"))?.[0];
 
-function Dropdown({
-  label,
-  href,
-  children,
-}: {
-  label: string;
-  href: string;
-  children: React.ReactNode;
-}) {
-  const [open, setOpen] = useState(false);
-  const menuId = useId();
-  const trigger = useRef<HTMLAnchorElement>(null);
-
-  return (
-    <div
-      className="relative"
-      onMouseEnter={() => setOpen(true)}
-      onMouseLeave={() => setOpen(false)}
-      onFocus={() => setOpen(true)}
-      onKeyDown={(event) => {
-        if (event.key === "Escape") {
-          event.preventDefault();
-          trigger.current?.focus();
-          setOpen(false);
-        }
-      }}
-      onBlur={(e) => {
-        const next = e.relatedTarget as Node | null;
-        if (!next || !e.currentTarget.contains(next)) setOpen(false);
-      }}
-    >
-      <Link
-        prefetch={false}
-        ref={trigger}
-        aria-expanded={open}
-        aria-controls={menuId}
-        className="hover:text-white"
-        href={href}
-        onClick={() => {
-          // 상위 메뉴 클릭(페이지 이동) 시, 드롭다운이 남아있지 않도록 닫기
-          setOpen(false);
-        }}
-      >
-        {label}
+  return <header className="relative z-40 border-b border-[#2a374b] bg-[#111927]">
+    <div className="mx-auto flex max-w-[1224px] flex-wrap items-center justify-between gap-x-3 gap-y-1 px-4 py-2 md:flex-nowrap md:gap-8 md:py-4">
+      <Link href="/" prefetch={false} aria-label="블루딜 홈" className="flex items-center gap-2">
+        <svg aria-hidden="true" viewBox="0 0 40 38" className="w-8 sm:w-10">
+          <path fill="#347fff" d="M10 2h24c4 0 6 3 5 7l-4 17q-1 5-7 5H15l-12 7 2-7q-6-1-4-8L5 7q1-5 5-5Z"/>
+          <path fill="#fff" d="M12 10h18l-1 4H11zm-2 9h13l-1 4H9z"/>
+        </svg>
+        <span className="text-[21px] font-black italic tracking-[-.06em] sm:text-[27px]">BLUE<span className="text-[#5b9fff]">DEAL</span></span>
       </Link>
-
-      {/*
-        Hover 유지 + 클릭 시 닫힘:
-        - pt-2로 "마우스 이동 갭" 제거
-        - 드롭다운 내부 링크를 클릭하면 setOpen(false)로 즉시 닫힘
-      */}
-      <div
-        id={menuId}
-        hidden={!open}
-        className="absolute left-0 top-full z-50 w-56 pt-2"
-      >
-        <div
-          className="bd-surface-md bg-[#060B1A]/95 p-2 shadow-[0_20px_60px_-30px_rgba(0,0,0,0.7)]"
-          onClickCapture={(e) => {
-            // 드롭다운 항목(링크) 클릭 시 닫기
-            const t = e.target as HTMLElement | null;
-            if (t?.closest("a")) setOpen(false);
-          }}
-        >
-          {children}
-        </div>
+      <form role="search" action="/community/search" method="get" className="order-last flex w-full items-center rounded-lg border border-[#344968] bg-[#0c1421] focus-within:border-blue-400 md:order-none md:max-w-[490px]">
+        <input name="q" type="search" required maxLength={100} aria-label="최근 공개 글 검색" placeholder="게시글 제목, 작성자, 부품명 검색"
+          className="min-w-0 flex-1 rounded-lg bg-transparent px-4 text-base placeholder:text-slate-400 md:text-sm" />
+        <button aria-label="검색" className="grid w-12 place-items-center text-blue-300 hover:text-white"><Glyph name="search" size={21}/></button>
+      </form>
+      <nav aria-label="회원 메뉴" className="flex shrink-0 items-center gap-2 text-xs sm:gap-4 sm:text-sm">
+        {loggedIn ? <Link href="/account" prefetch={false} className="bd-subtle max-w-[7rem] sm:max-w-[10rem]"><span className="truncate">{status.state === "ready" ? status.nickname : "내 계정"}</span></Link>
+          : <><Link href="/login" prefetch={false} className="inline-flex min-h-11 items-center hover:text-blue-300">로그인</Link>
+            <Link href="/signup" prefetch={false} className="inline-flex min-h-11 items-center text-slate-300 hover:text-blue-300">회원가입</Link></>}
+        <Link href="/community/free/write" prefetch={false} className="bd-action hidden md:inline-flex"><Glyph name="write" size={16}/>글쓰기</Link>
+      </nav>
+    </div>
+    <div className="border-t border-white/[.07]">
+      <div className="relative mx-auto flex max-w-[1224px] items-center gap-2 px-4 md:gap-6">
+        <details ref={menu} className="shrink-0" onBlur={event => {
+          if (!event.currentTarget.contains(event.relatedTarget)) event.currentTarget.open = false;
+        }} onKeyDown={event => {
+          if (event.key === "Escape") {
+            event.currentTarget.open = false;
+            event.currentTarget.querySelector("summary")?.focus();
+          }
+        }}>
+          <summary className="flex min-h-11 cursor-pointer list-none items-center text-slate-300 hover:text-white [&::-webkit-details-marker]:hidden" aria-label="전체 메뉴">
+            <Glyph name="menu" size={22}/>
+          </summary>
+          <nav aria-label="전체 메뉴" onClick={event => { if ((event.target as Element).closest("a") && menu.current) menu.current.open = false; }}
+            className="absolute left-3 right-3 top-full grid max-h-[65vh] grid-cols-2 gap-4 overflow-y-auto rounded-b-xl border border-[#33425b] bg-[#151f30] p-5 shadow-2xl sm:grid-cols-3 md:right-auto md:w-[660px]">
+            {groups.map(group => <div key={group.title}><div className="mb-2 text-sm font-bold text-blue-300">{group.title}</div>
+              {group.items.map(([href, title]) => <Link key={href} href={href} prefetch={false} className="bd-subtle flex">{title}</Link>)}
+            </div>)}
+          </nav>
+        </details>
+        <nav aria-label="주요 메뉴" className="flex min-w-0 flex-1 gap-5 overflow-x-auto [scrollbar-width:none] md:gap-7 [&::-webkit-scrollbar]:hidden">
+          {links.map(([href, title]) => <Link key={href} href={href} prefetch={false} aria-current={active === href ? "page" : undefined}
+            className={"flex min-h-12 shrink-0 items-center gap-1 border-b-[3px] pt-[3px] text-[15px] font-bold hover:text-blue-300 " +
+              (active === href ? "border-[#438fff] text-[#78b4ff]" : "border-transparent text-slate-200")}>
+            {title === "핫딜" && <Glyph name="fire" size={17} className="text-[#ff856c]"/>}{title}
+          </Link>)}
+        </nav>
+        <Link href="/saved" prefetch={false} className="bd-subtle hidden lg:inline-flex"><Glyph name="bookmark" size={16}/>관심 상품</Link>
       </div>
     </div>
-  );
-}
-
-function DropItem({ href, children }: { href: string; children: React.ReactNode }) {
-  return (
-    <Link
-      href={href}
-      prefetch={false}
-      className="flex items-center rounded-xl px-4 py-2 text-sm text-white/80 hover:bg-white/8 hover:text-white"
-    >
-      <span className="w-full text-left">{children}</span>
-    </Link>
-  );
-}
-
-export default function SiteHeader() {
-  const pathname = usePathname();
-  const { status } = useMemberSession();
-  const hasSession = status?.state === "ready" || status?.state === "nickname" || status?.state === "suspended";
-
-  const communityItems = useMemo(() => COMMUNITY_BOARDS, []);
-  const priceItems = useMemo(() => PRICE_CATEGORIES, []);
-
-  return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-[#080e20] md:bg-[#060B1A]/70 md:backdrop-blur">
-      <div className="mx-auto max-w-6xl px-4 py-4">
-        <div className="flex items-center justify-between gap-3">
-          <Link href="/" prefetch={false} className="flex min-w-0 items-center gap-3" aria-label="블루딜 홈">
-            <div className="relative h-9 w-9 shrink-0 overflow-hidden rounded-xl bg-gradient-to-br from-cyan-200/90 to-blue-500/90 shadow-[0_12px_30px_-14px_rgba(59,130,246,0.7)]">
-              <div
-                className="absolute inset-0 bg-white/20 md:motion-safe:animate-[sheen_2.8s_ease-in-out_infinite]"
-              />
-            </div>
-            <div className="min-w-0 leading-tight">
-              <div className="text-sm font-semibold tracking-tight">BLUEDEAL</div>
-              <div className="truncate text-[11px] text-white/60 sm:text-xs">IT · 커뮤니티 · 가격 · 핫딜</div>
-            </div>
-          </Link>
-
-          {/* Desktop nav */}
-          <nav aria-label="주요 메뉴" className="hidden items-center gap-5 text-sm text-white/75 lg:flex">
-            <Dropdown label="IT 소식" href="/it">
-              <div className="px-4 py-2 text-xs text-white/70">바로가기</div>
-              <DropItem href="/it?section=news">뉴스</DropItem>
-              <DropItem href="/it?section=pick">곰선생 추천픽</DropItem>
-            </Dropdown>
-
-            <Dropdown label="상품·가격비교" href="/prices">
-              <div className="px-4 py-2 text-xs text-white/70">카테고리</div>
-              <DropItem href="/prices">전체 보기</DropItem>
-              <DropItem href="/evaluate">완본체·드래곤볼 비용 계산기</DropItem>
-              <div className="my-2 h-px bg-white/10" />
-              {priceItems.map((c) => (
-                <DropItem key={c.key} href={`/prices/${c.key}`}>
-                  {c.shortTitle}
-                </DropItem>
-              ))}
-            </Dropdown>
-
-            <Link className="hover:text-white" href="/community/hotdeal" prefetch={false}>
-              핫딜
-            </Link>
-            <Link className="hover:text-white" href="/guides" prefetch={false}>구매 가이드</Link>
-            <Link className="hover:text-white" href="/saved" prefetch={false}>관심 상품</Link>
-
-            <Dropdown label="커뮤니티" href="/community">
-              <div className="px-4 py-2 text-xs text-white/70">바로가기</div>
-              <DropItem href="/community">커뮤니티 홈</DropItem>
-              <div className="my-2 h-px bg-white/10" />
-              {communityItems.map((b) => (
-                <DropItem key={b.key} href={`/community/${b.slug}`}>
-                  {b.title}
-                </DropItem>
-              ))}
-            </Dropdown>
-
-            <Link className="hover:text-white" href="/contact" prefetch={false}>
-              문의
-            </Link>
-          </nav>
-
-          <nav aria-label="회원 메뉴" className="flex shrink-0 items-center gap-1.5 text-xs sm:gap-2 sm:text-sm">
-            {hasSession ? (
-              <Link href="/account" prefetch={false} className="flex min-h-11 max-w-36 items-center rounded-xl border border-white/15 bg-white/5 px-3 font-medium text-white/90 hover:bg-white/10 sm:max-w-48">
-                <span className="truncate">{status.state === "ready" ? status.nickname : "내 계정"}</span>
-              </Link>
-            ) : (
-              <>
-                <Link href="/login" prefetch={false} className="inline-flex min-h-11 items-center rounded-xl px-2 text-white/85 hover:bg-white/10 sm:px-3">로그인</Link>
-                <Link href="/signup" prefetch={false} className="inline-flex min-h-11 items-center rounded-xl border border-cyan-300/30 bg-cyan-300/10 px-2.5 font-semibold text-cyan-100 hover:bg-cyan-300/20 sm:px-3">회원가입</Link>
-              </>
-            )}
-          </nav>
-        </div>
-
-        <nav aria-label="모바일 주요 메뉴" className="mt-2 flex gap-1.5 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:hidden">
-          {mobileLinks.map(({ href, label }) => (
-            <Link key={href} href={href} prefetch={false} aria-current={pathname === href ? "page" : undefined}
-              className={cn("inline-flex min-h-11 shrink-0 items-center justify-center whitespace-nowrap rounded-xl border px-3 text-sm",
-                sectionActive(pathname, href) ? "border-cyan-300/40 bg-cyan-300/15 font-semibold text-cyan-100" : "border-white/10 bg-white/5 text-white/80 hover:bg-white/10")}>
-              {label}
-            </Link>
-          ))}
-        </nav>
-      </div>
-    </header>
-  );
+  </header>;
 }

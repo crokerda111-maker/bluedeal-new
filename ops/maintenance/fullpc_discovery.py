@@ -1,6 +1,5 @@
 """Compare recent complete-PC leads with retailer identities already in BLUEDEAL."""
 from collections import defaultdict
-from datetime import datetime, timedelta
 from html import escape
 import json
 from pathlib import Path
@@ -8,6 +7,7 @@ import re
 from tempfile import NamedTemporaryFile
 
 from ops.catalog.store import merchant_identity
+from ops.maintenance.listing import recent_listing_time, source_url
 
 
 def read_json(path):
@@ -27,13 +27,9 @@ def identity(url):
 
 
 def recent_pc_time(post, now):
-    if post.get("category") != "fullpc" or post.get("ended") or post.get("offer_kind") == "raffle":
+    if post.get("category") != "fullpc" or not source_url(post):
         return None
-    try:
-        at = datetime.fromisoformat(post.get("posted_upper") or "")
-    except (TypeError, ValueError):
-        return None
-    return at if at.tzinfo is not None and now - timedelta(days=7) <= at <= now else None
+    return recent_listing_time(post, now)
 
 
 def recent_complete_pc_candidates(catalog, entries, links_by_post, now, closed=()):
@@ -69,7 +65,7 @@ def save_json(path, document):
 
 
 def read_recent_post_links(folder, entries, now, links, closed):
-    from ops.hotdeals.inspect_post_links import CrawlStop, Transport, extract
+    from ops.hotdeals.inspect_post_links import CrawlStop, NetworkPause, Transport, extract
 
     path = folder / "fullpc-recent-post-links.local.json"
     report = read_json(path) or {"posts": []}
@@ -80,25 +76,25 @@ def read_recent_post_links(folder, entries, now, links, closed):
         post_id = post["post_id"]
         url = f"https://quasarzone.com/bbs/qb_saleinfo/views/{post_id}"
         if (post["source"] == "quasarzone" and re.fullmatch(r"[0-9]+", post_id) and post["post_url"] == url
-                and recent_pc_time(post, now) and ("quasarzone", post_id) not in links and ("quasarzone", post_id) not in closed):
-            pending.append((post_id, url))
+                and (at := recent_pc_time(post, now)) and ("quasarzone", post_id) not in links and ("quasarzone", post_id) not in closed):
+            pending.append((at, post_id, url))
     if not pending:
         return "no-new-posts"
     transport = Transport("https://quasarzone.com")
     state = "checked"
     try:
         transport.load_robots()
-        for post_id, url in pending[:4]:
+        for _, post_id, url in sorted(pending, reverse=True)[:4]:
             item = extract(transport.get(url), url)
             report["posts"].append({"post_id": post_id, "post_url": url, **item})
             if item["ended_in_heading"]:
                 closed.add(("quasarzone", post_id))
             else:
                 links[("quasarzone", post_id)].extend(item["merchant_link_candidates"])
+    except (NetworkPause, OSError):
+        state = "network-unavailable"
     except CrawlStop:
         state = "access-stopped"
-    except OSError:
-        state = "network-unavailable"
     report.update(state=state, checked_at=now.isoformat())
     save_json(path, report)
     return state
@@ -120,6 +116,9 @@ def write_fullpc_discovery(root: Path, entries, now, *, refresh_links=False):
             else:
                 links[key].extend(row.get("merchant_link_candidates", []))
     link_scan = read_recent_post_links(folder, entries, now, links, closed) if refresh_links else "cached"
+    for post in entries:
+        if (post["source"], post["post_id"]) in closed:
+            post["ended_in_heading"] = True
     results = recent_complete_pc_candidates(catalog, entries, links, now, closed)
     results.update(checked_at=now.isoformat(), link_scan=link_scan)
     save_json(folder / "fullpc-discovery.local.json", results)

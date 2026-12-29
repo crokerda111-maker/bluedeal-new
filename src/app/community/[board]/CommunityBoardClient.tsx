@@ -2,207 +2,103 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import {
-  getCommunityBoard,
-  getTypeOptionsForBoard,
-  POST_TYPE_LABEL,
-} from "../../../lib/boardConfig";
+import { getCommunityBoard, getTypeOptionsForBoard } from "../../../lib/boardConfig";
 import type { Post, PostType } from "../../../lib/postTypes";
 import { apiListPosts } from "../../../lib/postsClient";
-import { formatKoreanDate } from "../../../lib/postStorage";
-import MobilePostList from "../../../components/MobilePostList";
+import BoardPostList, { includesQuery } from "../../../components/BoardPostList";
 import PostLoadError from "../../../components/PostLoadError";
 
-function includesQuery(p: Post, query: string): boolean {
-  if (!query) return true;
-  const q = query.toLowerCase();
-  const hay = [
-    p.title,
-    p.content,
-    p.authorName ?? "",
-    ...Object.values(p.extra ?? {}).map((v) => String(v ?? "")),
-  ]
-    .join("\n")
-    .toLowerCase();
-  return hay.includes(q);
-}
+type Props = {
+  boardSlug: string;
+  initialPosts: Post[];
+  initialFailure: boolean;
+  initialQuery: string;
+  initialType: string;
+};
 
-export default function CommunityBoard({ boardSlug, initialPosts, initialFailure }: { boardSlug: string; initialPosts: Post[]; initialFailure: boolean }) {
+export default function CommunityBoard({ boardSlug, initialPosts, initialFailure, initialQuery, initialType }: Props) {
   const board = getCommunityBoard(boardSlug);
-
-  const typeOptions = useMemo(() => getTypeOptionsForBoard(board), [board]);
-  const [typeFilter, setTypeFilter] = useState<"all" | PostType>("all");
-  const [q, setQ] = useState("");
-
-  const [posts, setPosts] = useState<Post[]>(initialPosts);
-  const [loading, setLoading] = useState(false);
-  const [loadError, setLoadError] = useState(initialFailure);
-  const [attempt, setAttempt] = useState(0);
+  const typeOptions = getTypeOptionsForBoard(board);
+  const [typeFilter, setTypeFilter] = useState<"all" | PostType>(() =>
+    typeOptions.find(option => option.value === initialType)?.value ?? "all");
+  const [query, setQuery] = useState(initialQuery);
+  const [posts, setPosts] = useState(initialPosts);
+  const [status, setStatus] = useState<"loading" | "error" | "ready">(initialFailure ? "error" : "ready");
 
   useEffect(() => {
-    if (attempt === 0) return;
-    if (!board) return;
+    if (status !== "loading" || !board) return;
     let cancelled = false;
-
     apiListPosts(board.key)
-      .then((data) => {
+      .then(data => {
         if (cancelled) return;
         setPosts(data);
+        setStatus("ready");
       })
-      .catch(() => {
-        if (cancelled) return;
-        setPosts([]);
-        setLoadError(true);
-      })
-      .finally(() => {
-        if (cancelled) return;
-        setLoading(false);
-      });
+      .catch(() => { if (!cancelled) setStatus("error"); });
+    return () => { cancelled = true; };
+  }, [board, status]);
 
-    return () => {
-      cancelled = true;
-    };
-  }, [board, attempt]);
+  const term = query.trim().toLowerCase();
+  const filtered = useMemo(() => posts.filter(post =>
+    post.boardKey === board?.key && !post.isPrivate &&
+    (typeFilter === "all" || post.type === typeFilter) && includesQuery(post, term)),
+  [board, posts, term, typeFilter]);
 
-  const filtered = useMemo(() => {
-    let list = posts;
-    if (typeFilter !== "all") list = list.filter((p) => p.type === typeFilter);
-    const query = q.trim();
-    if (query) list = list.filter((p) => includesQuery(p, query));
-    return list;
-  }, [posts, typeFilter, q]);
+  if (!board) return <Link href="/community">커뮤니티로 돌아가기</Link>;
 
-  if (!board) {
-    return (
-      <div className="bd-surface-md p-6">
-        <div className="text-lg font-semibold">없는 게시판</div>
-        <div className="mt-2 text-sm text-white/70">요청한 게시판이 존재하지 않습니다.</div>
-        <Link className="mt-4 inline-block text-sm text-cyan-200 hover:underline" href="/community">
-          커뮤니티로 돌아가기
+  const base = "/community/" + board.slug;
+  const filtering = !!term || typeFilter !== "all";
+  return (
+    <section className="bd-surface-md min-w-0" aria-labelledby="board-title">
+      <div className="flex items-center justify-between gap-3 p-4 sm:px-5">
+        <div>
+          <h1 id="board-title" className="text-xl font-bold tracking-tight sm:text-2xl">{board.title}</h1>
+          <p className="mt-1 text-sm text-slate-400">{board.description}</p>
+        </div>
+        <Link href={base + "/write" + (typeFilter === "all" ? "" : "?type=" + typeFilter)} prefetch={false}
+          className="inline-flex min-h-11 shrink-0 items-center justify-center gap-1.5 rounded-lg bg-[#2165df] px-4 text-sm font-semibold text-white hover:bg-blue-600">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><path d="m4 16 13-13 4 4L8 20l-5 1zM14 6l4 4"/></svg>
+          글쓰기
         </Link>
       </div>
-    );
-  }
 
-  return (
-    <div className="space-y-6">
-      <section className="bd-surface-md p-6">
-        <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
-          <div>
-            <h1 className="text-2xl font-semibold tracking-tight">{board.title}</h1>
-            <p className="mt-2 text-sm text-white/70">{board.description}</p>
-            {board.writeHint ? <p className="mt-2 text-[12px] text-white/70">{board.writeHint}</p> : null}
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 pb-3 sm:px-5">
+        {typeOptions.length > 1 ? (
+          <div role="group" aria-label="말머리 필터" className="flex flex-wrap items-center gap-1">
+            {[{ value: "all" as const, label: "전체" }, ...typeOptions].map(option =>
+              <button type="button" key={option.value} aria-pressed={typeFilter === option.value}
+                onClick={() => setTypeFilter(option.value)}
+                className={"rounded-lg px-3 py-1.5 text-sm font-medium " + (typeFilter === option.value
+                  ? "bg-blue-400/15 text-blue-200" : "text-slate-300 hover:bg-white/5")}>
+                {option.label}
+              </button>
+            )}
+          </div>
+        ) : null}
+        <input type="search" aria-label="게시판 검색" maxLength={100} value={query}
+          onChange={event => setQuery(event.target.value)} placeholder="제목, 본문, 작성자 검색"
+          className="min-w-0 grow rounded-lg border border-[#35445c] bg-[#0c111a] px-3 text-base text-white placeholder:text-slate-400 sm:max-w-xs sm:text-sm" />
+      </div>
+
+      {status === "error" ? <div className="px-4 pb-4"><PostLoadError onRetry={() => setStatus("loading")} /></div> :
+        status === "loading" ? <p role="status" className="p-6 text-sm text-slate-300">글을 불러오고 있어요.</p> : (
+        <>
+          <div className="flex min-h-10 items-center justify-between gap-3 border-y border-[#29364a] bg-black/10 px-4 text-xs text-slate-400 sm:px-5">
+            <p role="status">{filtering ? "검색 결과 " + filtered.length + "건 · 최근 50개 글 기준" : "최신 글 " + filtered.length + "건"}</p>
+            {filtering ? <button type="button" onClick={() => { setQuery(""); setTypeFilter("all"); }}
+              className="shrink-0 font-medium text-[#82bdff] hover:underline">초기화</button> : <span>최신순</span>}
           </div>
 
-          <Link
-            href={`/community/${board.slug}/write`}
-            className="inline-flex items-center justify-center rounded-xl bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950"
-          >
-            글쓰기
-          </Link>
-        </div>
-
-        <div className="mt-4 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-          <input
-            type="search"
-            aria-label="게시판 검색"
-            maxLength={100}
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-            className="w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white outline-none placeholder:text-white/65 focus:border-cyan-300/50 md:max-w-md"
-            placeholder="검색: 제목/내용/작성자/추가정보"
-          />
-
-          {typeOptions.length > 1 ? (
-            <div className="flex flex-wrap items-center gap-2">
-              <button
-                type="button"
-                aria-pressed={typeFilter === "all"}
-                onClick={() => setTypeFilter("all")}
-                className={`rounded-full border px-3 py-1.5 text-sm ${
-                  typeFilter === "all"
-                    ? "border-cyan-300/50 bg-cyan-300/15 text-cyan-100"
-                    : "border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
-                }`}
-              >
-                전체
-              </button>
-
-              {typeOptions.map((o) => (
-                <button
-                  type="button"
-                  aria-pressed={typeFilter === o.value}
-                  key={o.value}
-                  onClick={() => setTypeFilter(o.value)}
-                  className={`rounded-full border px-3 py-1.5 text-sm ${
-                    typeFilter === o.value
-                      ? "border-cyan-300/50 bg-cyan-300/15 text-cyan-100"
-                      : "border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
-                  }`}
-                  title={o.hint}
-                >
-                  {o.label}
-                </button>
-              ))}
+          {filtered.length ? (
+            <BoardPostList posts={filtered} board={board} />
+          ) : (
+            <div className="p-7 text-center">
+              <p className="text-sm text-slate-300">{filtering ? "조건에 맞는 글이 없어요." : "아직 등록된 글이 없어요."}</p>
+              <Link href={base + "/write"} prefetch={false} className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-[#82bdff] hover:underline">{board.title} 글쓰기</Link>
             </div>
-          ) : null}
-        </div>
-      </section>
-
-      {loadError ? <PostLoadError onRetry={() => { setLoadError(false); setLoading(true); setAttempt(value => value + 1); }} /> : null}
-
-      <MobilePostList posts={filtered} hrefPrefix={`/community/${board.slug}`} loading={loading} emptyText={loadError ? "게시글을 다시 불러와 주세요." : "조건에 맞는 글이 없습니다."} />
-
-      <section className="bd-surface-md hidden overflow-x-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300 md:block" aria-label={`${board.title} 게시글 목록`} tabIndex={0}>
-        <table className="w-full min-w-[40rem] table-fixed border-collapse text-left text-sm">
-          <thead className="border-b border-white/10 bg-white/5 text-white/70">
-            <tr>
-              <th className="w-[5ch] px-4 py-3 text-left font-semibold text-white/80">분류</th>
-              <th className="w-[20ch] border-l border-white/10 px-4 py-3 text-left font-semibold text-white/80">제목</th>
-              <th className="w-[8ch] border-l border-white/10 px-4 py-3 text-left font-semibold text-white/80">작성자</th>
-              <th className="w-[16ch] border-l border-white/10 px-4 py-3 text-left font-semibold text-white/80">작성일 (KST)</th>
-            </tr>
-          </thead>
-          <tbody>
-            {loading ? (
-              <tr>
-                <td colSpan={4} className="px-4 py-10 text-center text-white/60">
-                  불러오는 중...
-                </td>
-              </tr>
-            ) : filtered.length === 0 ? (
-              <tr>
-                <td colSpan={4} className="px-4 py-10 text-center text-white/60">
-                  조건에 맞는 글이 없습니다.
-                </td>
-              </tr>
-            ) : (
-              filtered.map((p) => (
-                <tr key={p.id} className="border-b border-white/5 hover:bg-white/5">
-                  <td className="px-4 py-3 text-white/70">
-                    <span className="block truncate">{POST_TYPE_LABEL[p.type]}</span>
-                  </td>
-                  <td className="border-l border-white/10 px-4 py-3">
-                    <Link
-                      className="block truncate text-white/85 hover:underline"
-                      href={`/community/${board.slug}/${p.id}`}
-                      title={p.title}
-                    >
-                      {p.title}
-                    </Link>
-                  </td>
-                  <td className="border-l border-white/10 px-4 py-3 text-white/70">
-                    <span className="block truncate">{p.authorName ?? "익명"}</span>
-                  </td>
-                  <td className="border-l border-white/10 px-4 py-3 text-white/70">
-                    <span className="block whitespace-nowrap">{formatKoreanDate(p.createdAt)}</span>
-                  </td>
-                </tr>
-              ))
-            )}
-          </tbody>
-        </table>
-      </section>
-    </div>
+          )}
+        </>
+      )}
+    </section>
   );
 }

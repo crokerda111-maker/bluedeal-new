@@ -39,7 +39,8 @@ export function memberConfig() {
 export function writerReturnPath(value: string | null) {
   if (value === "/login" || value === "/signup" || value === "/account" || value === "/admin" || value === "/it/write" ||
       value === "/community/issue" || value === "/contact/write") return value;
-  const match = value?.match(/^\/community\/([a-z-]+)\/write$/);
+  if (value && /^\/it\/[A-Za-z0-9_-]{1,128}$/.test(value)) return value;
+  const match = value?.match(/^\/community\/([a-z-]+)\/[A-Za-z0-9_-]{1,128}$/);
   return value && match && getCommunityBoard(match[1]) ? value : "/login";
 }
 
@@ -94,6 +95,18 @@ const NICKNAME_BATCH = 50;
 
 function nicknameKey(nickname: string) {
   return nickname.normalize("NFKC").toLowerCase().replace(/[\s_.-]/gu, "");
+}
+
+/** Keep session, suspension and nickname checks in the same transaction as a reply mutation. */
+export function replyWriterGuard({ identity, status }: Awaited<ReturnType<typeof readWriter>>) {
+  if (status.state !== "ready" || !identity?.profile) return null;
+  const { id, issuedAt, sessionKey, profile: { alias, nickname } } = identity;
+  if (typeof alias !== "string" || !TOKEN.test(alias) || !validWriterNickname(nickname)) return null;
+  return {
+    alias, nickname,
+    keys: [sessionKey, revocationKey(id), profileKey(id), writerAuthorKey(alias), writerSuspensionKey(id), NICKNAME_INDEX],
+    args: [id, issuedAt, alias, nickname, nicknameKey(nickname)],
+  };
 }
 
 const INDEX_LEGACY_NICKNAMES = `

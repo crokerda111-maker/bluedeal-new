@@ -17,9 +17,11 @@ import uuid
 
 ROOT = Path(__file__).resolve().parents[2]
 KST = timezone(timedelta(hours=9))
+# Task Scheduler invokes this file by path. Python only adds ops/maintenance.
+sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / 'ops/hotdeals'))
 from crawler import CrawlLock
-import run as maintenance
+from ops.maintenance import run as maintenance
 
 BACKUP_LIMIT_BYTES = 1024 * 1024 * 1024
 
@@ -84,16 +86,19 @@ def execute(mode, *, root=ROOT, health_runner=None, now=None):
         with redirect_stdout(io.StringIO()): code = runner(['--collect'] if mode == 'collect' else [])
         record['application_exit_code'] = code
         if code == 3: record.update(state='skipped', reason='another maintenance run is active')
-        elif code in (0, 1):
+        elif code in (0, 1) or (code == 2 and mode == 'collect' and private_path(root, 'maintenance/last-health.local.json').is_file()):
             report = json.loads(private_path(root, 'maintenance/last-health.local.json').read_text(encoding='utf-8'))
             checked = datetime.fromisoformat(report['checked_at'])
-            if checked.tzinfo is None or checked < started - timedelta(seconds=2) or report['failures']:
+            if checked.tzinfo is None or checked < started - timedelta(seconds=2) or bool(report['failures']) != (code == 2):
                 raise ValueError('SCHEDULED_REPORT_NOT_CURRENT_OR_FAILED')
             record.update(state=report['state'], detail={key: report[key] for key in ('checked_at', 'failures', 'warnings', 'new_findings')})
-            if mode == 'collect':
+            if mode == 'collect' and report['recent']['state'] != 'not-requested':
                 record['collection_state'] = report['recent']['state']
-                from candidate_index import build_index
-                index = build_index(root, refresh_fullpc_links=True)
+                from ops.maintenance.candidate_index import build_index
+                # A failed site health check must not discard locally collected leads.
+                # Only a successful fresh crawl may request more pages.
+                refresh = code != 2 and record['collection_state'] == 'complete'
+                index = build_index(root, refresh_fullpc_links=refresh)
                 record['catalog_review'] = {key: index[key] for key in ('state', 'baseline_listings', 'internal_models', 'unique_pc_posts', 'duplicate_post_rows_removed')}
                 record['catalog_review']['fullpc_discovery'] = index['fullpc_discovery']
         else: record.update(state='failed', reason='maintenance program failed')

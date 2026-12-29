@@ -57,7 +57,7 @@ export default function MemberEntry({ nextPath, mode, callbackFailed = false }: 
     </>}
     {status?.state === "nickname" && <form className="space-y-3" onSubmit={signup}>
       {status.conflict ? <p className="text-sm text-amber-100">기존 닉네임이 다른 회원과 겹칩니다. 앞으로 사용할 새 닉네임을 정해 주세요.</p> : null}
-      <label htmlFor={fieldId} className="block text-sm font-semibold">게시글에 표시할 닉네임</label>
+      <label htmlFor={fieldId} className="block text-sm font-semibold">게시글과 댓글에 표시할 닉네임</label>
       <input id={fieldId} className={field + " w-full"} value={nickname} maxLength={POST_LIMITS.authorName}
         onChange={event => setNickname(event.target.value)} required autoComplete="nickname" />
       <p className="text-xs leading-5 text-white/70">닉네임은 공개됩니다. 20자 이내로 입력해 주세요. 대소문자·공백·일부 구분 기호만 다른 이름도 같은 닉네임으로 처리합니다.</p>
@@ -84,7 +84,7 @@ export default function MemberEntry({ nextPath, mode, callbackFailed = false }: 
       {mode === "account" && <div className="border-t border-white/10 pt-3">
         {!danger ? <button type="button" className="min-h-11 text-sm text-red-200 underline underline-offset-4" onClick={() => setDanger(true)}>회원 탈퇴</button>
           : <form className="space-y-3" onSubmit={withdraw}>
-            <p className="text-sm leading-6 text-white/80">탈퇴하면 계정과 로그인 세션이 삭제됩니다. 작성한 글과 글에 표시된 닉네임은 게시판에 남습니다. 적용 중인 글쓰기 제재는 종료일까지 이어집니다.</p>
+            <p className="text-sm leading-6 text-white/80">탈퇴하면 계정과 로그인 세션이 삭제됩니다. 작성한 글과 댓글, 작성 당시 닉네임은 게시판에 남습니다. 적용 중인 글쓰기 제재는 종료일까지 이어집니다.</p>
             <label className="flex min-h-11 items-start gap-2 text-sm">
               <input type="checkbox" required className="mt-1 size-4" /> 안내를 확인했으며 회원 탈퇴를 요청합니다.
             </label>

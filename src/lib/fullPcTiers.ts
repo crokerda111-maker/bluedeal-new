@@ -59,7 +59,10 @@ export function fullPcBestCpu(cpu: string | undefined, name: string) {
   return { excluded, preferred };
 }
 
-const gpuRasterFps: Readonly<Record<string, readonly [qhd: number, uhd: number]>> = {
+export const gpuRasterFps: Readonly<Record<string, readonly [qhd: number, uhd: number]>> = {
+  "RTX 3070 8GB": [58.2, 26.2],
+  "RTX 5050 8GB": [45.2, 17],
+  "RX 9070 GRE 12GB": [86.6, 46.3],
   "RTX 5060 8GB": [59.8, 21.8],
   "RTX 5060 TI 8GB": [68.6, 28.1],
   "RTX 5060 TI 16GB": [73.4, 40.2],

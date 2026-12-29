@@ -3,184 +3,80 @@
 import Link from "next/link";
 import { Suspense, useEffect, useMemo, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { IT_BOARD, labelByType } from "../../lib/boardConfig";
+import { IT_BOARD, getTypeOptionsForBoard } from "../../lib/boardConfig";
 import type { Post } from "../../lib/postTypes";
 import { apiListPosts } from "../../lib/postsClient";
-import { formatKoreanDate } from "../../lib/postStorage";
-import MobilePostList from "../../components/MobilePostList";
+import BoardPostList, { includesQuery } from "../../components/BoardPostList";
 import PostLoadError from "../../components/PostLoadError";
-
-function includesQuery(p: Post, query: string): boolean {
-  if (!query) return true;
-  const q = query.toLowerCase();
-  const hay = [
-    p.title,
-    p.content,
-    p.authorName ?? "",
-    ...Object.values(p.extra ?? {}).map((v) => String(v ?? "")),
-  ]
-    .join("\n")
-    .toLowerCase();
-  return hay.includes(q);
-}
 
 function ITNewsContent({ initialPosts, initialFailure }: { initialPosts: Post[]; initialFailure: boolean }) {
   const router = useRouter();
   const searchParams = useSearchParams();
   const [posts, setPosts] = useState<Post[]>(initialPosts);
   const section = searchParams.get("section") === "pick" ? "pick" : "news";
-  const [q, setQ] = useState("");
-  const [loading, setLoading] = useState(false);
-  const [loadError, setLoadError] = useState(initialFailure);
-  const [attempt, setAttempt] = useState(0);
+  const [q, setQ] = useState(() => searchParams.get("q")?.trim().slice(0, 100) ?? "");
+  const [status, setStatus] = useState<"loading" | "error" | "ready">(initialFailure ? "error" : "ready");
 
   useEffect(() => {
-    if (attempt === 0) return;
+    if (status !== "loading") return;
     let cancelled = false;
-
     apiListPosts("it")
-      .then((data) => {
+      .then(data => {
         if (cancelled) return;
         setPosts(data);
+        setStatus("ready");
       })
-      .catch(() => {
-        if (cancelled) return;
-        setPosts([]);
-        setLoadError(true);
-      })
-      .finally(() => {
-        if (cancelled) return;
-        setLoading(false);
-      });
+      .catch(() => { if (!cancelled) setStatus("error"); });
+    return () => { cancelled = true; };
+  }, [status]);
 
-    return () => {
-      cancelled = true;
-    };
-  }, [attempt]);
-
-  const filtered = useMemo(() => {
-    const query = q.trim();
-    return posts.filter((p) => {
-      const sectionMatch = section === "pick" ? p.type === "pick" : p.type !== "pick";
-      return sectionMatch && includesQuery(p, query);
-    });
-  }, [posts, q, section]);
-
-  const selectSection = (next: "news" | "pick") => {
-    router.replace(next === "pick" ? "/it?section=pick" : "/it?section=news", { scroll: false });
-  };
+  const query = q.trim().toLowerCase();
+  const filtered = useMemo(() => posts.filter(post =>
+    post.boardKey === "it" && !post.isPrivate &&
+    (section === "pick" ? post.type === "pick" : post.type !== "pick") && includesQuery(post, query)),
+  [posts, query, section]);
 
   return (
-    <div className="space-y-6">
-      <section className="bd-surface-md p-6">
-        <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
-          <div>
-            <h1 className="text-2xl font-semibold tracking-tight">{IT_BOARD.title}</h1>
-            <p className="mt-2 text-sm text-white/70">{IT_BOARD.description}</p>
-            {IT_BOARD.writeHint ? <p className="mt-2 text-[12px] text-white/70">{IT_BOARD.writeHint}</p> : null}
+    <section className="bd-surface-md min-w-0" aria-labelledby="it-title">
+      <div className="flex items-center justify-between gap-3 p-4 sm:px-5">
+        <div>
+          <h1 id="it-title" className="text-xl font-bold tracking-tight sm:text-2xl">{IT_BOARD.title}</h1>
+          <p className="mt-1 text-sm text-slate-400">{IT_BOARD.description}</p>
+        </div>
+        <Link href="/it/write" prefetch={false}
+          className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-lg bg-[#2165df] px-4 text-sm font-semibold text-white hover:bg-blue-600">
+          글쓰기
+        </Link>
+      </div>
+      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 pb-3 sm:px-5">
+        <div role="group" aria-label="IT 소식 분류" className="flex flex-wrap gap-1">
+          {getTypeOptionsForBoard(IT_BOARD).map(({ value, label }) => (
+            <button key={value} type="button" aria-pressed={section === value}
+              onClick={() => router.replace("/it?section=" + value, { scroll: false })}
+              className={"rounded-lg px-3 py-1.5 text-sm font-medium " + (section === value
+                ? "bg-blue-400/15 text-blue-200" : "text-slate-300 hover:bg-white/5")}>
+              {label}
+            </button>
+          ))}
+        </div>
+        <input type="search" aria-label="IT 소식 검색" maxLength={100} value={q}
+          onChange={event => setQ(event.target.value)} placeholder="제목, 본문, 작성자, 태그 검색"
+          className="min-w-0 grow rounded-lg border border-[#35445c] bg-[#0c111a] px-3 text-base text-white placeholder:text-slate-400 sm:max-w-xs sm:text-sm" />
+      </div>
+
+      {status === "error" ? <div className="px-4 pb-4"><PostLoadError onRetry={() => setStatus("loading")} /></div> :
+        status === "loading" ? <p role="status" className="p-6 text-sm text-slate-300">글을 불러오고 있어요.</p> : (
+        <>
+          <div className="flex min-h-10 items-center justify-between gap-3 border-y border-[#29364a] bg-black/10 px-4 text-xs text-slate-400 sm:px-5">
+            <p role="status">{query ? "검색 결과 " + filtered.length + "건 · 최근 50개 글 기준" : "최신 글 " + filtered.length + "건"}</p>
+            {query ? <button type="button" onClick={() => setQ("")} className="font-medium text-[#82bdff] hover:underline">초기화</button> : <span>최신순</span>}
           </div>
-
-          <Link
-            href="/it/write"
-            className="inline-flex items-center justify-center rounded-xl bg-cyan-300 px-4 py-2 text-sm font-semibold text-slate-950"
-          >
-            글쓰기
-          </Link>
-        </div>
-
-        <div className="mt-5 flex flex-wrap gap-2">
-          <button
-            type="button"
-            aria-pressed={section === "news"}
-            onClick={() => selectSection("news")}
-            className={`rounded-xl border px-4 py-2 text-sm ${
-              section === "news"
-                ? "border-cyan-300/50 bg-cyan-300/15 text-cyan-100"
-                : "border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
-            }`}
-          >
-            뉴스
-          </button>
-          <button
-            type="button"
-            aria-pressed={section === "pick"}
-            onClick={() => selectSection("pick")}
-            className={`rounded-xl border px-4 py-2 text-sm ${
-              section === "pick"
-                ? "border-amber-300/50 bg-amber-300/15 text-amber-100"
-                : "border-white/10 bg-white/5 text-white/70 hover:bg-white/10"
-            }`}
-          >
-            곰선생 추천픽
-          </button>
-        </div>
-
-        <div className="mt-4">
-          <input
-            type="search"
-            aria-label="IT 소식 검색"
-            maxLength={100}
-            value={q}
-            onChange={(e) => setQ(e.target.value)}
-            className="w-full rounded-xl border border-white/10 bg-white/5 px-3 py-2 text-sm text-white outline-none placeholder:text-white/65 focus:border-cyan-300/50 md:max-w-md"
-            placeholder="검색: 제목/내용/작성자/태그"
-          />
-        </div>
-      </section>
-
-      {loadError ? <PostLoadError onRetry={() => { setLoadError(false); setLoading(true); setAttempt(value => value + 1); }} /> : null}
-
-      <MobilePostList posts={filtered} hrefPrefix="/it" loading={loading} emptyText={loadError ? "게시글을 다시 불러와 주세요." : "조건에 맞는 글이 없습니다."} />
-
-      <section className="bd-surface-md hidden overflow-x-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-300 md:block" aria-label="IT 소식 게시글 목록" tabIndex={0}>
-        <table className="w-full min-w-[40rem] table-fixed border-collapse text-left text-sm">
-          <thead className="border-b border-white/10 bg-white/5 text-white/70">
-            <tr>
-              <th className="w-[5ch] px-4 py-3 text-left font-semibold text-white/80">분류</th>
-              <th className="w-[20ch] border-l border-white/10 px-4 py-3 text-left font-semibold text-white/80">제목</th>
-              <th className="w-[8ch] border-l border-white/10 px-4 py-3 text-left font-semibold text-white/80">작성자</th>
-              <th className="w-[16ch] border-l border-white/10 px-4 py-3 text-left font-semibold text-white/80">작성일 (KST)</th>
-            </tr>
-          </thead>
-          <tbody>
-            {loading ? (
-              <tr>
-                <td colSpan={4} className="px-4 py-10 text-center text-white/60">
-                  불러오는 중...
-                </td>
-              </tr>
-            ) : filtered.length === 0 ? (
-              <tr>
-                <td colSpan={4} className="px-4 py-10 text-center text-white/60">
-                  조건에 맞는 글이 없습니다.
-                </td>
-              </tr>
-            ) : (
-              filtered.map((p) => (
-                <tr key={p.id} className="border-b border-white/5 hover:bg-white/5">
-                  <td className="px-4 py-3 text-white/70">
-                    <span className={`block truncate ${p.type === "pick" ? "text-amber-200" : ""}`}>
-                      {p.type === "general" ? "뉴스" : labelByType(p.type)}
-                    </span>
-                  </td>
-                  <td className="border-l border-white/10 px-4 py-3">
-                    <Link className="block truncate text-white/85 hover:underline" href={`/it/${p.id}`} title={p.title}>
-                      {p.title}
-                    </Link>
-                  </td>
-                  <td className="border-l border-white/10 px-4 py-3 text-white/70">
-                    <span className="block truncate">{p.authorName ?? "익명"}</span>
-                  </td>
-                  <td className="border-l border-white/10 px-4 py-3 text-white/70">
-                    <span className="block whitespace-nowrap">{formatKoreanDate(p.createdAt)}</span>
-                  </td>
-                </tr>
-              ))
-            )}
-          </tbody>
-        </table>
-      </section>
-    </div>
+          {filtered.length ? <BoardPostList posts={filtered} board={IT_BOARD} /> : (
+            <p className="p-7 text-center text-sm text-slate-300">{query ? "조건에 맞는 글이 없어요." : "아직 등록된 글이 없어요."}</p>
+          )}
+        </>
+      )}
+    </section>
   );
 }
 

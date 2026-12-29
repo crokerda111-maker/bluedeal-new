@@ -30,7 +30,7 @@ test("추가 확인 구성은 당일 자료만 표시하고 판매번호 중복�
   assert.deepEqual(currentSupplementalPcs([{ ...row, state: "sold-out" }], [], now), []);
 });
 
-test("메인 베스트는 검증된 추천만 서로 다른 모델 조합으로 묶고 인텔 14세대는 제외한다", () => {
+test("완본체 추천은 검증된 조합만 서로 다른 모델로 묶고 인텔 14세대는 제외한다", () => {
   const candidate = (id, cpu, gpu) => ({
     product: { id, category: "fullpc", name: cpu + " " + gpu }, cpu, gpu, total: 2000000, checkedToday: true,
     offer: { source: "G마켓", availability: "in-stock", availabilityCheckedAt: at },
@@ -95,7 +95,7 @@ test("GPU 실측은 정확한 칩과 VRAM을 구분하고 복수 옵션 표기�
   assert.equal(fullPcComparisonKey("AMD Ryzen 9800X3D", "RTX 5060 Ti 8GB/16GB", "Windows 미포함"), null);
 });
 
-test("메인 베스트는 인텔 14세대를 제외하고 실속형 우선 CPU를 식별한다", () => {
+test("완본체 추천은 인텔 14세대를 제외하고 실속형 우선 CPU를 식별한다", () => {
   for (const cpu of ["Intel Core i5-14600KF", "14400", "인텔 코어 i7-14700K", "Intel i9-14900KS"]) {
     assert.deepEqual(fullPcBestCpu(cpu, "게이밍 완본체"), { excluded: true, preferred: false });
   }
@@ -237,20 +237,37 @@ test("한국 자정과 VRAM·OS 차이가 랭킹을 분리하고, 근거를 갖�
   assert.deepEqual(group?.ranked.map(item => item.row.sourceId), [a.sourceId, b.sourceId]);
   assert.deepEqual(group?.ranked.map(item => item.score), [100, 95]);
   assert.equal(rankDailyPcs([a, { ...b, detailDigest: "changed" }], now, refs, ratings)[0].ranked.length, 0);
+  const incomplete = rankDailyPcs([a, b], now, refs, ratings, row => row.sourceId === b.sourceId ? 4 : null)[0];
+  assert.equal(incomplete.candidates.length, 2);
+  assert.deepEqual(incomplete.ranked, [], "보류된 구성을 제외하면 종합 순위를 낼 비교 대상이 부족합니다.");
+  assert.equal(incomplete.qualityLeader, null);
 });
 
-const { assessMarketplaceFullPc, assessPartialFullPc } = await import("../../src/lib/marketplacePcQuality.ts");
+const { assessMarketplaceFullPc, assessPartialFullPc, configurationScoreText, marketplacePartProfiles } = await import("../../src/lib/marketplacePcQuality.ts");
 const { ratePrebuiltPart } = await import("../../src/lib/prebuiltPartRating.ts");
 
-test("완본체 부품은 출고 모델로 채점하고 CPU를 제외하고 미확인 부품에는 하한을 적용한다", () => {
+test("완본체는 CPU와 내장 그래픽을 제외하고 미확인 부품이 있으면 구성 평균을 보류한다", () => {
   const review = fullPcReviews.find(row => row.parts.storage === "FASTRO MS200 M.2 NVMe 1TB");
   const result = assessMarketplaceFullPc(review);
   const points = Object.fromEntries(result.slots.map(s => [s.slot, s.points]));
-  assert.deepEqual(points, {cpu:null, gpu:2.5, board:3.6, ram:2, storage:4.8, psu:3.6, cooler:3.5, case:4.2});
-  assert.equal(result.rated, 7);
+  assert.deepEqual(points, {cpu:null, gpu:2.5, board:3.6, ram:null, storage:4.8, psu:3.6, cooler:3.5, case:4.2});
+  assert.equal(result.rated, 6);
   assert.equal(result.eligible, 7);
-  assert.equal(result.displayScore, 3.5);
-  assert.ok(Math.abs(result.score - 24.2/7) < 0.001);
+  assert.equal(result.displayScore, null);
+  assert.equal(result.score, null);
+  assert.match(configurationScoreText(result), /평가 보류.*6\/7종/);
+  const ram = marketplacePartProfiles.find(row => row.slot === "ram" && row.rating?.ramDie?.[0] === "samsung").names[0];
+  const complete = assessMarketplaceFullPc({ ...review, parts: { ...review.parts, ram } });
+  assert.equal(complete.rated, 7);
+  assert.equal(complete.displayScore, 3.5);
+  assert.ok(Math.abs(complete.score - 24.8/7) < 0.001);
+  assert.match(configurationScoreText(complete), /3\.5\/5점.*7\/7종/);
+  const conflicted = assessMarketplaceFullPc({ ...review, parts: { ...review.parts, ram }, configurationConflict: "상이한 출고표" });
+  assert.equal(conflicted.rated, 0);
+  assert.equal(conflicted.displayScore, null);
+  assert.equal(conflicted.score, null);
+  assert.ok(conflicted.slots.every(part => part.points === null && part.lines.length === 0));
+  assert.match(configurationScoreText(conflicted, "상이한 출고표"), /평가 보류.*불일치/);
   for (const board of ["ASUS TUF GAMING B850M-PLUS II", "[MSI] MAG B850M 박격포 맥스 WIFI7 (AMD B850/M-ATX)"]) {
     const actual = assessMarketplaceFullPc({...review, parts:{...review.parts, board}});
     assert.equal(actual.slots.find(s => s.slot === "board").points, 4.2);
@@ -263,7 +280,11 @@ test("완본체 부품은 출고 모델로 채점하고 CPU를 제외하고 미�
   for (const r of fullPcReviews) {
     const assessment = assessMarketplaceFullPc(r);
     assert.equal(assessment.slots.find(s => s.slot === "cpu").points, null);
-    if (r.configurationConflict) assert.equal(assessment.score, null);
+    if (r.configurationConflict || assessment.rated !== assessment.eligible) {
+      assert.equal(assessment.score, null);
+      assert.equal(assessment.displayScore, null);
+      assert.doesNotMatch(configurationScoreText(assessment, r.configurationConflict), /\/5점/);
+    }
     assessment.slots.forEach(s => assert.ok(s.points === null || s.points >= 2 && s.points <= 5));
   }
 });
@@ -277,7 +298,7 @@ test("RAM 다이·보증과 GPU 이슈 가감 및 중복 제거·하한", () => 
   assert.equal(ram("samsung",5), 3);
   assert.equal(ram("samsung",3), 2.8);
   assert.equal(ram("samsung",1.5), 2.6);
-  assert.equal(ram(null,"lifetime"), 2);
+  assert.equal(ram(null,"lifetime"), null);
   const issue = (id, applies = "model") => ({id, applies, text:id, source:url});
   const gpu = (grade, issues) => ratePrebuiltPart(review,"gpu",{facts:{}, gpuCardGrade:grade, rating:{gpuIssues:issues}}).points;
   assert.equal(gpu("상급",[]),5);
@@ -285,7 +306,7 @@ test("RAM 다이·보증과 GPU 이슈 가감 및 중복 제거·하한", () => 
   assert.equal(gpu("하급",[issue("팬"),issue("방열판")]),2);
 });
 
-test("판매처 부품표만 있는 완본체도 동일 모델을 채점하고 미확인 항목은 2점이다", () => {
+test("판매처 부품표만 있는 완본체는 확인된 부품만 채점하고 부분 평균을 표시하지 않는다", () => {
   const result = assessPartialFullPc({
     psu: "Cooler Master MWE GOLD 850 V3 ATX 3.1",
     ram: "LEXAR DDR5-5600 32GB (16GB×2)",
@@ -293,28 +314,41 @@ test("판매처 부품표만 있는 완본체도 동일 모델을 채점하고 �
   }, "https://example.test/parts");
   const slots = Object.fromEntries(result.slots.map(slot => [slot.slot, slot]));
   assert.equal(result.score, null);
-  assert.equal(result.rated, 7);
+  assert.equal(result.displayScore, null);
+  assert.equal(result.rated, 2);
   assert.equal(slots.cpu.points, null);
-  assert.equal(slots.case.points, 2);
+  assert.equal(slots.case.points, null);
   assert.equal(slots.gpu.points, 2.5);
   assert.equal(slots.psu.points, 4.3);
-  assert.equal(slots.ram.points, 2);
+  assert.equal(slots.ram.points, null);
+  assert.equal(slots.ram.lines.length, 0);
   assert.match(slots.ram.facts.find(fact => fact.label === "A/S").evidence[0], /제한적 평생 보증/);
   const office = assessPartialFullPc({gpu:"내장 그래픽", psu:"CORSAIR CX750 80 PLUS Bronze"}, "https://example.test/parts");
-  assert.equal(office.rated, 6);
+  assert.equal(office.rated, 1);
+  assert.equal(office.eligible, 6);
+  assert.equal(office.displayScore, null);
   assert.equal(office.slots.find(slot => slot.slot === "psu").points, 3.4);
+  const reviewed = fullPcReviews.find(row => row.productId === "compuzone-pc-1388409");
+  const tableOnly = assessPartialFullPc({ ...reviewed.parts, psu: "Cooler Master MWE GOLD 850 V3 ATX 3.1" }, reviewed.partsUrl);
+  assert.equal(tableOnly.rated, tableOnly.eligible);
+  assert.equal(tableOnly.displayScore, null);
+  assert.equal(tableOnly.score, null);
+  assert.match(configurationScoreText(tableOnly), /평가 보류.*출고 구성 확인 필요/);
 });
 
-test("RAM 다이 추정은 같은 모델의 근거가 있을 때만 점수와 설명에 반영한다", () => {
+test("RAM 다이 추정은 같은 모델의 근거가 있을 때만 설명하고 채점에 사용하지 않는다", () => {
   const fit = fullPcReviews.find(r => r.productId === "reviewed-fullpc-11st-8675734943");
   const ram = review => assessMarketplaceFullPc(review).slots.find(s => s.slot === "ram");
-  assert.equal(ram(fit).points, 3.5);
+  assert.equal(ram(fit).points, null);
+  assert.deepEqual(ram(fit).lines, []);
+  assert.equal(assessMarketplaceFullPc(fit).score, null);
   assert.equal(ram(fit).ramDieEstimate.chip, "SK하이닉스 계열");
   const cras = fullPcReviews.find(r => r.productId === "compuzone-pc-1389996");
   assert.equal(ram(cras).ramDieEstimate.chip, "SK하이닉스 A다이");
-  assert.equal(ram(fullPcReviews.find(r => r.productId === "compuzone-pc-1391636")).points, 2.8);
+  assert.equal(ram(cras).points, null);
+  assert.equal(ram(fullPcReviews.find(r => r.productId === "compuzone-pc-1391636")).points, null);
   for (const unknown of [{...fit, configurationConflict:"출고 모델 가변"}, {...fit, parts:{...fit.parts, ram:"DDR5-6000 CL28 32GB"}}]) {
-    assert.equal(ram(unknown).points, 2);
+    assert.equal(ram(unknown).points, null);
     assert.equal(ram(unknown).ramDieEstimate, undefined);
   }
   const rated = ratePrebuiltPart(fit, "ram", {facts:{}, rating:{

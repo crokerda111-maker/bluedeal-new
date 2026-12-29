@@ -6,7 +6,7 @@ import fullPcReviews from "../content/fullPcReviews.json";
 import verifiedFullPcSnapshot from "../content/fullPcVerifiedSnapshot.json";
 import supplementalFullPcs from "../content/fullPcSupplemental.json";
 import { matchFullPcObservation } from "../lib/fullPcReview";
-import { assessMarketplaceFullPc, assessPartialFullPc } from "../lib/marketplacePcQuality";
+import { assessMarketplaceFullPc, assessPartialFullPc, configurationScoreText } from "../lib/marketplacePcQuality";
 import { getPartEditorial } from "../lib/productEditorial";
 import FullPcConfiguration from "./FullPcConfiguration";
 import RamDieEstimateNote from "./RamDieEstimateNote";
@@ -32,8 +32,8 @@ function Observation({ row, priceBadge, bestQuality, rank, score }: { row: PcObs
     <div className="flex flex-wrap gap-3 text-sm font-semibold text-cyan-200">
       {rank ? <span>종합 {rank}위 · {score}점</span> : null}
       {priceBadge ? <span>{priceBadge}</span> : null}
-      {bestQuality ? <span>비교군 부품 평가 최고</span> : null}
-      {assessment?.displayScore != null ? <span>부품 평균 {assessment.displayScore}/5점 · {assessment.rated}/{assessment.eligible}종 평가</span> : null}
+      {bestQuality ? <span>비교군 구성 평가 최고</span> : null}
+      {assessment ? <span>구성 평가 · {configurationScoreText(assessment, configurationReview?.configurationConflict)}</span> : null}
     </div>
     <h4 className="break-words font-semibold text-white">{row.merchantUrl ? <a className="hover:underline focus-visible:underline" href={row.merchantUrl} target="_blank" rel="noopener noreferrer">{row.title || "판매처에서 보기"} <span className="sr-only">새 창</span></a>
       : <Link className="hover:underline focus-visible:underline" href={`/products/${row.productId}`}>{row.title || "기존 상품 정보"}</Link>}</h4>
@@ -47,7 +47,7 @@ function Observation({ row, priceBadge, bestQuality, rank, score }: { row: PcObs
     </div> : null}
     {budgetNotes.length ? <p className="mt-2 text-xs leading-6 text-amber-100">{budgetNotes.join(" · ")}</p> : null}
     {row.state === "observed" ? <details className="mt-3">
-      <summary className="min-h-11 cursor-pointer py-3 text-sm text-cyan-200">{configurationReview ? "부품별 점수·감점 사유 보기" : "선택 부품·사양 확인"}</summary>
+      <summary className="min-h-11 cursor-pointer py-3 text-sm text-cyan-200">{configurationReview ? "구성 평가와 부품별 근거 보기" : "선택 부품·사양 확인"}</summary>
       {configurationReview && assessment ? <FullPcConfiguration review={configurationReview} quality={assessment} /> : <dl className="space-y-3 border-t border-white/10 pt-3 text-sm">
         {Object.entries(PC_PARTS).map(([key, label]) => {
           const slot = key as PcSlot;
@@ -143,7 +143,7 @@ export default async function DailyPcComparison({ kind, now }: { kind: PcKind; n
       <summary className="min-h-11 cursor-pointer py-2 text-cyan-200">가격과 부품의 평가 기준</summary>
       <p>CPU 모델과 GPU 모델·VRAM으로 급을 정합니다. 부품 구성 점수는 상세 카드에서 사양별 충족 근거와 함께 볼 수 있습니다. OS와 본체 보증이 같고 실측 근거가 갖춰진 구성의 종합 순위에는 배송 포함 일반가 60%, 부품 평가 40%를 적용합니다.</p>
       {kind === "halfpc" && <ul className="mt-2 list-disc space-y-1 pl-5">{Object.entries(PC_SCORE_RULES).map(([part, rule]) => <li key={part}>{PC_PARTS[part as keyof typeof PC_PARTS]} {rule.weight}% · {rule.checks}</li>)}</ul>}
-      <p className="mt-2">{kind === "fullpc" ? "CPU는 부품 평균에서 제외합니다. 기본점을 정할 사양이 확인되지 않은 부품은 2점을 적용합니다." : "반본체는 정확한 모델과 실측 근거를 확인한 뒤 점수를 표시합니다."} 카드·쿠폰 조건과 조립·OS·보증을 함께 비교하세요.</p>
+      <p className="mt-2">{kind === "fullpc" ? "CPU와 내장 그래픽은 평균에서 제외합니다. 출고 구성이 다르거나 대상 부품의 사양을 확인하지 못하면 구성 평가와 종합 순위를 보류합니다." : "반본체는 정확한 모델과 실측 근거를 확인한 뒤 점수를 표시합니다."} 카드·쿠폰 조건과 조립·OS·보증을 함께 비교하세요.</p>
       <Link href="/evaluate#calculator" className="inline-flex min-h-11 items-center text-cyan-200 underline">동일 구성 직접 구매 비용 계산</Link>
     </details>
   </section>;

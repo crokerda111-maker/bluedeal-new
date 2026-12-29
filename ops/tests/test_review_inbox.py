@@ -1,6 +1,10 @@
 from datetime import datetime, timezone, timedelta
 import unittest
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
+from ops.maintenance import review_inbox
 from ops.maintenance.review_inbox import feed_rows, fresh_alerts, price_review
 
 
@@ -25,6 +29,34 @@ class ReviewInboxTest(unittest.TestCase):
         self.assertEqual(price_review([changed], state, self.now), events)
         other_option = {**changed, 'option': '64 GB', 'price': 1_500_000, 'checkedAt': (self.now + timedelta(minutes=1)).isoformat()}
         self.assertEqual(price_review([other_option], state, self.now + timedelta(minutes=1)), events)
+
+    def test_unknown_stock_missing_shipping_and_old_quotes_cannot_trigger_price_alerts(self):
+        new = {**self.offer, 'price': 1_700_000, 'checkedAt': self.now.isoformat()}
+        for changes in [{'checkedAt': (self.now - timedelta(days=8)).isoformat()},
+                        {'availability': 'unknown'}, {'shipping': None}, {'name': None}, {'id': []}]:
+            self.assertEqual(price_review([{**self.offer, **changes}, new], {}, self.now), [])
+
+    def test_network_errors_do_not_send_cached_price_alerts(self):
+        state = {}
+        new = {**self.offer, 'price': 1_700_000, 'checkedAt': self.now.isoformat()}
+        price_review([self.offer, new], state, self.now)
+        root = review_inbox.ROOT / '.test-tmp'
+        root.mkdir(exist_ok=True)
+        with TemporaryDirectory(dir=root) as directory, patch.object(review_inbox, 'feed_allowed', return_value=False), \
+                patch.object(review_inbox, 'price_rows', side_effect=OSError('offline')):
+            inbox, alerts = review_inbox.collect_inbox(Path(directory), state, self.now)
+        self.assertEqual(inbox['collection_state'], 'failed')
+        self.assertEqual(len(inbox['price_changes']), 1)
+        self.assertEqual(alerts, [])
+
+    def test_newer_stock_check_supersedes_old_alert(self):
+        state = {}
+        new = {**self.offer, 'price': 1_700_000, 'checkedAt': self.now.isoformat()}
+        inbox = {'news': [], 'price_status': '수집됨', 'price_changes': price_review([self.offer, new], state, self.now)}
+        self.assertEqual(len(fresh_alerts(inbox, state, self.now)), 1)
+        later = self.now + timedelta(minutes=5)
+        price_review([{**new, 'availability': 'out-of-stock', 'checkedAt': later.isoformat()}], state, later)
+        self.assertEqual(fresh_alerts(inbox, state, later), [])
 
     def test_quotes_are_scoped_and_same_event_is_only_dispatched_once(self):
         xml = b'''<rss><channel><item><title>NVIDIA board reinstates Jensen Huang as CEO</title>

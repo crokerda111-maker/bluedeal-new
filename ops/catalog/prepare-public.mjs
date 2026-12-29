@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { applyDistributorReview, linkDistributorOffers } from './distributor-review.mjs';
+import { applyDistributorReview, linkReviewedDistributorOffers } from './distributor-review.mjs';
 import { reviewBoardSpecifications, reviewCpuSpecifications, reviewModelSpecifications } from './reviewed-specifications.mjs';
 import { PART_DOSSIERS } from '../../src/content/partDossiers.ts';
 
@@ -94,9 +94,10 @@ for (const { ids, source: url, slots, newModel } of boards) {
   }
 }
 const retailPrices = await Promise.all(['ram','cpu','ssd','motherboard','gpu','cooler','psu','case','hdd','halfpc','fullpc','bundle'].map(key => fs.readFile(path.join(root,'src/content/prices',key+'.json'),'utf8').then(JSON.parse)));
-base.products = linkDistributorOffers(base.products, retail.links, retailPrices);
-const componentOffers = JSON.parse(await fs.readFile(path.join(root, 'src/content/products/component-verified-retail.json'), 'utf8'));
 const outbound = JSON.parse(await fs.readFile(path.join(root, 'src/content/outbound.generated.json'), 'utf8'));
+const history = JSON.parse(await fs.readFile(path.join(root, 'src/content/price-history.json'), 'utf8'));
+base.products = linkReviewedDistributorOffers(base.products, retail, retailPrices, history, outbound);
+const componentOffers = JSON.parse(await fs.readFile(path.join(root, 'src/content/products/component-verified-retail.json'), 'utf8'));
 const componentMerchants = new Map([['G마켓', 'gmarket'], ['11번가', '11st'], ['컴퓨존', 'compuzone'], ['SSG', 'ssg']]);
 const listingOwners = new Map(base.products.flatMap(product => product.listings.map(listing => [listing.id, product.id])));
 for (const { productId, listingId, checkedAt, source, seller } of componentOffers) {

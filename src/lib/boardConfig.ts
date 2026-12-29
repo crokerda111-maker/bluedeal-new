@@ -101,6 +101,15 @@ export const STORE_OPTIONS = [
 
 export const COMMUNITY_BOARDS: BoardDef[] = [
   {
+    key: "free",
+    group: "community",
+    slug: "free",
+    title: "자유게시판",
+    description: "데스크 셋업부터 오늘 있었던 일까지",
+    writeHint: "편하게 이야기해 주세요. 광고와 개인정보는 올리지 말아 주세요.",
+    allowedTypes: ["general", "question", "tip"],
+  },
+  {
     key: "review",
     group: "community",
     slug: "review",

@@ -16,7 +16,7 @@ from urllib.parse import urlsplit,urlunsplit
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from bs4 import BeautifulSoup
-from crawler import Transport, CrawlStop
+from crawler import Transport, CrawlStop, NetworkPause
 from parsers import KST, detail_posted_at
 
 ROOT=Path(__file__).resolve().parents[2]
@@ -83,6 +83,8 @@ def run(category,missing_links_only=False):
             out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
             print(json.dumps({'category':category,'done':len(result['posts']),'total':len(rows),'post_id':post_id,'links':len(item['merchant_link_candidates'])}),flush=True)
         result['state']='complete'
+    except NetworkPause as error:
+        result['state']='network-unavailable'; result['reason']=str(error)
     except CrawlStop as error:
         result['state']='access-stopped'; result['reason']=str(error)
     finally:

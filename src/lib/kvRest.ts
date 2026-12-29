@@ -63,11 +63,16 @@ async function kvFetchJson<T>(path: string, init?: RequestInit): Promise<T> {
 }
 
 export async function kvCommand<T = unknown>(command: string, ...args: Array<string | number>): Promise<T> {
+  return kvCommandWithSignal<T>(undefined, command, ...args);
+}
+
+export async function kvCommandWithSignal<T = unknown>(signal: AbortSignal | undefined, command: string, ...args: Array<string | number>): Promise<T> {
   // Keep post bodies, private contact details and password hashes out of URLs.
   // Upstash REST accepts a complete Redis command as a JSON array at its root.
   const data = await kvFetchJson<UpstashResult<T>>("/", {
     method: "POST",
     body: JSON.stringify([command, ...args]),
+    signal,
   });
 
   if (data?.error || Array.isArray(data) || !Object.hasOwn(data, "result")) throw new KvRequestError();
